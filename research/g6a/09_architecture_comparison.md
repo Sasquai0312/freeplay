@@ -12,8 +12,8 @@
 | Linked code | none, because there is nothing to write | a small id map. `chords.c` stays out | the existing mono writer |
 | Cave | none | none | none |
 | Static RAM | none | none | none |
-| Playback confidence | none | the flush reads the id; expansion was not seen | monophonic MIDI playback is the G5F owner result |
-| Still open | — | owner confirmation that the id sounds as the named chord | track count and phase alignment |
+| Playback confidence | none | the flush reads the id. Owner later confirmed Major on root 60 (notes 60, 64, 67) on 0.2e. Other qualities were not measured | monophonic MIDI playback is the G5F owner result |
+| Still open | — | other qualities, voice count, and note-off | track count and phase alignment |
 
 Path B is the one that matches a mechanism the firmware already has. Path A is not available. Path C remains the fallback if a progression needs an inversion or a pitch the 21 names cannot spell, and it is not the default.
 

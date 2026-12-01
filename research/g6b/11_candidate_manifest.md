@@ -31,4 +31,4 @@ ZIP fallback, stored, 4,269,152 bytes: `PlayPlus_FreePlay_Genesis_v0_2_Alpha2.zi
 
 The image is not in git. The frozen 0.2e image (`1.3.0-FreePlay0.2e`, 4,255,906 bytes, SHA-256 `777461547a86d635c1c1d4bd7dafd01c4e406089cd2d53083a266768269bfdc0`) was not modified. Stock SHA-256 remains `535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876`.
 
-This candidate has not been installed on a Play+.
+This candidate has not been installed on a Play+. On the frozen 0.2e image, the owner confirmed one native Major chord: root 60, identifier 3, simultaneous notes 60, 64, and 67 (`NATIVE_MAJOR_CHORD_PLAYBACK_HARDWARE_VERIFIED`). That check does not cover this image.

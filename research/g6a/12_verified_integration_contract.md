@@ -32,7 +32,7 @@ The recovery lock from G5C.3 stays as it is. Do not describe the native undo buf
 - More than one stored pitch per step.
 - An inversion, a custom voicing, or a per-voice velocity.
 - That the emulator showed several MIDI note-ons.
-- Physical polyphonic playback. That remains an owner check after G6B, on a build that has not been made yet.
+- Physical playback of every stock quality. The owner later confirmed one case on `1.3.0-FreePlay0.2e`: Major, root 60, id 3, notes 60, 64, and 67 together (`07_playback_evidence.md`, `NATIVE_MAJOR_CHORD_PLAYBACK_HARDWARE_VERIFIED`). Other qualities, voice count, note-off, and the Chord Lab image remain owner checks.
 
 ## Mapping for the first lab
 

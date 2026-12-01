@@ -30,7 +30,7 @@ Snapshot the halfword with the note. Restore it on cancel and on a failed region
 - Path C, several MIDI tracks, for a chord the 21 names cannot spell.
 - Linking the 1,376-byte portable object.
 - A real-time arpeggiator and a multi-track generator. They still share the 7,352-byte budget.
-- An owner listening test. Schedule it after a G6B image exists. G6A did not produce one.
+- A full owner listening pass. One case is already recorded on 0.2e: Major, root 60, id 3, notes 60, 64, and 67 together (`NATIVE_MAJOR_CHORD_PLAYBACK_HARDWARE_VERIFIED`). The rest of the qualities, note-off, and the Chord Lab image still need the owner.
 
 ## Before that image is built
 

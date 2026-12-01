@@ -48,6 +48,6 @@ Step mode: one event per step inside the span, duration `gate_ticks`, same id.
 
 `gate_ticks` must be in 1..ticks-per-step (480 in the UI). Native duration is `round(ticks * 60 / ticks_per_step)` and must land in 1..3840. A 32-step sustain at 480 ticks per step and a full gate is 15,360 ticks and is rejected (`GEN_ERR_TIMING`) rather than clamped. An 8-step sustain at gate 100% is 3,840 ticks, native duration 480, which Apply stored and read back as 60 display steps on a one-step gate and as the matching native value on the chord events.
 
-Touching endpoints do not overlap. Chord note-off behavior is not claimed: duration is the value written to parameter 1, and playback release was not measured.
+Touching endpoints do not overlap. Chord note-off behavior is not claimed: duration is the value written to parameter 1, and playback release was not measured. The owner later heard one major note-on on 0.2e (root 60, id 3, pitches 60, 64, 67). That does not measure release, and it does not name the other qualities this generator can write.
 
 Host tests cover every preset, major and minor spelling, sevenths including the half-diminished rejection, fixed and seeded modes, 100 seeds, identical seeds, a changed seed, lengths 16/32/64, partial last spans, retrigger, pitch, timing, capacity, and id 21. GCC ASan and UBSan passed. Clang ASan is not installed (`libclang_rt.asan_static-x86_64.a`).

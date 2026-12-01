@@ -24,4 +24,4 @@ Also left in place:
 
 Stock input used by the build is `PlayPlus_v1.3.0.ppf`, SHA-256 `535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876`.
 
-The owner reported all 15 G5F hardware checks passed. That record stays in `research/g5f/`. Rollback for this candidate is the 0.2e image above.
+The owner reported all 15 G5F hardware checks passed. That record stays in `research/g5f/`. On this same 0.2e image the owner later confirmed one native Major chord: root 60, identifier 3, simultaneous notes 60, 64, and 67 (`NATIVE_MAJOR_CHORD_PLAYBACK_HARDWARE_VERIFIED`). The image bytes were not changed. Rollback for this candidate is the 0.2e image above.

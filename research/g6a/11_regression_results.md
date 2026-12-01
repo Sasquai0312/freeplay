@@ -53,7 +53,7 @@ New diagnostic cases, and the ones that were not exercised:
 | Sample knob is not Chord | pass |
 | Duplicate pitches | not representable |
 | Shared note, velocity, duration | pass |
-| Playback classification | recorded in `07_playback_evidence.md`. Multi-note dispatch was not observed and is not a pass |
+| Playback classification | recorded in `07_playback_evidence.md`. The emulator did not show multi-note dispatch, and that suite result stays as it was. The later owner Major check is recorded in the same file and is not an emulator pass |
 | Resource bound | production image unchanged |
 
 No existing assertion was deleted or weakened.
