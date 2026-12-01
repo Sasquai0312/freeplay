@@ -54,6 +54,12 @@ def clear_track(d, t, n=16):
     for i in range(n):
         if d.is_on(t, i):
             d.vp.call_fn(FW_STEP_TOGGLE, d.sel, t, i)
+        # A pad toggle can leave locked velocity 7600. The recovery injection
+        # below has to get past the preflight, so put a MIDI velocity back.
+        vel = d.param(t, i, VEL)
+        if isinstance(vel, int) and vel > 127:
+            st = d.step(t, i)
+            d.vp.call_fn(d.vfn(st, 0x10), st, VEL, 100)
 
 
 def main():

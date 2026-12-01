@@ -45,6 +45,9 @@ extern u32 fw_step_toggle(void *sel, int track, int step);
 #define GEN_FAIL_PAGE_EDGE 8 /* diagnostic: after the first write at step >= 16 */
 #define GEN_FAIL_NEAR_END 9  /* diagnostic: after the write before the last event */
 #define GEN_FAIL_READBACK 10 /* diagnostic: after the writes, before commit */
+#define GEN_FAIL_AFTER_NOTE 11 /* diagnostic: after the first event's note write */
+#define GEN_FAIL_AFTER_VEL 12  /* diagnostic: after the first event's velocity write */
+#define GEN_FAIL_AFTER_CHORD 13 /* diagnostic: after the first event's chord write */
 #define GEN_MIDI_PARAM_CHORD 10
 #define STEP_VT_CLEAR_LOCK 0x30
 #define CHORD_LOCK 0x80u
@@ -346,6 +349,39 @@ static int chord_store(void *ctx, int track, int step, int locked, int id)
     return GEN_MIDI_OK;
 }
 
+/* One event write. Diagnostic fail points return after that field is stored
+ * and the edit lock is released, so restore can run. */
+static int write_event(void *ctx, int track, int step, u8 note, u8 vel, s16 dur, int chord_id,
+                       int fail_at, int first)
+{
+    void *st = cfw_step_at(ctx, track, step);
+    void *sel = sel_of(ctx);
+    int rc;
+    if (!st)
+        return GEN_MIDI_ERR_INTERNAL;
+    cfw_edit_lock();
+    if (!(VFN(st, STEP_VT_IS_ON, u32)(st) & 0xff))
+        fw_step_toggle(sel, track, step);
+    VFN(st, STEP_VT_SET_PARAM, void, int, int)(st, GEN_MIDI_PARAM_NOTE, (int)note);
+    if (first && fail_at == GEN_FAIL_AFTER_NOTE) {
+        cfw_edit_unlock();
+        return GEN_MIDI_ERR_INTERNAL;
+    }
+    VFN(st, STEP_VT_SET_PARAM, void, int, int)(st, GEN_MIDI_PARAM_VEL, (int)vel);
+    if (first && fail_at == GEN_FAIL_AFTER_VEL) {
+        cfw_edit_unlock();
+        return GEN_MIDI_ERR_INTERNAL;
+    }
+    VFN(st, STEP_VT_SET_PARAM, void, int, int)(st, GEN_MIDI_PARAM_DUR, (int)dur);
+    cfw_edit_unlock();
+    rc = chord_store(ctx, track, step, 1, chord_id);
+    if (rc != GEN_MIDI_OK)
+        return rc;
+    if (first && fail_at == GEN_FAIL_AFTER_CHORD)
+        return GEN_MIDI_ERR_INTERNAL;
+    return GEN_MIDI_OK;
+}
+
 static int chord_is_locked(u8 bits)
 {
     return (bits & CHORD_LOCK) != 0;
@@ -394,12 +430,13 @@ int genesis_midi_snapshot(void *ctx, int track, int step0, int count, gen_snap *
     return GEN_MIDI_OK;
 }
 
-/* setParam clamps velocity to 0..127. A stock toggle stores 7600 in that
- * slot, and writing 7600 back comes out as 127. Callers must not treat that
- * as a finished restore. */
-static int vel_round_trips(s16 vel)
+/* setParam clamps a locked velocity to 0..127 (descriptor min/max). A stock
+ * pad toggle copies a template and can leave 7600, which the setter stores
+ * as 127. Unlocked fields are snapshotted as -1 and come back through
+ * clear-lock. A locked value outside the setter's range does not. */
+static int field_round_trips(s16 v, int hi)
 {
-    return vel >= 0 && vel <= 127;
+    return v < 0 || (v <= hi);
 }
 
 static int param_unlock(void *ctx, int track, int step, int idx)
@@ -434,7 +471,7 @@ int genesis_midi_restore(void *ctx, const gen_snap *snap)
         if (s->on) {
             if (s->note < 0 || s->note > 127 || s->dur < 0 || s->dur > GEN_MIDI_DUR_MAX)
                 return GEN_MIDI_ERR_RESTORE;
-            if (vel_round_trips(s->vel)) {
+            if (field_round_trips(s->vel, 127)) {
                 if (genesis_midi_upsert(ctx, snap->track, step, (u8)s->note, (u8)s->vel, s->dur) !=
                     GEN_MIDI_OK)
                     return GEN_MIDI_ERR_RESTORE;
@@ -509,6 +546,42 @@ static int event_step(const gen_event *ev, u32 n, u32 ticks_per_step, int step0,
     return -1;
 }
 
+/* Steps this Apply will mutate. An off, unlocked, locked-None hole in a
+ * replace is left alone. Everything else in the span that is an event, or
+ * that replace clears, has to be restorable before the first write. */
+static int step_will_change(int is_ev, int policy, const gen_native_step *s)
+{
+    if (is_ev)
+        return 1;
+    if (policy != GEN_APPLY_REPLACE_REGION)
+        return 0;
+    if (s->on)
+        return 1;
+    return chord_is_locked(s->chord) && chord_id_bits(s->chord) != 0;
+}
+
+static int region_restorable(void *ctx, int track, int r0, int rlen, const gen_event *ev, u32 n,
+                             u32 ticks_per_step, int step0, int plen, int policy)
+{
+    int i;
+    for (i = 0; i < rlen; i++) {
+        gen_native_step st;
+        int step = r0 + i;
+        int rc = genesis_midi_read_step(ctx, track, step, &st);
+        if (rc != GEN_MIDI_OK)
+            return rc;
+        if (!step_will_change(event_step(ev, n, ticks_per_step, step0, plen, step) >= 0, policy, &st))
+            continue;
+        /* Note, velocity, and duration setters clamp. Locked values outside
+         * those ranges (the stock toggle's 7600 velocity included) are rejected
+         * here. Unlocked fields use clear-lock on the way back. */
+        if (!field_round_trips(st.note, 127) || !field_round_trips(st.vel, 127) ||
+            !field_round_trips(st.dur, GEN_MIDI_DUR_MAX))
+            return GEN_MIDI_ERR_STATE;
+    }
+    return GEN_MIDI_OK;
+}
+
 int genesis_midi_apply_ex(void *ctx, int track, int step0, const gen_event *ev, u32 n,
                           u32 ticks_per_step, gen_apply_policy policy, gen_snap *snap_out,
                           int fail_at, const u8 *chords)
@@ -559,6 +632,10 @@ int genesis_midi_apply_ex(void *ctx, int track, int step0, const gen_event *ev, 
     if (fail_at == GEN_FAIL_BEFORE_SNAP)
         return GEN_MIDI_ERR_INTERNAL;
 
+    rc = region_restorable(ctx, track, r0, rlen, ev, n, ticks_per_step, step0, plen, policy);
+    if (rc != GEN_MIDI_OK)
+        return rc;
+
     snap = snap_out ? snap_out : &local;
     rc = genesis_midi_snapshot(ctx, track, r0, rlen, snap);
     if (rc != GEN_MIDI_OK)
@@ -596,10 +673,7 @@ int genesis_midi_apply_ex(void *ctx, int track, int step0, const gen_event *ev, 
         s16 dur;
         int id = chords ? (int)chords[i] : 0;
         map_event(&ev[i], ticks_per_step, step0, plen, &abs, &dur);
-        rc = genesis_midi_upsert(ctx, track, (int)abs, ev[i].note, ev[i].velocity, dur);
-        if (rc != GEN_MIDI_OK)
-            goto fail_restore;
-        rc = chord_store(ctx, track, (int)abs, 1, id);
+        rc = write_event(ctx, track, (int)abs, ev[i].note, ev[i].velocity, dur, id, fail_at, wrote == 0);
         if (rc != GEN_MIDI_OK)
             goto fail_restore;
         wrote++;

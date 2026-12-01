@@ -449,38 +449,42 @@ static u8 param_max(const struct genesis_ui *g, u8 p)
     }
 }
 
-/* noinline + optnone: -Oz otherwise folds these index tests into a 32-bit
- * bitmask. A mask in 0x10000..0xFFFFF (0x18380, then 0x18300) is rejected by
- * the firmware verifier as an unknown low address. The comparisons themselves
- * are unchanged. */
-__attribute__((noinline, optnone)) static int param_visible(const struct genesis_ui *g, u8 p)
+/* Visibility is a byte table so -Oz cannot fold the old index tests into a
+ * movw/movt mask. Masks in 0x10000..0xFFFFF (0x18380, then 0x18300) fail the
+ * firmware verifier. noinline keeps the bit test as a load, not an immediate.
+ * Special cases stay as comparisons: Chords hides V.max, Fixed shows the id,
+ * and Walk is the only melody that shows interval and repeat. */
+__attribute__((noinline)) static int vis_bit(const u8 *row, u8 p)
 {
+    return (row[p >> 3] >> (p & 7u)) & 1;
+}
+
+static const u8 vis_always[6] = {63, 28, 0, 0, 0, 0};
+static const u8 vis_lab[LAB_N][6] = {
+    {192, 3, 0, 0, 0, 0},       /* Melody: alg, density, pitch */
+    {128, 131, 1, 0, 0, 0},     /* Euclid */
+    {0, 0, 14, 0, 0, 0},        /* Arp */
+    {128, 3, 224, 0, 0, 32},    /* Turing, including Reset */
+    {128, 3, 0, 3, 0, 0},       /* Markov */
+    {0, 3, 0, 252, 255, 0},     /* Mutate */
+    {0, 0, 0, 0, 0, 27},        /* Chords: preset, mode, interval, hold */
+};
+
+static int param_visible(const struct genesis_ui *g, u8 p)
+{
+    if (p >= P_N)
+        return 0;
     if (g->lab == LAB_CHORD && p == P_VMAX)
         return 0;
-    if (p == P_LAB || p == P_TRK || p == P_LEN || p == P_SEED || p == P_ROOT || p == P_SCALE ||
-        p == P_VMIN || p == P_VMAX || p == P_GATE)
+    if (vis_bit(vis_always, p))
         return 1;
-    if (g->lab == LAB_CHORD)
-        return p == P_CPRESET || p == P_CMODE || p == P_CINTV || p == P_CHOLD ||
-               (p == P_CFIXED && g->cmode == (u8)GEN_NMODE_FIXED);
-    if (g->lab == LAB_MEL)
-        return p == P_ALG || p == P_DENS || p == P_PMIN || p == P_PMAX ||
-               (g->alg == ALG_WALK && (p == P_INTV || p == P_RPT));
-    if (g->lab == LAB_EUC)
-        return p == P_PULSES || p == P_ROT || p == P_PMIN || p == P_PMAX || p == P_DENS;
-    if (g->lab == LAB_ARP)
-        return p == P_MODE || p == P_OCT || p == P_PRESET;
-    if (g->lab == LAB_TURING)
-        return p == P_DENS || p == P_PMIN || p == P_PMAX || p == P_ELEN || p == P_EVOL ||
-               p == P_LOCK || p == P_RESET;
-    if (g->lab == LAB_MARKOV)
-        return p == P_DENS || p == P_PMIN || p == P_PMAX || p == P_STYLE || p == P_MOCT;
-    if (g->lab == LAB_MUTATE)
-        return p == P_PMIN || p == P_PMAX || p == P_MPITCH || p == P_MDISP || p == P_MVEL ||
-               p == P_MGATE || p == P_MINS || p == P_MREM || p == P_MREV || p == P_MROT ||
-               p == P_MOCTV || p == P_MQUANT || p == P_MINT || p == P_MPROT || p == P_MSTEP ||
-               p == P_MCLEAR;
-    return 0;
+    if (p == P_INTV || p == P_RPT)
+        return g->lab == LAB_MEL && g->alg == ALG_WALK;
+    if (p == P_CFIXED)
+        return g->lab == LAB_CHORD && g->cmode == (u8)GEN_NMODE_FIXED;
+    if (g->lab >= LAB_N)
+        return 0;
+    return vis_bit(vis_lab[g->lab], p);
 }
 
 static u8 *param_ptr(struct genesis_ui *g, u8 p)
@@ -1141,6 +1145,8 @@ static void toast_apply_err(void *ctx, int rc)
         say(ctx, "Bad length", "");
     else if (rc == GEN_MIDI_ERR_PARAM)
         say(ctx, "No preview", "");
+    else if (rc == GEN_MIDI_ERR_STATE)
+        say(ctx, "Can't restore", "");
     else
         say(ctx, "Apply failed", "");
 }

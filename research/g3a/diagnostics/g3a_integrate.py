@@ -118,6 +118,13 @@ def main():
     def clear_track(t, n=16):
         for i in range(n):
             ensure_off(t, i)
+            # A pad toggle stores locked velocity 7600. Apply now rejects that
+            # before any write. A later fixture still has to reach the write
+            # and the restore this test asserts, so replace only that value.
+            vel = d.param(t, i, VEL)
+            if isinstance(vel, int) and vel > 127:
+                st = d.step(t, i)
+                vp.call_fn(d.vfn(st, 0x10), st, VEL, 100)
 
     def snap_occupancy(t, n=16):
         return [bool(d.is_on(t, i)) for i in range(n)]

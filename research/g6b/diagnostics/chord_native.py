@@ -161,9 +161,12 @@ def run_native(ppf, snap, syms, check):
     v = n.view(0)
     check('1 empty to chord', rc == 0 and v['on'] and v['note'] == 60 and v['chord'] == 3 and v['bit10'] == 1, v)
 
-    # 2 mono -> chord. Toggle already locked None.
+    # 2 mono -> chord. Toggle already locked None. A fresh toggle's velocity
+    # does not round-trip, so the musical replace uses an explicit MIDI velocity.
     n.wipe(16)
     n.d.toggle(TRACK, 0)
+    n.d.set_param(TRACK, 0, VEL, 100)
+    n.d.set_param(TRACK, 0, DUR, 60)
     before = n.view(0)
     rc = n.apply([(0, 62, 90, 240)], [4], policy=1)
     v = n.view(0)
@@ -183,6 +186,8 @@ def run_native(ppf, snap, syms, check):
     # 5 chord -> empty hole inside a replace
     n.wipe(16)
     n.d.toggle(TRACK, 1)
+    n.d.set_param(TRACK, 1, VEL, 100)
+    n.d.set_param(TRACK, 1, DUR, 60)
     n.d.set_param(TRACK, 1, CHORD, 5)
     rc = n.apply([(0, 60, 100, 480), (2, 64, 100, 480)], [3, 3], policy=1)
     hole = n.view(1)
@@ -210,16 +215,20 @@ def run_native(ppf, snap, syms, check):
     check('7 locked None restored', rc != 0 and v['on'] and v['note'] == 70 and v['vel'] == 100 and
           v['dur'] == 60 and v['chord'] == 0 and v['bit10'] == 1, v)
 
-    # Stock toggle velocity cannot be written back. Chord and note still return,
-    # and the status is RESTORE so the session takes the recovery lock.
+    # Stock toggle velocity cannot be written back. Apply must refuse before
+    # the first mutation and must not ask for the recovery lock.
     n.wipe(16)
     n.d.toggle(TRACK, 0)
     n.d.set_param(TRACK, 0, NOTE, 70)
     stock = n.view(0)
+    raw = n.d.step_bytes(TRACK, 0)
     rc = n.apply([(0, 60, 80, 240)], [3], policy=1, fail=10)
     v = n.view(0)
-    check('7b stock velocity is not round-trippable', stock['vel'] == 7600 and rc == -11 and v['on'] and
-          v['note'] == 70 and v['chord'] == 0 and v['bit10'] == 1 and v['vel'] != 7600, (stock, v, rc))
+    check('7b stock velocity rejected before mutation', stock['vel'] == 7600 and rc == -13 and v == stock and
+          n.d.step_bytes(TRACK, 0) == raw, (stock, v, rc))
+    # The accessor itself still clamps. That is the defect the gate contains.
+    n.d.set_param(TRACK, 0, VEL, 7600)
+    check('7b setParam 7600 clamps to 127', n.view(0)['vel'] == 127, n.view(0)['vel'])
     # Leave a restorable step for case 8.
     n.d.set_param(TRACK, 0, VEL, 100)
     n.d.set_param(TRACK, 0, DUR, 60)
@@ -291,6 +300,8 @@ def run_native(ppf, snap, syms, check):
     h = Native(ppf, snap, syms)
     if h.set_len(32) == 32:
         h.d.toggle(TRACK, 16)
+        h.d.set_param(TRACK, 16, VEL, 100)
+        h.d.set_param(TRACK, 16, DUR, 60)
         h.d.set_param(TRACK, 16, CHORD, 14)
         h.d.set_param(TRACK, 16, NOTE, 72)
         rc = h.apply([(16, 60, 90, 480)], [3], policy=1, fail=8)
@@ -298,6 +309,115 @@ def run_native(ppf, snap, syms, check):
         check('24 page-edge failure restores', rc != 0 and v['chord'] == 14 and v['note'] == 72 and v['bit10'] == 1, v)
     else:
         check('24 page-edge failure restores', False, 'length')
+
+    velocity_cases(ppf, snap, syms, check)
+
+
+def velocity_cases(ppf, snap, syms, check):
+    """Stock toggle velocity, the setter clamp, and pre-mutation rejection."""
+    n = Native(ppf, snap, syms)
+    n.wipe(16)
+    n.d.toggle(TRACK, 0)
+    stock = n.view(0)
+    raw = n.d.step_bytes(TRACK, 0)
+    half = raw[0] | (raw[1] << 8)
+    # The template copy lands in the step. Find the 7600 halfword.
+    at = None
+    for i in range(0, len(raw) - 1, 1):
+        if raw[i] == 0xB0 and raw[i + 1] == 0x1D:
+            at = i
+            break
+    check('V1 toggle velocity 7600', stock['vel'] == 7600 and stock['on'] and n.bit(0, VEL) == 1 and at is not None,
+          (stock, at, half))
+    check('V3 velocity lock set by toggle', n.bit(0, VEL) == 1 and stock['vel'] == 7600)
+
+    for vel in (0, 1, 100, 127):
+        n.d.set_param(TRACK, 0, VEL, vel)
+        check(f'V2 velocity {vel}', n.view(0)['vel'] == vel and n.bit(0, VEL) == 1, n.view(0)['vel'])
+
+    st = n.d.step(TRACK, 0)
+    n.vp.call_fn(n.d.vfn(st, CLEAR_LOCK), st, VEL)
+    check('V3 unlock hides velocity', n.view(0)['vel'] is None and n.bit(0, VEL) == 0, n.view(0)['vel'])
+    n.d.set_param(TRACK, 0, VEL, 100)
+    check('V3 relock velocity 100', n.view(0)['vel'] == 100 and n.bit(0, VEL) == 1)
+
+    # Reproduce the clamp on a fresh toggle, then prove Apply does not use it.
+    n.wipe(16)
+    n.d.toggle(TRACK, 2)
+    n.d.set_param(TRACK, 2, NOTE, 64)
+    before = n.view(2)
+    raw = n.d.step_bytes(TRACK, 2)
+    n.d.set_param(TRACK, 2, VEL, 7600)
+    check('V4 setter clamps 7600 to 127', n.view(2)['vel'] == 127, n.view(2)['vel'])
+    n.wipe(16)
+    n.d.toggle(TRACK, 2)
+    n.d.set_param(TRACK, 2, NOTE, 64)
+    before = n.view(2)
+    raw = n.d.step_bytes(TRACK, 2)
+    rc = n.apply([(2, 60, 90, 240)], [3], policy=1)
+    check('V5 reject 7600 before mutation', rc == -13 and n.view(2) == before and n.d.step_bytes(TRACK, 2) == raw,
+          (rc, before, n.view(2)))
+
+    # Mixed span: step 0 is restorable, step 2 is not. Neither may change.
+    n.wipe(16)
+    n.d.toggle(TRACK, 0)
+    n.d.set_param(TRACK, 0, VEL, 100)
+    n.d.set_param(TRACK, 0, DUR, 60)
+    n.d.set_param(TRACK, 0, CHORD, 11)
+    n.d.toggle(TRACK, 2)
+    n.d.set_param(TRACK, 2, NOTE, 67)
+    a = n.view(0)
+    b = n.view(2)
+    ra, rb = n.d.step_bytes(TRACK, 0), n.d.step_bytes(TRACK, 2)
+    rc = n.apply([(0, 60, 80, 240), (2, 64, 80, 240)], [3, 4], policy=1)
+    check('V6 mixed region rejected', rc == -13 and n.view(0) == a and n.view(2) == b and
+          n.d.step_bytes(TRACK, 0) == ra and n.d.step_bytes(TRACK, 2) == rb, rc)
+
+    # Chord-bearing destination with a MIDI velocity still restores.
+    n.d.set_param(TRACK, 2, VEL, 90)
+    n.d.set_param(TRACK, 2, DUR, 60)
+    n.d.set_param(TRACK, 2, CHORD, 12)
+    dest = n.view(2)
+    rc = n.apply([(2, 60, 100, 480)], [3], policy=1, fail=10)
+    check('V7 chord destination restored', rc != 0 and rc != -13 and n.view(2) == dest, (rc, n.view(2), dest))
+
+    # Field-level failure injection on a restorable step.
+    other = [bool(n.d.is_on(1, i)) for i in range(16)]
+    n.wipe(16)
+    n.d.toggle(TRACK, 4)
+    n.d.set_param(TRACK, 4, NOTE, 70)
+    n.d.set_param(TRACK, 4, VEL, 100)
+    n.d.set_param(TRACK, 4, DUR, 60)
+    n.d.set_param(TRACK, 4, CHORD, 8)
+    base = n.view(4)
+    rc = n.apply([(4, 61, 90, 240)], [3], policy=1, fail=11)
+    check('V9 fail after note restores', rc != 0 and n.view(4) == base, (rc, n.view(4)))
+    rc = n.apply([(4, 61, 90, 240)], [3], policy=1, fail=12)
+    check('V10 fail after velocity restores', rc != 0 and n.view(4) == base, (rc, n.view(4)))
+    rc = n.apply([(4, 61, 90, 240)], [3], policy=1, fail=13)
+    check('V11 fail after chord restores', rc != 0 and n.view(4) == base, (rc, n.view(4)))
+    check('V14 unrelated track preserved', other == [bool(n.d.is_on(1, i)) for i in range(16)])
+
+    for plen, step in ((16, 0), (32, 31), (64, 63)):
+        h = Native(ppf, snap, syms)
+        if h.set_len(plen) != plen:
+            check(f'V length {plen} reject', False, 'length')
+            continue
+        # The length knob selects the MIDI track. That template stores velocity
+        # 100. 7600 is copied from the sample template, so select a sample
+        # track and then toggle the MIDI step.
+        h.vp.call_fn(0x600CF578, h.d.ctrl)
+        h.d.s.run_ms(40)
+        h.d.s.pad(0, 19, hold_ms=30, after_ms=40)
+        if h.d.is_on(TRACK, step):
+            h.d.toggle(TRACK, step)
+        h.d.toggle(TRACK, step)
+        h.d.set_param(TRACK, step, NOTE, 60)
+        got = h.view(step)
+        raw = h.d.step_bytes(TRACK, step)
+        rc = h.apply([(step, 62, 100, 480)], [5], policy=1)
+        check(f'V5 length {plen} rejects 7600', got['on'] and got['vel'] == 7600 and rc == -13 and
+              h.view(step) == got and h.d.step_bytes(TRACK, step) == raw, (plen, rc, got['vel']))
 
 
 def run_ui(ppf, snap, check):
@@ -517,10 +637,85 @@ def run_ui(ppf, snap, check):
           (cycles, sorted(set(labs))))
     check('100 cycles keep evolution bytes', evo_after == evo_before, (evo_before.hex(), evo_after.hex()))
 
+    # The open panel has the MIDI track selected, and that template stores
+    # velocity 100. Close it, select a sample track so the template is the
+    # 7600 body, toggle the MIDI steps, then come back and Apply.
+    flows.close_menu(d.s)
+    d.s.run_ms(150)
+    vp.call_fn(0x600CF578, d.ctrl)
+    d.s.run_ms(40)
+    d.s.pad(0, 19, hold_ms=30, after_ms=60)
+    plen = s32(d.track_len(MIDI))
+    if plen < 1 or plen > 64:
+        plen = 16
+    for i in range(plen):
+        if d.is_on(MIDI, i):
+            d.toggle(MIDI, i)
+        d.toggle(MIDI, i)
+    kept = [d.step_bytes(MIDI, i) for i in range(plen)]
+    stock_ok = d.param(MIDI, 0, VEL) == 7600
+    vp.call_fn(0x600CF578, d.ctrl)
+    d.s.run_ms(40)
+    flows.open_menu(d.s)
+    d.s.run_ms(180)
+    flows.enter_item(d.s, g.MENU_GENESIS, after_ms=350)
+    d.s.run_ms(400)
+    base = find_ui()
+    d.s.pad(0, 19, hold_ms=30, after_ms=80)
+    trk = u8(7)
+
+    def reach(lab):
+        for _ in range(8):
+            if u8(OFF_ST) != 0:
+                tap(BTN_BACK, 200)
+            if u8(OFF_LAB) == lab and u8(OFF_ST) == 0:
+                return True
+            tap(BTN_TOP, 250)
+        return u8(OFF_LAB) == lab
+
+    reach(3)
+    tap(BTN_CLICK, 500)
+    evo_preview = bytes(vp.mu.mem_read(base + 3119, 5))
+    # A hundred lab cycles fill the coprocessor text log, and later toasts
+    # are dropped. Clear it so this Apply's toast is the one on record.
+    vp.eve.cmd_log.clear()
+    tap(BTN_BOT, 400)
+    if u8(OFF_ST) == 3:
+        tap(BTN_BOT, 500)
+    same = [d.step_bytes(trk, i) for i in range(plen)] == kept
+    check('V15 turing replace refuses 7600', stock_ok and u8(OFF_LAB) == 3 and u8(OFF_RECOVERY) == 0 and
+          same and 'Can\'t restore' in texts()[-40:],
+          (u8(OFF_LAB), u8(OFF_ST), u8(OFF_RECOVERY), stock_ok, same, texts()[-8:]))
+    check('V16 turing state not committed', bytes(vp.mu.mem_read(base + 3119, 5)) == evo_preview,
+          (evo_preview.hex(), bytes(vp.mu.mem_read(base + 3119, 5)).hex() if base else ''))
+    reach(4)
+    tap(BTN_CLICK, 450)
+    markov_preview = bytes(vp.mu.mem_read(base + 3119, 5))
+    tap(BTN_BOT, 350)
+    if u8(OFF_ST) == 3:
+        tap(BTN_BOT, 450)
+    same = [d.step_bytes(trk, i) for i in range(plen)] == kept
+    check('V17 markov replace refuses 7600', u8(OFF_LAB) == 4 and u8(OFF_RECOVERY) == 0 and same and
+          bytes(vp.mu.mem_read(base + 3119, 5)) == markov_preview,
+          (u8(OFF_LAB), u8(OFF_ST), u8(OFF_RECOVERY), same))
+    # Clear the blocked steps so the recovery test starts from an empty track.
+    # Toggle-off keeps the template halfword. A locked 7600 is rejected
+    # before fail-at 7 can run, so write note, velocity, and duration the
+    # setter can put back. setParam while the step is off leaves it off.
+    for i in range(plen):
+        if d.is_on(trk, i):
+            d.toggle(trk, i)
+        d.set_param(trk, i, NOTE, 60)
+        d.set_param(trk, i, VEL, 100)
+        d.set_param(trk, i, DUR, 60)
+
     # Recovery: empty the track, preview Turing, poke fail 7, Apply.
     for i in range(32):
         if d.is_on(trk, i):
             d.toggle(trk, i)
+        d.set_param(trk, i, NOTE, 60)
+        d.set_param(trk, i, VEL, 100)
+        d.set_param(trk, i, DUR, 60)
     for _ in range(8):
         if u8(OFF_LAB) == 3:
             break

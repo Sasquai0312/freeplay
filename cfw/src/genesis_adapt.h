@@ -41,7 +41,11 @@ typedef enum gen_midi_err {
     GEN_MIDI_ERR_MONO = -9,
     GEN_MIDI_ERR_CHANNEL = -10,
     GEN_MIDI_ERR_RESTORE = -11,
-    GEN_MIDI_ERR_PARAM = -12
+    GEN_MIDI_ERR_PARAM = -12,
+    /* A destination step holds a locked value setParam cannot write back.
+     * Apply returns this before the first native mutation. It is not a
+     * recovery-lock condition. */
+    GEN_MIDI_ERR_STATE = -13
 } gen_midi_err;
 
 typedef struct gen_native_step {
