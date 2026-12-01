@@ -16,5 +16,6 @@ The restriction is the reason this is not an unrestricted hardware test. Mutatio
 | UI object | 3,200 bytes |
 | Verifier | PASS on the production image and the diagnostic image. Emulated tests 43/43. No changed bytes outside the cave and the hooks |
 | Starting commit | `2b3dfe51d6b3b32b273402bcfcf4329044f23fbe` on `cursor/g6b-chord-progression-lab` |
+| Firmware commit | `d91ce903edf6435f34df5f63b64073c5d399bb36` |
 
 `NATIVE_MAJOR_CHORD_PLAYBACK_HARDWARE_VERIFIED` stays what the owner saw on 0.2e: root C4, native Major id 3, notes 60, 64, and 67 together. No hardware was flashed in this phase.

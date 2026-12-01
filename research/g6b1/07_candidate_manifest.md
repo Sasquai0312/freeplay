@@ -7,7 +7,7 @@
 | Version | `1.3.0-FreePlay0.2g` |
 | Size | 4,267,913 bytes |
 | SHA-256 | `6b4ce1aedb61f2cd5fe3dc7966bf7a044622ca01ff4d46950bf4cccc207c3af3` |
-| Source | `cursor/g6b1-transaction-and-size-hardening` |
+| Source | `d91ce903edf6435f34df5f63b64073c5d399bb36` on `cursor/g6b1-transaction-and-size-hardening` |
 | Build | clang 18.1.3, `-Oz`, `thumbv7em-none-eabihf`, Cortex-M7, hard float, `CFW_SKIP_LLD=1` |
 | Verifier | PASS. Emulated end-to-end 43/43. Bytes outside the cave and the hooks: 0 |
 | Extension | `0x60190b00` .. `0x6019f6f4`. 60,404 of 65,536. Free 5,132. Reserve 2,048. Budget 3,084 |
