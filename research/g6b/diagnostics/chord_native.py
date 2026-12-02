@@ -467,7 +467,7 @@ def run_ui(ppf, snap, check):
                 if i < 0:
                     break
                 b = blob[i:i + 16]
-                if b[4] <= 3 and b[5] < 7 and b[6] < 46 and b[7] < 16 and 1 <= b[8] <= 64:
+                if b[4] <= 3 and b[5] < 7 and b[6] < 48 and b[7] < 16 and 1 <= b[8] <= 64:
                     return base + i
                 start = i + 4
         return 0

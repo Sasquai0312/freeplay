@@ -12,6 +12,9 @@
 extern void *fw_operator_new(u32 size);
 extern volatile u32 fw_millis;
 extern void fw_toast_show(void *toast, const char *msg);
+/* Stock chord-in-scale. pair is {native scale id, root pitch class}. Returns 1
+ * when every interval of chord fits that scale. Thumb entry is the symbol. */
+extern int fw_chord_in_scale(const u32 *pair, u32 note, u32 chord);
 
 #define GN_MAGIC 0x47454e31u /* "GEN1" */
 #define BTN_TOP 0
@@ -40,7 +43,7 @@ enum {
     P_VMIN, P_VMAX, P_GATE, P_INTV, P_RPT, P_PULSES, P_ROT, P_MODE, P_OCT, P_PRESET,
     P_EMODE, P_ELEN, P_EVOL, P_LOCK, P_STYLE, P_MOCT, P_MPITCH, P_MDISP, P_MVEL, P_MGATE,
     P_MINS, P_MREM, P_MREV, P_MROT, P_MOCTV, P_MQUANT, P_MINT, P_MPROT, P_MSTEP, P_MCLEAR,
-    P_CPRESET, P_CMODE, P_CFIXED, P_CINTV, P_CHOLD,
+    P_CPRESET, P_CMODE, P_CFIXED, P_CINTV, P_CHOLD, P_CSRC,
     P_RESET, P_N
 };
 
@@ -71,6 +74,9 @@ struct genesis_ui {
     u32 arm_ms;
     u8 cpreset, cmode, cfixed, cintv, chold, arm_top;
     u8 cid[MAX_EV];
+    /* Trailing fields keep cid at 3134. csource 0 inherits the Play+ scale. */
+    u32 seed_ms;
+    u8 csource, seed_dir;
 };
 
 _Static_assert(offsetof(struct genesis_ui, len) == 8, "genesis len offset");
@@ -79,6 +85,9 @@ _Static_assert(offsetof(struct genesis_ui, page) == 33, "genesis page offset");
 _Static_assert(offsetof(struct genesis_ui, native_len) == 34, "genesis native_len offset");
 _Static_assert(offsetof(struct genesis_ui, seed) == 36, "genesis seed offset");
 _Static_assert(offsetof(struct genesis_ui, cid) == 3134, "genesis chord id offset");
+_Static_assert(offsetof(struct genesis_ui, seed_ms) == 3200, "genesis seed time offset");
+_Static_assert(offsetof(struct genesis_ui, csource) == 3204, "genesis scale source offset");
+_Static_assert(sizeof(struct genesis_ui) == 3208, "genesis ui size");
 
 static const char *const lab_name[LAB_N] = {
     "Melody", "Euclid", "Arp", "Turing", "Markov", "Mutate", "Chords"
@@ -138,9 +147,17 @@ static int is_evo(const struct genesis_ui *g)
 
 /* Lab selects the shared Evolution engine. A different engine drops an
  * unpublished preview and a pending learn. A committed register or model stays. */
+static void pull_native_scale(struct genesis_ui *g);
+static s32 seed_step(struct genesis_ui *g, s32 raw);
+
 static void bind_lab(struct genesis_ui *g)
 {
     u8 mode;
+    if (g->lab == LAB_CHORD) {
+        if (g->csource == 0)
+            pull_native_scale(g);
+        return;
+    }
     if (g->lab == LAB_MARKOV)
         mode = GEN_EVO_MARKOV;
     else if (g->lab == LAB_MUTATE)
@@ -445,6 +462,7 @@ static u8 param_max(const struct genesis_ui *g, u8 p)
             return 1;
         return 0;
     case P_CHOLD: return 1;
+    case P_CSRC: return 1;
     default: return 0;
     }
 }
@@ -464,10 +482,10 @@ static const u8 vis_lab[LAB_N][6] = {
     {192, 3, 0, 0, 0, 0},       /* Melody: alg, density, pitch */
     {128, 131, 1, 0, 0, 0},     /* Euclid */
     {0, 0, 14, 0, 0, 0},        /* Arp */
-    {128, 3, 224, 0, 0, 32},    /* Turing, including Reset */
+    {128, 3, 224, 0, 0, 64},    /* Turing, including Reset */
     {128, 3, 0, 3, 0, 0},       /* Markov */
     {0, 3, 0, 252, 255, 0},     /* Mutate */
-    {0, 0, 0, 0, 0, 27},        /* Chords: preset, mode, interval, hold */
+    {0, 0, 0, 0, 0, 59},        /* Chords: preset, mode, interval, hold, source */
 };
 
 static int param_visible(const struct genesis_ui *g, u8 p)
@@ -534,6 +552,7 @@ static u8 *param_ptr(struct genesis_ui *g, u8 p)
     case P_CFIXED: return &g->cfixed;
     case P_CINTV: return &g->cintv;
     case P_CHOLD: return &g->chold;
+    case P_CSRC: return &g->csource;
     default: return 0;
     }
 }
@@ -550,6 +569,7 @@ static void next_param(struct genesis_ui *g, s32 dir)
         guard++;
     } while (!param_visible(g, p) && guard < P_N + 2);
     g->param = p;
+    g->seed_ms = 0;
 }
 
 static u32 gate_ticks(const struct genesis_ui *g);
@@ -686,6 +706,8 @@ static void adjust(struct genesis_ui *g, s32 d)
 {
     u8 p = g->param, *ptr, mx;
     u16 seed;
+    if (p != P_SEED)
+        g->seed_ms = 0;
     if (p == P_RESET) {
         gen_turing_cfg c;
         /* Writes the committed register now. Does not write native notes. */
@@ -755,6 +777,10 @@ static void adjust(struct genesis_ui *g, s32 d)
         g->vmin = g->vmax;
     if (p == P_VMIN && g->vmin < 1)
         g->vmin = 1;
+    if (g->lab == LAB_CHORD && (p == P_ROOT || p == P_SCALE))
+        g->csource = 1;
+    if (p == P_CSRC && g->csource == 0)
+        pull_native_scale(g);
     if (p == P_LEN)
         clamp_rot(g);
     if (p == P_LAB)
@@ -933,11 +959,118 @@ static int phrase_chord(const struct genesis_ui *g)
     return 0;
 }
 
-static gen_status generate_chords(struct genesis_ui *g, gen_buf *buf)
+/* Native scale index to the Genesis scale with the same pitch-class mask.
+ * 0xff has no Genesis equivalent. Todi (22) shares Phrygian's mask. */
+static const u8 native_to_gen[39] = {
+    0, 2, 1, 5, 7, 0xff, 9, 6, 0xff, 8, 4, 3,
+    0xff, 0xff, 0xff, 12, 0xff, 11, 10,
+    0xff, 0xff, 0xff, 6, 13,
+    0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff
+};
+_Static_assert(sizeof native_to_gen == 39, "native scale map");
+
+/* Read the Play+ project. Same offsets pages.c uses for Scale, Root, and the
+ * scale filter. This does not write the project. */
+__attribute__((noinline)) static int project_harmonic(void *ctx, u32 *scale, u32 *root, u8 *filter)
+{
+    void *app, *pr;
+    if (!ctx)
+        return 0;
+    app = PTR(ctx, MENU_CTX_APP);
+    if (!cfw_ptr_ok(app))
+        return 0;
+    pr = PTR((char *)app + APP_PATMGR, PM_PROJECT);
+    if (!cfw_ptr_ok(pr))
+        return 0;
+    *scale = U32(pr, 0x1e4);
+    *root = U32(pr, 0x1e8);
+    *filter = U8(pr, 0x1f8);
+    return 1;
+}
+
+__attribute__((noinline)) static int adopt_native(struct genesis_ui *g)
+{
+    u32 sc, rt;
+    u8 filt, base;
+    u16 note;
+    if (!project_harmonic(ctx_of(g), &sc, &rt, &filt))
+        return 0;
+    (void)filt;
+    if (sc >= 39 || rt > 11 || native_to_gen[sc] == 0xff)
+        return 0;
+    base = g->root < 12 ? 60 : (u8)(g->root - (g->root % 12));
+    note = (u16)base + (u16)rt;
+    if (note > 127)
+        note = (u16)(60u + rt);
+    g->scale = native_to_gen[sc];
+    g->root = (u8)note;
+    return 1;
+}
+
+static void pull_native_scale(struct genesis_ui *g)
+{
+    adopt_native(g);
+}
+
+__attribute__((noinline)) static int chords_fit(const gen_buf *buf, const u8 *cid, u32 scale, u32 root)
+{
+    u32 pair[2];
+    u32 i;
+    pair[0] = scale;
+    pair[1] = root;
+    for (i = 0; i < buf->count; i++) {
+        u32 id = cid[i];
+        if (id > GEN_NID_MAX)
+            return 0;
+        if (!fw_chord_in_scale(pair, buf->events[i].note, id))
+            return 0;
+    }
+    return 1;
+}
+
+__attribute__((noinline)) static s32 seed_step(struct genesis_ui *g, s32 raw)
+{
+    u32 now, dt, step, mag;
+    u8 dir;
+    if (raw == 0)
+        return 0;
+    now = fw_millis;
+    dir = raw > 0 ? 1 : 2;
+    step = 1;
+    if (g->seed_ms) {
+        dt = now - g->seed_ms;
+        if (dt < 300u && dir == g->seed_dir) {
+            if (dt < 45u)
+                step = 1000;
+            else if (dt < 100u)
+                step = 100;
+            else if (dt < 180u)
+                step = 10;
+        }
+    }
+    mag = raw > 0 ? (u32)raw : (u32)(0 - raw);
+    if (mag > 1000u)
+        mag = 1000u;
+    if (mag > step)
+        step = mag;
+    g->seed_ms = now ? now : 1u;
+    g->seed_dir = dir;
+    return raw > 0 ? (s32)step : (s32)(0 - step);
+}
+
+static gen_status generate_chords(struct genesis_ui *g, gen_buf *buf, int *blocked)
 {
     gen_nchord_cfg c;
-    u32 i;
-    u8 iv = g->cintv;
+    gen_status st;
+    u32 i, sc = 0, rt = 0;
+    u8 iv = g->cintv, filt = 0;
+    int have;
+    *blocked = 0;
+    have = project_harmonic(ctx_of(g), &sc, &rt, &filt);
+    if (g->csource == 0 && !adopt_native(g)) {
+        *blocked = 1;
+        return GEN_ERR_PARAM;
+    }
     for (i = 0; i < sizeof c; i++)
         ((u8 *)&c)[i] = 0;
     if (iv > 3 || chord_span[iv] > g->len)
@@ -955,7 +1088,32 @@ static gen_status generate_chords(struct genesis_ui *g, gen_buf *buf)
     c.gate_ticks = (uint16_t)gate_ticks(g);
     c.ticks_per_step = (uint16_t)GEN_TPS;
     c.seed = g->seed;
-    return gen_native_progression(&c, buf, g->cid, MAX_EV);
+    st = gen_native_progression(&c, buf, g->cid, MAX_EV);
+    if (st != GEN_OK)
+        return st;
+    if (have && filt && sc < 39 && rt <= 11 && !chords_fit(buf, g->cid, sc, rt)) {
+        *blocked = 1;
+        buf->count = 0;
+        return GEN_ERR_PARAM;
+    }
+    return st;
+}
+
+static int chord_preview_blocked(struct genesis_ui *g)
+{
+    gen_buf buf;
+    u32 sc, rt;
+    u8 filt;
+    if (g->lab != LAB_CHORD || !g->n_ev)
+        return 0;
+    if (!project_harmonic(ctx_of(g), &sc, &rt, &filt) || !filt)
+        return 0;
+    if (sc >= 39 || rt > 11)
+        return 1;
+    buf.events = g->events;
+    buf.capacity = MAX_EV;
+    buf.count = g->n_ev;
+    return !chords_fit(&buf, g->cid, sc, rt);
 }
 
 static int do_generate(struct genesis_ui *g)
@@ -970,6 +1128,7 @@ static int do_generate(struct genesis_ui *g)
     gen_status st = GEN_ERR_PARAM;
     u8 notes[8], nn = 0;
     u32 i;
+    int scale_block = 0;
 
     if (!ctx)
         return GEN_MIDI_ERR_INTERNAL;
@@ -1040,7 +1199,7 @@ static int do_generate(struct genesis_ui *g)
         ac.seed = g->seed;
         st = gen_arp(&ac, notes, nn, &buf);
     } else if (g->lab == LAB_CHORD) {
-        st = generate_chords(g, &buf);
+        st = generate_chords(g, &buf, &scale_block);
     } else {
         if (g->lab == LAB_MUTATE) {
             int hc = phrase_chord(g);
@@ -1103,7 +1262,9 @@ fail:
     g->n_ev = 0;
     g->st = ST_ERR;
     if (g->lab == LAB_CHORD) {
-        if (st == GEN_ERR_UNSUPPORTED)
+        if (scale_block)
+            say(ctx, "Scale mismatch", "");
+        else if (st == GEN_ERR_UNSUPPORTED)
             say(ctx, "No quality", "");
         else if (st == GEN_ERR_PITCH)
             say(ctx, "Pitch range", "");
@@ -1179,6 +1340,12 @@ static int do_apply(struct genesis_ui *g, gen_apply_policy policy)
         if (rc == GEN_MIDI_ERR_BUSY || rc == GEN_MIDI_ERR_PARAM)
             invalidate(g);
         return rc;
+    }
+    if (chord_preview_blocked(g)) {
+        say(ctx, "Scale mismatch", "");
+        invalidate(g);
+        g->st = ST_ERR;
+        return GEN_MIDI_ERR_PARAM;
     }
 
     for (i = 0; i < sizeof snap; i++)
@@ -1481,6 +1648,8 @@ int cfw_genesis_input(u32 kind, u32 id, u32 val)
             return 1;
         if (v->shift)
             next_param(g, d > 0 ? 1 : -1);
+        else if (g->param == P_SEED)
+            adjust(g, seed_step(g, d));
         else
             adjust(g, d > 0 ? 1 : -1);
         g->dirty = 1;
@@ -1562,7 +1731,7 @@ static void param_label(const struct genesis_ui *g, u8 p, char *out)
         "V.min", "V.max", "Gate%", "Intv", "Repeat", "Pulses", "Rotate", "Mode", "Oct", "Notes",
         "Engine", "RegLen", "Evolve", "Lock", "Style", "OctMv", "Pit%", "Rhy%", "Vel%", "GtVar",
         "Ins%", "Rem%", "Rev", "RotBy", "OctSh", "Quant", "Amt", "Attr", "Step", "Clr",
-        "Prog", "Qual", "Type", "ChInt", "Hold", "Reset"
+        "Prog", "Qual", "Type", "ChInt", "Hold", "Src", "Reset"
     };
     const char *s;
     _Static_assert(sizeof names / sizeof names[0] == P_N, "param names");
@@ -1668,6 +1837,12 @@ static void value_str(const struct genesis_ui *g, u8 p, char *out)
         return;
     case P_CHOLD:
         s = g->chold ? "Step" : "Hold";
+        while (*s)
+            *o++ = *s++;
+        *o = 0;
+        return;
+    case P_CSRC:
+        s = g->csource ? "Custom" : "Native";
         while (*s)
             *o++ = *s++;
         *o = 0;

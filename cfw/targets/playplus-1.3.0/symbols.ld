@@ -79,3 +79,4 @@ fw_tgt_set             = 0x6010dd81; /* (target, mask, value) */
 fw_inst_vt_sample      = 0x600892e4; /* sample instrument vtable */
 fw_menu_build_cc       = 0x600e7cf9; /* (ctx, menu, channel): a channel's 8 CC rows (MIDI > CC Mapping) */
 fw_step_toggle         = 0x600de6f1; /* (selection, track, step): as a step pad: default step + on, or off */
+fw_chord_in_scale      = 0x6010d07d; /* (pair {scale, root pc}, note, chord id) -> 1 if every tone fits */

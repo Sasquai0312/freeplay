@@ -89,7 +89,7 @@ class H:
                     break
                 addr = base + i
                 b = self.vp.mu.mem_read(addr, 16)
-                if b[4] <= 3 and b[5] < 7 and b[6] < 46 and b[7] < 16 and 1 <= b[8] <= 64:
+                if b[4] <= 3 and b[5] < 7 and b[6] < 48 and b[7] < 16 and 1 <= b[8] <= 64:
                     hits.append(addr)
                 start = i + 4
         self.base = hits[0] if hits else 0

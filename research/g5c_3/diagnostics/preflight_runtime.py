@@ -28,7 +28,7 @@ EXT_LO = 0x60190B00
 CAVE_LO = 0x6018CA40
 LOCK_DEPTH = 0x2001DAF4
 RESET_SP = 0x20060000
-UI_SIZE = 0xC80  # 3200: G6B appends chord-lab fields after gen_evo
+UI_SIZE = 0xC88  # 3208: G6D adds seed timing and the chord scale source
 FW_NEW = 0x600AAB64
 LAB_TURING, LAB_MARKOV, LAB_MUTATE = 3, 4, 5
 
@@ -173,6 +173,8 @@ def main():
         depth_before = struct.unpack('<i', bytes(h.vp.mu.mem_read(LOCK_DEPTH, 4)))[0]
         h.poke(OFF_DIAG, bytes([7]))
         h.tap(BTN_BOT, 400)
+        # The stock editor holds this counter across one call. Settle before reading.
+        h.d.s.run_ms(40)
         depth_after = struct.unpack('<i', bytes(h.vp.mu.mem_read(LOCK_DEPTH, 4)))[0]
         check('edit lock released after restore error', depth_before == 0 and depth_after == 0,
               f'{depth_before} -> {depth_after}')
