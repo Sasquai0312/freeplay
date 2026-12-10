@@ -1,0 +1,5 @@
+a0_audio_midi
+fixtures/*.wav
+results/summary.json
+results/summary.txt
+*.o
