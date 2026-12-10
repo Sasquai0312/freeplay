@@ -18,3 +18,8 @@
 | A2A-E14 | Adapter tests | `make test` → `test_a2a_acquisition: ok` |
 | A2A-E15 | Forbidden mix buffer | A0 map; `fw_audio_out` `0x2000281c` |
 | A2A-E16 | Env | `results/a2a_env.txt` |
+| A2A-E17 | Start/End → frame via `pos * frames >> 15` | `export.c`, `slicer.c`, `startend.c` |
+| A2A-E18 | Voice `RD_DATA` shares pool `ch[0]` | `mod.c`; `target.h` `RD_*` |
+| A2A-E19 | `vdev_export` pool byte-compare harness | `cfw/tests/vdev_export.py` |
+| A2A-E20 | File modes / 0x70 handle; no Play+ CFW_USB | CFW sources; Play+ `target.h` |
+| A2A-E21 | Dir APIs `fw_f_opendir`/`readdir`/`mkdir` | Play+ `symbols.ld` |

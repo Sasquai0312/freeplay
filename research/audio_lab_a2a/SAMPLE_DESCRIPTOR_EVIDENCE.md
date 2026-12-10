@@ -22,7 +22,7 @@ Filled by `cfw_pool_sample` (`cfw/src/sliceview.c:75-90`):
 - Channel ptrs from vector; frames at `e+0xc`; name at `e+0x14`
 - `pcm(ptr,n) = mem_read(ptr, 2*n)` little-endian int16
 
-This is the intended firmware-backed identity method. **Not executed in A2A** — see `results/vdev_probe_status.txt`.
+This is the intended firmware-backed identity method. `vdev_export.py` already byte-compares pool PCM to exported/source slices when a patched image boots — strongest existing harness proof. **Not re-executed in A2A** — see `results/vdev_probe_status.txt` (PPF/unicorn missing).
 
 ## Calling convention notes
 

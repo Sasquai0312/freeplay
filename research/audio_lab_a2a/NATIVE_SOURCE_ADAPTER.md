@@ -32,7 +32,9 @@ Implements A1 `al_source`: `info` / `read` / `cancelled`.
 
 ```text
 cfw_sample_get(ctx, idx, &smp)
-  → fill al_sample_view from smp + start/end
+  → start_frame = (start_pos * frames) >> 15
+  → end_frame   = ((end_pos + 1) * frames) >> 15   /* match export last-slice rule when full */
+  → fill al_sample_view from smp + window
   → al_sample_source_init
   → al_analyze (frozen A1)
 ```

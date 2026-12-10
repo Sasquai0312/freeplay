@@ -16,7 +16,7 @@
 | Class | What ran | Result |
 |---|---|---|
 | 1. Mock / synthetic adapter | Planar ramps, windows, A4 sine → A1 | Pass (`make test`) |
-| 2. Emulator stock load path | Requires PPF + unicorn | **Blocked** |
+| 2. Emulator stock load path | Requires PPF + unicorn; harness already exists (`vdev_export.py` byte-compares pool PCM to source slices) | **Blocked here** |
 | 3. Physical device | Out of scope | Not run |
 
 ## Host vs pool comparison policy (for future vdev)
