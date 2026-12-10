@@ -1,0 +1,2 @@
+./bin/test_a2a_acquisition
+test_a2a_acquisition: ok (mock/layout/host — not firmware-backed)

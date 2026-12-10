@@ -1,0 +1,18 @@
+=== object -Oz ===
+   text	   data	    bss	    dec	    hex	filename
+   3366	      0	      0	   3366	    d26	results/thumb/al_analyze_Oz.o
+    704	      0	      0	    704	    2c0	results/thumb/al_map_Oz.o
+   1040	      0	      0	   1040	    410	results/thumb/al_pitch_Oz.o
+    860	      0	      0	    860	    35c	results/thumb/al_sample_source_Oz.o
+    214	      0	      0	    214	     d6	results/thumb/al_source_mem_Oz.o
+    362	      0	      0	    362	    16a	results/thumb/al_util_Oz.o
+    272	      0	      0	    272	    110	results/thumb/thumb_stubs_Oz.o
+CORE_OBJ_TEXT_Oz 5686
+CORE_PLUS_ACQ_OBJ_TEXT_Oz 6546
+STUBS_OBJ_TEXT_Oz 272
+PROJECTED_LINKED_CORE_PLUS_STUBS_Oz 5958  # projected, not measured ELF
+PROJECTED_LINKED_CORE_ACQ_PLUS_STUBS_Oz 6818
+COMPARE_G6D_FEATURE_BUDGET_2212  # core alone exceeds tip free feature budget
+LINKED_ELF: BLOCKED (no arm-capable ld.lld/ld.bfd for thumbv7em on this host)
+Projected linked ≈ object text sums below; not a measured Play+ image increment.
+Wrote results/thumb/al_core_Oz.a (archive of objects; not flashable)

@@ -1,0 +1,5 @@
+bin/
+results/thumb/*.o
+results/thumb/*.elf
+results/thumb/*.a
+*.o

@@ -1,0 +1,17 @@
+PROFILE reference_a1_default
+  window=0 hop=0 min_hz=32.70 max_hz=1000.00 max_notes=256
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=396.50
+  pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+PROFILE low_memory_config
+  window=2048 hop=512 min_hz=55.00 max_hz=1000.00 max_notes=64
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=226.81
+  pitch_range_intent=[55.0,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+PROFILE high_accuracy_config
+  window=4096 hop=256 min_hz=32.70 max_hz=1000.00 max_notes=256
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=1573.33
+  pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+CODE_SIZE note: Thumb -Oz core ~5686 B text (A2A); profiles share same code path
+HOST_ONLY timings — not Play+ runtime
