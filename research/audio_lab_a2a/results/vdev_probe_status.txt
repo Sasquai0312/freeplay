@@ -1,0 +1,4 @@
+BLOCKED: firmware-backed pool probe prerequisites missing:
+  - python module unicorn
+  - PlayPlus_v1.3.0.ppf (gitignored stock firmware)
+See OFFLINE_ACQUISITION_TESTS.md and cfw/tests/vdev_export.py for the proven read pattern.

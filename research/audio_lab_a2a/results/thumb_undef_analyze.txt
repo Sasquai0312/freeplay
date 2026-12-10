@@ -1,0 +1,13 @@
+=== undefined symbols (analyze -Oz) ===
+         U abs
+         U __aeabi_memcpy
+         U al_pitch_nacf
+         U al_pitch_yin
+         U al_scratch_bytes
+         U fabsf
+         U log2f
+         U lrintf
+         U memmove
+         U memset
+         U powf
+         U sqrtf

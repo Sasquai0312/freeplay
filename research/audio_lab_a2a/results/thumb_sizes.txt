@@ -1,0 +1,124 @@
+=== -Oz (Play+ ABI object files; not linked) ===
+   text	   data	    bss	    dec	    hex	filename
+   3366	      0	      0	   3366	    d26	results/thumb/al_analyze_Oz.o
+    704	      0	      0	    704	    2c0	results/thumb/al_map_Oz.o
+   1040	      0	      0	   1040	    410	results/thumb/al_pitch_Oz.o
+    214	      0	      0	    214	     d6	results/thumb/al_source_mem_Oz.o
+    362	      0	      0	    362	    16a	results/thumb/al_util_Oz.o
+=== -Oz section detail ===
+results/thumb/al_analyze_Oz.o  :
+section                                size   addr
+.text                                     0      0
+.text.al_analyze                       2952      0
+.ARM.exidx.text.al_analyze                8      0
+.text.push_note                          54      0
+.ARM.exidx.text.push_note                 8      0
+.text.freq_to_midi                      108      0
+.ARM.exidx.text.freq_to_midi              8      0
+.text.OUTLINED_FUNCTION_0                14      0
+.ARM.exidx.text.OUTLINED_FUNCTION_0       8      0
+.text.OUTLINED_FUNCTION_1                18      0
+.ARM.exidx.text.OUTLINED_FUNCTION_1       8      0
+.text.OUTLINED_FUNCTION_2                14      0
+.ARM.exidx.text.OUTLINED_FUNCTION_2       8      0
+.text.OUTLINED_FUNCTION_3                10      0
+.ARM.exidx.text.OUTLINED_FUNCTION_3       8      0
+.text.OUTLINED_FUNCTION_4                10      0
+.ARM.exidx.text.OUTLINED_FUNCTION_4       8      0
+.text.OUTLINED_FUNCTION_5                18      0
+.ARM.exidx.text.OUTLINED_FUNCTION_5       8      0
+.text.OUTLINED_FUNCTION_6                 8      0
+.ARM.exidx.text.OUTLINED_FUNCTION_6       8      0
+.text.OUTLINED_FUNCTION_7                10      0
+.ARM.exidx.text.OUTLINED_FUNCTION_7       8      0
+.text.OUTLINED_FUNCTION_8                10      0
+.ARM.exidx.text.OUTLINED_FUNCTION_8       8      0
+.text.OUTLINED_FUNCTION_9                14      0
+.ARM.exidx.text.OUTLINED_FUNCTION_9       8      0
+.text.OUTLINED_FUNCTION_10               14      0
+.ARM.exidx.text.OUTLINED_FUNCTION_10      8      0
+.comment                                 40      0
+.note.GNU-stack                           0      0
+.ARM.attributes                          71      0
+.llvm_addrsig                             0      0
+Total                                  3477
+
+
+results/thumb/al_map_Oz.o  :
+section                             size   addr
+.text                                  0      0
+.text.al_map_to_genesis              696      0
+.ARM.exidx.text.al_map_to_genesis      8      0
+.comment                              40      0
+.note.GNU-stack                        0      0
+.ARM.attributes                       71      0
+.llvm_addrsig                          0      0
+Total                                815
+
+
+results/thumb/al_pitch_Oz.o  :
+section                         size   addr
+.text                              0      0
+.text.al_pitch_yin               528      0
+.ARM.exidx.text.al_pitch_yin       8      0
+.text.al_pitch_nacf              496      0
+.ARM.exidx.text.al_pitch_nacf      8      0
+.comment                          40      0
+.note.GNU-stack                    0      0
+.ARM.attributes                   71      0
+.llvm_addrsig                      0      0
+Total                           1151
+
+
+results/thumb/al_source_mem_Oz.o  :
+section                                   size   addr
+.text                                        0      0
+.text.al_mem_source_init                    20      0
+.ARM.exidx.text.al_mem_source_init           8      0
+.text.al_mem_source_as_source               12      0
+.ARM.exidx.text.al_mem_source_as_source      8      0
+.text.al_mem_source_cancel                   6      0
+.ARM.exidx.text.al_mem_source_cancel         8      0
+.text.mem_info                              20      0
+.ARM.exidx.text.mem_info                     8      0
+.text.mem_read                              86      0
+.ARM.exidx.text.mem_read                     8      0
+.text.mem_cancelled                         10      0
+.ARM.exidx.text.mem_cancelled                8      0
+.rodata.mem_vt                              12      0
+.comment                                    40      0
+.note.GNU-stack                              0      0
+.ARM.attributes                             71      0
+.llvm_addrsig                                4      0
+Total                                      329
+
+
+results/thumb/al_util_Oz.o  :
+section                                  size   addr
+.text                                       0      0
+.text.al_config_defaults                  140      0
+.ARM.exidx.text.al_config_defaults          8      0
+.text.al_result_init                       18      0
+.ARM.exidx.text.al_result_init              8      0
+.text.al_map_config_defaults               56      0
+.ARM.exidx.text.al_map_config_defaults      8      0
+.text.al_map_result_init                   16      0
+.ARM.exidx.text.al_map_result_init          8      0
+.text.al_scratch_bytes                      6      0
+.ARM.exidx.text.al_scratch_bytes            8      0
+.text.al_scratch_bind                      78      0
+.ARM.exidx.text.al_scratch_bind             8      0
+.comment                                   40      0
+.note.GNU-stack                             0      0
+.ARM.attributes                            71      0
+.llvm_addrsig                               0      0
+Total                                     473
+
+
+=== -O2 ===
+   text	   data	    bss	    dec	    hex	filename
+   4036	      0	      0	   4036	    fc4	results/thumb/al_analyze_O2.o
+   1208	      0	      0	   1208	    4b8	results/thumb/al_map_O2.o
+   2684	      0	      0	   2684	    a7c	results/thumb/al_pitch_O2.o
+    338	      0	      0	    338	    152	results/thumb/al_source_mem_O2.o
+    364	      0	      0	    364	    16c	results/thumb/al_util_O2.o
