@@ -1,0 +1,56 @@
+{
+  "set": "holdout",
+  "category": "rhythm",
+  "rate": 44100,
+  "mode": "rhythm",
+  "notes": [
+    {
+      "onset_frame": 0,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 13230,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 26460,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 39690,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 52920,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 66150,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 79380,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 92610,
+      "duration_frames": 1764,
+      "midi": null,
+      "pitched": false
+    }
+  ]
+}

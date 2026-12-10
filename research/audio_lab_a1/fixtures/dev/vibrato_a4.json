@@ -1,0 +1,15 @@
+{
+  "set": "dev",
+  "category": "challenging",
+  "rate": 44100,
+  "mode": "melody",
+  "notes": [
+    {
+      "onset_frame": 0,
+      "duration_frames": 35280,
+      "midi": 69,
+      "pitched": true
+    }
+  ],
+  "cent_tolerance": 80
+}

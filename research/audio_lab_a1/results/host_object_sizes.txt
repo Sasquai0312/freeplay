@@ -1,0 +1,12 @@
+   text	   data	    bss	    dec	    hex	filename
+   6529	      0	      0	   6529	   1981	bin/al_analyze.o
+   1301	      0	      0	   1301	    515	bin/al_map.o
+   2269	      0	      0	   2269	    8dd	bin/al_pitch.o
+    722	     24	      0	    746	    2ea	bin/al_source_mem.o
+    558	      0	      0	    558	    22e	bin/al_util.o
+   text	   data	    bss	    dec	    hex	filename
+   6529	      0	      0	   6529	   1981	bin/al_analyze.o
+   1301	      0	      0	   1301	    515	bin/al_map.o
+   2269	      0	      0	   2269	    8dd	bin/al_pitch.o
+    722	     24	      0	    746	    2ea	bin/al_source_mem.o
+    558	      0	      0	    558	    22e	bin/al_util.o

@@ -1,0 +1,7 @@
+{
+  "set": "dev",
+  "category": "silence",
+  "rate": 44100,
+  "mode": "melody",
+  "notes": []
+}

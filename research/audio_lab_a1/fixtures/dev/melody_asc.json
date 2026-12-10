@@ -1,0 +1,38 @@
+{
+  "set": "dev",
+  "category": "melody",
+  "rate": 44100,
+  "mode": "melody",
+  "notes": [
+    {
+      "onset_frame": 0,
+      "duration_frames": 8820,
+      "midi": 48,
+      "pitched": true
+    },
+    {
+      "onset_frame": 11025,
+      "duration_frames": 8820,
+      "midi": 50,
+      "pitched": true
+    },
+    {
+      "onset_frame": 22050,
+      "duration_frames": 8820,
+      "midi": 52,
+      "pitched": true
+    },
+    {
+      "onset_frame": 33075,
+      "duration_frames": 8820,
+      "midi": 53,
+      "pitched": true
+    },
+    {
+      "onset_frame": 44100,
+      "duration_frames": 8820,
+      "midi": 55,
+      "pitched": true
+    }
+  ]
+}

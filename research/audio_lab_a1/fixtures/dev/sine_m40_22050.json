@@ -1,0 +1,14 @@
+{
+  "set": "dev",
+  "category": "clean_tone",
+  "rate": 22050,
+  "mode": "melody",
+  "notes": [
+    {
+      "onset_frame": 0,
+      "duration_frames": 11025,
+      "midi": 40,
+      "pitched": true
+    }
+  ]
+}

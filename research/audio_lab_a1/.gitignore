@@ -1,0 +1,11 @@
+bin/
+fixtures/dev/*.wav
+fixtures/holdout/*.wav
+fixtures/malformed/*
+!fixtures/malformed/.gitkeep
+results/*
+!results/.gitkeep
+!results/eval_report.json
+!results/host_object_sizes.txt
+!results/eval_console.txt
+*.o

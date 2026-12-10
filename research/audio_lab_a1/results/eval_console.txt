@@ -1,0 +1,24 @@
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2  -Iinclude -Ihost -I/agent/repos/freeplay/genesis/include -lm -o bin/audio_lab host/al_cli.c host/al_wav.c src/al_util.c src/al_source_mem.c src/al_pitch.c src/al_analyze.c src/al_map.c /agent/repos/freeplay/genesis/tools/smf_export.c \
+	/agent/repos/freeplay/genesis/engine/event.c /agent/repos/freeplay/genesis/engine/random.c /agent/repos/freeplay/genesis/engine/scales.c /agent/repos/freeplay/genesis/engine/rhythm.c /agent/repos/freeplay/genesis/engine/melody.c /agent/repos/freeplay/genesis/engine/chords.c /agent/repos/freeplay/genesis/engine/chordprog.c /agent/repos/freeplay/genesis/engine/arpeggiator.c /agent/repos/freeplay/genesis/engine/transform.c /agent/repos/freeplay/genesis/engine/transform_gate.c /agent/repos/freeplay/genesis/engine/turing.c /agent/repos/freeplay/genesis/engine/markov.c /agent/repos/freeplay/genesis/engine/mutate.c /agent/repos/freeplay/genesis/engine/evolve.c
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2  -Iinclude -Ihost -I/agent/repos/freeplay/genesis/include -lm -o bin/test_audio_lab tests/test_audio_lab.c host/al_wav.c src/al_util.c src/al_source_mem.c src/al_pitch.c src/al_analyze.c src/al_map.c
+python3 tools/make_fixtures.py
+wrote fixtures under /agent/repos/freeplay/research/audio_lab_a1/fixtures/dev, /agent/repos/freeplay/research/audio_lab_a1/fixtures/holdout, /agent/repos/freeplay/research/audio_lab_a1/fixtures/malformed
+./bin/test_audio_lab
+test_audio_lab: ok
+python3 tools/run_eval.py
+notes=5 frames=61739 rate=44100 ms=153.45 scratch=41280 warnings=0
+mapped=5 truncated=0 collisions=0
+wrote host audition MIDI /agent/repos/freeplay/research/audio_lab_a1/results/melody_asc_16.mid
+notes=5 frames=61739 rate=44100 ms=153.56 scratch=41280 warnings=0
+mapped=5 truncated=0 collisions=0
+wrote host audition MIDI /agent/repos/freeplay/research/audio_lab_a1/results/melody_asc_32.mid
+notes=5 frames=61739 rate=44100 ms=153.08 scratch=41280 warnings=0
+mapped=5 truncated=0 collisions=0
+wrote host audition MIDI /agent/repos/freeplay/research/audio_lab_a1/results/melody_asc_64.mid
+Acceptance:
+  clean_tone_pitch_ge_98: pass=True actual=1.0 target=0.98 n=11
+  melody_f1_ge_90: pass=True actual=1.0 target=0.9 n=1
+  rhythm_f1_ge_95: pass=True actual=1.0 target=0.95 n=1
+  silence_no_notes: pass=True actual=True target=True n=1
+  all_hard_targets: True
+wrote /agent/repos/freeplay/research/audio_lab_a1/results/eval_report.json

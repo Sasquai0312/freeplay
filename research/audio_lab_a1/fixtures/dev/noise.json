@@ -1,0 +1,8 @@
+{
+  "set": "dev",
+  "category": "challenging",
+  "rate": 44100,
+  "mode": "melody",
+  "notes": [],
+  "max_false_notes": 2
+}

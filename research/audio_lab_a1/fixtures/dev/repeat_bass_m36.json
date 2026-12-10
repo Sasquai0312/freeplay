@@ -1,0 +1,32 @@
+{
+  "set": "dev",
+  "category": "bassline",
+  "rate": 44100,
+  "mode": "melody",
+  "notes": [
+    {
+      "onset_frame": 0,
+      "duration_frames": 6615,
+      "midi": 36,
+      "pitched": true
+    },
+    {
+      "onset_frame": 13230,
+      "duration_frames": 6615,
+      "midi": 36,
+      "pitched": true
+    },
+    {
+      "onset_frame": 26460,
+      "duration_frames": 6615,
+      "midi": 36,
+      "pitched": true
+    },
+    {
+      "onset_frame": 39690,
+      "duration_frames": 6615,
+      "midi": 36,
+      "pitched": true
+    }
+  ]
+}

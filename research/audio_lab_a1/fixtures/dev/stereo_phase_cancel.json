@@ -1,0 +1,17 @@
+{
+  "set": "dev",
+  "category": "challenging",
+  "rate": 44100,
+  "channels": 2,
+  "mode": "melody",
+  "notes": [
+    {
+      "onset_frame": 0,
+      "duration_frames": 22050,
+      "midi": 69,
+      "pitched": true
+    }
+  ],
+  "soft": true,
+  "phase_cancel": true
+}

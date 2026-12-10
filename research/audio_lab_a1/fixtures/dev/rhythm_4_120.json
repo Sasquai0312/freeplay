@@ -1,0 +1,33 @@
+{
+  "set": "dev",
+  "category": "rhythm",
+  "rate": 44100,
+  "mode": "rhythm",
+  "tempo_bpm": 120,
+  "notes": [
+    {
+      "onset_frame": 0,
+      "duration_frames": 2205,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 22050,
+      "duration_frames": 2205,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 44100,
+      "duration_frames": 2205,
+      "midi": null,
+      "pitched": false
+    },
+    {
+      "onset_frame": 66150,
+      "duration_frames": 2205,
+      "midi": null,
+      "pitched": false
+    }
+  ]
+}
