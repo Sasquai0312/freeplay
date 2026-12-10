@@ -21,11 +21,11 @@ Source: `genesis/include/genesis.h`. Portable `GEN_TPS` used by labs is 480 tick
 |---|---|---|
 | MIDI pitch | `note` | Clean |
 | Velocity | `velocity` 1..127 | Clean (energy mapped) |
-| Onset | `tick` | Clean if quantized to step; microtiming needs tick not on step boundary |
-| Duration | `duration` | Clean; native dur units via `genesis_midi_ticks_to_dur` (×60/`ticks_per_step`, max 3840) |
-| Channel | `channel` | Clean; external MIDI track uses channel field |
-| Simultaneous notes | multiple events same tick **or** native chord id | **Partial** — adapter monophonic note+chord-id model for Chord Lab; multi-note MIDI events may hit `GEN_ERR_MONO` / track rules |
-| Microtiming | sub-step ticks | **Partial** — validate path requires tick multiple of `ticks_per_step` (`genesis_adapt.h` comment) |
+| Onset | `tick` | Clean if quantized to step (`tick % ticks_per_step == 0`) |
+| Duration | `duration` | Clean; native dur = `round(ticks * 60 / tps)`, clamp 0..3840 (`GEN_NATIVE_DUR_MAX`) |
+| Channel | `channel` | **Lossy** — adapter requires one channel for all events; the value is **not written** to firmware |
+| Simultaneous notes | root + stock chord id **or** one voice | **Partial** — one note per absolute step; free polyphony rejected (`GEN_MIDI_ERR_MONO`) |
+| Microtiming | sub-step ticks | **Unsupported on Apply** — nonzero tick remainder → `GEN_MIDI_ERR_TIMING`; `GEN_MIDI_CAP_MICROTIMING` is off |
 | Pattern length | 16 / 32 / 64 | Clean — native length knob verified in G5A |
 | Quantization | optional pre-Apply | Clean as UI option |
 
@@ -51,9 +51,8 @@ Audio Lab must reuse the same Apply path; do not write steps ad hoc.
 
 | Track type | Notes |
 |---|---|
-| External MIDI (e.g. track 8/UI 9) | Primary destination for note events |
-| Internal synth | Possible later; randomizer/synth paths are separate |
-| Sample tracks | Source of audio, not the MIDI destination for transcription Apply |
+| External MIDI (`track_type == 1` and instrument pointer 0) | **Only** destination `genesis_midi_validate_track` accepts |
+| Internal synth / sample tracks | Rejected (`GEN_MIDI_ERR_BAD_TRACK`); sample tracks are audio **source** only |
 
 ## Tempo mapping
 

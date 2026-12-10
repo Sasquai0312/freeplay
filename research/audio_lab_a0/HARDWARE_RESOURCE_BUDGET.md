@@ -52,7 +52,9 @@ Offline analysis must **not** run inside the audio IRQ and must not hold `cfw_ed
 
 ## Watchdog / UI — UNKNOWN / PARTIAL
 
-No measured watchdog timeout is recorded in this repo for Play+ 1.3.0. UI labs already keep work bounded per encoder/button event and show toasts. Analyze must be cancellable and time-sliced (cooperative chunks with UI pump) so the panel stays responsive. Exact slice duration is UNKNOWN until instrumented on hardware.
+A full-repo search finds **no** `watchdog` / `WDOG` symbol or documentation for Play+ 1.3.0. Related only: `cfw_ram.alive_ms` detects `fw_millis` going backwards after reboot (`slice.h`). UI labs already keep work bounded per encoder/button event and show toasts. Analyze must be cancellable and time-sliced (cooperative chunks on the main/UI path; `docs/DEVELOPING.md` prefers `cfw_app_update` for non-audio work). Exact slice duration is UNKNOWN until instrumented on hardware.
+
+Owner chord checklists Apply **while transport can be running**; Genesis does not document a hard stop-required rule. A1 may still prefer stopped transport for long offline analysis to protect UI and audio headroom — that is a design choice, not a verified firmware prohibition.
 
 ## Background workers — UNKNOWN
 

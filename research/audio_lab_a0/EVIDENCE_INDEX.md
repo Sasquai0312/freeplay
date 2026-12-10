@@ -22,5 +22,10 @@
 | E18 | Host DSP 13/13 fixtures | `host/results/summary.txt` after `python3 host/run_host_tests.py` |
 | E19 | Audio IRQ edit lock | `slice.c` `cfw_edit_lock` / `fw_edit_lock_depth` |
 | E20 | Audio out block size 2×128 int16 stereo | `target.h` `AUDIO_OUT_FRAMES` |
+| E21 | No CFW `f_lseek` symbol on Play+ 1.3.0 | `symbols.ld` file API set; sample-map follow-up |
+| E22 | Apply rejects off-grid ticks; channel not stored | `genesis_adapt.c` validate; `research/g1b` microtiming off |
+| E23 | External MIDI-only Apply gate | `genesis_midi_validate_track` type==1 && inst==0 |
+| E24 | No watchdog docs/symbols in tree | repo-wide search empty; `alive_ms` is reboot detect only |
+| E25 | Audio IRQ path must stay short | `docs/DEVELOPING.md`; `cfw_reader_gain` / edit lock |
 
 Host fixture binaries are regenerated and gitignored. Source under `host/` is the reproducible evidence for E18.

@@ -19,7 +19,7 @@ Ship the smallest firmware path that: reads a pool sample read-only, runs chunke
 1. **Source:** Selecting a sample step resolves PCM via `cfw_sample_get`; Start/End bound the region.
 2. **Safety:** Analyze/Preview write no pool bytes, no pattern bytes; cancel restores config with pattern unchanged.
 3. **DSP:** Energy onset + YIN (or measured alternative) on chunked windows; confidence floor configurable.
-4. **MIDI:** Events validate through `genesis_midi_preview_build` / Apply empty-only→replace.
+4. **MIDI:** Destination external MIDI only; onsets quantized to `ticks_per_step`; events validate through `genesis_midi_preview_build` / Apply empty-only→replace; no off-grid microtiming Apply.
 5. **Scale:** Detected pitches unchanged unless user enables Snap to scale; project scale/root/filter untouched.
 6. **Resources:** Linked extension growth measured; free extension − growth ≥ 2,048 reserve; static RAM still 256; no new cave hooks unless justified.
 7. **Tests:** Host fixtures still pass; new emulator cases for preview-no-write, cancel, empty sample, silence; no test marked pass if unrun.

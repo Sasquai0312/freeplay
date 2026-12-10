@@ -50,7 +50,7 @@ Missed/false: noise fixture limited to ≤2 pitched notes by design; silence 0 n
 | Accent | local energy peaks | velocity |
 | Microtiming | frame→tick | portable ticks; Apply requires multiples of `ticks_per_step` today |
 
-Groove extraction is **algorithmically supported** on host logic; **on-device unverified**. Full unquantized microtiming Apply is constrained by the native adapter (see `NATIVE_MIDI_COMPATIBILITY.md`).
+Groove extraction is **algorithmically supported** on host logic; **on-device unverified**. Unquantized microtiming cannot be Applied through the current native adapter (`GEN_MIDI_ERR_TIMING` / `GEN_MIDI_CAP_MICROTIMING` off — see `NATIVE_MIDI_COMPATIBILITY.md`); A1 should quantize onsets and keep groove offsets as preview-only metadata.
 
 ## Future chord / polyphony
 

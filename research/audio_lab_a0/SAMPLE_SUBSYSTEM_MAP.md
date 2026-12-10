@@ -41,11 +41,13 @@ Ownership: buffers are stock pool memory. FreePlay must treat them as **read-onl
 
 Verified CFW-facing helpers: pool lookup, step sample selection (`cfw_steps_sample`), slice apply, import (`fw_import_files`, `fw_pool_add_folder`). No separate public “get PCM” beyond the pool entry vectors. Playback reader fields (`RD_DATA`, `RD_POS`, `RD_START`/`RD_END` in `target.h`) are for the sounding voice in the audio path (`mod.c`). Useful for live visualization; **not** a stable offline analysis source while transport may move the playhead.
 
-### C. Bounded SD WAV reads — SUPPORTED (API), UNVERIFIED (Audio Lab use)
+### C. Bounded SD WAV reads — PARTIAL
 
-Stock/CFW already open card files with `fw_file_open` / `fw_file_read` / `fw_file_close`. `export.c` writes 16-bit PCM WAVs and reimports them. A bounded reader that parses `fmt`/`data` chunks is therefore API-feasible. **Not implemented** for Audio Lab in A0. Risks: path resolution for pool samples vs `/Samples/...`, large files, card latency, filesystem locks while USB storage is active.
+Stock/CFW already open card files with `fw_file_open` / `fw_file_read` / `fw_file_close` (`symbols.ld`: `0x600aa8d1` / `0x600aa921` / `0x600aa895`). `export.c` writes 16-bit PCM WAVs and reimports them via `fw_import_files`. CFW itself does **not** decode WAV; stock import does.
 
-Prefer route A when the sample is already loaded in the pool. Use route C only if a file is on card but not loaded, or for host/offline fixtures.
+No `f_lseek` (or equivalent) appears in the CFW Play+ symbol set, so random-access bounded WAV reads from the card are not established — sequential reads only unless a seek API is later verified. Card latency, USB-storage remount, and path resolution for pool vs `/Samples/...` remain risks.
+
+Prefer route A when the sample is already loaded. Route C is a fallback research path, not the A1 default.
 
 ### D. Intermediate representation — UNSUPPORTED as a primary path
 
@@ -71,6 +73,8 @@ Host fixtures additionally exercised 22050 / 44100 / 48000 mono and stereo WAV �
 ## Safest viable read-only mechanism
 
 **Route A:** resolve the source step’s `PARAM_SAMPLE` index (or an explicit pool index), call `cfw_sample_get`, analyze `ch[]` within `[start_frame, end_frame)` derived from start/end params, never write pool memory, never call import/replace during Analyze/Preview.
+
+Do **not** analyze `fw_audio_out` (post-master DMA mix at `0x2000281c`): it is multi-track and post-FX, not a single sample. Do **not** run heavy analysis inside `cfw_reader_gain` / audio IRQ paths (`docs/DEVELOPING.md`: quick only; no FS; no alloc). Re-resolve pool pointers after any stock import that may reallocate sample memory.
 
 ## Invalidation rules (from existing CFW comments)
 

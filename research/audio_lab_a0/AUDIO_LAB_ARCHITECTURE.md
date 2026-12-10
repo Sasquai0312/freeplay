@@ -9,7 +9,7 @@ A0 proposal. No production firmware code for this lab was added.
 | Stage | Behavior |
 |---|---|
 | Select Source | Pool sample from step (`PARAM_SAMPLE`) or explicit pool index; region from Start/End |
-| Configure | Destination track, phrase length, BPM mapping mode, quantize on/off, confidence floor, optional snap-to-scale |
+| Configure | External MIDI destination track, phrase length, BPM mapping mode, step quantize (required for Apply), confidence floor, optional snap-to-scale |
 | Analyze | Read-only PCM; chunked onset + pitch; build internal note list; cancellable |
 | Preview | `genesis_midi_preview_build` only; pattern unchanged |
 | Apply | Existing empty-only / replace confirm path |
@@ -46,13 +46,15 @@ Failed analysis, cancel, and unsupported input leave source sample and destinati
 └────────┬─────────┘
          ▼
 ┌──────────────────┐
-│ Timing mapper    │  preserve vs fit-to-pattern; quantize option
+│ Timing mapper    │  preserve vs fit-to-pattern; step-grid quantize for Apply
 └────────┬─────────┘
          ▼
 ┌──────────────────┐
-│ Genesis adapter  │  gen_event[]; preview / Apply existing APIs
+│ Genesis adapter  │  gen_event[]; external MIDI only; preview / Apply APIs
 └──────────────────┘
 ```
+
+Do not source PCM from `fw_audio_out`. Prefer Route A (`cfw_sample_get`); Route C is sequential SD read only (no verified seek).
 
 ## Resource budgeting
 

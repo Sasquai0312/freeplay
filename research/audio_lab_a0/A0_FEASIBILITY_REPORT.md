@@ -58,21 +58,21 @@ Repro: `python3 research/audio_lab_a0/host/run_host_tests.py` → `host/results/
 
 ## H. Native MIDI compatibility
 
-See `NATIVE_MIDI_COMPATIBILITY.md`. `gen_event` maps pitch/vel/onset/duration cleanly. Pattern lengths 16/32/64 and Apply policies are ready. Microtiming is limited by tick-multiple validation. Scale: no silent rewrite; respect G6D filter rules if chord ids are ever emitted later.
+See `NATIVE_MIDI_COMPATIBILITY.md`. `gen_event` maps pitch/vel/onset/duration cleanly when quantized to the step grid. Destination is external MIDI only; MIDI channel is not stored by the adapter. Off-grid microtiming is rejected on Apply (`GEN_MIDI_ERR_TIMING`). Pattern lengths 16/32/64 and Apply policies are ready. Scale: no silent rewrite; respect G6D filter rules if chord ids are ever emitted later.
 
 ## I. Capability matrix
 
 | Capability | Class | Scope |
 |---|---|---|
 | Raw sample access (pool PCM) | **VERIFIED** | Read-only via `cfw_pool_sample` |
-| SD card WAV access | SUPPORTED | File APIs exist; lab reader not built |
+| SD card WAV access | PARTIAL | open/read/close exist; no verified seek; CFW does not decode WAV |
 | Rhythm extraction | PARTIAL | Host VERIFIED; device UNKNOWN |
 | Monophonic pitch | PARTIAL | Host VERIFIED on synthetics; device UNKNOWN |
 | Velocity extraction | PARTIAL | Host energy map |
-| Groove extraction | PARTIAL | Timing/velocity derivable; swing UI not designed |
+| Groove extraction | PARTIAL | Timing/velocity derivable; Apply forces step quantize |
 | Chord recognition | UNKNOWN | Not prototyped |
 | Polyphonic transcription | UNSUPPORTED | Initial scope |
-| Native MIDI integration | SUPPORTED | Existing adapter/labs |
+| Native MIDI integration | SUPPORTED | External MIDI + step-grid Apply; no microtiming |
 | Resource feasibility (full lab) | PARTIAL | Access yes; size budget tight |
 | Physical hardware readiness | BLOCKED | No device trial in A0 |
 
