@@ -1,0 +1,247 @@
+{
+  "label": "L3",
+  "tree": "/tmp/freeplay-g6d",
+  "clang": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "cpu": [
+    "-target",
+    "thumbv7em-none-eabihf",
+    "-mcpu=cortex-m7",
+    "-mfloat-abi=hard"
+  ],
+  "linker": "cfw/tools/link.py",
+  "ld_lld": true,
+  "cave": {
+    "base": 1612237376,
+    "limit": 1612253760,
+    "size": 15910,
+    "capacity": 16384,
+    "free": 474
+  },
+  "extension": {
+    "base": 1612253952,
+    "limit": 1612319488,
+    "size": 63400,
+    "capacity": 65536,
+    "free": 2136,
+    "reserve": 2048,
+    "feature_budget": 88,
+    "sha256": "51330466e902afe2177e03927a96c83d42b946e13088ef95f5211b0ec70e0b27"
+  },
+  "gc_dropped_bytes": 2254,
+  "gc_keep": [
+    "a2d_rhythm_probe",
+    "cfw_genesis_recovery_active",
+    "cfw_genesis_set_recovery"
+  ],
+  "retained_experimental_symbols": {
+    "a2d_reader_init": "0x6019e55f",
+    "a2d_reader_read": "0x6019e5c1",
+    "a2d_rhythm_probe": "0x6019e7a5",
+    "a2d_rhythm_probe.silence": "0x601a01a8",
+    "a2d_session_begin": "0x6019e6a3",
+    "a2d_session_bytes": "0x6019e665",
+    "a2d_session_cancel": "0x6019e76b",
+    "a2d_session_finish": "0x6019e789",
+    "a2d_session_init": "0x6019e669",
+    "a2d_session_step": "0x6019e707",
+    "alr_cancel": "0x6019e21d",
+    "alr_config_defaults": "0x6019e121",
+    "alr_init": "0x6019e175",
+    "alr_process": "0x6019e225"
+  },
+  "writable_sections": "rejected_by_linker_policy",
+  "section_stats": {
+    "text_sections": 71234,
+    "rodata_sections": 7966,
+    "by_obj_summary": {
+      "L3_cave_delproj.o": {
+        "text": 610,
+        "rodata": 78,
+        "other": 0
+      },
+      "L3_cave_dlw.o": {
+        "text": 252,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_cave_mutate.o": {
+        "text": 2028,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_cave_screen.o": {
+        "text": 1662,
+        "rodata": 226,
+        "other": 0
+      },
+      "L3_cave_slice.o": {
+        "text": 1878,
+        "rodata": 164,
+        "other": 0
+      },
+      "L3_cave_sliceview.o": {
+        "text": 6334,
+        "rodata": 548,
+        "other": 0
+      },
+      "L3_cave_synthrand.o": {
+        "text": 1478,
+        "rodata": 215,
+        "other": 0
+      },
+      "L3_cave_tap.o": {
+        "text": 380,
+        "rodata": 36,
+        "other": 0
+      },
+      "L3_ext_arpeggiator.o": {
+        "text": 816,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_ccpreset.o": {
+        "text": 962,
+        "rodata": 1307,
+        "other": 0
+      },
+      "L3_ext_chordprog.o": {
+        "text": 1028,
+        "rodata": 42,
+        "other": 0
+      },
+      "L3_ext_colors.o": {
+        "text": 2540,
+        "rodata": 199,
+        "other": 0
+      },
+      "L3_ext_event.o": {
+        "text": 526,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_evolve.o": {
+        "text": 1380,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_export.o": {
+        "text": 1934,
+        "rodata": 169,
+        "other": 12
+      },
+      "L3_ext_genesis_adapt.o": {
+        "text": 3634,
+        "rodata": 23,
+        "other": 0
+      },
+      "L3_ext_genesis_aeabi.o": {
+        "text": 20,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_genesis_ui.o": {
+        "text": 11728,
+        "rodata": 2378,
+        "other": 0
+      },
+      "L3_ext_lfoui.o": {
+        "text": 5076,
+        "rodata": 783,
+        "other": 0
+      },
+      "L3_ext_markov.o": {
+        "text": 1690,
+        "rodata": 5,
+        "other": 0
+      },
+      "L3_ext_melody.o": {
+        "text": 568,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_mod.o": {
+        "text": 3928,
+        "rodata": 140,
+        "other": 0
+      },
+      "L3_ext_pages.o": {
+        "text": 9130,
+        "rodata": 665,
+        "other": 0
+      },
+      "L3_ext_random.o": {
+        "text": 122,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_rhythm.o": {
+        "text": 272,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_scales.o": {
+        "text": 392,
+        "rodata": 167,
+        "other": 0
+      },
+      "L3_ext_slicer.o": {
+        "text": 4926,
+        "rodata": 484,
+        "other": 0
+      },
+      "L3_ext_startend.o": {
+        "text": 2534,
+        "rodata": 81,
+        "other": 0
+      },
+      "L3_ext_transform.o": {
+        "text": 356,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_ext_turing.o": {
+        "text": 1184,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_x_a2d_acq_min.o": {
+        "text": 262,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_x_a2d_aeabi.o": {
+        "text": 198,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_x_a2d_retain_l3.o": {
+        "text": 200,
+        "rodata": 256,
+        "other": 0
+      },
+      "L3_x_a2d_session.o": {
+        "text": 320,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_x_a2d_string.o": {
+        "text": 14,
+        "rodata": 0,
+        "other": 0
+      },
+      "L3_x_al_rhythm_min.o": {
+        "text": 872,
+        "rodata": 0,
+        "other": 0
+      }
+    }
+  },
+  "extra_objects": [
+    "L3_x_al_rhythm_min.o",
+    "L3_x_a2d_aeabi.o",
+    "L3_x_a2d_string.o",
+    "L3_x_a2d_acq_min.o",
+    "L3_x_a2d_session.o",
+    "L3_x_a2d_retain_l3.o"
+  ]
+}

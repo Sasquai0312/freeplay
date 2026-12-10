@@ -1,0 +1,5 @@
+results/test_a2d_e2e
+results/**/*.bin
+results/**/*.o
+results/*.o
+*.su

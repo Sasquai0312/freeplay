@@ -1,0 +1,2 @@
+L3: cave=15910/16384 ext=63400/65536 free_ext=2136 feature_budget=88 gc_dropped=2254
+wrote /agent/repos/freeplay/research/audio_lab_a2d/results/L3/L3_report.json
