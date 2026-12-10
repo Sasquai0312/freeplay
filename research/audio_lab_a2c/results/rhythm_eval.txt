@@ -1,0 +1,3 @@
+fixtures/rhythm_clean.raw sens=0.55 F1=1.0000 hyp=7 ref=7 cpu_ms=0.15 state=80
+fixtures/rhythm_hard.raw sens=0.55 F1=0.5714 hyp=2 ref=5 cpu_ms=0.15 state=80
+fixtures/rhythm_hard.raw sens=0.72 F1=0.5714 hyp=2 ref=5 cpu_ms=0.15 state=80

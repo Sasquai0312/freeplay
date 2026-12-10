@@ -1,0 +1,3 @@
+LINKED_ELF: BLOCKED (no arm-capable ld.lld/ld.bfd for thumbv7em on this host)
+Projected linked ≈ object text sums below; not a measured Play+ image increment.
+Wrote results/thumb/al_core_Oz.a (archive of objects; not flashable)

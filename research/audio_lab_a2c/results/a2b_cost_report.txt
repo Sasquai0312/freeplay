@@ -1,0 +1,8 @@
+HOST computational cost (x86_64). Physical Play+ timing: UNKNOWN.
+1s_percussion_rhythm         frames=44100 rate=44100 notes=2 host_ms=0.26 us_per_frame=0.006
+4s_bass_E2_melody            frames=176400 rate=44100 notes=1 host_ms=394.69 us_per_frame=2.237
+8s_melody_C4                 frames=352800 rate=44100 notes=1 host_ms=792.61 us_per_frame=2.247
+16s_loop_A2                  frames=705600 rate=44100 notes=1 host_ms=1588.04 us_per_frame=2.251
+2s_low_C1_sustained          frames=88200 rate=44100 notes=1 host_ms=196.44 us_per_frame=2.227
+2s_dense_transients          frames=88200 rate=44100 notes=8 host_ms=0.47 us_per_frame=0.005
+yin_microbench               iters=200 window=2048 host_ms=155.48 ms_per_call=0.777

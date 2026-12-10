@@ -1,0 +1,38 @@
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -o bin/gen_a2c_fixtures tools/gen_a2c_fixtures.c -lm
+./bin/gen_a2c_fixtures fixtures
+wrote A2C fixtures to fixtures @ 44100 Hz
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/test_a2c_rhythm tests/test_a2c_rhythm.c src/al_rhythm_min.c
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/test_a2c_pitch tests/test_a2c_pitch.c src/al_pitch_min.c
+./bin/test_a2c_rhythm
+fixtures/rhythm_clean.raw: ref=7 hyp=7 F1=1.0000 (tol=882 frames)
+fixtures/rhythm_hard.raw: ref=5 hyp=2 F1=0.5714 (tol=882 frames) [challenging]
+rhythm tests OK
+./bin/test_a2c_pitch
+bass_clean: ref=4 hyp=4 F1=1.0000
+  note midi=24 onset=11102 conf=1.00 hz=32.7
+  note midi=31 onset=44163 conf=1.00 hz=49.0
+  note midi=36 onset=77571 conf=1.00 hz=65.6
+  note midi=43 onset=121540 conf=1.00 hz=98.4
+pitch tests OK
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/eval_rhythm tools/eval_rhythm.c src/al_rhythm_min.c
+./bin/eval_rhythm | tee results/rhythm_eval.txt
+fixtures/rhythm_clean.raw sens=0.55 F1=1.0000 hyp=7 ref=7 cpu_ms=0.15 state=80
+fixtures/rhythm_hard.raw sens=0.55 F1=0.5714 hyp=2 ref=5 cpu_ms=0.15 state=80
+fixtures/rhythm_hard.raw sens=0.72 F1=0.5714 hyp=2 ref=5 cpu_ms=0.15 state=80
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/eval_pitch tools/eval_pitch.c src/al_pitch_min.c
+./bin/eval_pitch | tee results/pitch_eval.txt
+fixtures/bass_clean.raw F1=1.0000 hyp=4 ref=4 state=2144 cpu_ms=17.95 profile=bass
+fixtures/melody_mid.raw F1=0.5455 hyp=8 ref=3 state=2144 cpu_ms=26.72 profile=melody_probe
+=== A2C minimal engines -Oz ===
+   text	   data	    bss	    dec	    hex	filename
+   1718	      0	      0	   1718	    6b6	results/thumb/al_pitch_min_Oz.o
+    924	      0	      0	    924	    39c	results/thumb/al_rhythm_min_Oz.o
+state_bytes_host_estimate: rhythm sizeof later via test; see results/state_sizes.txt
+LINKED_ELF: BLOCKED (no arm-capable ld.lld)
+alr_state_bytes=80
+sizeof(alr_state)=80
+sizeof(alr_event)=12
+alp_state_bytes=2144
+sizeof(alp_state)=2144
+sizeof(alp_note)=20
+ALP_RING_MAX=1024

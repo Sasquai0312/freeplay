@@ -1,0 +1,51 @@
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -I/agent/repos/freeplay/research/audio_lab_a1/include -I/agent/repos/freeplay/research/audio_lab_a2a/include -Iinclude -lm -o bin/test_a2b_harness tests/test_a2b_harness.c /agent/repos/freeplay/research/audio_lab_a1/src/al_util.c /agent/repos/freeplay/research/audio_lab_a1/src/al_source_mem.c /agent/repos/freeplay/research/audio_lab_a1/src/al_pitch.c /agent/repos/freeplay/research/audio_lab_a1/src/al_analyze.c /agent/repos/freeplay/research/audio_lab_a1/src/al_map.c /agent/repos/freeplay/research/audio_lab_a2a/src/al_sample_source.c /agent/repos/freeplay/research/audio_lab_a2a/src/al_wav_fwd.c
+./bin/test_a2b_harness
+harness: notes=1 mapped=1 scratch=41280 (mock chain)
+test_a2b_harness: ok (host mock offline integration)
+./bin/profile_runner | tee results/profiles/profile_report.txt
+PROFILE reference_a1_default
+  window=0 hop=0 min_hz=32.70 max_hz=1000.00 max_notes=256
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=398.37
+  pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+PROFILE low_memory_config
+  window=2048 hop=512 min_hz=55.00 max_hz=1000.00 max_notes=64
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=226.09
+  pitch_range_intent=[55.0,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+PROFILE high_accuracy_config
+  window=4096 hop=256 min_hz=32.70 max_hz=1000.00 max_notes=256
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=1576.75
+  pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+CODE_SIZE note: Thumb -Oz core ~5686 B text (A2A); profiles share same code path
+HOST_ONLY timings — not Play+ runtime
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -I/agent/repos/freeplay/research/audio_lab_a1/include -I/agent/repos/freeplay/research/audio_lab_a2a/include -Iinclude -lm -o bin/cost_runner tools/cost_runner.c /agent/repos/freeplay/research/audio_lab_a1/src/al_util.c /agent/repos/freeplay/research/audio_lab_a1/src/al_source_mem.c /agent/repos/freeplay/research/audio_lab_a1/src/al_pitch.c /agent/repos/freeplay/research/audio_lab_a1/src/al_analyze.c /agent/repos/freeplay/research/audio_lab_a1/src/al_map.c
+./bin/cost_runner | tee results/cost_report.txt
+HOST computational cost (x86_64). Physical Play+ timing: UNKNOWN.
+1s_percussion_rhythm         frames=44100 rate=44100 notes=2 host_ms=0.26 us_per_frame=0.006
+4s_bass_E2_melody            frames=176400 rate=44100 notes=1 host_ms=394.69 us_per_frame=2.237
+8s_melody_C4                 frames=352800 rate=44100 notes=1 host_ms=792.61 us_per_frame=2.247
+16s_loop_A2                  frames=705600 rate=44100 notes=1 host_ms=1588.04 us_per_frame=2.251
+2s_low_C1_sustained          frames=88200 rate=44100 notes=1 host_ms=196.44 us_per_frame=2.227
+2s_dense_transients          frames=88200 rate=44100 notes=8 host_ms=0.47 us_per_frame=0.005
+yin_microbench               iters=200 window=2048 host_ms=155.48 ms_per_call=0.777
+=== object -Oz ===
+   text	   data	    bss	    dec	    hex	filename
+   3366	      0	      0	   3366	    d26	results/thumb/al_analyze_Oz.o
+    704	      0	      0	    704	    2c0	results/thumb/al_map_Oz.o
+   1040	      0	      0	   1040	    410	results/thumb/al_pitch_Oz.o
+    860	      0	      0	    860	    35c	results/thumb/al_sample_source_Oz.o
+    214	      0	      0	    214	     d6	results/thumb/al_source_mem_Oz.o
+    362	      0	      0	    362	    16a	results/thumb/al_util_Oz.o
+    272	      0	      0	    272	    110	results/thumb/thumb_stubs_Oz.o
+CORE_OBJ_TEXT_Oz 5686
+CORE_PLUS_ACQ_OBJ_TEXT_Oz 6546
+STUBS_OBJ_TEXT_Oz 272
+PROJECTED_LINKED_CORE_PLUS_STUBS_Oz 5958  # projected, not measured ELF
+PROJECTED_LINKED_CORE_ACQ_PLUS_STUBS_Oz 6818
+COMPARE_G6D_FEATURE_BUDGET_2212  # core alone exceeds tip free feature budget
+LINKED_ELF: BLOCKED (no arm-capable ld.lld/ld.bfd for thumbv7em on this host)
+Projected linked ≈ object text sums below; not a measured Play+ image increment.
+Wrote results/thumb/al_core_Oz.a (archive of objects; not flashable)
+REPRO_EXIT:0

@@ -1,0 +1,4 @@
+=== A2C minimal engines -Oz ===
+   text	   data	    bss	    dec	    hex	filename
+   1718	      0	      0	   1718	    6b6	results/thumb/al_pitch_min_Oz.o
+    924	      0	      0	    924	    39c	results/thumb/al_rhythm_min_Oz.o

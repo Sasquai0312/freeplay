@@ -1,0 +1,24 @@
+make -C /agent/repos/freeplay/research/audio_lab_a1 fixtures test genesis-regression
+make[1]: Entering directory '/agent/repos/freeplay/research/audio_lab_a1'
+python3 tools/make_fixtures.py
+wrote fixtures under /agent/repos/freeplay/research/audio_lab_a1/fixtures/dev, /agent/repos/freeplay/research/audio_lab_a1/fixtures/holdout, /agent/repos/freeplay/research/audio_lab_a1/fixtures/malformed
+./bin/test_audio_lab
+test_audio_lab: ok
+make -C /agent/repos/freeplay/genesis test
+make[2]: Entering directory '/agent/repos/freeplay/genesis'
+./tests/test_genesis
+All Genesis tests passed
+./tests/test_evolution
+All evolution tests passed
+sizeof turing_cfg=28 turing=100 markov_cfg=32 markov_model=292 mutate_req=56 event=12
+./tests/test_evo_session
+All evolution session tests passed
+sizeof gen_evo=1096
+make[2]: Leaving directory '/agent/repos/freeplay/genesis'
+make[1]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a1'
+make -C /agent/repos/freeplay/research/audio_lab_a2a test
+make[1]: Entering directory '/agent/repos/freeplay/research/audio_lab_a2a'
+./bin/test_a2a_acquisition
+test_a2a_acquisition: ok (mock/layout/host — not firmware-backed)
+make[1]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2a'
+FROZEN_EXIT:0

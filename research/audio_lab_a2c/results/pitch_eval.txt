@@ -1,0 +1,2 @@
+fixtures/bass_clean.raw F1=1.0000 hyp=4 ref=4 state=2144 cpu_ms=17.95 profile=bass
+fixtures/melody_mid.raw F1=0.5455 hyp=8 ref=3 state=2144 cpu_ms=26.72 profile=melody_probe

@@ -1,0 +1,7 @@
+alr_state_bytes=80
+sizeof(alr_state)=80
+sizeof(alr_event)=12
+alp_state_bytes=2144
+sizeof(alp_state)=2144
+sizeof(alp_note)=20
+ALP_RING_MAX=1024

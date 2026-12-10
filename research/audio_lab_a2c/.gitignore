@@ -1,0 +1,6 @@
+bin/
+fixtures/*.raw
+results/thumb/
+*.o
+*.a
+*.elf
