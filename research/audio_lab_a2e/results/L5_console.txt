@@ -1,0 +1,2 @@
+L5: cave=15910/16384 ext=63492/65536 free_ext=2044 feature_budget=-4 gc_dropped=2244
+wrote /agent/repos/freeplay/research/audio_lab_a2e/results/L5/L5_report.json

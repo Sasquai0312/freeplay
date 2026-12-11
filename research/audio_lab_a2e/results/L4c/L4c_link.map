@@ -1,0 +1,983 @@
+0x6018ca41 cfw_edit_lock
+0x6018ca5d cfw_edit_unlock
+0x6018ca75 cfw_put_str
+0x6018ca83 cfw_put_uint
+0x6018cacf udiv
+0x6018cafd cfw_menu_build_root
+0x6018cbfd pairs_to_bits
+0x6018cc57 cfw_menu_build_cc
+0x6018cc87 cfw_item_slices
+0x6018cc95 cfw_add_action
+0x6018ccd9 cfw_add_actions
+0x6018cd05 cfw_menu_build_slice
+0x6018cd81 inv_x4
+0x6018cd89 inv_x8
+0x6018cd91 inv_x16
+0x6018cd99 inv_x32
+0x6018cda1 inv_x64
+0x6018cda9 inv_sel
+0x6018cdb1 cfw_menu_build_samples
+0x6018cdd9 cfw_step_at
+0x6018cde1 step_at
+0x6018cdfb cfw_collect
+0x6018ce01 cfw_collect_trigs
+0x6018cf1d cfw_edit_begin
+0x6018cf3d cfw_refresh_pads
+0x6018cf99 cfw_apply_slices
+0x6018d181 slice_pos
+0x6018d18f do_slice
+0x6018d195 OUTLINED_FUNCTION_0
+0x6018d19d cfw_wave_render
+0x6018dbc9 cfw_sample_get
+0x6018dbd3 cfw_pool_sample
+0x6018dc29 cfw_steps_sample
+0x6018dcc5 cfw_axis
+0x6018dd35 cfw_key_tile
+0x6018de91 rect
+0x6018df01 cfw_draw_wave
+0x6018dffd cfw_pts
+0x6018e041 cfw_pts_span
+0x6018e04d cfw_pts_keep_visible
+0x6018e07f cfw_pts_move
+0x6018e08f cfw_pts_zoom
+0x6018e0d3 cfw_pts_toggle
+0x6018e0d7 toggle
+0x6018e13b cfw_pts_delete_near
+0x6018e15b remove_at
+0x6018e179 nearest
+0x6018e1b9 cfw_points_input
+0x6018e46d cfw_view_alive
+0x6018e4a1 redraw
+0x6018e4c9 cfw_ptr_ok
+0x6018e515 cfw_str_is
+0x6018e52d cfw_param_screen
+0x6018e545 cfw_page_title
+0x6018e5ad cfw_ext_ok
+0x6018e615 cfw_view_state
+0x6018e651 cfw_fmt_startend
+0x6018e6ad cfw_lfo_close_if_left
+0x6018e6e9 view_close
+0x6018e781 cfw_menu_screen_update
+0x6018e93d in_slice_menu
+0x6018e95d list_show
+0x6018e989 cfw_menu_screen_hide
+0x6018e9a5 draw_message
+0x6018ea15 slen
+0x6018ea2f OUTLINED_FUNCTION_1
+0x6018ea3b OUTLINED_FUNCTION_2
+0x6018ea41 OUTLINED_FUNCTION_3
+0x6018ea4b OUTLINED_FUNCTION_4
+0x6018ea51 OUTLINED_FUNCTION_5
+0x6018ea61 dl
+0x6018ea95 eve_sync
+0x6018eab1 text_f
+0x6018eb0f text
+0x6018eb25 vline
+0x6018eb5d gen_mutate_protect_step
+0x6018eb8f gen_mutate_step_protected
+0x6018ebad gen_mutate
+0x6018f2bb rhythm_blocked
+0x6018f2cb nonzero_delta
+0x6018f2e3 gen_native_duration_ok
+0x6018f30d attr_blocked
+0x6018f349 cfw_menu_build_rand
+0x6018f3a9 inv_subtle
+0x6018f3b1 inv_medium
+0x6018f3b9 inv_wild
+0x6018f3c1 inv_undo
+0x6018f4e9 cfw_menu_build_synth
+0x6018f511 do_randomize
+0x6018f861 toast
+0x6018f86b param_count
+0x6018f889 has
+0x6018f8c1 rand01
+0x6018f911 cfw_ram_check
+0x6018f951 cfw_reader_gain
+0x6018f96d mod_live
+0x6018f99d cfw_tgt_note
+0x6018f9c1 cfw_app_update
+0x6018fad1 cfw_in_pad
+0x6018fb1d activity
+0x6018fb39 cfw_in_button
+0x6018fb95 cfw_in_knob
+0x6018fbe1 cfw_in_track
+0x6018fc5d screen
+0x6018fd31 cfw_in_encoder
+0x6018fda1 cfw_led_set
+0x6018fe01 cfw_add_option
+0x6018fe49 cfw_menu_build_settings
+0x6018fed9 changed
+0x6018ff45 file_obj_init
+0x6018ff8b OUTLINED_FUNCTION_6
+0x6018ff91 cfw_tap
+0x601900d1 cfw_tap_key
+0x6019010d cfw_menu_build_delproj
+0x60190211 state
+0x60190259 cfw_menu_build_file
+0x60190281 row_pressed
+0x60190370 cfw_version
+0x60190414 cfw_wave_vt
+0x6019043c f12w
+0x60190620 draw_strip.lab
+0x601907a0 bri_item
+0x601907c8 dim_item
+0x601907d8 kt_item
+0x601907e0 dim_ms
+0x601907f0 cfg_load.conv
+0x60190b00 cfw_ext_header
+0x60190b0d cfw_slices_to_folder
+0x60190d65 write_wav
+0x60190ead cfw_export_slices
+0x6019129b cfw_stock_widgets
+0x601912f5 cfw_startend_tick
+0x60191565 obj_ok
+0x601915d5 values
+0x60191639 cfw_startend_input
+0x601916b1 cfw_startend_render
+0x60191be9 put_ms
+0x60191c85 cfw_pages_tick
+0x601924d9 pg
+0x6019252d str_eq
+0x60192547 hash_str
+0x6019255f parse_db10
+0x601925d3 cfw_pages_colors
+0x601925ed pg_valid
+0x60192649 cfw_pages_slicer
+0x60192661 cfw_pages_genesis
+0x60192679 cfw_pages_cc
+0x60192691 cfw_pages_mod
+0x601926a9 cfw_encoder_shift
+0x60192751 cfw_pages_input
+0x60192901 pk_get
+0x6019294d pk_count
+0x6019296d pk_set
+0x60192a09 cfw_pages_render
+0x60193d49 rows
+0x60193de5 pk_name
+0x60193e41 pk_title
+0x60193e69 vu_bar
+0x60193fa9 key_rect
+0x60194035 cfw_colors_pad
+0x60194155 col_peek
+0x601941b9 pool_of
+0x601941d3 color_of
+0x60194211 cfw_colors_tick
+0x60194431 load
+0x601944c1 pool_list
+0x60194595 show_slots
+0x601945e1 cfw_colors_input
+0x6019476d set_color
+0x601947e1 cfw_colors_render
+0x601949f9 name_eq
+0x60194a27 cfw_mod_save_data
+0x60194a39 peek
+0x60194a5d cfw_mod_touch
+0x60194a7d cfw_mod_ui
+0x60194a8f cfw_mod_track
+0x60194aa5 cfw_lfo_eval
+0x60194b71 rnd_of
+0x60194b95 cfw_lfo_out
+0x60194bb1 cfw_lfo_where
+0x60194be5 cfw_mod_live
+0x60194c35 target_of
+0x60194c85 mod_of
+0x60194cf7 cfw_mod_mapped
+0x60194d2d cfw_env_gain
+0x60194e01 cfw_mod_block
+0x601950d9 lfo_advance
+0x60195125 cfw_mod_note
+0x601951dd cfw_voice_heads
+0x60195269 cfw_voice_progress
+0x601952ed cfw_draw_heads
+0x601953a1 cfw_heads_key
+0x60195409 cfw_lfo_hz
+0x6019543d cfw_mod_tick
+0x601958a9 defaults
+0x601958ed save
+0x60195935 file_path
+0x6019596d copy
+0x60195985 cfw_menu_build_lfo
+0x60195987 cfw_menu_build_matrix
+0x60195989 cfw_lfo_enter
+0x601959a9 cfw_lfo_due
+0x601959d1 cfw_lfo_input
+0x60195ec9 say
+0x60195f25 matrix_knob
+0x60195f5d edit_cell
+0x60195fa9 set_amt
+0x60195fd7 cfw_lfo_opened
+0x60196005 cfw_lfo_led
+0x6019607d cfw_lfo_blink
+0x601960f5 refresh_rows
+0x60196139 cfw_lfo_render
+0x60196ac5 add_amt
+0x60196b07 first_track
+0x60196b1d focus_name
+0x60196b85 track_boxes
+0x60196c3d card
+0x60196cad put_hz
+0x60196d5d cfw_cc_append
+0x60196db9 ui
+0x60196dfd build_load
+0x60196e71 build_save
+0x60196eb1 store_load
+0x60196f19 user_name
+0x60196f3d add_row
+0x60196f81 inv_load
+0x60197035 inv_save
+0x60197121 cfw_slicer_input
+0x6019752d step_valid
+0x6019755b track_len
+0x6019757f track_sample
+0x601975fd valid
+0x60197619 cfw_slicer_led
+0x60197699 cfw_slicer_enter
+0x60197751 cfw_slicer_tick
+0x60197939 refresh_row
+0x6019796d wanted
+0x60197985 plan
+0x60197a21 cfw_slicer_render
+0x601981f1 box
+0x60198279 place
+0x601983f9 cut_pos
+0x60198461 gen_buf_init
+0x60198467 gen_buf_push
+0x601984bb gen_buf_sort
+0x601985a5 gen_buf_validate
+0x6019866f gen_rng_seed
+0x6019867b gen_rng_u32
+0x60198695 gen_rng_bound
+0x601986cd gen_rng_range
+0x601986e9 gen_clamp_midi
+0x601986fd gen_scale_degree_count
+0x6019871d gen_scale_contains
+0x60198785 gen_scale_degree_to_midi
+0x601987f9 gen_scale_quantize
+0x60198875 gen_native_progression
+0x60198b71 degree_midi
+0x60198ba7 triad_id
+0x60198c0f interval_from
+0x60198c79 gen_rhythm_probability
+0x60198ccf gen_rhythm_euclidean
+0x60198d89 gen_melody_uniform
+0x60198d9d emit_from_pitches
+0x60198e97 choose_uniform
+0x60198e9d check_melody_cfg
+0x60198ef5 gen_melody_walk
+0x60198f31 choose_walk
+0x60198fc5 gen_arp
+0x601992f5 gen_xform_reverse
+0x60199359 gen_xform_rotate
+0x601993ff gen_xform_velocity
+0x60199459 gen_turing_init
+0x60199465 fill
+0x601994e3 copy_pod
+0x601994f1 gen_turing_copy
+0x6019950b gen_turing_generate
+0x60199789 check_cfg
+0x6019984d span_count
+0x6019987f draw_cell
+0x601998fd gen_markov_style_weight
+0x60199991 gen_markov_preset
+0x60199a23 zero_model
+0x60199a51 gen_markov_learn
+0x60199b9f degree_of
+0x60199c11 gen_markov_generate
+0x60199ee9 pitch_of
+0x60199f99 gen_evo_init
+0x60199fad gen_evo_set_mode
+0x60199fc7 gen_evo_set_live
+0x60199fe5 gen_evo_discard
+0x60199ffd gen_evo_hash
+0x6019a01d gen_evo_turing_reinit
+0x6019a06d turing_sig
+0x6019a0a9 gen_evo_turing_preview
+0x6019a141 publish
+0x6019a1a7 gen_evo_markov_learn
+0x6019a1d9 gen_evo_markov_preview
+0x6019a2c5 gen_evo_mutate_preview
+0x6019a379 gen_evo_apply_result
+0x6019a40f gen_evo_audit
+0x6019a503 genesis_midi_validate_track
+0x6019a557 genesis_midi_pattern_length
+0x6019a595 genesis_midi_read_step
+0x6019a683 genesis_midi_ticks_to_step
+0x6019a6bb udiv32
+0x6019a6e5 genesis_midi_ticks_to_dur
+0x6019a729 genesis_midi_validate_events
+0x6019a841 map_event
+0x6019a8a1 genesis_midi_begin
+0x6019a8c5 genesis_midi_upsert
+0x6019a98d genesis_midi_remove
+0x6019a9f5 genesis_midi_commit
+0x6019aa09 genesis_midi_snapshot
+0x6019aa85 genesis_midi_restore
+0x6019ac55 param_unlock
+0x6019ac7f chord_store
+0x6019acd9 genesis_midi_apply_ex
+0x6019b1c5 event_step
+0x6019b22f genesis_midi_preview_build
+0x6019b339 __aeabi_memcpy
+0x6019b34d cfw_genesis_recovery_active
+0x6019b389 cfw_genesis_set_recovery
+0x6019b469 invalidate
+0x6019b497 cfw_menu_build_genesis
+0x6019b499 cfw_genesis_enter
+0x6019b539 refresh_track
+0x6019b59d cfw_genesis_tick
+0x6019b615 cfw_genesis_input
+0x6019ba61 bind_lab
+0x6019baa9 do_apply
+0x6019be81 do_generate
+0x6019c751 next_param
+0x6019c839 adjust
+0x6019cafd seed_step
+0x6019cb7d cfw_genesis_led
+0x6019cc5d cfw_genesis_render
+0x6019d9cd learn_line
+0x6019da21 put_u
+0x6019da71 fmt_note
+0x6019dabd adopt_native
+0x6019db21 project_harmonic
+0x6019db69 evo_bind
+0x6019dcc5 toast_apply_err
+0x6019dce9 pattern_now
+0x6019dd07 chords_fit
+0x6019dd49 fill_turing
+0x6019ddd1 read_source
+0x6019dea1 evo_gate
+0x6019decb clamp_rot
+0x6019deff vis_bit
+0x6019df11 param_ptr
+0x6019e0b5 OUTLINED_FUNCTION_7
+0x6019e0bf OUTLINED_FUNCTION_8
+0x6019e0c5 OUTLINED_FUNCTION_9
+0x6019e0cf OUTLINED_FUNCTION_10
+0x6019e0d7 OUTLINED_FUNCTION_11
+0x6019e0dd OUTLINED_FUNCTION_12
+0x6019e0e3 OUTLINED_FUNCTION_13
+0x6019e0e9 OUTLINED_FUNCTION_14
+0x6019e0f7 OUTLINED_FUNCTION_15
+0x6019e0fd OUTLINED_FUNCTION_16
+0x6019e103 OUTLINED_FUNCTION_17
+0x6019e109 OUTLINED_FUNCTION_18
+0x6019e10f OUTLINED_FUNCTION_19
+0x6019e115 OUTLINED_FUNCTION_20
+0x6019e121 alr_config_defaults
+0x6019e175 alr_init
+0x6019e21d alr_process
+0x6019e481 a2e_udivmod64
+0x6019e511 __aeabi_uldivmod
+0x6019e525 __aeabi_ul2f
+0x6019e559 memset
+0x6019e567 a2d_reader_init
+0x6019e5c9 a2d_reader_read
+0x6019e66d a2d_session_init
+0x6019e6a7 a2d_session_begin
+0x6019e70b a2d_session_step
+0x6019e76f a2d_session_finish
+0x6019e78b a2d_diag_pack
+0x6019e7c9 a2d_rhythm_probe
+0x6019eae9 cfw_pages_tick.mt
+0x6019eafc db10.l2
+0x6019eb1c pk_from_title.pre
+0x6019eb2c pk_from_title.kind
+0x6019eb30 note_names
+0x6019eb60 draw_master.marks
+0x6019eb6c draw_master.lab
+0x6019eb84 draw_note.white
+0x6019eb8b draw_note.black_after
+0x6019eb92 draw_volume.marks
+0x6019eba0 draw_volume.lab
+0x6019ebb8 draw_filter.gxs
+0x6019ebc0 draw_filter.fl
+0x6019ec08 led_rgb
+0x6019ec28 scr_rgb
+0x6019ec50 col_name
+0x6019ecd1 tgt
+0x6019ecfc frac8
+0x6019ed1c div_beats
+0x6019ef5f matrix_cell
+0x6019ef6e led_blue
+0x6019ef74 tgt_name
+0x6019efac knob_target.map
+0x6019efca edit_cell.off
+0x6019efcf edit_cell.top
+0x6019efd4 matrix_name
+0x6019f010 div_name
+0x6019f040 cell_name
+0x6019f054 shape_name
+0x6019f388 cc_factory
+0x6019f753 counts
+0x6019f75e led_lit
+0x6019f761 led_off
+0x6019f764 layout_name
+0x6019f770 SCALES
+0x6019f7a8 SC_CHROMATIC
+0x6019f7b5 SC_MAJOR
+0x6019f7bd SC_NAT_MIN
+0x6019f7c5 SC_HAR_MIN
+0x6019f7cd SC_MEL_MIN
+0x6019f7d5 SC_DORIAN
+0x6019f7dd SC_PHRYG
+0x6019f7e5 SC_LYDIAN
+0x6019f7ed SC_MIXO
+0x6019f7f5 SC_LOCR
+0x6019f7fd SC_MAJ_PENT
+0x6019f803 SC_MIN_PENT
+0x6019f809 SC_BLUES
+0x6019f810 SC_WHOLE
+0x6019f817 PROGS
+0x6019f83a SEEDED_IDS
+0x6019fe98 lab_name
+0x6019feb4 led_on
+0x6019febc scale_name
+0x6019fef4 chord_prog_name
+0x6019ff14 chord_mode_name
+0x6019ff24 chord_span
+0x6019ff28 value_str.bits
+0x6019ff2c chord_short_name
+0x6019ff80 native_to_gen
+0x6019ffa7 vis_always
+0x6019ffad vis_lab
+0x6019ffd8 style_name
+0x6019ffec note_name
+0x601a001c param_label.names
+0x601a00d8 arp_mode_name
+0x601a00f8 preset_name
+0x601a0108 chord_full_name
+0x601a01ac a2d_rhythm_probe.silence
+section 0x6018ca40 0x1c L4c_cave_slice.o .text.cfw_edit_lock
+section 0x6018ca5c 0x18 L4c_cave_slice.o .text.cfw_edit_unlock
+section 0x6018ca74 0xe L4c_cave_slice.o .text.cfw_put_str
+section 0x6018ca82 0x4c L4c_cave_slice.o .text.cfw_put_uint
+section 0x6018cace 0x2c L4c_cave_slice.o .text.udiv
+section 0x6018cafc 0x100 L4c_cave_slice.o .text.cfw_menu_build_root
+section 0x6018cbfc 0x5a L4c_cave_slice.o .text.pairs_to_bits
+section 0x6018cc56 0x30 L4c_cave_slice.o .text.cfw_menu_build_cc
+section 0x6018cc86 0xe L4c_cave_slice.o .text.cfw_item_slices
+section 0x6018cc94 0x44 L4c_cave_slice.o .text.cfw_add_action
+section 0x6018ccd8 0x2a L4c_cave_slice.o .text.cfw_add_actions
+section 0x6018cd04 0x7c L4c_cave_slice.o .text.cfw_menu_build_slice
+section 0x6018cd80 0x8 L4c_cave_slice.o .text.inv_x4
+section 0x6018cd88 0x8 L4c_cave_slice.o .text.inv_x8
+section 0x6018cd90 0x8 L4c_cave_slice.o .text.inv_x16
+section 0x6018cd98 0x8 L4c_cave_slice.o .text.inv_x32
+section 0x6018cda0 0x8 L4c_cave_slice.o .text.inv_x64
+section 0x6018cda8 0x8 L4c_cave_slice.o .text.inv_sel
+section 0x6018cdb0 0x28 L4c_cave_slice.o .text.cfw_menu_build_samples
+section 0x6018cdd8 0x8 L4c_cave_slice.o .text.cfw_step_at
+section 0x6018cde0 0x1a L4c_cave_slice.o .text.step_at
+section 0x6018cdfa 0x6 L4c_cave_slice.o .text.cfw_collect
+section 0x6018ce00 0x11c L4c_cave_slice.o .text.cfw_collect_trigs
+section 0x6018cf1c 0x20 L4c_cave_slice.o .text.cfw_edit_begin
+section 0x6018cf3c 0x5c L4c_cave_slice.o .text.cfw_refresh_pads
+section 0x6018cf98 0x1e8 L4c_cave_slice.o .text.cfw_apply_slices
+section 0x6018d180 0xe L4c_cave_slice.o .text.slice_pos
+section 0x6018d18e 0x6 L4c_cave_slice.o .text.do_slice
+section 0x6018d194 0x6 L4c_cave_slice.o .text.OUTLINED_FUNCTION_0
+section 0x6018d19c 0xa2c L4c_cave_sliceview.o .text.cfw_wave_render
+section 0x6018dbc8 0xa L4c_cave_sliceview.o .text.cfw_sample_get
+section 0x6018dbd2 0x56 L4c_cave_sliceview.o .text.cfw_pool_sample
+section 0x6018dc28 0x9a L4c_cave_sliceview.o .text.cfw_steps_sample
+section 0x6018dcc4 0x70 L4c_cave_sliceview.o .text.cfw_axis
+section 0x6018dd34 0x15c L4c_cave_sliceview.o .text.cfw_key_tile
+section 0x6018de90 0x70 L4c_cave_sliceview.o .text.rect
+section 0x6018df00 0xfc L4c_cave_sliceview.o .text.cfw_draw_wave
+section 0x6018dffc 0x44 L4c_cave_sliceview.o .text.cfw_pts
+section 0x6018e040 0xc L4c_cave_sliceview.o .text.cfw_pts_span
+section 0x6018e04c 0x32 L4c_cave_sliceview.o .text.cfw_pts_keep_visible
+section 0x6018e07e 0x10 L4c_cave_sliceview.o .text.cfw_pts_move
+section 0x6018e08e 0x44 L4c_cave_sliceview.o .text.cfw_pts_zoom
+section 0x6018e0d2 0x4 L4c_cave_sliceview.o .text.cfw_pts_toggle
+section 0x6018e0d6 0x64 L4c_cave_sliceview.o .text.toggle
+section 0x6018e13a 0x20 L4c_cave_sliceview.o .text.cfw_pts_delete_near
+section 0x6018e15a 0x1e L4c_cave_sliceview.o .text.remove_at
+section 0x6018e178 0x40 L4c_cave_sliceview.o .text.nearest
+section 0x6018e1b8 0x2b4 L4c_cave_sliceview.o .text.cfw_points_input
+section 0x6018e46c 0x34 L4c_cave_sliceview.o .text.cfw_view_alive
+section 0x6018e4a0 0x28 L4c_cave_sliceview.o .text.redraw
+section 0x6018e4c8 0x4c L4c_cave_sliceview.o .text.cfw_ptr_ok
+section 0x6018e514 0x18 L4c_cave_sliceview.o .text.cfw_str_is
+section 0x6018e52c 0x18 L4c_cave_sliceview.o .text.cfw_param_screen
+section 0x6018e544 0x68 L4c_cave_sliceview.o .text.cfw_page_title
+section 0x6018e5ac 0x68 L4c_cave_sliceview.o .text.cfw_ext_ok
+section 0x6018e614 0x3c L4c_cave_sliceview.o .text.cfw_view_state
+section 0x6018e650 0x5c L4c_cave_sliceview.o .text.cfw_fmt_startend
+section 0x6018e6ac 0x3c L4c_cave_sliceview.o .text.cfw_lfo_close_if_left
+section 0x6018e6e8 0x98 L4c_cave_sliceview.o .text.view_close
+section 0x6018e780 0x1bc L4c_cave_sliceview.o .text.cfw_menu_screen_update
+section 0x6018e93c 0x20 L4c_cave_sliceview.o .text.in_slice_menu
+section 0x6018e95c 0x2c L4c_cave_sliceview.o .text.list_show
+section 0x6018e988 0x1a L4c_cave_sliceview.o .text.cfw_menu_screen_hide
+section 0x6018e9a4 0x70 L4c_cave_sliceview.o .text.draw_message
+section 0x6018ea14 0xe L4c_cave_sliceview.o .text.slen
+section 0x6018ea22 0xc L4c_cave_sliceview.o .text.OUTLINED_FUNCTION_0
+section 0x6018ea2e 0xc L4c_cave_sliceview.o .text.OUTLINED_FUNCTION_1
+section 0x6018ea3a 0x6 L4c_cave_sliceview.o .text.OUTLINED_FUNCTION_2
+section 0x6018ea40 0xa L4c_cave_sliceview.o .text.OUTLINED_FUNCTION_3
+section 0x6018ea4a 0x6 L4c_cave_sliceview.o .text.OUTLINED_FUNCTION_4
+section 0x6018ea50 0xe L4c_cave_sliceview.o .text.OUTLINED_FUNCTION_5
+section 0x6018ea60 0x34 L4c_cave_dlw.o .text.dl
+section 0x6018ea94 0x1c L4c_cave_dlw.o .text.eve_sync
+section 0x6018eab0 0x5e L4c_cave_dlw.o .text.text_f
+section 0x6018eb0e 0x16 L4c_cave_dlw.o .text.text
+section 0x6018eb24 0x38 L4c_cave_dlw.o .text.vline
+section 0x6018eb5c 0x32 L4c_cave_mutate.o .text.gen_mutate_protect_step
+section 0x6018eb8e 0x1e L4c_cave_mutate.o .text.gen_mutate_step_protected
+section 0x6018ebac 0x70e L4c_cave_mutate.o .text.gen_mutate
+section 0x6018f2ba 0x10 L4c_cave_mutate.o .text.rhythm_blocked
+section 0x6018f2ca 0x18 L4c_cave_mutate.o .text.nonzero_delta
+section 0x6018f2e2 0x2a L4c_cave_mutate.o .text.gen_native_duration_ok
+section 0x6018f30c 0x1e L4c_cave_mutate.o .text.attr_blocked
+section 0x6018f32a 0xa L4c_cave_mutate.o .text.OUTLINED_FUNCTION_0
+section 0x6018f334 0x6 L4c_cave_mutate.o .text.OUTLINED_FUNCTION_1
+section 0x6018f33a 0xe L4c_cave_mutate.o .text.OUTLINED_FUNCTION_2
+section 0x6018f348 0x60 L4c_cave_synthrand.o .text.cfw_menu_build_rand
+section 0x6018f3a8 0x8 L4c_cave_synthrand.o .text.inv_subtle
+section 0x6018f3b0 0x8 L4c_cave_synthrand.o .text.inv_medium
+section 0x6018f3b8 0x8 L4c_cave_synthrand.o .text.inv_wild
+section 0x6018f3c0 0x128 L4c_cave_synthrand.o .text.inv_undo
+section 0x6018f4e8 0x28 L4c_cave_synthrand.o .text.cfw_menu_build_synth
+section 0x6018f510 0x350 L4c_cave_synthrand.o .text.do_randomize
+section 0x6018f860 0xa L4c_cave_synthrand.o .text.toast
+section 0x6018f86a 0x1e L4c_cave_synthrand.o .text.param_count
+section 0x6018f888 0x36 L4c_cave_synthrand.o .text.has
+section 0x6018f8c0 0x50 L4c_cave_synthrand.o .text.rand01
+section 0x6018f910 0x40 L4c_cave_screen.o .text.cfw_ram_check
+section 0x6018f950 0x1c L4c_cave_screen.o .text.cfw_reader_gain
+section 0x6018f96c 0x30 L4c_cave_screen.o .text.mod_live
+section 0x6018f99c 0x22 L4c_cave_screen.o .text.cfw_tgt_note
+section 0x6018f9c0 0x110 L4c_cave_screen.o .text.cfw_app_update
+section 0x6018fad0 0x4c L4c_cave_screen.o .text.cfw_in_pad
+section 0x6018fb1c 0x1c L4c_cave_screen.o .text.activity
+section 0x6018fb38 0x5c L4c_cave_screen.o .text.cfw_in_button
+section 0x6018fb94 0x4c L4c_cave_screen.o .text.cfw_in_knob
+section 0x6018fbe0 0x7c L4c_cave_screen.o .text.cfw_in_track
+section 0x6018fc5c 0xd4 L4c_cave_screen.o .text.screen
+section 0x6018fd30 0x70 L4c_cave_screen.o .text.cfw_in_encoder
+section 0x6018fda0 0x60 L4c_cave_screen.o .text.cfw_led_set
+section 0x6018fe00 0x48 L4c_cave_screen.o .text.cfw_add_option
+section 0x6018fe48 0x90 L4c_cave_screen.o .text.cfw_menu_build_settings
+section 0x6018fed8 0x6c L4c_cave_screen.o .text.changed
+section 0x6018ff44 0x10 L4c_cave_screen.o .text.file_obj_init
+section 0x6018ff54 0xc L4c_cave_screen.o .text.OUTLINED_FUNCTION_0
+section 0x6018ff60 0x8 L4c_cave_screen.o .text.OUTLINED_FUNCTION_1
+section 0x6018ff68 0xa L4c_cave_screen.o .text.OUTLINED_FUNCTION_2
+section 0x6018ff72 0x8 L4c_cave_screen.o .text.OUTLINED_FUNCTION_3
+section 0x6018ff7a 0x8 L4c_cave_screen.o .text.OUTLINED_FUNCTION_4
+section 0x6018ff82 0x8 L4c_cave_screen.o .text.OUTLINED_FUNCTION_5
+section 0x6018ff8a 0x6 L4c_cave_screen.o .text.OUTLINED_FUNCTION_6
+section 0x6018ff90 0x140 L4c_cave_tap.o .text.cfw_tap
+section 0x601900d0 0x3c L4c_cave_tap.o .text.cfw_tap_key
+section 0x6019010c 0x104 L4c_cave_delproj.o .text.cfw_menu_build_delproj
+section 0x60190210 0x48 L4c_cave_delproj.o .text.state
+section 0x60190258 0x28 L4c_cave_delproj.o .text.cfw_menu_build_file
+section 0x60190280 0xe4 L4c_cave_delproj.o .text.row_pressed
+section 0x60190364 0xa L4c_cave_delproj.o .text.OUTLINED_FUNCTION_0
+section 0x60190370 0x13 L4c_cave_slice.o .rodata.cfw_version
+section 0x60190383 0x91 L4c_cave_slice.o .rodata.str1.1
+section 0x60190414 0x28 L4c_cave_sliceview.o .rodata.cfw_wave_vt
+section 0x6019043c 0x5f L4c_cave_sliceview.o .rodata.f12w
+section 0x6019049b 0x185 L4c_cave_sliceview.o .rodata.str1.1
+section 0x60190620 0x18 L4c_cave_sliceview.o .rodata.draw_strip.lab
+section 0x60190638 0xd7 L4c_cave_synthrand.o .rodata.str1.1
+section 0x6019070f 0x8e L4c_cave_screen.o .rodata.str1.1
+section 0x601907a0 0x28 L4c_cave_screen.o .rodata.bri_item
+section 0x601907c8 0x10 L4c_cave_screen.o .rodata.dim_item
+section 0x601907d8 0x8 L4c_cave_screen.o .rodata.kt_item
+section 0x601907e0 0x10 L4c_cave_screen.o .rodata.cst16
+section 0x601907f0 0x4 L4c_cave_screen.o .rodata.cst4
+section 0x601907f4 0x24 L4c_cave_tap.o .rodata.str1.1
+section 0x60190818 0x4e L4c_cave_delproj.o .rodata.str1.1
+section 0x60190b00 0xc L4c_ext_export.o .ext_hdr
+section 0x60190b0c 0x258 L4c_ext_export.o .text.cfw_slices_to_folder
+section 0x60190d64 0x148 L4c_ext_export.o .text.write_wav
+section 0x60190eac 0x3e0 L4c_ext_export.o .text.cfw_export_slices
+section 0x6019128c 0xe L4c_ext_export.o .text.OUTLINED_FUNCTION_0
+section 0x6019129a 0x58 L4c_ext_startend.o .text.cfw_stock_widgets
+section 0x601912f4 0x270 L4c_ext_startend.o .text.cfw_startend_tick
+section 0x60191564 0x70 L4c_ext_startend.o .text.obj_ok
+section 0x601915d4 0x64 L4c_ext_startend.o .text.values
+section 0x60191638 0x78 L4c_ext_startend.o .text.cfw_startend_input
+section 0x601916b0 0x538 L4c_ext_startend.o .text.cfw_startend_render
+section 0x60191be8 0x74 L4c_ext_startend.o .text.put_ms
+section 0x60191c5c 0x12 L4c_ext_startend.o .text.OUTLINED_FUNCTION_0
+section 0x60191c6e 0x6 L4c_ext_startend.o .text.OUTLINED_FUNCTION_1
+section 0x60191c74 0xe L4c_ext_startend.o .text.OUTLINED_FUNCTION_2
+section 0x60191c84 0x854 L4c_ext_pages.o .text.cfw_pages_tick
+section 0x601924d8 0x54 L4c_ext_pages.o .text.pg
+section 0x6019252c 0x1a L4c_ext_pages.o .text.str_eq
+section 0x60192546 0x18 L4c_ext_pages.o .text.hash_str
+section 0x6019255e 0x74 L4c_ext_pages.o .text.parse_db10
+section 0x601925d2 0x18 L4c_ext_pages.o .text.cfw_pages_colors
+section 0x601925ec 0x5c L4c_ext_pages.o .text.pg_valid
+section 0x60192648 0x18 L4c_ext_pages.o .text.cfw_pages_slicer
+section 0x60192660 0x18 L4c_ext_pages.o .text.cfw_pages_genesis
+section 0x60192678 0x18 L4c_ext_pages.o .text.cfw_pages_cc
+section 0x60192690 0x18 L4c_ext_pages.o .text.cfw_pages_mod
+section 0x601926a8 0xa8 L4c_ext_pages.o .text.cfw_encoder_shift
+section 0x60192750 0x1b0 L4c_ext_pages.o .text.cfw_pages_input
+section 0x60192900 0x4c L4c_ext_pages.o .text.pk_get
+section 0x6019294c 0x20 L4c_ext_pages.o .text.pk_count
+section 0x6019296c 0x9a L4c_ext_pages.o .text.pk_set
+section 0x60192a08 0x1340 L4c_ext_pages.o .text.cfw_pages_render
+section 0x60193d48 0x9c L4c_ext_pages.o .text.rows
+section 0x60193de4 0x5c L4c_ext_pages.o .text.pk_name
+section 0x60193e40 0x28 L4c_ext_pages.o .text.pk_title
+section 0x60193e68 0x140 L4c_ext_pages.o .text.vu_bar
+section 0x60193fa8 0x4c L4c_ext_pages.o .text.key_rect
+section 0x60193ff4 0x8 L4c_ext_pages.o .text.OUTLINED_FUNCTION_0
+section 0x60193ffc 0x6 L4c_ext_pages.o .text.OUTLINED_FUNCTION_1
+section 0x60194002 0xa L4c_ext_pages.o .text.OUTLINED_FUNCTION_2
+section 0x6019400c 0x8 L4c_ext_pages.o .text.OUTLINED_FUNCTION_3
+section 0x60194014 0x6 L4c_ext_pages.o .text.OUTLINED_FUNCTION_4
+section 0x6019401a 0xa L4c_ext_pages.o .text.OUTLINED_FUNCTION_5
+section 0x60194024 0xe L4c_ext_pages.o .text.OUTLINED_FUNCTION_6
+section 0x60194034 0x120 L4c_ext_colors.o .text.cfw_colors_pad
+section 0x60194154 0x64 L4c_ext_colors.o .text.col_peek
+section 0x601941b8 0x1a L4c_ext_colors.o .text.pool_of
+section 0x601941d2 0x3c L4c_ext_colors.o .text.color_of
+section 0x60194210 0x220 L4c_ext_colors.o .text.cfw_colors_tick
+section 0x60194430 0x90 L4c_ext_colors.o .text.load
+section 0x601944c0 0xd4 L4c_ext_colors.o .text.pool_list
+section 0x60194594 0x4a L4c_ext_colors.o .text.show_slots
+section 0x601945e0 0x18c L4c_ext_colors.o .text.cfw_colors_input
+section 0x6019476c 0x72 L4c_ext_colors.o .text.set_color
+section 0x601947e0 0x218 L4c_ext_colors.o .text.cfw_colors_render
+section 0x601949f8 0x20 L4c_ext_colors.o .text.name_eq
+section 0x60194a18 0x8 L4c_ext_colors.o .text.OUTLINED_FUNCTION_0
+section 0x60194a20 0x6 L4c_ext_colors.o .text.OUTLINED_FUNCTION_1
+section 0x60194a26 0x10 L4c_ext_mod.o .text.cfw_mod_save_data
+section 0x60194a38 0x24 L4c_ext_mod.o .text.peek
+section 0x60194a5c 0x20 L4c_ext_mod.o .text.cfw_mod_touch
+section 0x60194a7c 0x12 L4c_ext_mod.o .text.cfw_mod_ui
+section 0x60194a8e 0x14 L4c_ext_mod.o .text.cfw_mod_track
+section 0x60194aa4 0xcc L4c_ext_mod.o .text.cfw_lfo_eval
+section 0x60194b70 0x24 L4c_ext_mod.o .text.rnd_of
+section 0x60194b94 0x1c L4c_ext_mod.o .text.cfw_lfo_out
+section 0x60194bb0 0x34 L4c_ext_mod.o .text.cfw_lfo_where
+section 0x60194be4 0x50 L4c_ext_mod.o .text.cfw_mod_live
+section 0x60194c34 0x50 L4c_ext_mod.o .text.target_of
+section 0x60194c84 0x72 L4c_ext_mod.o .text.mod_of
+section 0x60194cf6 0x36 L4c_ext_mod.o .text.cfw_mod_mapped
+section 0x60194d2c 0xd4 L4c_ext_mod.o .text.cfw_env_gain
+section 0x60194e00 0x2d8 L4c_ext_mod.o .text.cfw_mod_block
+section 0x601950d8 0x4a L4c_ext_mod.o .text.lfo_advance
+section 0x60195124 0xb8 L4c_ext_mod.o .text.cfw_mod_note
+section 0x601951dc 0x8c L4c_ext_mod.o .text.cfw_voice_heads
+section 0x60195268 0x84 L4c_ext_mod.o .text.cfw_voice_progress
+section 0x601952ec 0xb4 L4c_ext_mod.o .text.cfw_draw_heads
+section 0x601953a0 0x68 L4c_ext_mod.o .text.cfw_heads_key
+section 0x60195408 0x34 L4c_ext_mod.o .text.cfw_lfo_hz
+section 0x6019543c 0x46c L4c_ext_mod.o .text.cfw_mod_tick
+section 0x601958a8 0x44 L4c_ext_mod.o .text.defaults
+section 0x601958ec 0x48 L4c_ext_mod.o .text.save
+section 0x60195934 0x38 L4c_ext_mod.o .text.file_path
+section 0x6019596c 0x12 L4c_ext_mod.o .text.copy
+section 0x6019597e 0x6 L4c_ext_mod.o .text.OUTLINED_FUNCTION_0
+section 0x60195984 0x2 L4c_ext_lfoui.o .text.cfw_menu_build_lfo
+section 0x60195986 0x2 L4c_ext_lfoui.o .text.cfw_menu_build_matrix
+section 0x60195988 0x1e L4c_ext_lfoui.o .text.cfw_lfo_enter
+section 0x601959a8 0x28 L4c_ext_lfoui.o .text.cfw_lfo_due
+section 0x601959d0 0x4f8 L4c_ext_lfoui.o .text.cfw_lfo_input
+section 0x60195ec8 0x5c L4c_ext_lfoui.o .text.say
+section 0x60195f24 0x38 L4c_ext_lfoui.o .text.matrix_knob
+section 0x60195f5c 0x4c L4c_ext_lfoui.o .text.edit_cell
+section 0x60195fa8 0x2e L4c_ext_lfoui.o .text.set_amt
+section 0x60195fd6 0x2e L4c_ext_lfoui.o .text.cfw_lfo_opened
+section 0x60196004 0x78 L4c_ext_lfoui.o .text.cfw_lfo_led
+section 0x6019607c 0x78 L4c_ext_lfoui.o .text.cfw_lfo_blink
+section 0x601960f4 0x44 L4c_ext_lfoui.o .text.refresh_rows
+section 0x60196138 0x98c L4c_ext_lfoui.o .text.cfw_lfo_render
+section 0x60196ac4 0x42 L4c_ext_lfoui.o .text.add_amt
+section 0x60196b06 0x16 L4c_ext_lfoui.o .text.first_track
+section 0x60196b1c 0x68 L4c_ext_lfoui.o .text.focus_name
+section 0x60196b84 0xb6 L4c_ext_lfoui.o .text.track_boxes
+section 0x60196c3c 0x70 L4c_ext_lfoui.o .text.card
+section 0x60196cac 0x74 L4c_ext_lfoui.o .text.put_hz
+section 0x60196d20 0x8 L4c_ext_lfoui.o .text.OUTLINED_FUNCTION_0
+section 0x60196d28 0x8 L4c_ext_lfoui.o .text.OUTLINED_FUNCTION_1
+section 0x60196d30 0x10 L4c_ext_lfoui.o .text.OUTLINED_FUNCTION_2
+section 0x60196d40 0xc L4c_ext_lfoui.o .text.OUTLINED_FUNCTION_3
+section 0x60196d4c 0x6 L4c_ext_lfoui.o .text.OUTLINED_FUNCTION_4
+section 0x60196d52 0xa L4c_ext_lfoui.o .text.OUTLINED_FUNCTION_5
+section 0x60196d5c 0x5c L4c_ext_ccpreset.o .text.cfw_cc_append
+section 0x60196db8 0x44 L4c_ext_ccpreset.o .text.ui
+section 0x60196dfc 0x74 L4c_ext_ccpreset.o .text.build_load
+section 0x60196e70 0x40 L4c_ext_ccpreset.o .text.build_save
+section 0x60196eb0 0x68 L4c_ext_ccpreset.o .text.store_load
+section 0x60196f18 0x24 L4c_ext_ccpreset.o .text.user_name
+section 0x60196f3c 0x44 L4c_ext_ccpreset.o .text.add_row
+section 0x60196f80 0xb4 L4c_ext_ccpreset.o .text.inv_load
+section 0x60197034 0xc8 L4c_ext_ccpreset.o .text.inv_save
+section 0x601970fc 0xc L4c_ext_ccpreset.o .text.OUTLINED_FUNCTION_0
+section 0x60197108 0xc L4c_ext_ccpreset.o .text.OUTLINED_FUNCTION_1
+section 0x60197114 0xa L4c_ext_ccpreset.o .text.OUTLINED_FUNCTION_2
+section 0x60197120 0x3dc L4c_ext_slicer.o .text.cfw_slicer_input
+section 0x601974fc 0x24 L4c_ext_slicer.o .text.peek
+section 0x60197520 0xc L4c_ext_slicer.o .text.say
+section 0x6019752c 0x2e L4c_ext_slicer.o .text.step_valid
+section 0x6019755a 0x24 L4c_ext_slicer.o .text.track_len
+section 0x6019757e 0x7e L4c_ext_slicer.o .text.track_sample
+section 0x601975fc 0x1c L4c_ext_slicer.o .text.valid
+section 0x60197618 0x80 L4c_ext_slicer.o .text.cfw_slicer_led
+section 0x60197698 0xb8 L4c_ext_slicer.o .text.cfw_slicer_enter
+section 0x60197750 0x1e8 L4c_ext_slicer.o .text.cfw_slicer_tick
+section 0x60197938 0x32 L4c_ext_slicer.o .text.refresh_row
+section 0x6019796c 0x18 L4c_ext_slicer.o .text.wanted
+section 0x60197984 0x9c L4c_ext_slicer.o .text.plan
+section 0x60197a20 0x7d0 L4c_ext_slicer.o .text.cfw_slicer_render
+section 0x601981f0 0x88 L4c_ext_slicer.o .text.box
+section 0x60198278 0x180 L4c_ext_slicer.o .text.place
+section 0x601983f8 0x2e L4c_ext_slicer.o .text.cut_pos
+section 0x60198426 0xa L4c_ext_slicer.o .text.OUTLINED_FUNCTION_0
+section 0x60198430 0xc L4c_ext_slicer.o .text.OUTLINED_FUNCTION_1
+section 0x6019843c 0x6 L4c_ext_slicer.o .text.OUTLINED_FUNCTION_2
+section 0x60198442 0xa L4c_ext_slicer.o .text.OUTLINED_FUNCTION_3
+section 0x6019844c 0xa L4c_ext_slicer.o .text.OUTLINED_FUNCTION_4
+section 0x60198456 0xa L4c_ext_slicer.o .text.OUTLINED_FUNCTION_5
+section 0x60198460 0x6 L4c_ext_event.o .text.gen_buf_init
+section 0x60198466 0x54 L4c_ext_event.o .text.gen_buf_push
+section 0x601984ba 0xea L4c_ext_event.o .text.gen_buf_sort
+section 0x601985a4 0xca L4c_ext_event.o .text.gen_buf_validate
+section 0x6019866e 0xc L4c_ext_random.o .text.gen_rng_seed
+section 0x6019867a 0x1a L4c_ext_random.o .text.gen_rng_u32
+section 0x60198694 0x38 L4c_ext_random.o .text.gen_rng_bound
+section 0x601986cc 0x1c L4c_ext_random.o .text.gen_rng_range
+section 0x601986e8 0x12 L4c_ext_scales.o .text.gen_clamp_midi
+section 0x601986fc 0x20 L4c_ext_scales.o .text.gen_scale_degree_count
+section 0x6019871c 0x68 L4c_ext_scales.o .text.gen_scale_contains
+section 0x60198784 0x74 L4c_ext_scales.o .text.gen_scale_degree_to_midi
+section 0x601987f8 0x7a L4c_ext_scales.o .text.gen_scale_quantize
+section 0x60198874 0x2fc L4c_ext_chordprog.o .text.gen_native_progression
+section 0x60198b70 0x36 L4c_ext_chordprog.o .text.degree_midi
+section 0x60198ba6 0x68 L4c_ext_chordprog.o .text.triad_id
+section 0x60198c0e 0x6a L4c_ext_chordprog.o .text.interval_from
+section 0x60198c78 0x56 L4c_ext_rhythm.o .text.gen_rhythm_probability
+section 0x60198cce 0xba L4c_ext_rhythm.o .text.gen_rhythm_euclidean
+section 0x60198d88 0x14 L4c_ext_melody.o .text.gen_melody_uniform
+section 0x60198d9c 0xfa L4c_ext_melody.o .text.emit_from_pitches
+section 0x60198e96 0x6 L4c_ext_melody.o .text.choose_uniform
+section 0x60198e9c 0x56 L4c_ext_melody.o .text.check_melody_cfg
+section 0x60198ef4 0x3c L4c_ext_melody.o .text.gen_melody_walk
+section 0x60198f30 0x88 L4c_ext_melody.o .text.choose_walk
+section 0x60198fb8 0xa L4c_ext_melody.o .text.OUTLINED_FUNCTION_0
+section 0x60198fc4 0x330 L4c_ext_arpeggiator.o .text.gen_arp
+section 0x601992f4 0x64 L4c_ext_transform.o .text.gen_xform_reverse
+section 0x60199358 0xa6 L4c_ext_transform.o .text.gen_xform_rotate
+section 0x601993fe 0x5a L4c_ext_transform.o .text.gen_xform_velocity
+section 0x60199458 0xc L4c_ext_turing.o .text.gen_turing_init
+section 0x60199464 0x7e L4c_ext_turing.o .text.fill
+section 0x601994e2 0xe L4c_ext_turing.o .text.copy_pod
+section 0x601994f0 0x1a L4c_ext_turing.o .text.gen_turing_copy
+section 0x6019950a 0x27c L4c_ext_turing.o .text.gen_turing_generate
+section 0x60199788 0xc4 L4c_ext_turing.o .text.check_cfg
+section 0x6019984c 0x32 L4c_ext_turing.o .text.span_count
+section 0x6019987e 0x7c L4c_ext_turing.o .text.draw_cell
+section 0x601998fc 0x94 L4c_ext_markov.o .text.gen_markov_style_weight
+section 0x60199990 0x92 L4c_ext_markov.o .text.gen_markov_preset
+section 0x60199a22 0x2e L4c_ext_markov.o .text.zero_model
+section 0x60199a50 0x14e L4c_ext_markov.o .text.gen_markov_learn
+section 0x60199b9e 0x72 L4c_ext_markov.o .text.degree_of
+section 0x60199c10 0x234 L4c_ext_markov.o .text.gen_markov_generate
+section 0x60199e44 0xa2 L4c_ext_markov.o .text.place
+section 0x60199ee8 0xa4 L4c_ext_markov.o .text.pitch_of
+section 0x60199f8c 0xc L4c_ext_markov.o .text.OUTLINED_FUNCTION_0
+section 0x60199f98 0x14 L4c_ext_evolve.o .text.gen_evo_init
+section 0x60199fac 0x1a L4c_ext_evolve.o .text.gen_evo_set_mode
+section 0x60199fc6 0x1e L4c_ext_evolve.o .text.gen_evo_set_live
+section 0x60199fe4 0x16 L4c_ext_evolve.o .text.gen_evo_discard
+section 0x60199ffc 0x20 L4c_ext_evolve.o .text.gen_evo_hash
+section 0x6019a01c 0x4e L4c_ext_evolve.o .text.gen_evo_turing_reinit
+section 0x6019a06c 0x3c L4c_ext_evolve.o .text.turing_sig
+section 0x6019a0a8 0x98 L4c_ext_evolve.o .text.gen_evo_turing_preview
+section 0x6019a140 0x66 L4c_ext_evolve.o .text.publish
+section 0x6019a1a6 0x30 L4c_ext_evolve.o .text.gen_evo_markov_learn
+section 0x6019a1d8 0xec L4c_ext_evolve.o .text.gen_evo_markov_preview
+section 0x6019a2c4 0xb4 L4c_ext_evolve.o .text.gen_evo_mutate_preview
+section 0x6019a378 0x96 L4c_ext_evolve.o .text.gen_evo_apply_result
+section 0x6019a40e 0xb6 L4c_ext_evolve.o .text.gen_evo_audit
+section 0x6019a4c4 0x12 L4c_ext_evolve.o .text.OUTLINED_FUNCTION_0
+section 0x6019a4d6 0x16 L4c_ext_evolve.o .text.OUTLINED_FUNCTION_1
+section 0x6019a4ec 0xe L4c_ext_evolve.o .text.OUTLINED_FUNCTION_2
+section 0x6019a4fa 0x8 L4c_ext_evolve.o .text.OUTLINED_FUNCTION_3
+section 0x6019a502 0x54 L4c_ext_genesis_adapt.o .text.genesis_midi_validate_track
+section 0x6019a556 0x3e L4c_ext_genesis_adapt.o .text.genesis_midi_pattern_length
+section 0x6019a594 0xee L4c_ext_genesis_adapt.o .text.genesis_midi_read_step
+section 0x6019a682 0x38 L4c_ext_genesis_adapt.o .text.genesis_midi_ticks_to_step
+section 0x6019a6ba 0x28 L4c_ext_genesis_adapt.o .text.udiv32
+section 0x6019a6e4 0x44 L4c_ext_genesis_adapt.o .text.genesis_midi_ticks_to_dur
+section 0x6019a728 0x118 L4c_ext_genesis_adapt.o .text.genesis_midi_validate_events
+section 0x6019a840 0x60 L4c_ext_genesis_adapt.o .text.map_event
+section 0x6019a8a0 0x24 L4c_ext_genesis_adapt.o .text.genesis_midi_begin
+section 0x6019a8c4 0xc8 L4c_ext_genesis_adapt.o .text.genesis_midi_upsert
+section 0x6019a98c 0x68 L4c_ext_genesis_adapt.o .text.genesis_midi_remove
+section 0x6019a9f4 0x14 L4c_ext_genesis_adapt.o .text.genesis_midi_commit
+section 0x6019aa08 0x7c L4c_ext_genesis_adapt.o .text.genesis_midi_snapshot
+section 0x6019aa84 0x1d0 L4c_ext_genesis_adapt.o .text.genesis_midi_restore
+section 0x6019ac54 0x2a L4c_ext_genesis_adapt.o .text.param_unlock
+section 0x6019ac7e 0x58 L4c_ext_genesis_adapt.o .text.chord_store
+section 0x6019acd8 0x4ec L4c_ext_genesis_adapt.o .text.genesis_midi_apply_ex
+section 0x6019b1c4 0x6a L4c_ext_genesis_adapt.o .text.event_step
+section 0x6019b22e 0xe8 L4c_ext_genesis_adapt.o .text.genesis_midi_preview_build
+section 0x6019b316 0x6 L4c_ext_genesis_adapt.o .text.OUTLINED_FUNCTION_0
+section 0x6019b31c 0x6 L4c_ext_genesis_adapt.o .text.OUTLINED_FUNCTION_1
+section 0x6019b322 0x6 L4c_ext_genesis_adapt.o .text.OUTLINED_FUNCTION_2
+section 0x6019b328 0xa L4c_ext_genesis_adapt.o .text.OUTLINED_FUNCTION_3
+section 0x6019b332 0x6 L4c_ext_genesis_adapt.o .text.OUTLINED_FUNCTION_4
+section 0x6019b338 0x14 L4c_ext_genesis_aeabi.o .text.__aeabi_memcpy
+section 0x6019b34c 0x18 L4c_ext_genesis_ui.o .text.cfw_genesis_recovery_active
+section 0x6019b364 0x24 L4c_ext_genesis_ui.o .text.peek
+section 0x6019b388 0x20 L4c_ext_genesis_ui.o .text.cfw_genesis_set_recovery
+section 0x6019b3a8 0xc0 L4c_ext_genesis_ui.o .text.state
+section 0x6019b468 0x2e L4c_ext_genesis_ui.o .text.invalidate
+section 0x6019b496 0x2 L4c_ext_genesis_ui.o .text.cfw_menu_build_genesis
+section 0x6019b498 0xa0 L4c_ext_genesis_ui.o .text.cfw_genesis_enter
+section 0x6019b538 0x64 L4c_ext_genesis_ui.o .text.refresh_track
+section 0x6019b59c 0x78 L4c_ext_genesis_ui.o .text.cfw_genesis_tick
+section 0x6019b614 0x3e0 L4c_ext_genesis_ui.o .text.cfw_genesis_input
+section 0x6019b9f4 0x6c L4c_ext_genesis_ui.o .text.say
+section 0x6019ba60 0x48 L4c_ext_genesis_ui.o .text.bind_lab
+section 0x6019baa8 0x3d8 L4c_ext_genesis_ui.o .text.do_apply
+section 0x6019be80 0x8d0 L4c_ext_genesis_ui.o .text.do_generate
+section 0x6019c750 0xe8 L4c_ext_genesis_ui.o .text.next_param
+section 0x6019c838 0x2c4 L4c_ext_genesis_ui.o .text.adjust
+section 0x6019cafc 0x80 L4c_ext_genesis_ui.o .text.seed_step
+section 0x6019cb7c 0xe0 L4c_ext_genesis_ui.o .text.cfw_genesis_led
+section 0x6019cc5c 0xd70 L4c_ext_genesis_ui.o .text.cfw_genesis_render
+section 0x6019d9cc 0x54 L4c_ext_genesis_ui.o .text.learn_line
+section 0x6019da20 0x50 L4c_ext_genesis_ui.o .text.put_u
+section 0x6019da70 0x4c L4c_ext_genesis_ui.o .text.fmt_note
+section 0x6019dabc 0x64 L4c_ext_genesis_ui.o .text.adopt_native
+section 0x6019db20 0x48 L4c_ext_genesis_ui.o .text.project_harmonic
+section 0x6019db68 0x15c L4c_ext_genesis_ui.o .text.evo_bind
+section 0x6019dcc4 0x24 L4c_ext_genesis_ui.o .text.toast_apply_err
+section 0x6019dce8 0x1e L4c_ext_genesis_ui.o .text.pattern_now
+section 0x6019dd06 0x42 L4c_ext_genesis_ui.o .text.chords_fit
+section 0x6019dd48 0x88 L4c_ext_genesis_ui.o .text.fill_turing
+section 0x6019ddd0 0xd0 L4c_ext_genesis_ui.o .text.read_source
+section 0x6019dea0 0x2a L4c_ext_genesis_ui.o .text.evo_gate
+section 0x6019deca 0x34 L4c_ext_genesis_ui.o .text.clamp_rot
+section 0x6019defe 0x10 L4c_ext_genesis_ui.o .text.vis_bit
+section 0x6019df10 0x144 L4c_ext_genesis_ui.o .text.param_ptr
+section 0x6019e054 0x8 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_0
+section 0x6019e05c 0x26 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_1
+section 0x6019e082 0xc L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_2
+section 0x6019e08e 0x8 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_3
+section 0x6019e096 0x8 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_4
+section 0x6019e09e 0xe L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_5
+section 0x6019e0ac 0x8 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_6
+section 0x6019e0b4 0xa L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_7
+section 0x6019e0be 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_8
+section 0x6019e0c4 0xa L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_9
+section 0x6019e0ce 0x8 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_10
+section 0x6019e0d6 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_11
+section 0x6019e0dc 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_12
+section 0x6019e0e2 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_13
+section 0x6019e0e8 0xe L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_14
+section 0x6019e0f6 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_15
+section 0x6019e0fc 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_16
+section 0x6019e102 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_17
+section 0x6019e108 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_18
+section 0x6019e10e 0x6 L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_19
+section 0x6019e114 0xa L4c_ext_genesis_ui.o .text.OUTLINED_FUNCTION_20
+section 0x6019e120 0x54 L4c_x_al_rhythm_min.o .text.alr_config_defaults
+section 0x6019e174 0xa8 L4c_x_al_rhythm_min.o .text.alr_init
+section 0x6019e21c 0x264 L4c_x_al_rhythm_min.o .text.alr_process
+section 0x6019e480 0x90 L4c_x_a2e_aeabi.o .text.a2e_udivmod64
+section 0x6019e510 0x14 L4c_x_a2e_aeabi.o .text.__aeabi_uldivmod
+section 0x6019e524 0x34 L4c_x_a2e_aeabi.o .text.__aeabi_ul2f
+section 0x6019e558 0xe L4c_x_a2d_string.o .text.memset
+section 0x6019e566 0x62 L4c_x_a2d_acq_min.o .text.a2d_reader_init
+section 0x6019e5c8 0xa4 L4c_x_a2d_acq_min.o .text.a2d_reader_read
+section 0x6019e66c 0x3a L4c_x_a2d_session.o .text.a2d_session_init
+section 0x6019e6a6 0x64 L4c_x_a2d_session.o .text.a2d_session_begin
+section 0x6019e70a 0x64 L4c_x_a2d_session.o .text.a2d_session_step
+section 0x6019e76e 0x1c L4c_x_a2d_session.o .text.a2d_session_finish
+section 0x6019e78a 0x3c L4c_x_a2d_retain_l4.o .text.a2d_diag_pack
+section 0x6019e7c8 0xa8 L4c_x_a2d_retain_l4.o .text.a2d_rhythm_probe
+section 0x6019e870 0xa9 L4c_ext_export.o .rodata.str1.1
+section 0x6019e919 0x51 L4c_ext_startend.o .rodata.str1.1
+section 0x6019e96a 0x17f L4c_ext_pages.o .rodata.str1.1
+section 0x6019eae9 0x12 L4c_ext_pages.o .rodata.cfw_pages_tick.mt
+section 0x6019eafc 0x20 L4c_ext_pages.o .rodata.cst16
+section 0x6019eb1c 0x10 L4c_ext_pages.o .rodata.pk_from_title.pre
+section 0x6019eb2c 0x4 L4c_ext_pages.o .rodata.cst4
+section 0x6019eb30 0x30 L4c_ext_pages.o .rodata.note_names
+section 0x6019eb60 0xc L4c_ext_pages.o .rodata.str2.2
+section 0x6019eb6c 0x18 L4c_ext_pages.o .rodata.draw_master.lab
+section 0x6019eb84 0x7 L4c_ext_pages.o .rodata.draw_note.white
+section 0x6019eb8b 0x7 L4c_ext_pages.o .rodata.draw_note.black_after
+section 0x6019eb92 0xc L4c_ext_pages.o .rodata.draw_volume.marks
+section 0x6019eba0 0x18 L4c_ext_pages.o .rodata.draw_volume.lab
+section 0x6019ebb8 0x6 L4c_ext_pages.o .rodata.draw_filter.gxs
+section 0x6019ebc0 0xc L4c_ext_pages.o .rodata.draw_filter.fl
+section 0x6019ebcc 0x2c L4c_ext_pages.o .rodata..Lswitch.table.cfw_encoder_shift
+section 0x6019ebf8 0x10 L4c_ext_pages.o .rodata..Lswitch.table.pk_title
+section 0x6019ec08 0x1e L4c_ext_colors.o .rodata.led_rgb
+section 0x6019ec28 0x28 L4c_ext_colors.o .rodata.scr_rgb
+section 0x6019ec50 0x28 L4c_ext_colors.o .rodata.col_name
+section 0x6019ec78 0x59 L4c_ext_colors.o .rodata.str1.1
+section 0x6019ecd1 0x2a L4c_ext_mod.o .rodata.tgt
+section 0x6019ecfc 0x20 L4c_ext_mod.o .rodata.cst32
+section 0x6019ed1c 0x30 L4c_ext_mod.o .rodata.div_beats
+section 0x6019ed4c 0x12 L4c_ext_mod.o .rodata.str1.1
+section 0x6019ed5e 0x201 L4c_ext_lfoui.o .rodata.str1.1
+section 0x6019ef5f 0xf L4c_ext_lfoui.o .rodata.matrix_cell
+section 0x6019ef6e 0x3 L4c_ext_lfoui.o .rodata.led_blue
+section 0x6019ef74 0x38 L4c_ext_lfoui.o .rodata.tgt_name
+section 0x6019efac 0x1e L4c_ext_lfoui.o .rodata.knob_target.map
+section 0x6019efca 0x5 L4c_ext_lfoui.o .rodata.edit_cell.off
+section 0x6019efcf 0x5 L4c_ext_lfoui.o .rodata.edit_cell.top
+section 0x6019efd4 0x3c L4c_ext_lfoui.o .rodata.matrix_name
+section 0x6019f010 0x30 L4c_ext_lfoui.o .rodata.div_name
+section 0x6019f040 0x14 L4c_ext_lfoui.o .rodata.cell_name
+section 0x6019f054 0x1c L4c_ext_lfoui.o .rodata.shape_name
+section 0x6019f070 0x317 L4c_ext_ccpreset.o .rodata.str1.1
+section 0x6019f388 0x204 L4c_ext_ccpreset.o .rodata.cc_factory
+section 0x6019f58c 0x1c7 L4c_ext_slicer.o .rodata.str1.1
+section 0x6019f753 0xb L4c_ext_slicer.o .rodata.counts
+section 0x6019f75e 0x3 L4c_ext_slicer.o .rodata.led_lit
+section 0x6019f761 0x3 L4c_ext_slicer.o .rodata.led_off
+section 0x6019f764 0xc L4c_ext_slicer.o .rodata.layout_name
+section 0x6019f770 0x38 L4c_ext_scales.o .rodata.SCALES
+section 0x6019f7a8 0xd L4c_ext_scales.o .rodata.SC_CHROMATIC
+section 0x6019f7b5 0x8 L4c_ext_scales.o .rodata.SC_MAJOR
+section 0x6019f7bd 0x8 L4c_ext_scales.o .rodata.SC_NAT_MIN
+section 0x6019f7c5 0x8 L4c_ext_scales.o .rodata.SC_HAR_MIN
+section 0x6019f7cd 0x8 L4c_ext_scales.o .rodata.SC_MEL_MIN
+section 0x6019f7d5 0x8 L4c_ext_scales.o .rodata.SC_DORIAN
+section 0x6019f7dd 0x8 L4c_ext_scales.o .rodata.SC_PHRYG
+section 0x6019f7e5 0x8 L4c_ext_scales.o .rodata.SC_LYDIAN
+section 0x6019f7ed 0x8 L4c_ext_scales.o .rodata.SC_MIXO
+section 0x6019f7f5 0x8 L4c_ext_scales.o .rodata.SC_LOCR
+section 0x6019f7fd 0x6 L4c_ext_scales.o .rodata.SC_MAJ_PENT
+section 0x6019f803 0x6 L4c_ext_scales.o .rodata.SC_MIN_PENT
+section 0x6019f809 0x7 L4c_ext_scales.o .rodata.SC_BLUES
+section 0x6019f810 0x7 L4c_ext_scales.o .rodata.SC_WHOLE
+section 0x6019f817 0x23 L4c_ext_chordprog.o .rodata.PROGS
+section 0x6019f83a 0x7 L4c_ext_chordprog.o .rodata.SEEDED_IDS
+section 0x6019f841 0x5 L4c_ext_markov.o .rodata..Lswitch.table.gen_markov_style_weight
+section 0x6019f846 0x17 L4c_ext_genesis_adapt.o .rodata.str1.1
+section 0x6019f85d 0x639 L4c_ext_genesis_ui.o .rodata.str1.1
+section 0x6019fe98 0x1c L4c_ext_genesis_ui.o .rodata.lab_name
+section 0x6019feb4 0x3 L4c_ext_genesis_ui.o .rodata.led_on
+section 0x6019feb7 0x3 L4c_ext_genesis_ui.o .rodata.led_off
+section 0x6019febc 0x38 L4c_ext_genesis_ui.o .rodata.scale_name
+section 0x6019fef4 0x20 L4c_ext_genesis_ui.o .rodata.chord_prog_name
+section 0x6019ff14 0x10 L4c_ext_genesis_ui.o .rodata.chord_mode_name
+section 0x6019ff24 0x8 L4c_ext_genesis_ui.o .rodata.cst4
+section 0x6019ff2c 0x54 L4c_ext_genesis_ui.o .rodata.chord_short_name
+section 0x6019ff80 0x27 L4c_ext_genesis_ui.o .rodata.native_to_gen
+section 0x6019ffa7 0x6 L4c_ext_genesis_ui.o .rodata.vis_always
+section 0x6019ffad 0x2a L4c_ext_genesis_ui.o .rodata.vis_lab
+section 0x6019ffd8 0x14 L4c_ext_genesis_ui.o .rodata.style_name
+section 0x6019ffec 0x30 L4c_ext_genesis_ui.o .rodata.note_name
+section 0x601a001c 0xbc L4c_ext_genesis_ui.o .rodata.param_label.names
+section 0x601a00d8 0x20 L4c_ext_genesis_ui.o .rodata.arp_mode_name
+section 0x601a00f8 0x10 L4c_ext_genesis_ui.o .rodata.preset_name
+section 0x601a0108 0x54 L4c_ext_genesis_ui.o .rodata.chord_full_name
+section 0x601a015c 0x1c L4c_ext_genesis_ui.o .rodata..Lswitch.table.do_generate
+section 0x601a0178 0x34 L4c_ext_genesis_ui.o .rodata..Lswitch.table.toast_apply_err
+section 0x601a01ac 0x100 L4c_x_a2d_retain_l4.o .rodata.a2d_rhythm_probe.silence

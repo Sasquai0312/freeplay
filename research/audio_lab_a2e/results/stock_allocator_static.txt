@@ -1,0 +1,229 @@
+image /agent/repos/freeplay/PlayPlus_v1.3.0.ppf: reset SP 0x20060000, reset PC 0x6003032d
+
+## fw_operator_new thunk (symbols.ld 0x600aab65)
+600aab64: b.w      #0x600ad664
+600aab68: b.w      #0x600ad664
+
+## operator new body: malloc(reent=0); on NULL, if *0x20004c94 then 160 x LED set, flush, b .
+600ad664: push     {r4, r5, r6, r7, lr}
+600ad666: mov      r1, r0
+600ad668: sub      sp, #0xc
+600ad66a: movs     r0, #0
+600ad66c: bl       #0x60150bf4
+600ad670: cbz      r0, #0x600ad676
+600ad672: add      sp, #0xc
+600ad674: pop      {r4, r5, r6, r7, pc}
+600ad676: ldr      r3, [pc, #0x2c]
+600ad678: ldrb     r3, [r3]
+600ad67a: cmp      r3, #0
+600ad67c: beq      #0x600ad672
+600ad67e: mov      r4, r0
+600ad680: ldr      r5, [pc, #0x24]
+600ad682: ldr      r7, [pc, #0x28]
+600ad684: mov      r6, r0
+600ad686: mov      r1, r4
+600ad688: adds     r4, #1
+600ad68a: movs     r3, #0
+600ad68c: mov      r2, r7
+600ad68e: ldr      r0, [r5]
+600ad690: str      r6, [sp]
+600ad692: bl       #0x600ac580
+600ad696: cmp      r4, #0xa0
+600ad698: bne      #0x600ad686
+600ad69a: ldr      r0, [r5]
+600ad69c: bl       #0x600ac544
+600ad6a0: b        #0x600ad6a0
+600ad6a2: nop      
+
+## newlib-nano malloc (_malloc_r): size=((n+3)&~3)+8, min 12; free list, then sbrk
+60150bf4: push.w   {r4, r5, r6, r7, r8, lr}
+60150bf8: adds     r5, r1, #3
+60150bfa: bic      r5, r5, #3
+60150bfe: adds     r5, #8
+60150c00: cmp      r5, #0xc
+60150c02: it       lo
+60150c04: movlo    r5, #0xc
+60150c06: cmp      r5, #0
+60150c08: mov      r7, r0
+60150c0a: blt      #0x60150c10
+60150c0c: cmp      r1, r5
+60150c0e: bls      #0x60150c1c
+60150c10: movs     r3, #0xc
+60150c12: str      r3, [r7]
+60150c14: movs     r6, #0
+60150c16: mov      r0, r6
+60150c18: pop.w    {r4, r5, r6, r7, r8, pc}
+60150c1c: ldr      r6, [pc, #0xb8]
+60150c1e: bl       #0x60153118
+60150c22: ldr      r3, [r6]
+60150c24: mov      r4, r3
+60150c26: cbnz     r4, #0x60150c76
+60150c28: mov      r1, r5
+60150c2a: mov      r0, r7
+60150c2c: bl       #0x60150bb4
+60150c30: adds     r3, r0, #1
+60150c32: mov      r4, r0
+60150c34: bne      #0x60150cd2
+60150c36: ldr      r4, [r6]
+60150c38: mov      r6, r4
+60150c3a: cmp      r6, #0
+60150c3c: bne      #0x60150cc0
+60150c3e: ldr      r3, [r4]
+60150c40: mov      r1, r6
+60150c42: mov      r0, r7
+60150c44: add.w    r8, r4, r3
+60150c48: bl       #0x60151738
+60150c4c: cmp      r8, r0
+60150c4e: bne      #0x60150cc6
+60150c50: ldr      r1, [r4]
+60150c52: adds     r5, #3
+60150c54: subs     r5, r5, r1
+60150c56: bic      r5, r5, #3
+60150c5a: adds     r5, #8
+60150c5c: cmp      r5, #0xc
+60150c5e: it       lo
+60150c60: movlo    r5, #0xc
+60150c62: mov      r1, r5
+60150c64: mov      r0, r7
+60150c66: bl       #0x60150bb4
+60150c6a: adds     r0, #1
+60150c6c: beq      #0x60150cc6
+60150c6e: ldr      r3, [r4]
+60150c70: add      r3, r5
+60150c72: str      r3, [r4]
+60150c74: b        #0x60150c94
+60150c76: ldr      r2, [r4]
+60150c78: subs     r2, r2, r5
+60150c7a: bmi      #0x60150cba
+60150c7c: cmp      r2, #0xb
+60150c7e: bls      #0x60150cae
+60150c80: adds     r1, r4, r5
+60150c82: cmp      r3, r4
+60150c84: str      r5, [r4]
+60150c86: it       ne
+60150c88: strne    r1, [r3, #4]
+60150c8a: ldr      r3, [r4, #4]
+60150c8c: it       eq
+60150c8e: streq    r1, [r6]
+60150c90: str      r2, [r4, r5]
+60150c92: str      r3, [r1, #4]
+60150c94: mov      r0, r7
+60150c96: add.w    r6, r4, #0xb
+60150c9a: bl       #0x60153124
+60150c9e: bic      r6, r6, #7
+60150ca2: adds     r3, r4, #4
+60150ca4: subs     r2, r6, r3
+60150ca6: beq      #0x60150c16
+60150ca8: subs     r3, r3, r6
+60150caa: str      r3, [r4, r2]
+60150cac: b        #0x60150c16
+60150cae: ldr      r2, [r4, #4]
+60150cb0: cmp      r3, r4
+60150cb2: ite      eq
+60150cb4: streq    r2, [r6]
+60150cb6: strne    r2, [r3, #4]
+60150cb8: b        #0x60150c94
+60150cba: mov      r3, r4
+60150cbc: ldr      r4, [r4, #4]
+60150cbe: b        #0x60150c26
+60150cc0: mov      r4, r6
+60150cc2: ldr      r6, [r6, #4]
+60150cc4: b        #0x60150c3a
+60150cc6: movs     r3, #0xc
+60150cc8: str      r3, [r7]
+60150cca: mov      r0, r7
+60150ccc: bl       #0x60153124
+60150cd0: b        #0x60150c16
+60150cd2: str      r5, [r4]
+60150cd4: b        #0x60150c94
+60150cd6: nop      
+
+## sbrk_aligned
+60150bb4: push     {r4, r5, r6, lr}
+60150bb6: ldr      r6, [pc, #0x38]
+60150bb8: mov      r4, r1
+60150bba: ldr      r1, [r6]
+60150bbc: mov      r5, r0
+60150bbe: cbnz     r1, #0x60150bc6
+60150bc0: bl       #0x60151738
+60150bc4: str      r0, [r6]
+60150bc6: mov      r1, r4
+60150bc8: mov      r0, r5
+60150bca: bl       #0x60151738
+60150bce: adds     r3, r0, #1
+60150bd0: beq      #0x60150be8
+60150bd2: adds     r4, r0, #3
+60150bd4: bic      r4, r4, #3
+60150bd8: cmp      r0, r4
+60150bda: beq      #0x60150bec
+60150bdc: subs     r1, r4, r0
+60150bde: mov      r0, r5
+60150be0: bl       #0x60151738
+60150be4: adds     r0, #1
+60150be6: bne      #0x60150bec
+60150be8: mov.w    r4, #-1
+60150bec: mov      r0, r4
+60150bee: pop      {r4, r5, r6, pc}
+
+## _sbrk_r
+60151738: push     {r3, r4, r5, lr}
+6015173a: ldr      r5, [pc, #0x18]
+6015173c: movs     r3, #0
+6015173e: mov      r4, r0
+60151740: mov      r0, r1
+60151742: str      r3, [r5]
+60151744: bl       #0x601713e0
+60151748: adds     r3, r0, #1
+6015174a: bne      #0x60151752
+6015174c: ldr      r3, [r5]
+6015174e: cbz      r3, #0x60151752
+60151750: str      r3, [r4]
+60151752: pop      {r3, r4, r5, pc}
+
+## _sbrk: heap_end static, initial = end of .bss
+601713e0: push     {r4, r5, r6, lr}
+601713e2: ldr      r5, [pc, #0x30]
+601713e4: ldr      r3, [r5]
+601713e6: cbnz     r3, #0x601713ec
+601713e8: ldr      r3, [pc, #0x2c]
+601713ea: str      r3, [r5]
+601713ec: adds     r0, #3
+601713ee: ldr      r6, [r5]
+601713f0: bic      r4, r0, #3
+601713f4: add      r4, r6
+601713f6: mov      r0, r4
+601713f8: bl       #0x60171490
+601713fc: cbnz     r0, #0x60171404
+601713fe: str      r4, [r5]
+60171400: mov      r0, r6
+60171402: pop      {r4, r5, r6, pc}
+60171404: bl       #0x60150834
+60171408: movs     r3, #0xc
+6017140a: str      r3, [r0]
+6017140c: mov.w    r6, #-1
+60171410: b        #0x60171400
+60171412: nop      
+
+## _sbrk limit check: new end must be < limit
+60171490: ldr      r3, [pc, #0x10]
+60171492: cbz      r3, #0x6017149e
+60171494: cmp      r0, r3
+60171496: ite      lo
+60171498: movlo    r0, #0
+6017149a: movhs    r0, #1
+6017149c: bx       lr
+6017149e: mov      r0, r3
+601714a0: bx       lr
+
+## literals
+600ad6a4: 0x20004c94  operator new OOM flag byte address
+600ad6a8: 0x20004c98  operator new LED context
+600ad6ac: 0x60076f0c  operator new LED colour table
+60150cd8: 0x20039b54  __malloc_free_list
+60150bf0: 0x20039b58  __malloc_sbrk_start
+60151754: 0x20039b5c  errno
+60171414: 0x2003b198  _sbrk heap_end variable
+60171418: 0x2003b264  _sbrk initial heap end (end of .bss)
+601714a4: 0x2005ca64  _sbrk limit
+
+heap arena [0x2003b264, 0x2005ca64) = 137216 bytes; stack [0x2005ca64, 0x20060000) = 13724 bytes

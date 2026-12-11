@@ -1,0 +1,3 @@
+rhythm_clean (mono): F1=1.0000 tp=7 hyp=7 ref=7 (tol 20 ms; firmware-backed events bit-identical to these host events)
+rhythm_hard (mono): F1=0.5714 tp=2 hyp=2 ref=5 (tol 20 ms; firmware-backed events bit-identical to these host events)
+rhythm_clean stereo variant: F1=0.6667 tp=7 hyp=14 ref=7 (tol 20 ms; firmware-backed events bit-identical to these host events)

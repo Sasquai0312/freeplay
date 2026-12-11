@@ -1,0 +1,10 @@
+date_utc: 2026-12-11T04:40:37Z
+git_head: 7ddb777ae8d8a8881b05cd9f1835afd88725e9e2
+g6d_worktree: /tmp/freeplay-g6d @ 5fbdddf9c755f8a3c8cc57de5d6688840e7ad01c
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Ubuntu LLD 18.1.3 (compatible with GNU linkers)
+Python 3.12.3
+unicorn 2.1.4 capstone 5.0.7 pyelftools 0.30 numpy 1.26.4 pillow 13.0.0
+stock: 4098017 535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876  PlayPlus_v1.3.0.ppf
+g6d_rebuilt: 4270359 b2150cebc8d5744bbcaaa280301ed550c9d66a5db8abb18e874fe0a1334c9121  /tmp/a2e-g6d-build/PlayPlus_FreePlay_01.ppf
+harness: 2666 6fc3045c11ebd2816b25cf0371890549b1295f7ca19b8ea35d974db2b28bad5f  /tmp/a2e-harness/harness.bin

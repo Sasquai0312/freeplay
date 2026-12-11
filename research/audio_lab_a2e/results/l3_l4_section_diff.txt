@@ -1,0 +1,11 @@
+# L3 vs L4 retained input sections (link.py map, GC on); object names with label prefix stripped
+object section L3_bytes L4_bytes delta(L4-L3)
+x_a2d_retain_l3.o .rodata.a2d_rhythm_probe.silence 256 0 -256
+x_a2d_retain_l3.o .text.a2d_rhythm_probe 200 0 -200
+x_a2d_retain_l4.o .rodata.a2d_rhythm_probe.silence 0 256 +256
+x_a2d_retain_l4.o .text.a2d_diag_pack 0 60 +60
+x_a2d_retain_l4.o .text.a2d_rhythm_probe 0 168 +168
+x_a2d_session.o .text.a2d_session_bytes 4 0 -4
+x_a2d_session.o .text.a2d_session_cancel 30 0 -30
+x_al_rhythm_min.o .text.alr_cancel 8 0 -8
+TOTAL_retained_section_bytes L3=79212 L4=79198 delta=-14

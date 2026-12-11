@@ -1,0 +1,9 @@
+make: Entering directory '/agent/repos/freeplay/research/audio_lab_a2d'
+cd /agent/repos/freeplay && research/audio_lab_a2d/results/test_a2d_e2e
+direct F1=1.0000 hyp=7
+session F1=1.0000 hyp=7
+session_bytes=104
+hard direct F1=0.5714 session F1=0.5714
+a2d e2e OK (host synthetic/mock reader — not firmware-backed)
+make: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2d'
+EXIT=0

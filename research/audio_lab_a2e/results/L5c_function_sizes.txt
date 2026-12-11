@@ -1,0 +1,44 @@
+# L4c: experimental input sections retained by link.py (GC on)
+   84 al_rhythm_min.o .text.alr_config_defaults
+  168 al_rhythm_min.o .text.alr_init
+  612 al_rhythm_min.o .text.alr_process
+  144 a2e_aeabi.o .text.a2e_udivmod64
+   20 a2e_aeabi.o .text.__aeabi_uldivmod
+   52 a2e_aeabi.o .text.__aeabi_ul2f
+   14 a2d_string.o .text.memset
+   98 a2d_acq_min.o .text.a2d_reader_init
+  164 a2d_acq_min.o .text.a2d_reader_read
+   58 a2d_session.o .text.a2d_session_init
+  100 a2d_session.o .text.a2d_session_begin
+  100 a2d_session.o .text.a2d_session_step
+   28 a2d_session.o .text.a2d_session_finish
+   60 a2d_retain_l4.o .text.a2d_diag_pack
+  168 a2d_retain_l4.o .text.a2d_rhythm_probe
+  256 a2d_retain_l4.o .rodata.a2d_rhythm_probe.silence
+ 2126 TOTAL
+
+# L5c: experimental input sections retained by link.py (GC on)
+   84 al_rhythm_min.o .text.alr_config_defaults
+  168 al_rhythm_min.o .text.alr_init
+    8 al_rhythm_min.o .text.alr_cancel
+  612 al_rhythm_min.o .text.alr_process
+  144 a2e_aeabi.o .text.a2e_udivmod64
+   20 a2e_aeabi.o .text.__aeabi_uldivmod
+   52 a2e_aeabi.o .text.__aeabi_ul2f
+   14 a2d_string.o .text.memset
+   98 a2d_acq_min.o .text.a2d_reader_init
+    8 a2d_acq_min.o .text.a2d_reader_cancel
+    6 a2d_acq_min.o .text.a2d_reader_set_generation
+  164 a2d_acq_min.o .text.a2d_reader_read
+   58 a2d_session.o .text.a2d_session_init
+  100 a2d_session.o .text.a2d_session_begin
+  100 a2d_session.o .text.a2d_session_step
+   30 a2d_session.o .text.a2d_session_cancel
+   28 a2d_session.o .text.a2d_session_finish
+   64 a2e_prod_min.o .text.a2e_lab_get
+  276 a2e_prod_min.o .text.a2e_lab_bind
+  144 a2e_prod_min.o .text.a2e_lab_step
+   20 a2e_prod_min.o .text.a2e_lab_invalidate
+   30 a2e_prod_min.o .text.a2e_lab_cancel
+ 2228 TOTAL
+

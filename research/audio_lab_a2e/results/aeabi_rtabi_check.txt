@@ -1,0 +1,9 @@
+A2E corrected helpers (src/a2e_aeabi.c): __aeabi_uldivmod 208/208 correct (wrote low memory: 0, faulted: 0); __aeabi_ul2f 108/108 correct (result read from r0 per RTABI)
+A2D helpers (research/audio_lab_a2d/src/a2d_aeabi.c): __aeabi_uldivmod 0/208 correct (wrote low memory: 4, faulted: 160); __aeabi_ul2f 1/108 correct (result read from r0 per RTABI)
+  e.g. (0, 1, (0, 1), (0, 0), 'wrote low memory')
+  e.g. (1, 1, (1, 1), (1, 0), 'wrote low memory')
+  e.g. (14450000, 441, 'fault Invalid memory write (UC_ERR_WRITE_UNMAPPED)')
+  e.g. (1, 1.401298464324817e-45, 1.0)
+  e.g. (441, 6.179726227672443e-43, 441.0)
+  e.g. (14450000, 2.0248762809493607e-38, 14450000.0)
+RESULT corrected=PASS a2d=FAIL

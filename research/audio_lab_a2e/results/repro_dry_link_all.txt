@@ -1,0 +1,31 @@
+make: Entering directory '/agent/repos/freeplay/research/audio_lab_a2d'
+Requires G6D worktree at /tmp/freeplay-g6d (git worktree add /tmp/freeplay-g6d 5fbdddf)
+python3 tools/dry_link_measure.py --tree /tmp/freeplay-g6d --out results/L0 --label L0
+L0: cave=15910/16384 ext=61276/65536 free_ext=4260 feature_budget=2212 gc_dropped=2134
+wrote /agent/repos/freeplay/research/audio_lab_a2d/results/L0/L0_report.json
+python3 tools/dry_link_measure.py --tree /tmp/freeplay-g6d --out results/L1 --label L1 \
+	--extra-src /agent/repos/freeplay/research/audio_lab_a2c/src/al_rhythm_min.c --extra-src src/a2d_aeabi.c --extra-src src/a2d_string.c \
+	--extra-src src/a2d_retain_l1.c --extra-inc thumb_sys --extra-inc /agent/repos/freeplay/research/audio_lab_a2c/include --extra-inc src \
+	--gc-keep a2d_rhythm_probe
+L1: cave=15910/16384 ext=62448/65536 free_ext=3088 feature_budget=1040 gc_dropped=2202
+wrote /agent/repos/freeplay/research/audio_lab_a2d/results/L1/L1_report.json
+python3 tools/dry_link_measure.py --tree /tmp/freeplay-g6d --out results/L2 --label L2 \
+	--extra-src /agent/repos/freeplay/research/audio_lab_a2c/src/al_rhythm_min.c --extra-src src/a2d_aeabi.c --extra-src src/a2d_string.c \
+	--extra-src src/a2d_acq_min.c --extra-src src/a2d_retain_l2.c \
+	--extra-inc thumb_sys --extra-inc /agent/repos/freeplay/research/audio_lab_a2c/include --extra-inc src --gc-keep a2d_rhythm_probe
+L2: cave=15910/16384 ext=62928/65536 free_ext=2608 feature_budget=560 gc_dropped=2216
+wrote /agent/repos/freeplay/research/audio_lab_a2d/results/L2/L2_report.json
+python3 tools/dry_link_measure.py --tree /tmp/freeplay-g6d --out results/L3 --label L3 \
+	--extra-src /agent/repos/freeplay/research/audio_lab_a2c/src/al_rhythm_min.c --extra-src src/a2d_aeabi.c --extra-src src/a2d_string.c \
+	--extra-src src/a2d_acq_min.c --extra-src src/a2d_session.c --extra-src src/a2d_retain_l3.c \
+	--extra-inc thumb_sys --extra-inc /agent/repos/freeplay/research/audio_lab_a2c/include --extra-inc src --gc-keep a2d_rhythm_probe
+L3: cave=15910/16384 ext=63400/65536 free_ext=2136 feature_budget=88 gc_dropped=2254
+wrote /agent/repos/freeplay/research/audio_lab_a2d/results/L3/L3_report.json
+python3 tools/dry_link_measure.py --tree /tmp/freeplay-g6d --out results/L4 --label L4 \
+	--extra-src /agent/repos/freeplay/research/audio_lab_a2c/src/al_rhythm_min.c --extra-src src/a2d_aeabi.c --extra-src src/a2d_string.c \
+	--extra-src src/a2d_acq_min.c --extra-src src/a2d_session.c --extra-src src/a2d_retain_l4.c \
+	--extra-inc thumb_sys --extra-inc /agent/repos/freeplay/research/audio_lab_a2c/include --extra-inc src --gc-keep a2d_rhythm_probe
+L4: cave=15910/16384 ext=63388/65536 free_ext=2148 feature_budget=100 gc_dropped=2296
+wrote /agent/repos/freeplay/research/audio_lab_a2d/results/L4/L4_report.json
+make: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2d'
+EXIT=0

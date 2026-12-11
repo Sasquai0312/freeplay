@@ -1,0 +1,126 @@
+make: Entering directory '/agent/repos/freeplay/research/audio_lab_a2d'
+make -C /agent/repos/freeplay/research/audio_lab_a2c frozen
+make[1]: Entering directory '/agent/repos/freeplay/research/audio_lab_a2c'
+make -C /agent/repos/freeplay/research/audio_lab_a2b frozen
+make[2]: Entering directory '/agent/repos/freeplay/research/audio_lab_a2b'
+make -C /agent/repos/freeplay/research/audio_lab_a1 fixtures test genesis-regression
+make[3]: Entering directory '/agent/repos/freeplay/research/audio_lab_a1'
+python3 tools/make_fixtures.py
+wrote fixtures under /agent/repos/freeplay/research/audio_lab_a1/fixtures/dev, /agent/repos/freeplay/research/audio_lab_a1/fixtures/holdout, /agent/repos/freeplay/research/audio_lab_a1/fixtures/malformed
+./bin/test_audio_lab
+test_audio_lab: ok
+make -C /agent/repos/freeplay/genesis test
+make[4]: Entering directory '/agent/repos/freeplay/genesis'
+./tests/test_genesis
+All Genesis tests passed
+./tests/test_evolution
+All evolution tests passed
+sizeof turing_cfg=28 turing=100 markov_cfg=32 markov_model=292 mutate_req=56 event=12
+./tests/test_evo_session
+All evolution session tests passed
+sizeof gen_evo=1096
+make[4]: Leaving directory '/agent/repos/freeplay/genesis'
+make[3]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a1'
+make -C /agent/repos/freeplay/research/audio_lab_a2a test
+make[3]: Entering directory '/agent/repos/freeplay/research/audio_lab_a2a'
+./bin/test_a2a_acquisition
+test_a2a_acquisition: ok (mock/layout/host — not firmware-backed)
+make[3]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2a'
+make[2]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2b'
+make -C /agent/repos/freeplay/research/audio_lab_a2b test profiles cost thumb-link
+make[2]: Entering directory '/agent/repos/freeplay/research/audio_lab_a2b'
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -I/agent/repos/freeplay/research/audio_lab_a1/include -I/agent/repos/freeplay/research/audio_lab_a2a/include -Iinclude -lm -o bin/test_a2b_harness tests/test_a2b_harness.c /agent/repos/freeplay/research/audio_lab_a1/src/al_util.c /agent/repos/freeplay/research/audio_lab_a1/src/al_source_mem.c /agent/repos/freeplay/research/audio_lab_a1/src/al_pitch.c /agent/repos/freeplay/research/audio_lab_a1/src/al_analyze.c /agent/repos/freeplay/research/audio_lab_a1/src/al_map.c /agent/repos/freeplay/research/audio_lab_a2a/src/al_sample_source.c /agent/repos/freeplay/research/audio_lab_a2a/src/al_wav_fwd.c
+./bin/test_a2b_harness
+harness: notes=1 mapped=1 scratch=41280 (mock chain)
+test_a2b_harness: ok (host mock offline integration)
+./bin/profile_runner | tee results/profiles/profile_report.txt
+PROFILE reference_a1_default
+  window=0 hop=0 min_hz=32.70 max_hz=1000.00 max_notes=256
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=392.79
+  pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+PROFILE low_memory_config
+  window=2048 hop=512 min_hz=55.00 max_hz=1000.00 max_notes=64
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=223.95
+  pitch_range_intent=[55.0,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+PROFILE high_accuracy_config
+  window=4096 hop=256 min_hz=32.70 max_hz=1000.00 max_notes=256
+  notes=1 frames=176400 scratch_bytes=41280 host_ms=1566.23
+  pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+  NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+CODE_SIZE note: Thumb -Oz core ~5686 B text (A2A); profiles share same code path
+HOST_ONLY timings — not Play+ runtime
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -I/agent/repos/freeplay/research/audio_lab_a1/include -I/agent/repos/freeplay/research/audio_lab_a2a/include -Iinclude -lm -o bin/cost_runner tools/cost_runner.c /agent/repos/freeplay/research/audio_lab_a1/src/al_util.c /agent/repos/freeplay/research/audio_lab_a1/src/al_source_mem.c /agent/repos/freeplay/research/audio_lab_a1/src/al_pitch.c /agent/repos/freeplay/research/audio_lab_a1/src/al_analyze.c /agent/repos/freeplay/research/audio_lab_a1/src/al_map.c
+./bin/cost_runner | tee results/cost_report.txt
+HOST computational cost (x86_64). Physical Play+ timing: UNKNOWN.
+1s_percussion_rhythm         frames=44100 rate=44100 notes=2 host_ms=0.25 us_per_frame=0.006
+4s_bass_E2_melody            frames=176400 rate=44100 notes=1 host_ms=395.59 us_per_frame=2.243
+8s_melody_C4                 frames=352800 rate=44100 notes=1 host_ms=787.64 us_per_frame=2.233
+16s_loop_A2                  frames=705600 rate=44100 notes=1 host_ms=1580.04 us_per_frame=2.239
+2s_low_C1_sustained          frames=88200 rate=44100 notes=1 host_ms=195.29 us_per_frame=2.214
+2s_dense_transients          frames=88200 rate=44100 notes=8 host_ms=0.47 us_per_frame=0.005
+yin_microbench               iters=200 window=2048 host_ms=154.64 ms_per_call=0.773
+=== object -Oz ===
+   text	   data	    bss	    dec	    hex	filename
+   3366	      0	      0	   3366	    d26	results/thumb/al_analyze_Oz.o
+    704	      0	      0	    704	    2c0	results/thumb/al_map_Oz.o
+   1040	      0	      0	   1040	    410	results/thumb/al_pitch_Oz.o
+    860	      0	      0	    860	    35c	results/thumb/al_sample_source_Oz.o
+    214	      0	      0	    214	     d6	results/thumb/al_source_mem_Oz.o
+    362	      0	      0	    362	    16a	results/thumb/al_util_Oz.o
+    272	      0	      0	    272	    110	results/thumb/thumb_stubs_Oz.o
+CORE_OBJ_TEXT_Oz 5686
+CORE_PLUS_ACQ_OBJ_TEXT_Oz 6546
+STUBS_OBJ_TEXT_Oz 272
+PROJECTED_LINKED_CORE_PLUS_STUBS_Oz 5958  # projected, not measured ELF
+PROJECTED_LINKED_CORE_ACQ_PLUS_STUBS_Oz 6818
+COMPARE_G6D_FEATURE_BUDGET_2212  # core alone exceeds tip free feature budget
+LINKED_ELF: BLOCKED (no arm-capable ld.lld/ld.bfd for thumbv7em on this host)
+Projected linked ≈ object text sums below; not a measured Play+ image increment.
+Wrote results/thumb/al_core_Oz.a (archive of objects; not flashable)
+make[2]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2b'
+make[1]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2c'
+make -C /agent/repos/freeplay/research/audio_lab_a2c test eval-rhythm eval-pitch thumb-size
+make[1]: Entering directory '/agent/repos/freeplay/research/audio_lab_a2c'
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -o bin/gen_a2c_fixtures tools/gen_a2c_fixtures.c -lm
+./bin/gen_a2c_fixtures fixtures
+wrote A2C fixtures to fixtures @ 44100 Hz
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/test_a2c_rhythm tests/test_a2c_rhythm.c src/al_rhythm_min.c
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/test_a2c_pitch tests/test_a2c_pitch.c src/al_pitch_min.c
+./bin/test_a2c_rhythm
+fixtures/rhythm_clean.raw: ref=7 hyp=7 F1=1.0000 (tol=882 frames)
+fixtures/rhythm_hard.raw: ref=5 hyp=2 F1=0.5714 (tol=882 frames) [challenging]
+rhythm tests OK
+./bin/test_a2c_pitch
+bass_clean: ref=4 hyp=4 F1=1.0000
+  note midi=24 onset=11102 conf=1.00 hz=32.7
+  note midi=31 onset=44163 conf=1.00 hz=49.0
+  note midi=36 onset=77571 conf=1.00 hz=65.6
+  note midi=43 onset=121540 conf=1.00 hz=98.4
+pitch tests OK
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/eval_rhythm tools/eval_rhythm.c src/al_rhythm_min.c
+./bin/eval_rhythm | tee results/rhythm_eval.txt
+fixtures/rhythm_clean.raw sens=0.55 F1=1.0000 hyp=7 ref=7 cpu_ms=0.15 state=80
+fixtures/rhythm_hard.raw sens=0.55 F1=0.5714 hyp=2 ref=5 cpu_ms=0.15 state=80
+fixtures/rhythm_hard.raw sens=0.72 F1=0.5714 hyp=2 ref=5 cpu_ms=0.15 state=80
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -g -Iinclude -I/agent/repos/freeplay/research/audio_lab_a1/include -lm -o bin/eval_pitch tools/eval_pitch.c src/al_pitch_min.c
+./bin/eval_pitch | tee results/pitch_eval.txt
+fixtures/bass_clean.raw F1=1.0000 hyp=4 ref=4 state=2144 cpu_ms=17.71 profile=bass
+fixtures/melody_mid.raw F1=0.5455 hyp=8 ref=3 state=2144 cpu_ms=26.41 profile=melody_probe
+=== A2C minimal engines -Oz ===
+   text	   data	    bss	    dec	    hex	filename
+   1718	      0	      0	   1718	    6b6	results/thumb/al_pitch_min_Oz.o
+    924	      0	      0	    924	    39c	results/thumb/al_rhythm_min_Oz.o
+state_bytes_host_estimate: rhythm sizeof later via test; see results/state_sizes.txt
+LINKED_ELF: BLOCKED (no arm-capable ld.lld)
+alr_state_bytes=80
+sizeof(alr_state)=80
+sizeof(alr_event)=12
+alp_state_bytes=2144
+sizeof(alp_state)=2144
+sizeof(alp_note)=20
+ALP_RING_MAX=1024
+make[1]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2c'
+make: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2d'
+EXIT=0

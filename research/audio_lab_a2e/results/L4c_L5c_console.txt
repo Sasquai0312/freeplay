@@ -1,0 +1,4 @@
+L4c: cave=15910/16384 ext=63404/65536 free_ext=2132 feature_budget=84 gc_dropped=2296
+wrote /agent/repos/freeplay/research/audio_lab_a2e/results/L4c/L4c_report.json
+L5c: cave=15910/16384 ext=63508/65536 free_ext=2028 feature_budget=-20 gc_dropped=2244
+wrote /agent/repos/freeplay/research/audio_lab_a2e/results/L5c/L5c_report.json

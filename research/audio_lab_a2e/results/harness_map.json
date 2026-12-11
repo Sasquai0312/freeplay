@@ -1,0 +1,243 @@
+{
+ "base": 1619001344,
+ "size": 2666,
+ "symbols": {
+  "a2e_layout": 1619001345,
+  "a2e_new": 1619001409,
+  "a2e_bind_pool": 1619001465,
+  "a2e_step": 1619001805,
+  "a2e_invalidate": 1619002025,
+  "a2e_cancel": 1619002057,
+  "a2e_phase": 1619002101,
+  "alr_config_defaults": 1619002125,
+  "alr_state_bytes": 1619002209,
+  "alr_init": 1619002213,
+  "alr_cancel": 1619002381,
+  "alr_process": 1619002389,
+  "a2d_reader_init": 1619003001,
+  "a2d_reader_cancel": 1619003099,
+  "a2d_reader_set_generation": 1619003107,
+  "a2d_reader_read": 1619003113,
+  "a2d_map_q15_frame": 1619003277,
+  "a2d_session_bytes": 1619003309,
+  "a2d_session_init": 1619003313,
+  "a2d_session_begin": 1619003371,
+  "a2d_session_step": 1619003471,
+  "a2d_session_cancel": 1619003571,
+  "a2d_session_finish": 1619003601,
+  "a2d_session_phase": 1619003629,
+  "a2e_udivmod64": 1619003641,
+  "__aeabi_uldivmod": 1619003785,
+  "__aeabi_ul2f": 1619003805,
+  "__aeabi_memcpy": 1619003933,
+  "__aeabi_memcpy4": 1619003953,
+  "__aeabi_memmove": 1619003957,
+  "__aeabi_memset": 1619003997
+ },
+ "sections": [
+  [
+   1619001344,
+   62,
+   "h_a2e_harness.o",
+   ".text.a2e_layout"
+  ],
+  [
+   1619001408,
+   56,
+   "h_a2e_harness.o",
+   ".text.a2e_new"
+  ],
+  [
+   1619001464,
+   340,
+   "h_a2e_harness.o",
+   ".text.a2e_bind_pool"
+  ],
+  [
+   1619001804,
+   220,
+   "h_a2e_harness.o",
+   ".text.a2e_step"
+  ],
+  [
+   1619002024,
+   32,
+   "h_a2e_harness.o",
+   ".text.a2e_invalidate"
+  ],
+  [
+   1619002056,
+   44,
+   "h_a2e_harness.o",
+   ".text.a2e_cancel"
+  ],
+  [
+   1619002100,
+   22,
+   "h_a2e_harness.o",
+   ".text.a2e_phase"
+  ],
+  [
+   1619002124,
+   84,
+   "h_al_rhythm_min.o",
+   ".text.alr_config_defaults"
+  ],
+  [
+   1619002208,
+   4,
+   "h_al_rhythm_min.o",
+   ".text.alr_state_bytes"
+  ],
+  [
+   1619002212,
+   168,
+   "h_al_rhythm_min.o",
+   ".text.alr_init"
+  ],
+  [
+   1619002380,
+   8,
+   "h_al_rhythm_min.o",
+   ".text.alr_cancel"
+  ],
+  [
+   1619002388,
+   612,
+   "h_al_rhythm_min.o",
+   ".text.alr_process"
+  ],
+  [
+   1619003000,
+   98,
+   "h_a2d_acq_min.o",
+   ".text.a2d_reader_init"
+  ],
+  [
+   1619003098,
+   8,
+   "h_a2d_acq_min.o",
+   ".text.a2d_reader_cancel"
+  ],
+  [
+   1619003106,
+   6,
+   "h_a2d_acq_min.o",
+   ".text.a2d_reader_set_generation"
+  ],
+  [
+   1619003112,
+   164,
+   "h_a2d_acq_min.o",
+   ".text.a2d_reader_read"
+  ],
+  [
+   1619003276,
+   32,
+   "h_a2d_acq_min.o",
+   ".text.a2d_map_q15_frame"
+  ],
+  [
+   1619003308,
+   4,
+   "h_a2d_session.o",
+   ".text.a2d_session_bytes"
+  ],
+  [
+   1619003312,
+   58,
+   "h_a2d_session.o",
+   ".text.a2d_session_init"
+  ],
+  [
+   1619003370,
+   100,
+   "h_a2d_session.o",
+   ".text.a2d_session_begin"
+  ],
+  [
+   1619003470,
+   100,
+   "h_a2d_session.o",
+   ".text.a2d_session_step"
+  ],
+  [
+   1619003570,
+   30,
+   "h_a2d_session.o",
+   ".text.a2d_session_cancel"
+  ],
+  [
+   1619003600,
+   28,
+   "h_a2d_session.o",
+   ".text.a2d_session_finish"
+  ],
+  [
+   1619003628,
+   10,
+   "h_a2d_session.o",
+   ".text.a2d_session_phase"
+  ],
+  [
+   1619003640,
+   144,
+   "h_a2e_aeabi.o",
+   ".text.a2e_udivmod64"
+  ],
+  [
+   1619003784,
+   20,
+   "h_a2e_aeabi.o",
+   ".text.__aeabi_uldivmod"
+  ],
+  [
+   1619003804,
+   52,
+   "h_a2e_aeabi.o",
+   ".text.__aeabi_ul2f"
+  ],
+  [
+   1619003856,
+   14,
+   "h_a2d_string.o",
+   ".text.memset"
+  ],
+  [
+   1619003870,
+   20,
+   "h_a2d_string.o",
+   ".text.memcpy"
+  ],
+  [
+   1619003890,
+   40,
+   "h_a2d_string.o",
+   ".text.memmove"
+  ],
+  [
+   1619003932,
+   20,
+   "h_genesis_aeabi.o",
+   ".text.__aeabi_memcpy"
+  ],
+  [
+   1619003952,
+   4,
+   "h_genesis_aeabi.o",
+   ".text.__aeabi_memcpy4"
+  ],
+  [
+   1619003956,
+   40,
+   "h_genesis_aeabi.o",
+   ".text.__aeabi_memmove"
+  ],
+  [
+   1619003996,
+   14,
+   "h_genesis_aeabi.o",
+   ".text.__aeabi_memset"
+  ]
+ ]
+}
