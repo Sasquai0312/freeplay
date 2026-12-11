@@ -28,7 +28,7 @@ check runs before every PCM chunk. A mismatch ends the analysis with "Sample cha
 
 | Case | Pool change | Result | Evidence |
 |---|---|---|---|
-| `failed_analysis` (part 1) | Source invalidated while the analysis runs: the harness writes the pool entry's frame count to frames − 1 for 200 ms, then restores it. This is injected entry metadata; the PCM is untouched | "Sample changed", state ERR; no PCM read after the change; Bottom writes nothing | `results/apply/case_failed_analysis.json` |
+| `failed_analysis` (part 1) | Source invalidated while the analysis runs: the harness writes the pool entry's frame count to frames − 1 for 200 ms, then restores it. This is injected entry metadata; the PCM is untouched | "Sample changed", state ERR; no PCM read after the change; Bottom writes nothing | `results/apply/final/case_failed_analysis.json` |
 | `failed_analysis` (part 2) | Empty pool slot selected | "No sample" before any PCM access; Bottom writes nothing | same |
 | `source_changed_after_preview` | Source entry changed after the preview, before Apply. The same injected frame-count change is held across the Apply press. The PCM hash is unchanged | **Finding:** Apply is not blocked. It writes the previewed events. No PCM read, no session use and no allocation at Apply | `case_source_changed_after_preview.json` |
 | `identity_aba` | On a private card copy, `/Samples/a2h_multi.wav` is overwritten in place with the `a2e_rhy_clean` bytes (same size, same 345 clusters). Then the stock "Delete Unused Samples" runs, then the stock importer reloads the fixture names | See §3 | `case_identity_aba.json` |
@@ -58,7 +58,7 @@ or a project reload, is not excluded.
 | Sample deletion | Tested: stock "Delete Unused Samples" (A2G R2 and A2H) | `identity_aba`, R2 |
 | Sample re-import | Tested: the stock importer, same names and order | `identity_aba` |
 | Pool slot reuse | Observed: entries shift; `a2h_multi` moved from slot 17 to 19. The Audio Lab selects by slot, so a reused slot holds a different sample. The analysis binds to it correctly, and an existing session for the old slot is invalidated by the tuple check | `identity_aba`, R2 |
-| Descriptor reuse (same PCM address) | Not observed in the tested sequence | `identity_aba` |
+| Descriptor reuse (same PCM address) | Not observed in the tested sequence. The only tuple present both before and after is slot 0, which was never deleted and holds the same sample | `identity_aba` |
 | Sample metadata change (frame count) | Tested by injection: detected before the next read | `failed_analysis`, `source_changed_after_preview` |
 | Project loading and project switching | **NOT_TESTED** in A2H. Leaving Genesis cancels an analysis (A2G), and the menu path to project load leaves Genesis, so an analysis cannot span a project load from the panel. The identity of a preview across a project load is not examined | — |
 | Native background activity | **NOT_TESTED.** No native background task that modifies the pool was identified statically, but none was searched for exhaustively | — |

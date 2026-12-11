@@ -26,7 +26,7 @@ note-only edit inside the confirmed region, made after the preview and before Ap
 | 10 | Analysis again, then the confirmed Apply (empty region) | CFG | changed, as confirmed | 1 | yes |
 | 11 | Rapid navigation (12 alternating page turns), leaving Genesis and re-entering after Apply | — | identical to after Apply | still 1 | no further write |
 
-Evidence: `results/apply/case_isolation.json` (`ops`).
+Evidence: `results/apply/final/case_isolation.json` (`ops`).
 
 ## 2. The other §10 situations
 

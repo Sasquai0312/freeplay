@@ -38,7 +38,7 @@ No native scale quantisation is applied by Genesis.
 
 In every applied case, the write audit shows only the destination track, only inside the confirmed
 region, and only the note, velocity, duration and chord fields plus the step toggles. Evidence:
-`results/apply/case_<name>.json` and `results/apply/a2h_native_apply_console.txt`.
+`results/apply/final/case_<name>.json` and `results/apply/final/a2h_native_apply_console.txt`.
 
 ## 3. Unsafe combinations and their rejection point
 

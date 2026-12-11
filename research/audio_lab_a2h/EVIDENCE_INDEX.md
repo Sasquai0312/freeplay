@@ -40,7 +40,8 @@ Scope labels: S static, E emulator, H host. There is no device evidence.
 |---|---|---|
 | `README.md` | Reproduction commands | — |
 | `baseline/` | Hashes, `verify.py` ×3, build provenance, frozen suites, A2E reproduction, heap/session/S1, Genesis emulator suites, R2, and the scripts that ran them | S, E, H |
-| `apply/` | Final run: per-case JSON, console log, overall JSON, screenshots. Rollover watch evidence (`apply_roll2`) | E |
+| `apply/final/` | Final run (263/263): per-case JSON, console, overall JSON, screenshots, all-track pattern snapshots | E |
+| `apply/rollover_watch/` | `rollover_wrap` rerun with write watches on the stale session word and the display widget word (`A2H_WATCH`) | E |
 | `midi/` | `midi_probe.json`, `midi_probe_irq.json` | E |
 | `irq/` | `a2h_manual_resolutions.json` (pins with evidence), `irq_inventory.json`, run log | S |
 | `static/` | `alloc_lock_scan.txt`, `toast_call_closure.txt` | S |

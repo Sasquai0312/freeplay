@@ -64,7 +64,7 @@ The Audio Lab adds one object, the 1 264 B session, to the set that already leak
 same wrap leaks the other five objects, about 6.46 KB in this configuration. The G6D Genesis UI object is
 3 208 B (`research/g6d/10_seed_navigation.md`), 4 B smaller because it has no session pointer.
 
-## 3. Emulator experiment (`rollover_wrap`, F6g, 12/12)
+## 3. Emulator experiment (`rollover_wrap`, F6g: 11/11 in the final run; 12/12 with the setup check in the standalone rerun)
 
 | Step | Observation |
 |---|---|
@@ -75,7 +75,7 @@ same wrap leaks the other five objects, about 6.46 KB in this configuration. The
 | Input after the wrap | Bottom does not reach the old preview: no Apply entry, zero pattern changes |
 | Reopen | `operator new` 3 212 B (Genesis UI); first analysis `_malloc_r` 1 256 B (thread mode) at a new address |
 | Analysis and Apply | Preview equals the S1 reference; native Apply readback correct |
-| Dangling pointers | Scan of every DTCM and OCRAM word for the six leaked addresses: none outside the leaked chunks. One match (`0x2004e3d0` at `0x20040190`, inside a 32 B stock chunk) was already in the case's starting snapshot, while that address was still free heap. It is a stale stock word, not a reference, and no write to it happened during the case (write watch, `apply_roll2`) |
+| Dangling pointers | Scan of every DTCM and OCRAM word for the six leaked addresses: none outside the leaked chunks. One match (`0x2004e3d0` at `0x20040190`, inside a 32 B stock chunk) was already in the case's starting snapshot, while that address was still free heap. It is a stale stock word, not a reference, and no write to it happened during the case (write watch: `results/apply/rollover_watch/`) |
 | Control (`rollover_forward_jump`) | A jump to 2³¹ without a wrap keeps `cfw_ram`, the same chain and the preview |
 
 **Cumulative effect.** One leak per 49.7 days of uninterrupted uptime, of at most the objects in use at that

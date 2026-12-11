@@ -26,7 +26,7 @@ The Apply cases capture through `Case.capture_playback`: Back twice to leave Gen
 |---|---|---|---|---|
 | Probe, no transmit model (`results/midi/midi_probe.json`) | 0. CTRL is written with TE and TIE once, so transmission is queued for the interrupt, which never fires | — | — | 16 |
 | Probe with the transmit model (`results/midi/midi_probe_irq.json`) | 48, sent by 15 vector-39 calls | 16 × CC 123 (All Notes Off), channels 1–16 | **0** | 16 |
-| Every Apply case with playback (`results/apply/case_*.json`, `midi`) | 48 | the same 16 × CC 123 | **0** | 16 |
+| Every Apply case with playback (`results/apply/final/case_*.json`, `midi`) | 48 | the same 16 × CC 123 | **0** | 16 |
 
 The 16 CC 123 messages are sent when the transport starts and stops. The first one carries value
 `0x20` (`b0 7b 20`); the other 15 carry `0x00`. That is recorded as observed and not explained. The 16

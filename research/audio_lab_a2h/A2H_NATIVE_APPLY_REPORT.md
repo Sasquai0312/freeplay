@@ -81,7 +81,11 @@ Both changes improve reliability without weakening an assertion.
 - **Destination track:** MIDI track 9.
 - **Unrelated content:** another MIDI track and a sample track.
 
-**Final run: FINAL_RUN_TOTALS.** Details: `NATIVE_APPLY_TEST_MATRIX.md`, `PATTERN_READBACK_RESULTS.md`,
+**Final run: 263/263 checks passed across 27 cases plus setup, with 0 failures.**
+- **Host time:** 34 min. This is the host's wall-clock time, not device time.
+- **Allocation:** every case makes exactly one thread-mode 1 256 B `_malloc_r`. The rollover case makes
+  a second one after reopening.
+- **Interrupt words:** none of the watched interrupt words is written. Details: `NATIVE_APPLY_TEST_MATRIX.md`, `PATTERN_READBACK_RESULTS.md`,
 `results/apply/`.
 
 **Channel preservation (§6).** The adapter `genesis_adapt.c` contains no channel or CC writes; its only

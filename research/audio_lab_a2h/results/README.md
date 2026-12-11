@@ -72,7 +72,7 @@ them to `/tmp/a2e-fixtures`.
 - `A2H_WATCH=lo:len,...` (hex) adds memory-write watches, as in the `apply_roll2` evidence:
   `A2H_WATCH=20040174:20,2003b398:4 ... --only rollover_wrap`.
 
-Committed outputs are in `apply/`.
+Committed outputs are in `apply/final/` and `apply/rollover_watch/`.
 
 ## 4. MIDI capture (§11)
 
