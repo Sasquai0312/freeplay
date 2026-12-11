@@ -1,0 +1,1241 @@
+{
+ "kind": "emulator observation (supporting only; not a proof of absence)",
+ "vectors": 161,
+ "returned": 22,
+ "vectors_reaching_allocator": [],
+ "vectors_executing_first_level_sites": [
+  16,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  48,
+  49,
+  50,
+  51,
+  74,
+  75,
+  116,
+  126,
+  127
+ ],
+ "per_vector": [
+  {
+   "vector": 2,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 3,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 4,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 5,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 6,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 11,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 12,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 14,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 15,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 16,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x13ece": [
+     "0x13a81"
+    ]
+   }
+  },
+  {
+   "vector": 17,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 18,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 19,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 20,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 21,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 22,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 23,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 24,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 25,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 26,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 27,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 28,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 29,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 30,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 31,
+   "returned": false,
+   "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 32,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 33,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 34,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 35,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 36,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b9fc4": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 37,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b9fe4": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 38,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600ba004": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 39,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600ba024": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 40,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600ba044": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 41,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600ba064": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 42,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600ba084": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 43,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600ba0a4": [
+     "0x600b9741"
+    ]
+   }
+  },
+  {
+   "vector": 44,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 45,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 46,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 47,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 48,
+   "returned": false,
+   "error": "Invalid instruction (UC_ERR_INSN_INVALID)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b8e48": [
+     "0x0"
+    ]
+   }
+  },
+  {
+   "vector": 49,
+   "returned": false,
+   "error": "Invalid instruction (UC_ERR_INSN_INVALID)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b8e74": [
+     "0x0"
+    ]
+   }
+  },
+  {
+   "vector": 50,
+   "returned": false,
+   "error": "Invalid instruction (UC_ERR_INSN_INVALID)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b8ea0": [
+     "0x0"
+    ]
+   }
+  },
+  {
+   "vector": 51,
+   "returned": false,
+   "error": "Invalid instruction (UC_ERR_INSN_INVALID)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b8ecc": [
+     "0x0"
+    ]
+   }
+  },
+  {
+   "vector": 52,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 53,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 54,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 55,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 56,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 57,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 58,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 59,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 60,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 61,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 62,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 63,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 64,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 65,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 66,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 67,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 68,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 69,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 70,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 71,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 72,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 73,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 74,
+   "returned": false,
+   "error": "Invalid instruction (UC_ERR_INSN_INVALID)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b9320": [
+     "0x0"
+    ]
+   }
+  },
+  {
+   "vector": 75,
+   "returned": false,
+   "error": "Invalid instruction (UC_ERR_INSN_INVALID)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b9300": [
+     "0x0"
+    ]
+   }
+  },
+  {
+   "vector": 76,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 77,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 78,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 79,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 80,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 81,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 82,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 83,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 84,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 85,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 86,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 87,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 88,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 89,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 90,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 91,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 92,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 93,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 94,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 95,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 96,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 97,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 98,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 99,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 100,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 101,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 102,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 103,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 104,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 105,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 106,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 107,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 108,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 109,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 110,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 111,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 112,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 113,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 114,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 115,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 116,
+   "returned": false,
+   "error": "Invalid memory fetch (UC_ERR_FETCH_UNMAPPED)",
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600b1182": [
+     "0x477030e0"
+    ]
+   }
+  },
+  {
+   "vector": 117,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 118,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 119,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 120,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 121,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 122,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 123,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 124,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 125,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 126,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600bae3c": [
+     "0x600ba471"
+    ]
+   }
+  },
+  {
+   "vector": 127,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {
+    "0x600bae5c": [
+     "0x600ba471"
+    ]
+   }
+  },
+  {
+   "vector": 128,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 129,
+   "returned": true,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 130,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 131,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 132,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 133,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 134,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 135,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 136,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 137,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 138,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 139,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 140,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 141,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 142,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 143,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 144,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 145,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 146,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 147,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 148,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 149,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 150,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 151,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 152,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 153,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 154,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 155,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 156,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 157,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 158,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 159,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 160,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 161,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 162,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 163,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 164,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 165,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 166,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "vector": 167,
+   "returned": false,
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  }
+ ],
+ "forced": [
+  {
+   "what": "DMA completion callback 0x13a81 (handle 0x20006b48)",
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  },
+  {
+   "what": "render hook 0x600ad379",
+   "error": null,
+   "allocator_entries": [],
+   "observed_sites": {}
+  }
+ ]
+}
