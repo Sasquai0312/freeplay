@@ -12,7 +12,7 @@ frozen:
 	$(MAKE) -C $(A2C) test eval-rhythm eval-pitch thumb-size
 
 test-e2e: results/test_a2d_e2e
-	./results/test_a2d_e2e
+	cd $(ROOT) && research/audio_lab_a2d/results/test_a2d_e2e
 
 results/test_a2d_e2e: tests/test_a2d_e2e.c src/a2d_acq_min.c src/a2d_session.c $(A2C)/src/al_rhythm_min.c
 	mkdir -p results
