@@ -1,0 +1,267 @@
+diff --git a/cfw/src/genesis_ui.c b/cfw/src/genesis_ui.c
+index dbbf29f..fd3b0a8 100644
+--- a/cfw/src/genesis_ui.c
++++ b/cfw/src/genesis_ui.c
+@@ -3,6 +3,7 @@
+ #include "genesis_ui.h"
+ #include "genesis_adapt.h"
+ #include "genesis_evo.h"
++#include "genesis_audio.h"
+ #include "slice.h"
+ #include "dlw.h"
+ #include <stddef.h>
+@@ -32,10 +33,10 @@ extern int fw_chord_in_scale(const u32 *pair, u32 note, u32 chord);
+ #define PANEL_W 320
+ #define PANEL_H 192
+ 
+-enum { ST_CFG = 0, ST_PREV = 1, ST_ERR = 2, ST_CONFIRM = 3 };
++enum { ST_CFG = 0, ST_PREV = 1, ST_ERR = 2, ST_CONFIRM = 3, ST_RUN = 4 };
+ enum {
+     LAB_MEL = 0, LAB_EUC = 1, LAB_ARP = 2,
+-    LAB_TURING = 3, LAB_MARKOV = 4, LAB_MUTATE = 5, LAB_CHORD = 6, LAB_N = 7
++    LAB_TURING = 3, LAB_MARKOV = 4, LAB_MUTATE = 5, LAB_CHORD = 6, LAB_AUDIO = 7, LAB_N = 8
+ };
+ enum { ALG_UNI = 0, ALG_WALK = 1 };
+ enum {
+@@ -44,7 +45,7 @@ enum {
+     P_EMODE, P_ELEN, P_EVOL, P_LOCK, P_STYLE, P_MOCT, P_MPITCH, P_MDISP, P_MVEL, P_MGATE,
+     P_MINS, P_MREM, P_MREV, P_MROT, P_MOCTV, P_MQUANT, P_MINT, P_MPROT, P_MSTEP, P_MCLEAR,
+     P_CPRESET, P_CMODE, P_CFIXED, P_CINTV, P_CHOLD, P_CSRC,
+-    P_RESET, P_N
++    P_RESET, P_ASRC, P_N
+ };
+ 
+ struct genesis_ui {
+@@ -77,6 +78,8 @@ struct genesis_ui {
+     /* Trailing fields keep cid at 3134. csource 0 inherits the Play+ scale. */
+     u32 seed_ms;
+     u8 csource, seed_dir;
++    u8 asrc; /* Audio lab: pool slot */
++    void *audio; /* Audio lab session, allocated on first analysis */
+ };
+ 
+ _Static_assert(offsetof(struct genesis_ui, len) == 8, "genesis len offset");
+@@ -87,10 +90,10 @@ _Static_assert(offsetof(struct genesis_ui, seed) == 36, "genesis seed offset");
+ _Static_assert(offsetof(struct genesis_ui, cid) == 3134, "genesis chord id offset");
+ _Static_assert(offsetof(struct genesis_ui, seed_ms) == 3200, "genesis seed time offset");
+ _Static_assert(offsetof(struct genesis_ui, csource) == 3204, "genesis scale source offset");
+-_Static_assert(sizeof(struct genesis_ui) == 3208, "genesis ui size");
++_Static_assert(sizeof(struct genesis_ui) == 3212, "genesis ui size");
+ 
+ static const char *const lab_name[LAB_N] = {
+-    "Melody", "Euclid", "Arp", "Turing", "Markov", "Mutate", "Chords"
++    "Melody", "Euclid", "Arp", "Turing", "Markov", "Mutate", "Chords", "Audio"
+ };
+ static const char *const chord_prog_name[] = {
+     "I-V-vi-IV", "I-vi-IV-V", "ii-V-I", "I-vi-ii-V",
+@@ -463,6 +466,7 @@ static u8 param_max(const struct genesis_ui *g, u8 p)
+         return 0;
+     case P_CHOLD: return 1;
+     case P_CSRC: return 1;
++    case P_ASRC: return POOL_SLOTS - 1;
+     default: return 0;
+     }
+ }
+@@ -486,6 +490,7 @@ static const u8 vis_lab[LAB_N][6] = {
+     {128, 3, 0, 3, 0, 0},       /* Markov */
+     {0, 3, 0, 252, 255, 0},     /* Mutate */
+     {0, 0, 0, 0, 0, 59},        /* Chords: preset, mode, interval, hold, source */
++    {128, 0, 0, 0, 0, 128},     /* Audio: sensitivity (Dens), sample */
+ };
+ 
+ static int param_visible(const struct genesis_ui *g, u8 p)
+@@ -494,6 +499,8 @@ static int param_visible(const struct genesis_ui *g, u8 p)
+         return 0;
+     if (g->lab == LAB_CHORD && p == P_VMAX)
+         return 0;
++    if (g->lab == LAB_AUDIO && (p == P_SEED || p == P_SCALE))
++        return 0;
+     if (vis_bit(vis_always, p))
+         return 1;
+     if (p == P_INTV || p == P_RPT)
+@@ -553,6 +560,7 @@ static u8 *param_ptr(struct genesis_ui *g, u8 p)
+     case P_CINTV: return &g->cintv;
+     case P_CHOLD: return &g->chold;
+     case P_CSRC: return &g->csource;
++    case P_ASRC: return &g->asrc;
+     default: return 0;
+     }
+ }
+@@ -1116,6 +1124,61 @@ static int chord_preview_blocked(struct genesis_ui *g)
+     return !chords_fit(&buf, g->cid, sc, rt);
+ }
+ 
++static float project_bpm(void *ctx)
++{
++    void *app = PTR(ctx, MENU_CTX_APP), *pr;
++    if (!cfw_ptr_ok(app))
++        return 0;
++    pr = PTR((char *)app + APP_PATMGR, PM_PROJECT);
++    return cfw_ptr_ok(pr) ? AT(pr, PROJ_TEMPO, float) : 0;
++}
++
++#define GEN_AUDIO_STARTED ((gen_status)1)
++
++/* Without a finished analysis this starts one (cfw_genesis_tick advances it) and returns
++ * GEN_AUDIO_STARTED. With one, it turns the per-step onsets into events for the shared preview. */
++__attribute__((noinline)) static gen_status generate_audio(struct genesis_ui *g, void *ctx, gen_buf *buf)
++{
++    struct genesis_audio *a = g->audio;
++    gen_event e;
++    gen_status st = GEN_ERR_EMPTY;
++    u32 i;
++    if (!a || a->phase != GA_DONE) {
++        a = genesis_audio_get(&g->audio);
++        g->st = ST_ERR;
++        g->dirty = 1;
++        if (!a)
++            say(ctx, "No memory", "");
++        else if (genesis_audio_begin(a, ctx, g->asrc, g->len, project_bpm(ctx), (float)g->dens / 100.0f) != GA_RUN)
++            say(ctx, "No sample", "");
++        else {
++            g->st = ST_RUN;
++            say(ctx, "Analyzing", "");
++        }
++        return GEN_AUDIO_STARTED;
++    }
++    a->phase = GA_IDLE;
++#ifdef GA_NO_PREVIEW /* F4 measurement build only: analysis UI without preview / Apply events */
++    (void)e;
++    (void)i;
++    return st;
++#endif
++    e.note = g->root;
++    e.channel = 0;
++    e._pad = 0;
++    e.duration = gate_ticks(g);
++    for (i = 0; i < g->len && i < GA_STEPS; i++) {
++        if (!a->vel[i])
++            continue;
++        e.tick = i * GEN_TPS;
++        e.velocity = (u8)clampi(a->vel[i], g->vmin, g->vmax);
++        st = gen_buf_push(buf, &e);
++        if (st != GEN_OK)
++            break;
++    }
++    return st;
++}
++
+ static int do_generate(struct genesis_ui *g)
+ {
+     void *ctx = ctx_of(g);
+@@ -1151,7 +1214,11 @@ static int do_generate(struct genesis_ui *g)
+     for (i = 0; i < sizeof ac; i++)
+         ((u8 *)&ac)[i] = 0;
+ 
+-    if (g->lab == LAB_MEL) {
++    if (g->lab == LAB_AUDIO) {
++        st = generate_audio(g, ctx, &buf);
++        if (st == GEN_AUDIO_STARTED)
++            return GEN_MIDI_OK;
++    } else if (g->lab == LAB_MEL) {
+         gen_rng_seed(&rng, g->seed);
+         st = gen_rhythm_probability(&rh, g->len, (uint16_t)GEN_TPS, g->dens, &rng);
+         if (st != GEN_OK)
+@@ -1279,7 +1346,7 @@ fail:
+     } else if (is_evo(g))
+         say_evo(ctx, st);
+     else
+-        say(ctx, "Generate failed", "");
++        say(ctx, g->lab == LAB_AUDIO && st == GEN_ERR_EMPTY ? "No onsets" : "Generate failed", "");
+     return GEN_MIDI_ERR_INTERNAL;
+ }
+ 
+@@ -1480,6 +1547,10 @@ void cfw_genesis_tick(void *app)
+         return;
+     ctrl = (char *)app + APP_CTRL;
+     if (v->magic != VIEW_MAGIC || v->wmode != WMODE_GENESIS || !cfw_view_alive(v)) {
++        if (g->st == ST_RUN) {
++            genesis_audio_cancel(g->audio);
++            g->st = ST_CFG;
++        }
+         g->lit = 0;
+         g->scr = 0;
+         return;
+@@ -1487,6 +1558,16 @@ void cfw_genesis_tick(void *app)
+     cfw_lfo_close_if_left(g->scr);
+     if (v->wmode != WMODE_GENESIS)
+         return;
++    if (g->st == ST_RUN) {
++        int ph = genesis_audio_step(g->audio, ctx_of(g), 4);
++        if (ph == GA_DONE)
++            do_generate(g);
++        else if (ph != GA_RUN) {
++            g->st = ST_ERR;
++            say(ctx_of(g), ph == GA_ERR_CHANGED ? "Sample changed" : "Analysis failed", "");
++        }
++        g->dirty = 1;
++    }
+     if (g->dirty && fw_millis - g->drawn_ms >= REDRAW_MS) {
+         g->dirty = 0;
+         g->drawn_ms = fw_millis;
+@@ -1507,6 +1588,15 @@ int cfw_genesis_input(u32 kind, u32 id, u32 val)
+     if (!ctx)
+         return 0;
+ 
++    if (g->st == ST_RUN) {
++        if (kind == 1 && id == BTN_BACK && val == 0) {
++            genesis_audio_cancel(g->audio);
++            g->st = ST_CFG;
++            g->dirty = 1;
++            say(ctx, "Cancelled", "");
++        }
++        return 1;
++    }
+     if (kind == 0) { /* pad */
+         col = id % LED_COLS;
+         row = id / LED_COLS;
+@@ -1731,12 +1821,14 @@ static void param_label(const struct genesis_ui *g, u8 p, char *out)
+         "V.min", "V.max", "Gate%", "Intv", "Repeat", "Pulses", "Rotate", "Mode", "Oct", "Notes",
+         "Engine", "RegLen", "Evolve", "Lock", "Style", "OctMv", "Pit%", "Rhy%", "Vel%", "GtVar",
+         "Ins%", "Rem%", "Rev", "RotBy", "OctSh", "Quant", "Amt", "Attr", "Step", "Clr",
+-        "Prog", "Qual", "Type", "ChInt", "Hold", "Src", "Reset"
++        "Prog", "Qual", "Type", "ChInt", "Hold", "Src", "Reset", "Sample"
+     };
+     const char *s;
+     _Static_assert(sizeof names / sizeof names[0] == P_N, "param names");
+     if (g->lab == LAB_CHORD && p == P_VMIN)
+         s = "Vel";
++    else if (g->lab == LAB_AUDIO && p == P_DENS)
++        s = "Sens";
+     else
+         s = p < P_N ? names[p] : "?";
+     while (*s)
+@@ -1841,6 +1933,19 @@ static void value_str(const struct genesis_ui *g, u8 p, char *out)
+             *o++ = *s++;
+         *o = 0;
+         return;
++    case P_ASRC: {
++        struct sample smp;
++        void *ctx = ctx_of(g);
++        s = ctx && cfw_sample_get(ctx, g->asrc, &smp) ? smp.name : "Empty";
++        put_u(out, (u32)g->asrc + 1);
++        while (*o)
++            o++;
++        *o++ = ' ';
++        while (*s && o < out + 22)
++            *o++ = *s++;
++        *o = 0;
++        return;
++    }
+     case P_CSRC:
+         s = g->csource ? "Custom" : "Native";
+         while (*s)
+@@ -2157,6 +2262,13 @@ int cfw_genesis_render(void *w)
+ 
+         if (g->st == ST_ERR || g->recovery)
+             text(&d, 200, 80, C_ERR, 0, g->recovery ? "LOCK" : "ERR");
++        if (g->st == ST_RUN) {
++            const struct genesis_audio *au = g->audio;
++            put_u(a, au->pos / (au->limit / 100u + 1u));
++            text(&d, 200, 80, C_ACC, 0, "Analyzing");
++            text(&d, 290, 80, C_TEXT, 0, a);
++            text(&d, 200, 98, C_DIM, 0, "Back: cancel");
++        }
+ 
+         cfw_key_tile(&d, 0, "Lab+", 1);
+         cfw_key_tile(&d, 1, "Apply", 0);
