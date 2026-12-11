@@ -1,0 +1,55 @@
+{
+ "case": "rollover_forward_jump",
+ "before": {
+  "pg": 537168368,
+  "ui": 537188152,
+  "audio": 537191376,
+  "layout": 3473408256,
+  "alive_ms": 139439,
+  "fw_millis": 139440
+ },
+ "after": {
+  "pg": 537168368,
+  "ui": 537188152,
+  "audio": 537191376,
+  "layout": 3473408256,
+  "alive_ms": 2147485647,
+  "fw_millis": 2147485648
+ },
+ "writes_by_phase": {},
+ "observations": [],
+ "apply_entries": [],
+ "edit_labels": [],
+ "allocations": [
+  [
+   1256,
+   0
+  ]
+ ],
+ "extension_operator_new": [
+  [
+   3212,
+   0,
+   "setup"
+  ]
+ ],
+ "irq_watch": {
+  "writes": [],
+  "nvic_iser_writes": [],
+  "gpt1": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "holder": 0,
+  "callable": 0,
+  "sig_func": 0
+ }
+}
