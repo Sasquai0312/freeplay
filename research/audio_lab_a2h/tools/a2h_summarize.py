@@ -50,7 +50,7 @@ def main():
         if not os.path.exists(p):
             continue
         r = json.load(open(p))
-        if 'after' not in r or 'before' not in r:
+        if not all(isinstance(r.get(k), list) for k in ('before', 'after')):
             continue
         n = len(r['after'])
         print(f"### `{name}`: {r.get('fixture')} → {n} steps, policy {r.get('policy')}, region {r.get('region')}, "
@@ -59,7 +59,7 @@ def main():
         print('|---|' + '---|' * min(n, 16))
         for base in range(0, n, 16):
             for label, key in (('before', 'before'), ('after', 'after'), ('oracle', 'oracle')):
-                if key not in r:
+                if not isinstance(r.get(key), list):
                     continue
                 row = r[key][base:base + 16]
                 cells = [fmt_step(s) if s is not None and None not in s else '?' for s in row]
