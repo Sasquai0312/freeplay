@@ -1,0 +1,8 @@
+_malloc_r 0x60150bf4: calls ['0x60150c1e bl #0x60153118', '0x60150c2c bl #0x60150bb4', '0x60150c48 bl #0x60151738', '0x60150c66 bl #0x60150bb4', '0x60150c9a bl #0x60153124', '0x60150ccc bl #0x60153124']; interrupt masking none
+sbrk_r helper 0x60150bb4: calls ['0x60150bc0 bl #0x60151738', '0x60150bca bl #0x60151738', '0x60150be0 bl #0x60151738']; interrupt masking none
+_sbrk 0x601713e0: calls ['0x601713f8 bl #0x60171490', '0x60171404 bl #0x60150834']; interrupt masking none
+__malloc_lock 0x60153118: calls ['0x6015311a b.w #0x601509e4']; interrupt masking none
+__malloc_unlock 0x60153124: calls ['0x60153126 b.w #0x601509e8']; interrupt masking none
+__retarget_lock_* 0x601509e0: calls []; interrupt masking none
+lock hook 0x601509e4: bx lr
+lock hook 0x601509e8: bx lr
