@@ -1,0 +1,8 @@
+extension 61276 -> 62160 (+884 B); budget 2212 -> 1328; cave 15910 -> 15910
+ delta   base   cand region symbol
+  +646      0    646 ext   memset
+  -630    642     12 ext   OUTLINED_FUNCTION_20
+  +616      0    616 ext   alr_process
+  +168      0    168 ext   alr_init
+   +84      0     84 ext   alr_config_defaults
+sum of symbol deltas: ext +884, cave +0

@@ -1,0 +1,36 @@
+extension 62272 -> 62388 (+116 B); budget 1216 -> 1100; cave 15910 -> 15910
+ delta   base   cand region symbol
+  +112    652    764 ext   generate_audio
+   +10      8     18 ext   OUTLINED_FUNCTION_46
+    -8     16      8 ext   OUTLINED_FUNCTION_54
+    +8      8     16 ext   OUTLINED_FUNCTION_55
+    -8     14      6 ext   OUTLINED_FUNCTION_65
+    +8      6     14 ext   OUTLINED_FUNCTION_72
+    +8      6     14 ext   OUTLINED_FUNCTION_75
+    -6     12      6 ext   OUTLINED_FUNCTION_44
+    -6     18     12 ext   OUTLINED_FUNCTION_45
+    -6     12      6 ext   OUTLINED_FUNCTION_48
+    +6      6     12 ext   OUTLINED_FUNCTION_49
+    -6     12      6 ext   OUTLINED_FUNCTION_51
+    +6      6     12 ext   OUTLINED_FUNCTION_52
+    -6     14      8 ext   OUTLINED_FUNCTION_71
+    -6     14      8 ext   OUTLINED_FUNCTION_74
+    +4      6     10 ext   OUTLINED_FUNCTION_10
+    -4     10      6 ext   OUTLINED_FUNCTION_12
+    -4     10      6 ext   OUTLINED_FUNCTION_59
+    +4      6     10 ext   OUTLINED_FUNCTION_63
+    +4     10     14 ext   OUTLINED_FUNCTION_66
+    +4      6     10 ext   OUTLINED_FUNCTION_67
+    -4     10      6 ext   OUTLINED_FUNCTION_68
+    +4      6     10 ext   OUTLINED_FUNCTION_69
+    +4   5332   5336 ext   do_generate
+    +2      6      8 ext   OUTLINED_FUNCTION_47
+    -2      8      6 ext   OUTLINED_FUNCTION_53
+    +2      6      8 ext   OUTLINED_FUNCTION_56
+    +2      8     10 ext   OUTLINED_FUNCTION_61
+    -2     10      8 ext   OUTLINED_FUNCTION_62
+    -2      8      6 ext   OUTLINED_FUNCTION_70
+    -2      8      6 ext   OUTLINED_FUNCTION_73
+    +2      6      8 ext   OUTLINED_FUNCTION_8
+    -2      8      6 ext   OUTLINED_FUNCTION_9
+sum of symbol deltas: ext +116, cave +0

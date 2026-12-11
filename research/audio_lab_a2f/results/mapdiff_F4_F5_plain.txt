@@ -1,0 +1,9 @@
+extension 63680 -> 63792 (+112 B); budget -192 -> -304; cave 15910 -> 15910
+ delta   base   cand region symbol
+  +112    196    308 ext   generate_audio
+    -8     14      6 ext   OUTLINED_FUNCTION_16
+    +6      6     12 ext   OUTLINED_FUNCTION_10
+    -6     12      6 ext   OUTLINED_FUNCTION_11
+    +4      6     10 ext   OUTLINED_FUNCTION_14
+    +4     10     14 ext   OUTLINED_FUNCTION_15
+sum of symbol deltas: ext +112, cave +0

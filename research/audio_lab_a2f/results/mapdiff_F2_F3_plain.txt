@@ -1,0 +1,8 @@
+extension 62160 -> 62836 (+676 B); budget 1328 -> 652; cave 15910 -> 15910
+ delta   base   cand region symbol
+  +648      0    648 ext   genesis_audio_cancel
+  -630    646     16 ext   memset
+  +310      0    310 ext   genesis_audio_step
+  +288      0    288 ext   genesis_audio_begin
+   +60      0     60 ext   genesis_audio_get
+sum of symbol deltas: ext +676, cave +0

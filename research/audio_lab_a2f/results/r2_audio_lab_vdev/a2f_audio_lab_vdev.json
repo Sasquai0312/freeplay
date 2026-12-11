@@ -1,0 +1,140 @@
+{
+ "ppf": "/tmp/a2f-build/F6m/PlayPlus_FreePlay_01.ppf",
+ "ppf_sha256": "aa432e802516c5a1b0f88f4169395a9fd31c92a21b516e1b0f8c0e285ef20d95",
+ "tempo": 120.0,
+ "pacing_note": "progress/cancel/invalidation/exit cases pace genesis_audio_step (one real call per 60 emulated ms; held calls return GA_RUN without processing)",
+ "checks": [
+  {
+   "name": "fixtures imported by the stock importer",
+   "ok": true,
+   "detail": "{'a2e_imp_mono': 0, 'a2e_ramp_mono': 1, 'a2e_ramp_st': 3, 'a2e_rhy_clean': 5, 'a2e_rhy_hard': 7, 'a2e_rhy_st': 9}"
+  },
+  {
+   "name": "Genesis open, UI object found",
+   "ok": true,
+   "detail": "0x2004d6d8"
+  },
+  {
+   "name": "Lab+ reaches the Audio lab (lab 7) through the stock button path",
+   "ok": true,
+   "detail": "7"
+  },
+  {
+   "name": "Shift+Turn reaches the \"Sample\" parameter (Seed and Scale hidden in this lab)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Sample parameter selects the pool slot of a2e_rhy_clean",
+   "ok": true,
+   "detail": "5 shows ['6 a2e_rhy_clean']"
+  },
+  {
+   "name": "Click starts a bounded analysis: RUN for ceil(limit/1024) ticks of 4 x 256 frames, then the preview",
+   "ok": true,
+   "detail": "limit 88200 frames, 87 RUN ticks, pos [0, 1024, 2048, 3072]..88064, 42 emulated ms (emulator tick rate, not device time)"
+  },
+  {
+   "name": "exactly one Audio lab allocation (fw_operator_new 1256 B, thread mode, after the pre-check)",
+   "ok": true,
+   "detail": "[(1256, '0x6019b34d', 0)] -> 0x2004e368; free list before {'chunks': 14, 'bytes': 56928, 'largest': 54108} after {'chunks': 14, 'bytes': 55664, 'largest': 54108}"
+  },
+  {
+   "name": "preview events equal the S1 engine reference (tick, note, velocity, duration)",
+   "ok": true,
+   "detail": "7 events; first [(960, 60, 110, 0, 0, 480), (1920, 60, 110, 0, 0, 480), (2880, 60, 110, 0, 0, 480)]"
+  },
+  {
+   "name": "preview isolation: destination steps unchanged, no native edit, no Apply executed",
+   "ok": true,
+   "detail": "edits 0 applies 0"
+  },
+  {
+   "name": "explicit Apply confirmation through the shared Apply path (offline boundary at genesis_midi_apply_ex returns OCCUPIED; native writer never runs): Bottom -> \"Replace?\" confirm, Back -> \"Replace cancelled\"",
+   "ok": true,
+   "detail": "confirm ('CONFIRM', True), after Back ('PREV', True), boundary calls [(8, 7)], handed events = preview True"
+  },
+  {
+   "name": "Back leaves the preview without modification",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress: \"Analyzing\" with a rising percentage and \"Back: cancel\" drawn while running; result unchanged by pacing",
+   "ok": true,
+   "detail": "percent drawn [1, 2, 3, 4, 5, 6, 8, 9]..; real steps 87, held 66584"
+  },
+  {
+   "name": "Back during analysis cancels it (state CFG, \"Cancelled\", session CANCELLED, no allocation)",
+   "ok": true,
+   "detail": "RUN at pos 8192/88200 -> CFG, phase CANCELLED"
+  },
+  {
+   "name": "input other than Back is swallowed while running (Click, Lab+, Bottom, turns: no change)",
+   "ok": true,
+   "detail": "state/lab/slot while running ('RUN', 7, 9)"
+  },
+  {
+   "name": "read failure: empty pool slot -> \"No sample\", error state, no analysis, no allocation",
+   "ok": true,
+   "detail": "ERR"
+  },
+  {
+   "name": "invalidation: source entry changed mid-analysis -> \"Sample changed\", error state, session ERR_CHANGED",
+   "ok": true,
+   "detail": "RUN -> ERR, phase ERR_CHANGED"
+  },
+  {
+   "name": "exit during analysis: Back (cancel) then Back leaves Genesis; destination unchanged, no edit/Apply",
+   "ok": true,
+   "detail": "view mode 7 -> 0"
+  },
+  {
+   "name": "re-entering Genesis keeps the Audio lab, the Sample choice and the one session object",
+   "ok": true,
+   "detail": "0x2004d6d8"
+  },
+  {
+   "name": "repeated analyses: every fixture matches the reference (preview, or \"No onsets\" when none)",
+   "ok": true,
+   "detail": "{'a2e_imp_mono': {'ok': True, 'state': 'ERR', 'events': 0, 'expected': 0}, 'a2e_ramp_mono': {'ok': True, 'state': 'PREV', 'events': 6, 'expected': 6}, 'a2e_ramp_st': {'ok': True, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_clean': {'ok': True, 'state': 'PREV', 'events': 7, 'expected': 7}, 'a2e_rhy_hard': {'ok': True, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_st': {'ok': True, 'state': 'PREV', 'events': 7, 'expected': 7}}"
+  },
+  {
+   "name": "repeated analyses reuse the one session object (no further allocation)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "Audio lab allocations over the whole experiment: 1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "every fw_operator_new / malloc call after boot ran in thread mode (IPSR 0)",
+   "ok": true,
+   "detail": "397 operator new, 504 malloc; non-thread: 0"
+  },
+  {
+   "name": "no native edit and no Apply over the whole experiment",
+   "ok": true,
+   "detail": "edits 0 applies 0"
+  },
+  {
+   "name": "destination MIDI track unchanged",
+   "ok": true,
+   "detail": "track 8"
+  },
+  {
+   "name": "source PCM byte-identical (SHA-256 over every fixture channel)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": "None"
+  }
+ ],
+ "passed": 26,
+ "total": 26
+}

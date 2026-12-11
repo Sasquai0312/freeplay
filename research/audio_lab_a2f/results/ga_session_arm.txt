@@ -1,0 +1,37 @@
+session image 1890 B; sizeof(struct genesis_audio) = 1256; session+engine undefined: ['alr_config_defaults', 'alr_init', 'alr_process', 'cfw_sample_get', 'fw_heap_hi', 'fw_heap_lo', 'fw_malloc_free_list', 'fw_operator_new', 'memset']
+PASS session and engine objects need no 64-bit compiler helper: ['alr_config_defaults', 'alr_init', 'alr_process', 'cfw_sample_get', 'fw_heap_hi', 'fw_heap_lo', 'fw_malloc_free_list', 'fw_operator_new', 'memset']
+PASS pre-check: empty list -> 0: got 0
+PASS pre-check: one chunk exactly the request -> 1: got 1
+PASS pre-check: one chunk 4 B short -> 0: got 0
+PASS pre-check: first too small, second fits -> 1: got 1
+PASS pre-check: chunk outside the arena -> 0: got 0
+PASS pre-check: misaligned chunk pointer -> 0: got 0
+PASS pre-check: cyclic list terminates (1024-node bound) and refuses: got 0
+PASS get: no fitting chunk -> NULL and fw_operator_new never called: ptr 0x0 calls 0
+PASS get: fitting chunk -> exactly one fw_operator_new(sizeof) and the object is reused: ptrs 0x20a00000 0x20a00000 calls 1 size 1256
+PASS session per-step onsets equal the direct S1 engine reference for 24 analyses x 3 slice sizes: 24/24 identical; 92 occupied steps; phases {'DONE': 24}
+PASS source PCM byte-identical after all analyses (read-only)
+PASS cancel: phase CANCELLED, no further PCM consumed by later slices: pos 768 -> 768
+PASS restart after cancel reuses the same object and runs
+PASS invalidation: pool entry replaced mid-run -> ERR_CHANGED: ERR_CHANGED
+PASS invalidation: frame count changed mid-run -> ERR_CHANGED: ERR_CHANGED
+PASS read failure: empty pool slot -> ERR_READ at begin: ERR_READ
+PASS read failure: sample removed mid-run -> ERR_CHANGED: ERR_CHANGED
+PASS input bound: rate 7999 -> ERR_READ (refused before any engine work): ERR_READ
+PASS input bound: rate 192001 -> ERR_READ (refused before any engine work): ERR_READ
+PASS input bound: bpm 19.9 -> ERR_READ (refused before any engine work): ERR_READ
+PASS input bound: bpm 400.5 -> ERR_READ (refused before any engine work): ERR_READ
+PASS input bound: steps 0 -> ERR_READ (refused before any engine work): ERR_READ
+PASS input bound: steps 65 -> ERR_READ (refused before any engine work): ERR_READ
+PASS input bound: bpm NaN -> ERR_READ (refused before any engine work): ERR_READ
+PASS input bound: rate 8000, bpm 20, 64 steps accepted: RUN
+PASS input bound: rate 192000, bpm 20, 64 steps accepted: RUN
+PASS largest window (192 kHz, 20 BPM, 64 steps) is clamped to the sample length: limit 88200 frames 88200
+PASS fw_operator_new called once over the whole run: 1
+slice profile (1024 stereo frames per slice):
+  chunk    64: {'struct_bytes': 488, 'heap_chunk': 496, 'chunks_per_slice': 16, 'insns_per_1024_frames': 47884, 'stack_bytes': 232}
+  chunk   128: {'struct_bytes': 744, 'heap_chunk': 752, 'chunks_per_slice': 8, 'insns_per_1024_frames': 47020, 'stack_bytes': 232}
+  chunk   256: {'struct_bytes': 1256, 'heap_chunk': 1264, 'chunks_per_slice': 4, 'insns_per_1024_frames': 46588, 'stack_bytes': 232}
+  chunk   512: {'struct_bytes': 2280, 'heap_chunk': 2288, 'chunks_per_slice': 2, 'insns_per_1024_frames': 46372, 'stack_bytes': 232}
+  chunk  1024: {'struct_bytes': 4328, 'heap_chunk': 4336, 'chunks_per_slice': 1, 'insns_per_1024_frames': 46264, 'stack_bytes': 232}
+29/29 passed

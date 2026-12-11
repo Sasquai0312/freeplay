@@ -1,0 +1,198 @@
+{
+ "results": [
+  {
+   "name": "session and engine objects need no 64-bit compiler helper",
+   "ok": true,
+   "detail": "['alr_config_defaults', 'alr_init', 'alr_process', 'cfw_sample_get', 'fw_heap_hi', 'fw_heap_lo', 'fw_malloc_free_list', 'fw_operator_new', 'memset']"
+  },
+  {
+   "name": "pre-check: empty list -> 0",
+   "ok": true,
+   "detail": "got 0"
+  },
+  {
+   "name": "pre-check: one chunk exactly the request -> 1",
+   "ok": true,
+   "detail": "got 1"
+  },
+  {
+   "name": "pre-check: one chunk 4 B short -> 0",
+   "ok": true,
+   "detail": "got 0"
+  },
+  {
+   "name": "pre-check: first too small, second fits -> 1",
+   "ok": true,
+   "detail": "got 1"
+  },
+  {
+   "name": "pre-check: chunk outside the arena -> 0",
+   "ok": true,
+   "detail": "got 0"
+  },
+  {
+   "name": "pre-check: misaligned chunk pointer -> 0",
+   "ok": true,
+   "detail": "got 0"
+  },
+  {
+   "name": "pre-check: cyclic list terminates (1024-node bound) and refuses",
+   "ok": true,
+   "detail": "got 0"
+  },
+  {
+   "name": "get: no fitting chunk -> NULL and fw_operator_new never called",
+   "ok": true,
+   "detail": "ptr 0x0 calls 0"
+  },
+  {
+   "name": "get: fitting chunk -> exactly one fw_operator_new(sizeof) and the object is reused",
+   "ok": true,
+   "detail": "ptrs 0x20a00000 0x20a00000 calls 1 size 1256"
+  },
+  {
+   "name": "session per-step onsets equal the direct S1 engine reference for 24 analyses x 3 slice sizes",
+   "ok": true,
+   "detail": "24/24 identical; 92 occupied steps; phases {'DONE': 24}"
+  },
+  {
+   "name": "source PCM byte-identical after all analyses (read-only)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cancel: phase CANCELLED, no further PCM consumed by later slices",
+   "ok": true,
+   "detail": "pos 768 -> 768"
+  },
+  {
+   "name": "restart after cancel reuses the same object and runs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "invalidation: pool entry replaced mid-run -> ERR_CHANGED",
+   "ok": true,
+   "detail": "ERR_CHANGED"
+  },
+  {
+   "name": "invalidation: frame count changed mid-run -> ERR_CHANGED",
+   "ok": true,
+   "detail": "ERR_CHANGED"
+  },
+  {
+   "name": "read failure: empty pool slot -> ERR_READ at begin",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "read failure: sample removed mid-run -> ERR_CHANGED",
+   "ok": true,
+   "detail": "ERR_CHANGED"
+  },
+  {
+   "name": "input bound: rate 7999 -> ERR_READ (refused before any engine work)",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "input bound: rate 192001 -> ERR_READ (refused before any engine work)",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "input bound: bpm 19.9 -> ERR_READ (refused before any engine work)",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "input bound: bpm 400.5 -> ERR_READ (refused before any engine work)",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "input bound: steps 0 -> ERR_READ (refused before any engine work)",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "input bound: steps 65 -> ERR_READ (refused before any engine work)",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "input bound: bpm NaN -> ERR_READ (refused before any engine work)",
+   "ok": true,
+   "detail": "ERR_READ"
+  },
+  {
+   "name": "input bound: rate 8000, bpm 20, 64 steps accepted",
+   "ok": true,
+   "detail": "RUN"
+  },
+  {
+   "name": "input bound: rate 192000, bpm 20, 64 steps accepted",
+   "ok": true,
+   "detail": "RUN"
+  },
+  {
+   "name": "largest window (192 kHz, 20 BPM, 64 steps) is clamped to the sample length",
+   "ok": true,
+   "detail": "limit 88200 frames 88200"
+  },
+  {
+   "name": "fw_operator_new called once over the whole run",
+   "ok": true,
+   "detail": 1
+  }
+ ],
+ "profile": {
+  "64": {
+   "struct_bytes": 488,
+   "heap_chunk": 496,
+   "chunks_per_slice": 16,
+   "insns_per_1024_frames": 47884,
+   "stack_bytes": 232
+  },
+  "128": {
+   "struct_bytes": 744,
+   "heap_chunk": 752,
+   "chunks_per_slice": 8,
+   "insns_per_1024_frames": 47020,
+   "stack_bytes": 232
+  },
+  "256": {
+   "struct_bytes": 1256,
+   "heap_chunk": 1264,
+   "chunks_per_slice": 4,
+   "insns_per_1024_frames": 46588,
+   "stack_bytes": 232
+  },
+  "512": {
+   "struct_bytes": 2280,
+   "heap_chunk": 2288,
+   "chunks_per_slice": 2,
+   "insns_per_1024_frames": 46372,
+   "stack_bytes": 232
+  },
+  "1024": {
+   "struct_bytes": 4328,
+   "heap_chunk": 4336,
+   "chunks_per_slice": 1,
+   "insns_per_1024_frames": 46264,
+   "stack_bytes": 232
+  }
+ },
+ "sizeof": 1256,
+ "undefined": [
+  "alr_config_defaults",
+  "alr_init",
+  "alr_process",
+  "cfw_sample_get",
+  "fw_heap_hi",
+  "fw_heap_lo",
+  "fw_malloc_free_list",
+  "fw_operator_new",
+  "memset"
+ ]
+}

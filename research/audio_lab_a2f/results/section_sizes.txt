@@ -1,0 +1,6 @@
+F0_plain    objs= 22 rodata=6443 text=56880
+F0_irmerge  objs=  1 rodata=6222 text=56752
+F0_irint    objs=  1 rodata=6222 text=54264
+F6_plain    objs= 24 rodata=6575 text=59374
+F6_irmerge  objs=  1 rodata=6347 text=59050
+F6_irint    objs=  1 rodata=6347 text=56886

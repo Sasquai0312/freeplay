@@ -1,0 +1,376 @@
+{
+ "phase": "A2F",
+ "extension_window": 65536,
+ "reserve": 2048,
+ "configs": {
+  "F0_plain": {
+   "config": "F0",
+   "codegen": "plain",
+   "ext": 61276,
+   "free": 4260,
+   "budget": 2212,
+   "cave": 15910,
+   "ext_sha256": "554a0b49d8765ffad6d2333a7f4b96884b9fafdcc77753cca12725690275ff10",
+   "delta_vs_F0_plain": 0
+  },
+  "F2_plain": {
+   "config": "F2",
+   "codegen": "plain",
+   "ext": 62160,
+   "free": 3376,
+   "budget": 1328,
+   "cave": 15910,
+   "ext_sha256": "fc7847a0c9b0ef351e376cde2ff39c5c040088ba772a0fc0b005e729f70bad3f",
+   "delta_vs_F0_plain": 884
+  },
+  "F3_plain": {
+   "config": "F3",
+   "codegen": "plain",
+   "ext": 62836,
+   "free": 2700,
+   "budget": 652,
+   "cave": 15910,
+   "ext_sha256": "508419134f893dff6b6bfea171b73ac7282b5a35346489962cb67a7ec8220681",
+   "delta_vs_F0_plain": 1560
+  },
+  "F4_plain": {
+   "config": "F4",
+   "codegen": "plain",
+   "ext": 63680,
+   "free": 1856,
+   "budget": -192,
+   "cave": 15910,
+   "ext_sha256": "76da7ec38b3c233187b11a23c3efb75db7c9a0699cc54eba85f2906358446961",
+   "delta_vs_F0_plain": 2404
+  },
+  "F5_plain": {
+   "config": "F5",
+   "codegen": "plain",
+   "ext": 63792,
+   "free": 1744,
+   "budget": -304,
+   "cave": 15910,
+   "ext_sha256": "3cd2ac712b3391ea16aba473696d2c8c3b9a85ad5d02d42d7f71013ddb9463cd",
+   "delta_vs_F0_plain": 2516
+  },
+  "F6_plain": {
+   "config": "F6",
+   "codegen": "plain",
+   "ext": 63896,
+   "free": 1640,
+   "budget": -408,
+   "cave": 15910,
+   "ext_sha256": "69fafdd44e185976246afa8494baa633b87eebace6d5a17fa1430f8cab9f48b7",
+   "delta_vs_F0_plain": 2620
+  },
+  "F0_irmerge": {
+   "config": "F0",
+   "codegen": "irmerge",
+   "ext": 60840,
+   "free": 4696,
+   "budget": 2648,
+   "cave": 15910,
+   "ext_sha256": "d382d792469243a3e012817d48d37b8c1d9785124014fd9794f6a35620b930ad",
+   "delta_vs_F0_plain": -436
+  },
+  "F2_irmerge": {
+   "config": "F2",
+   "codegen": "irmerge",
+   "ext": 61724,
+   "free": 3812,
+   "budget": 1764,
+   "cave": 15910,
+   "ext_sha256": "15a3abb739aabba8ea8ea9b42ed41d0206f93cd2bc76139c5618dbbbc61d0781",
+   "delta_vs_F0_plain": 448
+  },
+  "F3_irmerge": {
+   "config": "F3",
+   "codegen": "irmerge",
+   "ext": 62400,
+   "free": 3136,
+   "budget": 1088,
+   "cave": 15910,
+   "ext_sha256": "e18ea705b62be23c49ad12318129d1596c536a2b9729b16cb93b9ec3df779272",
+   "delta_vs_F0_plain": 1124
+  },
+  "F4_irmerge": {
+   "config": "F4",
+   "codegen": "irmerge",
+   "ext": 63016,
+   "free": 2520,
+   "budget": 472,
+   "cave": 15910,
+   "ext_sha256": "73242967e4efc79d5a75cbc51707fcb6af9122fa9f5a920429bf7747dc4ffb6f",
+   "delta_vs_F0_plain": 1740
+  },
+  "F5_irmerge": {
+   "config": "F5",
+   "codegen": "irmerge",
+   "ext": 63128,
+   "free": 2408,
+   "budget": 360,
+   "cave": 15910,
+   "ext_sha256": "a25b8d758b128ffe827b757bf9e8933799a36bb463f6426500bcca578bfe7f5a",
+   "delta_vs_F0_plain": 1852
+  },
+  "F6_irmerge": {
+   "config": "F6",
+   "codegen": "irmerge",
+   "ext": 63228,
+   "free": 2308,
+   "budget": 260,
+   "cave": 15910,
+   "ext_sha256": "ad5b6daa436d7a627a95acb0647c84f94371ef24ef60877671fe0074b7596098",
+   "delta_vs_F0_plain": 1952
+  },
+  "F0_irint": {
+   "config": "F0",
+   "codegen": "irint",
+   "ext": 59704,
+   "free": 5832,
+   "budget": 3784,
+   "cave": 15910,
+   "ext_sha256": "04eeedaf2fb2adbceaf62751396cc8c1815631f924a3269b1ca9c172f42ba68b",
+   "delta_vs_F0_plain": -1572
+  },
+  "F2_irint": {
+   "config": "F2",
+   "codegen": "irint",
+   "ext": 60588,
+   "free": 4948,
+   "budget": 2900,
+   "cave": 15910,
+   "ext_sha256": "68401a98f2af110dceac2b3bf1c178e86469104c12309aea67a393e1d95a17ee",
+   "delta_vs_F0_plain": -688
+  },
+  "F3_irint": {
+   "config": "F3",
+   "codegen": "irint",
+   "ext": 61264,
+   "free": 4272,
+   "budget": 2224,
+   "cave": 15910,
+   "ext_sha256": "f5c9e13e79648ed16c4e06476a4837861cea1c5b1b2132bbdf990c582ff50ada",
+   "delta_vs_F0_plain": -12
+  },
+  "F4_irint": {
+   "config": "F4",
+   "codegen": "irint",
+   "ext": 62272,
+   "free": 3264,
+   "budget": 1216,
+   "cave": 15910,
+   "ext_sha256": "8fa976411e5edd25cbbc884c6effa817a47654500b07bad6e294a68e91286fc8",
+   "delta_vs_F0_plain": 996
+  },
+  "F5_irint": {
+   "config": "F5",
+   "codegen": "irint",
+   "ext": 62388,
+   "free": 3148,
+   "budget": 1100,
+   "cave": 15910,
+   "ext_sha256": "c8981a1e6f86b752dbddd57cdc7c6e1f50ab61a5e7483dd8d89c9af300f25a44",
+   "delta_vs_F0_plain": 1112
+  },
+  "F6_irint": {
+   "config": "F6",
+   "codegen": "irint",
+   "ext": 62448,
+   "free": 3088,
+   "budget": 1040,
+   "cave": 15910,
+   "ext_sha256": "d98584d688a9ca5a21549a69f9e3c0691b510584f829397b93a475be593b4d50",
+   "delta_vs_F0_plain": 1172
+  }
+ },
+ "builds": {
+  "F1m": {
+   "ext": 60840,
+   "verify": "PASS",
+   "emu_slice": "43/43"
+  },
+  "F1int": {
+   "ext": 59704,
+   "verify": "FAIL (tbb table at 0x601959e6 could not be sized)",
+   "emu_slice": "43/43",
+   "accepted": false
+  },
+  "F6m": {
+   "ext": 63228,
+   "verify": "PASS",
+   "emu_slice": "43/43",
+   "ppf_sha256": "aa432e802516c5a1b0f88f4169395a9fd31c92a21b516e1b0f8c0e285ef20d95"
+  }
+ },
+ "savings": {
+  "s1_engine": 212,
+  "c1_on_g6d": 436,
+  "c1_on_complete_feature": 668,
+  "total_non_overlapping": 880,
+  "c2_rejected_additional_on_f6": 780
+ },
+ "s1": {
+  "host_cases": 3125,
+  "host_identity_checks": 1277934,
+  "host_mismatches": 0,
+  "arm": {
+   "variants": {
+    "frozen": {
+     "image_bytes": 1430,
+     "engine_undefined": [
+      "__aeabi_ul2f",
+      "__aeabi_uldivmod",
+      "memset"
+     ],
+     "helpers_linked": [
+      "__aeabi_ul2f",
+      "__aeabi_uldivmod"
+     ]
+    },
+    "s1": {
+     "image_bytes": 1218,
+     "engine_undefined": [
+      "memset"
+     ],
+     "helpers_linked": []
+    }
+   },
+   "cases": 324,
+   "identical": 324,
+   "events": 2721,
+   "outcomes": {
+    "init=0 st=0": 287,
+    "init=-1 st=0": 12,
+    "init=0 st=-3": 7,
+    "init=0 st=-2": 18
+   },
+   "helper_calls": {
+    "frozen": 56936,
+    "s1": 0
+   },
+   "profile": {
+    "frozen": {
+     "insns_1024_frames_4x256": 45044,
+     "helper_calls": 4,
+     "stack_bytes": 256
+    },
+    "s1": {
+     "insns_1024_frames_4x256": 41088,
+     "helper_calls": 0,
+     "stack_bytes": 200
+    }
+   },
+   "diffs": []
+  }
+ },
+ "session_arm": {
+  "passed": 29,
+  "total": 29,
+  "sizeof_genesis_audio": 1256,
+  "heap_chunk": 1264,
+  "chunk_sweep": {
+   "64": {
+    "struct_bytes": 488,
+    "heap_chunk": 496,
+    "chunks_per_slice": 16,
+    "insns_per_1024_frames": 47884,
+    "stack_bytes": 232
+   },
+   "128": {
+    "struct_bytes": 744,
+    "heap_chunk": 752,
+    "chunks_per_slice": 8,
+    "insns_per_1024_frames": 47020,
+    "stack_bytes": 232
+   },
+   "256": {
+    "struct_bytes": 1256,
+    "heap_chunk": 1264,
+    "chunks_per_slice": 4,
+    "insns_per_1024_frames": 46588,
+    "stack_bytes": 232
+   },
+   "512": {
+    "struct_bytes": 2280,
+    "heap_chunk": 2288,
+    "chunks_per_slice": 2,
+    "insns_per_1024_frames": 46372,
+    "stack_bytes": 232
+   },
+   "1024": {
+    "struct_bytes": 4328,
+    "heap_chunk": 4336,
+    "chunks_per_slice": 1,
+    "insns_per_1024_frames": 46264,
+    "stack_bytes": 232
+   }
+  }
+ },
+ "r1_a2e_experiment_s1_harness": {
+  "passed": 33,
+  "total": 33,
+  "harness_size": 2454,
+  "step_insns_4x256": 51891,
+  "a2e_reference_step_insns": 55065
+ },
+ "r2_audio_lab_ui": {
+  "passed": 26,
+  "total": 26,
+  "ppf_sha256": "aa432e802516c5a1b0f88f4169395a9fd31c92a21b516e1b0f8c0e285ef20d95",
+  "pacing_note": "progress/cancel/invalidation/exit cases pace genesis_audio_step (one real call per 60 emulated ms; held calls return GA_RUN without processing)"
+ },
+ "isr_allocator_reachability": {
+  "vtor": "0x60030000",
+  "handlers": 161,
+  "instructions_walked": 3121,
+  "allocator_reached_directly": {},
+  "resolved_indirect": 29,
+  "unresolved_indirect": 40,
+  "unresolved_by_kind": {
+   "blx": 36,
+   "undecodable": 2,
+   "bx": 2
+  }
+ },
+ "genesis_emulator_suites": {
+  "F0_g5c2_interact": {
+   "passed": 84,
+   "failed": 0
+  },
+  "F0_g6d_scale_seed": {
+   "passed": 44,
+   "failed": 0
+  },
+  "F1m_g5c2_interact": {
+   "passed": 84,
+   "failed": 0
+  },
+  "F1m_g6d_scale_seed": {
+   "passed": 44,
+   "failed": 0
+  },
+  "F6m_g5c2_interact": {
+   "passed": 81,
+   "failed": 3
+  },
+  "F6m_g5c2_interact_8lab": {
+   "passed": 85,
+   "failed": 0
+  },
+  "F6m_g6d_scale_seed": {
+   "passed": 44,
+   "failed": 0
+  }
+ },
+ "ram": {
+  "cfw_ram_delta": 0,
+  "data_bss": 0,
+  "genesis_ui_bytes": [
+   3208,
+   3212
+  ],
+  "session_bytes": 1256,
+  "stack_bytes": 232
+ }
+}

@@ -1,0 +1,29 @@
+extension 62836 -> 63680 (+844 B); budget 652 -> -192; cave 15910 -> 15910
+ delta   base   cand region symbol
+  -632    648     16 ext   genesis_audio_cancel
+  +626     12    638 ext   OUTLINED_FUNCTION_20
+  +244   3440   3684 ext   cfw_genesis_render
+  +196      0    196 ext   generate_audio
+  +132   2256   2388 ext   do_generate
+  +116   1630   1746 ext   SEEDED_IDS
+  +112    120    232 ext   cfw_genesis_tick
+   -72   1100   1028 ext   cfw_genesis_input
+   +60    708    768 ext   adjust
+   +28    232    260 ext   next_param
+   +10    420    430 ext   param_ptr
+    -8     14      6 ext   OUTLINED_FUNCTION_14
+    +8      6     14 ext   OUTLINED_FUNCTION_16
+    +8     44     52 ext   vis_lab
+    +6      6     12 ext   OUTLINED_FUNCTION_11
+    +4      6     10 ext   OUTLINED_FUNCTION_15
+    -4    348    344 ext   evo_bind
+    +4     28     32 ext   lab_name
+    +4    188    192 ext   param_label.names
+    -2      8      6 ext   OUTLINED_FUNCTION_10
+    +2     60     62 ext   cfw_genesis_recovery_active
+    -2     22     20 ext   cfw_pages_tick.mt
+    +2     66     68 ext   chords_fit
+    +2     52     54 ext   clamp_rot
+    +2     72     74 ext   project_harmonic
+    -2     18     16 ext   vis_bit
+sum of symbol deltas: ext +844, cave +0

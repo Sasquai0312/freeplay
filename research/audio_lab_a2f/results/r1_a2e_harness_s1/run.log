@@ -1,0 +1,40 @@
+heap after boot: {'sbrk_start': 537113188, 'heap_end': 537250380, 'heap_base': 537113188, 'limit': 537250404, 'arena': 137216, 'sbrk_used': 137192, 'sbrk_headroom': 24, 'free_list_chunks': 20, 'free_list_bytes': 60588, 'free_list_largest': 54108, 'live_bytes_upper': 76604, 'oom_flag': 1}
+PASS cfw_app_update is executed by the emulated stock main loop: 6622 calls in 500 emulated ms (13244/s)
+stock sample load: 369 fw_operator_new calls; heap {'sbrk_start': 537113188, 'heap_end': 537250380, 'heap_base': 537113188, 'limit': 537250404, 'arena': 137216, 'sbrk_used': 137192, 'sbrk_headroom': 24, 'free_list_chunks': 15, 'free_list_bytes': 60232, 'free_list_largest': 54108, 'live_bytes_upper': 76960, 'oom_flag': 1}
+pool entries: a2e_imp_mono=slot0:'a2e_imp_mono':1ch:30000fr:44100Hz:ch0@0x804d900c, a2e_ramp_mono=slot1:'a2e_ramp_mono':1ch:40000fr:44100Hz:ch0@0x804e7a6c, a2e_ramp_st=slot3:'a2e_ramp_st':2ch:20000fr:44100Hz:ch0@0x8050eb6c, a2e_rhy_clean=slot5:'a2e_rhy_clean':1ch:88200fr:44100Hz:ch0@0x80535c6c, a2e_rhy_hard=slot7:'a2e_rhy_hard':1ch:88200fr:44100Hz:ch0@0x8058be8c, a2e_rhy_st=slot9:'a2e_rhy_st':2ch:88200fr:44100Hz:ch0@0x805e20ac
+PASS all six fixtures present in the stock pool after stock import: ['a2e_imp_mono', 'a2e_ramp_mono', 'a2e_ramp_st', 'a2e_rhy_clean', 'a2e_rhy_hard', 'a2e_rhy_st']
+PASS Route A PCM a2e_imp_mono: 1 ch, 30000 frames, 44100 Hz, planar int16 byte-exact: ch=1 frames=30000 rate=44100.0 region=['0x80000000']
+PASS Route A PCM a2e_ramp_mono: 1 ch, 40000 frames, 44100 Hz, planar int16 byte-exact: ch=1 frames=40000 rate=44100.0 region=['0x80000000']
+PASS Route A PCM a2e_ramp_st: 2 ch, 20000 frames, 44100 Hz, planar int16 byte-exact: ch=2 frames=20000 rate=44100.0 region=['0x80000000']
+PASS Route A PCM a2e_rhy_clean: 1 ch, 88200 frames, 44100 Hz, planar int16 byte-exact: ch=1 frames=88200 rate=44100.0 region=['0x80000000']
+PASS Route A PCM a2e_rhy_hard: 1 ch, 88200 frames, 44100 Hz, planar int16 byte-exact: ch=1 frames=88200 rate=44100.0 region=['0x80000000']
+PASS Route A PCM a2e_rhy_st: 2 ch, 88200 frames, 44100 Hz, planar int16 byte-exact: ch=2 frames=88200 rate=44100.0 region=['0x80000000']
+PASS Genesis UI object allocated through fw_operator_new (3208 B) and live: ptr 0x2004d6d8; allocs [(56, '0x600ab0fb'), (92, '0x600e9e7f'), (92, '0x600e9e95'), (92, '0x600e9eab'), (92, '0x600e9ec1'), (92, '0x600e9ed7'), (92, '0x600e9eed'), (92, '0x6018cb5d'), (92, '0x6018cb71'), (92, '0x6018cb7f'), (88, '0x600ab0a5'), (80, '0x600ab07b'), (80, '0x600ab07b'), (64, '0x600ab117'), (60, '0x600aaffb'), (56, '0x600ab0fb'), (3208, '0x6019b3cf')]
+PASS emulator-only harness address is erased flash in the emulator (no firmware there): 0x60800000 +2454
+harness layout: ctx=1992 events@44 reader@812 buf@856 session@1880 session_bytes(thumb)=104 chunk=256 ev_cap=64
+PASS a2e_new: exactly one fw_operator_new call, size = sizeof(ctx), caller in harness: [(1992, '0x60800059')]
+PASS returned pointer non-null, 8-byte aligned, in DTCM heap arena, magic written: ctx=0x2004f6f8
+PASS heap accounting: one nano-malloc chunk ((size+3)&~3)+8 consumed (sbrk or free list): chunk=2000 sbrk 0x2005ca4c->0x2005ca4c free 57016->55016
+PASS ctx does not overlap Genesis UI object: genesis 0x2004d6d8 ctx 0x2004f6f8
+cooperative step (a2e_imp_mono, 4 x 256-frame chunks): 51891 harness instructions (12973/chunk); harness stack depth 224 B below the call frame; main-loop SP at cfw_app_update 0x2005ffc8 (13668 B above the heap limit)
+PASS firmware-backed a2e_imp_mono [0,32768) -> frames [0,30000): reader checksum = host, events (onset/midi/velocity) = host: 0 events, conf bit-exact=True, 30 app_update slots
+PASS firmware-backed a2e_ramp_mono [0,32768) -> frames [0,40000): reader checksum = host, events (onset/midi/velocity) = host: 17 events, conf bit-exact=True, 40 app_update slots
+PASS firmware-backed a2e_ramp_st [0,32768) -> frames [0,20000): reader checksum = host, events (onset/midi/velocity) = host: 5 events, conf bit-exact=True, 20 app_update slots
+PASS firmware-backed a2e_rhy_clean [0,32768) -> frames [0,88200): reader checksum = host, events (onset/midi/velocity) = host: 7 events, conf bit-exact=True, 87 app_update slots
+PASS firmware-backed a2e_rhy_hard [0,32768) -> frames [0,88200): reader checksum = host, events (onset/midi/velocity) = host: 2 events, conf bit-exact=True, 87 app_update slots
+PASS firmware-backed a2e_rhy_st [0,32768) -> frames [0,88200): reader checksum = host, events (onset/midi/velocity) = host: 14 events, conf bit-exact=True, 87 app_update slots
+PASS firmware-backed a2e_ramp_mono [8192,24576) -> frames [10000,30000): reader checksum = host, events (onset/midi/velocity) = host: 12 events, conf bit-exact=True, 20 app_update slots
+PASS firmware-backed a2e_ramp_mono [1,32767) -> frames [1,39998): reader checksum = host, events (onset/midi/velocity) = host: 17 events, conf bit-exact=True, 40 app_update slots
+PASS firmware-backed a2e_ramp_mono [16384,32768) -> frames [20000,40000): reader checksum = host, events (onset/midi/velocity) = host: 14 events, conf bit-exact=True, 20 app_update slots
+PASS firmware-backed a2e_ramp_st [8192,30000) -> frames [5000,18310): reader checksum = host, events (onset/midi/velocity) = host: 10 events, conf bit-exact=True, 14 app_update slots
+PASS firmware-backed a2e_imp_mono [0,16384) -> frames [0,15000): reader checksum = host, events (onset/midi/velocity) = host: 0 events, conf bit-exact=True, 15 app_update slots
+PASS firmware-backed a2e_rhy_clean [4096,28672) -> frames [11025,77175): reader checksum = host, events (onset/midi/velocity) = host: 6 events, conf bit-exact=True, 65 app_update slots
+PASS firmware-backed a2e_rhy_st [4096,28672) -> frames [11025,77175): reader checksum = host, events (onset/midi/velocity) = host: 11 events, conf bit-exact=True, 65 app_update slots
+PASS invalidate (generation bump) mid-analysis: step returns STALE (-3), session back to READY: status -3 phase 1 after 3 slots
+PASS cancel mid-analysis: step returns CANCEL (-2), session back to READY: status -2 phase 1
+PASS reuse after STALE and CANCEL: 3 further full analyses on the same ctx, all = host: [7, 7, 7]
+PASS allocation count constant: one harness fw_operator_new over the whole experiment: [(1992, 1619001433)]
+PASS source PCM untouched (SHA-256 of every pool channel buffer before = after)
+PASS emulator still running, no fault: None
+33/33 passed
+EXIT=0
