@@ -1,0 +1,8 @@
+results/**/*.bin
+results/**/*.o
+results/*.o
+*.su
+*.wav
+*.raw
+*.snap
+*.ppf
