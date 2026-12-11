@@ -1,0 +1,38 @@
+diff --git a/cfw/tools/build.py b/cfw/tools/build.py
+index b5e62c2..74a8ffe 100644
+--- a/cfw/tools/build.py
++++ b/cfw/tools/build.py
+@@ -43,15 +43,32 @@ def compile_image(tdir, img, bdir, key='sources'):
+     objs = []
+     inc = [f'-I{os.path.join(CFW, "src")}'] + [f'-I{os.path.normpath(os.path.join(tdir, d))}'
+                                                for d in img.get('include', ['.'])]
++    mode = os.environ.get('CFW_EXT_CODEGEN', '') if img['name'].endswith('_ext') else ''
++    if mode not in ('', 'irmerge'):
++        sys.exit(f'CFW_EXT_CODEGEN={mode!r}: only irmerge (C1) is supported')
+     for src in img.get(key, []):
+         sp = os.path.normpath(os.path.join(tdir, src))
+         op = os.path.join(bdir, f'{img["name"]}_{os.path.splitext(os.path.basename(sp))[0]}.o')
+-        cmd = [cc] + img['cpu'] + CFLAGS + inc + ['-c', sp, '-o', op]
++        if mode:
++            op = op[:-2] + '.bc'
++        cmd = [cc] + img['cpu'] + CFLAGS + inc + (['-emit-llvm'] if mode else []) + ['-c', sp, '-o', op]
+         subprocess.run(cmd, check=True)
+         objs.append(op)
++    if mode:
++        objs = [ir_codegen(cc, img, bdir, objs)]
+     return objs
+ 
+ 
++def ir_codegen(cc, img, bdir, bcs):
++    """C1 (CFW_EXT_CODEGEN=irmerge): merge the extension's IR modules with llvm-link and generate
++    code once with the same target and CFLAGS. Symbols are not internalised."""
++    merged = os.path.join(bdir, f'{img["name"]}_merged.bc')
++    subprocess.run(['llvm-link'] + bcs + ['-o', merged], check=True)
++    obj = os.path.join(bdir, f'{img["name"]}_merged.o')
++    subprocess.run([cc] + img['cpu'] + CFLAGS + ['-c', merged, '-o', obj], check=True)
++    return obj
++
++
+ def lld_crosscheck(base, syms, objs, image, fixed=None):
+     """Link the same objects with ld.lld -O0 and compare the main blob and every fixed section."""
+     # clang-18 + ext-region layouts historically disagree with ld.lld blob size; allow skip.
