@@ -1,0 +1,27 @@
+make: Entering directory '/tmp/freeplay-g6d/genesis'
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/event.c -o engine/event.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/random.c -o engine/random.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/scales.c -o engine/scales.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/rhythm.c -o engine/rhythm.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/melody.c -o engine/melody.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/chords.c -o engine/chords.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/chordprog.c -o engine/chordprog.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/arpeggiator.c -o engine/arpeggiator.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/transform.c -o engine/transform.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/transform_gate.c -o engine/transform_gate.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/turing.c -o engine/turing.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/markov.c -o engine/markov.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/mutate.c -o engine/mutate.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -c engine/evolve.c -o engine/evolve.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -Iinclude -o tests/test_genesis tests/test_genesis.c tools/smf_export.c engine/event.o engine/random.o engine/scales.o engine/rhythm.o engine/melody.o engine/chords.o engine/chordprog.o engine/arpeggiator.o engine/transform.o engine/transform_gate.o engine/turing.o engine/markov.o engine/mutate.o engine/evolve.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -Iinclude -o tests/test_evolution tests/test_evolution.c engine/event.o engine/random.o engine/scales.o engine/rhythm.o engine/melody.o engine/chords.o engine/chordprog.o engine/arpeggiator.o engine/transform.o engine/transform_gate.o engine/turing.o engine/markov.o engine/mutate.o engine/evolve.o
+cc -std=c11 -Wall -Wextra -Werror -Wno-unused-parameter -O2 -Iinclude  -Iinclude -o tests/test_evo_session tests/test_evo_session.c engine/event.o engine/random.o engine/scales.o engine/rhythm.o engine/melody.o engine/chords.o engine/chordprog.o engine/arpeggiator.o engine/transform.o engine/transform_gate.o engine/turing.o engine/markov.o engine/mutate.o engine/evolve.o
+./tests/test_genesis
+All Genesis tests passed
+./tests/test_evolution
+All evolution tests passed
+sizeof turing_cfg=28 turing=100 markov_cfg=32 markov_model=292 mutate_req=56 event=12
+./tests/test_evo_session
+All evolution session tests passed
+sizeof gen_evo=1096
+make: Leaving directory '/tmp/freeplay-g6d/genesis'

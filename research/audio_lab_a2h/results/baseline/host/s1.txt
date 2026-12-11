@@ -1,0 +1,6 @@
+O2: 3125 engine cases, cases=3125 part_a=PASS; frozen vs S1 output IDENTICAL (sha256 a6493ad5e68c50f3)
+A worst_case_hop_sum=2147450880 (limit 2^31=2147483648)
+A identity_checks=1277934 mismatches=0
+O0: 3125 engine cases, cases=3125 part_a=PASS; frozen vs S1 output IDENTICAL (sha256 a6493ad5e68c50f3)
+A worst_case_hop_sum=2147450880 (limit 2^31=2147483648)
+A identity_checks=1277934 mismatches=0

@@ -1,0 +1,27 @@
+PASS sizeof(struct genesis_audio) = 1256, request = 1264: 1256
+PASS differential: genesis_heap_fits = "a free chunk >= 1264 exists", and then _malloc_r returns a pointer inside the first such chunk: {'cases': 3000, 'fits': 2573, 'refused': 427, 'native_ok': 2673, 'native_null': 327, 'sbrk_only': 100, 'mismatches': []}
+PASS differential: every refusal the native allocator would have served came only from sbrk room (the check counts free chunks only): 100
+PASS malformed, A2G refuses: size >= 2^31 + request (size - request negative: _malloc_r skips it): {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: size >= 2^31, size - request positive (_malloc_r would split it): {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: size not a multiple of 4: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: size < 12: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: chunk runs past the arena end: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: pointer below the arena: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: pointer at/after the arena end: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: misaligned pointer: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: descending order: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: overlapping chunks: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: cycle back to the head: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS malformed, A2G refuses: next pointer outside RAM: {'fits': 0, 'get': '0x0', 'allocator_entered': 0}
+PASS A2F defect reproduced: a corrupt size >= 2^31 + request passes the unsigned A2F check, _malloc_r (subs/bmi at 0x60150c78) skips the chunk, operator new takes its fatal branch (A2G refuses this list): {'fatal_branch': True}
+PASS get: one _malloc_r call, then the same object (magic set, zeroed body): {'p': '0x2003bb68', 'allocator_entered': 1}
+PASS get: 8-byte aligned object inside the fitting chunk: 0x2003bb68
+PASS get: no chunk fits (4 B short) -> NULL, allocator never entered, heap bytes unchanged: 
+PASS A2F: heap changed before the check -> refused, no allocator call, no fatal branch: {'get': '0x0'}
+PASS A2F: heap changed between the check and the allocator call -> operator new takes its fatal branch (the A2F race, reproduced by injection): {'get': '0x0', 'fatal_branch': True}
+PASS A2F: free between check and allocation (chunk grows) -> allocation succeeds, no fatal: 0x2003b368
+PASS A2G: heap changed before the check -> refused, no allocator call, no fatal branch: {'get': '0x0'}
+PASS A2G: heap changed between the check and the allocator call -> _malloc_r returns NULL, genesis_audio_get returns NULL, errno = ENOMEM, no fatal branch: {'get': '0x0', 'errno': 12, 'word0': 0}
+PASS A2G: free between check and allocation (chunk grows) -> allocation succeeds, no fatal: 0x2003b368
+PASS A2G: random corruption injected while the check walks the list (200 seeds; seeds that draw an empty list are skipped) -> refused or allocated, never the fatal branch and never a fault: {'ok': 127, 'refused': 66, 'corruption_fired': 193, 'cases': 193}
+26/26 passed

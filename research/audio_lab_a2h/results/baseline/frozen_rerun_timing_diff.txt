@@ -1,0 +1,52 @@
+diff --git a/research/audio_lab_a2b/results/cost_report.txt b/research/audio_lab_a2b/results/cost_report.txt
+index b0b5232..793b963 100644
+--- a/research/audio_lab_a2b/results/cost_report.txt
++++ b/research/audio_lab_a2b/results/cost_report.txt
+@@ -1,8 +1,8 @@
+ HOST computational cost (x86_64). Physical Play+ timing: UNKNOWN.
+-1s_percussion_rhythm         frames=44100 rate=44100 notes=2 host_ms=0.26 us_per_frame=0.006
+-4s_bass_E2_melody            frames=176400 rate=44100 notes=1 host_ms=400.22 us_per_frame=2.269
+-8s_melody_C4                 frames=352800 rate=44100 notes=1 host_ms=795.84 us_per_frame=2.256
+-16s_loop_A2                  frames=705600 rate=44100 notes=1 host_ms=1596.07 us_per_frame=2.262
+-2s_low_C1_sustained          frames=88200 rate=44100 notes=1 host_ms=197.48 us_per_frame=2.239
++1s_percussion_rhythm         frames=44100 rate=44100 notes=2 host_ms=0.25 us_per_frame=0.006
++4s_bass_E2_melody            frames=176400 rate=44100 notes=1 host_ms=395.33 us_per_frame=2.241
++8s_melody_C4                 frames=352800 rate=44100 notes=1 host_ms=789.67 us_per_frame=2.238
++16s_loop_A2                  frames=705600 rate=44100 notes=1 host_ms=1585.10 us_per_frame=2.246
++2s_low_C1_sustained          frames=88200 rate=44100 notes=1 host_ms=195.99 us_per_frame=2.222
+ 2s_dense_transients          frames=88200 rate=44100 notes=8 host_ms=0.47 us_per_frame=0.005
+-yin_microbench               iters=200 window=2048 host_ms=162.14 ms_per_call=0.811
++yin_microbench               iters=200 window=2048 host_ms=154.70 ms_per_call=0.773
+diff --git a/research/audio_lab_a2b/results/profiles/profile_report.txt b/research/audio_lab_a2b/results/profiles/profile_report.txt
+index 8bdc4ff..6e614ad 100644
+--- a/research/audio_lab_a2b/results/profiles/profile_report.txt
++++ b/research/audio_lab_a2b/results/profiles/profile_report.txt
+@@ -1,16 +1,16 @@
+ PROFILE reference_a1_default
+   window=0 hop=0 min_hz=32.70 max_hz=1000.00 max_notes=256
+-  notes=1 frames=176400 scratch_bytes=41280 host_ms=396.50
++  notes=1 frames=176400 scratch_bytes=41280 host_ms=392.93
+   pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+   NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+ PROFILE low_memory_config
+   window=2048 hop=512 min_hz=55.00 max_hz=1000.00 max_notes=64
+-  notes=1 frames=176400 scratch_bytes=41280 host_ms=226.81
++  notes=1 frames=176400 scratch_bytes=41280 host_ms=223.62
+   pitch_range_intent=[55.0,1000.0]Hz max_duration_s=4.0 (input)
+   NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+ PROFILE high_accuracy_config
+   window=4096 hop=256 min_hz=32.70 max_hz=1000.00 max_notes=256
+-  notes=1 frames=176400 scratch_bytes=41280 host_ms=1573.33
++  notes=1 frames=176400 scratch_bytes=41280 host_ms=1564.44
+   pitch_range_intent=[32.7,1000.0]Hz max_duration_s=4.0 (input)
+   NOTE: scratch_bytes reflects compiled AL_WINDOW_MAX binding, not dynamic window cut
+ CODE_SIZE note: Thumb -Oz core ~5686 B text (A2A); profiles share same code path
+diff --git a/research/audio_lab_a2c/results/pitch_eval.txt b/research/audio_lab_a2c/results/pitch_eval.txt
+index dd2bf84..4c6d3a4 100644
+--- a/research/audio_lab_a2c/results/pitch_eval.txt
++++ b/research/audio_lab_a2c/results/pitch_eval.txt
+@@ -1,2 +1,2 @@
+-fixtures/bass_clean.raw F1=1.0000 hyp=4 ref=4 state=2144 cpu_ms=17.95 profile=bass
+-fixtures/melody_mid.raw F1=0.5455 hyp=8 ref=3 state=2144 cpu_ms=26.72 profile=melody_probe
++fixtures/bass_clean.raw F1=1.0000 hyp=4 ref=4 state=2144 cpu_ms=17.66 profile=bass
++fixtures/melody_mid.raw F1=0.5455 hyp=8 ref=3 state=2144 cpu_ms=26.43 profile=melody_probe
