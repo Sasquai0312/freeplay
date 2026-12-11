@@ -1,0 +1,264 @@
+{
+ "results": [
+  {
+   "name": "sizeof(struct genesis_audio) = 1256, request = 1264",
+   "ok": true,
+   "detail": "1256"
+  },
+  {
+   "name": "differential: genesis_heap_fits = \"a free chunk >= 1264 exists\", and then _malloc_r returns a pointer inside the first such chunk",
+   "ok": true,
+   "detail": "{'cases': 3000, 'fits': 2573, 'refused': 427, 'native_ok': 2673, 'native_null': 327, 'sbrk_only': 100, 'mismatches': []}"
+  },
+  {
+   "name": "differential: every refusal the native allocator would have served came only from sbrk room (the check counts free chunks only)",
+   "ok": true,
+   "detail": "100"
+  },
+  {
+   "name": "A2F malformed: size >= 2^31 + request (size - request negative: _malloc_r skips it)",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 1,
+    "get": "0x0",
+    "fatal_branch": true
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: size >= 2^31 + request (size - request negative: _malloc_r skips it)",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: size >= 2^31, size - request positive (_malloc_r would split it)",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 1,
+    "get": "0x2003b368",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: size >= 2^31, size - request positive (_malloc_r would split it)",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: size not a multiple of 4",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 1,
+    "get": "0x2003b368",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: size not a multiple of 4",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: size < 12",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 1,
+    "get": "0x2003b768",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: size < 12",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: chunk runs past the arena end",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 1,
+    "get": "0x2005c968",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: chunk runs past the arena end",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: pointer below the arena",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 0,
+    "get": "0x0",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: pointer below the arena",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: pointer at/after the arena end",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 0,
+    "get": "0x0",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: pointer at/after the arena end",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: misaligned pointer",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 0,
+    "get": "0x0",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: misaligned pointer",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: descending order",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 1,
+    "get": "0x2003b368",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: descending order",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: overlapping chunks",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 1,
+    "get": "0x2003b468",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: overlapping chunks",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: cycle back to the head",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 0,
+    "get": "0x0",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: cycle back to the head",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F malformed: next pointer outside RAM",
+   "ok": true,
+   "info": true,
+   "detail": {
+    "fits": 0,
+    "get": "0x0",
+    "fatal_branch": false
+   }
+  },
+  {
+   "name": "malformed, A2G refuses: next pointer outside RAM",
+   "ok": true,
+   "detail": "{'fits': 0, 'get': '0x0', 'allocator_entered': 0}"
+  },
+  {
+   "name": "A2F defect reproduced: a corrupt size >= 2^31 + request passes the unsigned A2F check, _malloc_r (subs/bmi at 0x60150c78) skips the chunk, operator new takes its fatal branch (A2G refuses this list)",
+   "ok": true,
+   "detail": "{'fatal_branch': True}"
+  },
+  {
+   "name": "get: one _malloc_r call, then the same object (magic set, zeroed body)",
+   "ok": true,
+   "detail": "{'p': '0x2003bb68', 'allocator_entered': 1}"
+  },
+  {
+   "name": "get: 8-byte aligned object inside the fitting chunk",
+   "ok": true,
+   "detail": "0x2003bb68"
+  },
+  {
+   "name": "get: no chunk fits (4 B short) -> NULL, allocator never entered, heap bytes unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A2F: heap changed before the check -> refused, no allocator call, no fatal branch",
+   "ok": true,
+   "detail": "{'get': '0x0'}"
+  },
+  {
+   "name": "A2F: heap changed between the check and the allocator call -> operator new takes its fatal branch (the A2F race, reproduced by injection)",
+   "ok": true,
+   "detail": "{'get': '0x0', 'fatal_branch': True}"
+  },
+  {
+   "name": "A2F: free between check and allocation (chunk grows) -> allocation succeeds, no fatal",
+   "ok": true,
+   "detail": "0x2003b368"
+  },
+  {
+   "name": "A2G: heap changed before the check -> refused, no allocator call, no fatal branch",
+   "ok": true,
+   "detail": "{'get': '0x0'}"
+  },
+  {
+   "name": "A2G: heap changed between the check and the allocator call -> _malloc_r returns NULL, genesis_audio_get returns NULL, errno = ENOMEM, no fatal branch",
+   "ok": true,
+   "detail": "{'get': '0x0', 'errno': 12, 'word0': 0}"
+  },
+  {
+   "name": "A2G: free between check and allocation (chunk grows) -> allocation succeeds, no fatal",
+   "ok": true,
+   "detail": "0x2003b368"
+  },
+  {
+   "name": "A2G: random corruption injected while the check walks the list (200 seeds; seeds that draw an empty list are skipped) -> refused or allocated, never the fatal branch and never a fault",
+   "ok": true,
+   "detail": "{'ok': 127, 'refused': 66, 'corruption_fired': 193, 'cases': 193}"
+  }
+ ],
+ "stats": {
+  "cases": 3000,
+  "fits": 2573,
+  "refused": 427,
+  "native_ok": 2673,
+  "native_null": 327,
+  "sbrk_only": 100
+ },
+ "passed": 26,
+ "total": 26
+}

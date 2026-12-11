@@ -1,0 +1,38 @@
+hooks: fw_operator_new, _malloc_r (extension callers recorded as allocations), cfw_genesis_tick, genesis_audio_step, cfw_edit_begin, genesis_midi_apply_ex
+stock import: 369 fw_operator_new calls; free list {'chunks': 15, 'bytes': 60232, 'largest': 54108}
+PASS fixtures imported by the stock importer: {'a2e_imp_mono': 0, 'a2e_ramp_mono': 1, 'a2e_ramp_st': 3, 'a2e_rhy_clean': 5, 'a2e_rhy_hard': 7, 'a2e_rhy_st': 9}
+project tempo 120.0 BPM; empty pool slot 11
+PASS Genesis open, UI object found: 0x2004d6d8
+PASS Lab+ reaches the Audio lab (lab 7) through the stock button path: 7
+PASS Shift+Turn reaches the "Sample" parameter (Seed and Scale hidden in this lab)
+PASS Sample parameter selects the pool slot of a2e_rhy_clean: 5 shows ['6 a2e_rhy_clean']
+PASS Click starts a bounded analysis: RUN for ceil(limit/1024) ticks of 4 x 256 frames, then the preview: limit 88200 frames, 87 RUN ticks, pos [0, 1024, 2048, 3072]..88064, 42 emulated ms (emulator tick rate, not device time)
+PASS exactly one Audio lab allocation (_malloc_r 1256 B from the extension, thread mode, after the pre-check): [(1256, '0x6019b364', 0)] -> 0x2004e368; free list before {'chunks': 14, 'bytes': 56928, 'largest': 54108} after {'chunks': 14, 'bytes': 55664, 'largest': 54108}
+PASS preview events equal the S1 engine reference (tick, note, velocity, duration): 7 events; first [(960, 60, 110, 0, 0, 480), (1920, 60, 110, 0, 0, 480), (2880, 60, 110, 0, 0, 480)]
+PASS preview isolation: destination steps unchanged, no native edit, no Apply executed: edits 0 applies 0
+PASS explicit Apply confirmation through the shared Apply path (offline boundary at genesis_midi_apply_ex returns OCCUPIED; native writer never runs): Bottom -> "Replace?" confirm, Back -> "Replace cancelled": confirm ('CONFIRM', True), after Back ('PREV', True), boundary calls [(8, 7)], handed events = preview True
+PASS Back leaves the preview without modification
+PASS progress: "Analyzing" with a rising percentage and "Back: cancel" drawn while running; result unchanged by pacing: percent drawn [1, 2, 3, 4, 5, 6, 8, 9]..; real steps 87, held 66584
+PASS Back during analysis cancels it (state CFG, "Cancelled", session CANCELLED, no allocation): RUN at pos 8192/88200 -> CFG, phase CANCELLED
+PASS input other than Back is swallowed while running (Click, Lab+, Bottom, turns: no change): state/lab/slot while running ('RUN', 7, 9)
+PASS read failure: empty pool slot -> "No sample", error state, no analysis, no allocation: ERR
+PASS invalidation: source entry changed mid-analysis -> "Sample changed", error state, session ERR_CHANGED: RUN -> ERR, phase ERR_CHANGED
+PASS exit during analysis: Back (cancel) then Back leaves Genesis; destination unchanged, no edit/Apply: view mode 7 -> 0
+PASS re-entering Genesis keeps the Audio lab, the Sample choice and the one session object: 0x2004d6d8
+PASS repeated analyses: every fixture matches the reference (preview, or "No onsets" when none): {'a2e_imp_mono': {'ok': True, 'slot': 0, 'state': 'ERR', 'events': 0, 'expected': 0}, 'a2e_ramp_mono': {'ok': True, 'slot': 1, 'state': 'PREV', 'events': 6, 'expected': 6}, 'a2e_ramp_st': {'ok': True, 'slot': 3, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_clean': {'ok': True, 'slot': 5, 'state': 'PREV', 'events': 7, 'expected': 7}, 'a2e_rhy_hard': {'ok': True, 'slot': 7, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_st': {'ok': True, 'slot': 9, 'state': 'PREV', 'events': 7, 'expected': 7}}
+PASS repeated analyses reuse the one session object (no further allocation): 0
+PASS native stock import while the session is cancelled and Genesis is closed: the session neither runs nor reads PCM (phase CANCELLED, position frozen): phase CANCELLED -> CANCELLED, pos 5120 -> 5120; new pool entries {11: 'a2e_rhy_clean', 12: 'a2e_rhy_clean'}; existing entries whose identity changed: none
+INFO native import effect: pool/entries 0x2001b12c/0x804d52b4 -> 0x2001b12c/0x804d52b4; new pool slots [11, 12]; text drawn during the import flow ['Project', 'Back', 'Play', 'Perform', '16', 'Track Length', 'Forward', 'Play Mode', 'Pattern 1', 'Live Rec', 'Menu', 'File', 'Samples', 'LFO', 'Matrix', 'Genesis', 'Synths', 'Scales', 'View Sample Pool', 'Load Sample Pack', 'Load Files or Folders', 'Delete Unused Samples', 'Slice', 'SD/Samples', '/..', 'a2e_imp_mono.wav', 'a2e_ramp_mono.wav', 'a2e_ramp_st.wav', 'a2e_rhy_clean.wav', 'a2e_rhy_hard.wav', 'Memory 6%', 'Load Wav', 'Select Sample Folder', 'Six hot', '<Add New Folder>', 'Loading samples', 'Memory 7%']
+PASS after the native import every fixture and the newly imported entry are bound at begin and match the reference; same session object, no further allocation: {'a2e_imp_mono': {'ok': True, 'slot': 0, 'state': 'ERR', 'events': 0, 'expected': 0}, 'a2e_ramp_mono': {'ok': True, 'slot': 1, 'state': 'PREV', 'events': 6, 'expected': 6}, 'a2e_ramp_st': {'ok': True, 'slot': 3, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_clean': {'ok': True, 'slot': 5, 'state': 'PREV', 'events': 7, 'expected': 7}, 'a2e_rhy_hard': {'ok': True, 'slot': 7, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_st': {'ok': True, 'slot': 9, 'state': 'PREV', 'events': 7, 'expected': 7}, 'new entry (a2e_rhy_clean re-imported)': {'ok': True, 'slot': 11, 'state': 'PREV', 'events': 7, 'expected': 7}}
+PASS the Audio lab object came from _malloc_r(_impure_ptr, 1256) called by the extension, not from operator new: [(1256, '0x6019b364', 0, '0x200015ec')]
+PASS Audio lab allocations over the whole experiment: 1: 1
+PASS every fw_operator_new / malloc call after boot ran in thread mode (IPSR 0): 547 operator new, 683 malloc; non-thread: 0
+PASS no native edit and no Apply over the whole experiment: edits 0 applies 0
+PASS destination MIDI track unchanged: track 8
+PASS source PCM byte-identical (SHA-256 over every fixture channel)
+PASS native "Delete Unused Samples" while the session is cancelled and Genesis is closed: the stock firmware removes pool entries; the session neither runs nor reads PCM (phase CANCELLED, position frozen): phase CANCELLED -> CANCELLED, pos 5120 -> 5120; entries before [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], after [0]; removed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]; changed in place []
+PASS after the native deletion every former fixture slot gives "No sample" (no analysis started) or analyses the entry now in it; never the deleted PCM; same session object, no allocation: {0: {'ok': True, 'slot': 0, 'was': 'a2e_imp_mono', 'now': 'a2e_imp_mono', 'want': 'a2e_imp_mono (0 events)', 'state': 'ERR', 'events': 0}, 1: {'ok': True, 'slot': 1, 'was': 'a2e_ramp_mono', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 3: {'ok': True, 'slot': 3, 'was': 'a2e_ramp_st', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 5: {'ok': True, 'slot': 5, 'was': 'a2e_rhy_clean', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 7: {'ok': True, 'slot': 7, 'was': 'a2e_rhy_hard', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 9: {'ok': True, 'slot': 9, 'was': 'a2e_rhy_st', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 11: {'ok': True, 'slot': 11, 'was': 'a2e_rhy_clean', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 12: {'ok': True, 'slot': 12, 'was': 'a2e_rhy_clean', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}}
+PASS emulator still running, no fault: None
+cfw_genesis_tick calls observed: 1270536; free list at end {'chunks': 15, 'bytes': 55628, 'largest': 54108}; display command log 42609 entries (cap 2000000)
+31/31 passed
+EXIT=0

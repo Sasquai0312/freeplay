@@ -1,0 +1,46 @@
+PASS native major contains C major
+PASS native minor rejects C major
+PASS C minor quality is outside C major
+PASS C minor quality fits C minor
+PASS voices: C major root is in C minor but the chord is not
+PASS chromatic accepts C major
+PASS D tonic rejects a C major chord
+PASS D tonic accepts a D major chord
+PASS 13 slow seed step on all seven labs: lab 6 seed 49
+PASS 9 fast positive seed step: 49 -> 1050
+PASS 9 direction change is a single step: 1049
+PASS 9 fast negative seed step: 49
+PASS 12 acceleration resets after a pause: 50
+PASS moderate gap steps by 10: 61
+PASS fast gap steps by 100: 162
+PASS seed edit leaves the native step: (None, None)
+PASS seed edit leaves the committed register prefix
+PASS 11 seed clamps at 65535: 65535
+PASS 11 seed stays at 65535: 65535
+PASS 11 seed clamps at 0
+PASS other parameters stay single-step: (70, 68)
+PASS shift turn changes parameter and not the seed: (0, 4)
+PASS 14 generate uses the selected seed: (101, 71, 71, 1)
+PASS generate leaves native harmonic bytes: ((0, 0, 0), (0, 0, 0))
+PASS seed edit and generate leave the step: (None, None)
+PASS 14 regenerate still changes the seed and previews: (101, 17700, ['Preview Melody', 'Genesis', 'MIDI ok', 'Preview', 'Melody', '13'])
+PASS 1 filter off allows a conflicting custom scale: (1, ['Preview Chords', 'Genesis', 'MIDI ok', 'Preview'], (2, 0, 0), (2, 0, 0))
+PASS 5 native source inherits major: (0, 1, 60)
+PASS 2 filter on and a matching inherited scale previews: (1, 1, (2, 0, 1), (2, 0, 1))
+PASS 3 filter on rejects a conflicting custom scale: (2, 0, ['Scale mismatch', 'Genesis', 'MIDI ok', 'Chords', 'trk', '9'], (2, 0, 1), (2, 0, 1))
+PASS 4 a different tonic is a mismatch when the filter is on: ['Scale mismatch', 'Genesis', 'MIDI ok', 'Chords']
+PASS 4 a matching tonic previews: (1, 62)
+PASS fixed major is outside C minor: ['Scale mismatch', 'Genesis', 'MIDI ok', 'Chords']
+PASS fixed minor fits C minor: (1, ['Preview Chords', 'Genesis', 'MIDI ok', 'Preview'])
+PASS 6 custom scale is independent while the filter is off: ((26, 0, 0), (26, 0, 0))
+PASS unmapped native scale is not inherited: (2, ['Scale mismatch', 'Genesis', 'MIDI ok', 'Chords'], (26, 0, 0), (26, 0, 0))
+PASS re-entry inherits again
+PASS 8 an explicit root edit selects Custom and keeps the project: (1, 61, (2, 0, 1))
+PASS melody ignores the chord filter: 1
+PASS 16 recovery lock survives seed edits: ['Recovery required', 'Genesis', 'MIDI ok', 'MAY DIFFER']
+PASS 15 preview starts from the inherited scale: (0, 1, 60)
+PASS 15 exact preview apply: (0, [(0, 60, 3), (8, 67, 3)], [(0, 60, 3), (8, 67, 3)], (2, 0, 1), (2, 0, 1))
+PASS 14 chord lab seed also accelerates: (17701, 18702)
+PASS 14 generate after an accelerated seed leaves the project: (1, (2, 0, 1), (2, 0, 1))
+44/44 passed
+EXIT=0

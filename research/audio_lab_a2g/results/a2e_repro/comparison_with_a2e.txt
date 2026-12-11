@@ -1,0 +1,6 @@
+A2G reproduction of the A2E firmware-backed experiment vs committed research/audio_lab_a2e/results/a2e_vdev_results.json
+checks: committed 33/33, reproduced 33/33
+check names and order identical: True
+check details identical: True
+ppf_sha256 identical: True b2150cebc8d5744bbcaaa280301ed550c9d66a5db8abb18e874fe0a1334c9121
+fields that differ: ['ppf', 'wall_s'] (path and host wall time only)

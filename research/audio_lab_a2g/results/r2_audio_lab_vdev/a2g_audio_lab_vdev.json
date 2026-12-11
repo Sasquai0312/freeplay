@@ -1,0 +1,294 @@
+{
+ "ppf": "/tmp/a2g-build/F6g/PlayPlus_FreePlay_01.ppf",
+ "ppf_sha256": "0aea691934046b6f4dcc8bddb8e7903a2f5177fc58cbcd4712735948c5535e6e",
+ "tempo": 120.0,
+ "pacing_note": "progress/cancel/invalidation/exit cases pace genesis_audio_step (one real call per 60 emulated ms; held calls return GA_RUN without processing)",
+ "checks": [
+  {
+   "name": "fixtures imported by the stock importer",
+   "ok": true,
+   "detail": "{'a2e_imp_mono': 0, 'a2e_ramp_mono': 1, 'a2e_ramp_st': 3, 'a2e_rhy_clean': 5, 'a2e_rhy_hard': 7, 'a2e_rhy_st': 9}"
+  },
+  {
+   "name": "Genesis open, UI object found",
+   "ok": true,
+   "detail": "0x2004d6d8"
+  },
+  {
+   "name": "Lab+ reaches the Audio lab (lab 7) through the stock button path",
+   "ok": true,
+   "detail": "7"
+  },
+  {
+   "name": "Shift+Turn reaches the \"Sample\" parameter (Seed and Scale hidden in this lab)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Sample parameter selects the pool slot of a2e_rhy_clean",
+   "ok": true,
+   "detail": "5 shows ['6 a2e_rhy_clean']"
+  },
+  {
+   "name": "Click starts a bounded analysis: RUN for ceil(limit/1024) ticks of 4 x 256 frames, then the preview",
+   "ok": true,
+   "detail": "limit 88200 frames, 87 RUN ticks, pos [0, 1024, 2048, 3072]..88064, 42 emulated ms (emulator tick rate, not device time)"
+  },
+  {
+   "name": "exactly one Audio lab allocation (_malloc_r 1256 B from the extension, thread mode, after the pre-check)",
+   "ok": true,
+   "detail": "[(1256, '0x6019b364', 0)] -> 0x2004e368; free list before {'chunks': 14, 'bytes': 56928, 'largest': 54108} after {'chunks': 14, 'bytes': 55664, 'largest': 54108}"
+  },
+  {
+   "name": "preview events equal the S1 engine reference (tick, note, velocity, duration)",
+   "ok": true,
+   "detail": "7 events; first [(960, 60, 110, 0, 0, 480), (1920, 60, 110, 0, 0, 480), (2880, 60, 110, 0, 0, 480)]"
+  },
+  {
+   "name": "preview isolation: destination steps unchanged, no native edit, no Apply executed",
+   "ok": true,
+   "detail": "edits 0 applies 0"
+  },
+  {
+   "name": "explicit Apply confirmation through the shared Apply path (offline boundary at genesis_midi_apply_ex returns OCCUPIED; native writer never runs): Bottom -> \"Replace?\" confirm, Back -> \"Replace cancelled\"",
+   "ok": true,
+   "detail": "confirm ('CONFIRM', True), after Back ('PREV', True), boundary calls [(8, 7)], handed events = preview True"
+  },
+  {
+   "name": "Back leaves the preview without modification",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress: \"Analyzing\" with a rising percentage and \"Back: cancel\" drawn while running; result unchanged by pacing",
+   "ok": true,
+   "detail": "percent drawn [1, 2, 3, 4, 5, 6, 8, 9]..; real steps 87, held 66584"
+  },
+  {
+   "name": "Back during analysis cancels it (state CFG, \"Cancelled\", session CANCELLED, no allocation)",
+   "ok": true,
+   "detail": "RUN at pos 8192/88200 -> CFG, phase CANCELLED"
+  },
+  {
+   "name": "input other than Back is swallowed while running (Click, Lab+, Bottom, turns: no change)",
+   "ok": true,
+   "detail": "state/lab/slot while running ('RUN', 7, 9)"
+  },
+  {
+   "name": "read failure: empty pool slot -> \"No sample\", error state, no analysis, no allocation",
+   "ok": true,
+   "detail": "ERR"
+  },
+  {
+   "name": "invalidation: source entry changed mid-analysis -> \"Sample changed\", error state, session ERR_CHANGED",
+   "ok": true,
+   "detail": "RUN -> ERR, phase ERR_CHANGED"
+  },
+  {
+   "name": "exit during analysis: Back (cancel) then Back leaves Genesis; destination unchanged, no edit/Apply",
+   "ok": true,
+   "detail": "view mode 7 -> 0"
+  },
+  {
+   "name": "re-entering Genesis keeps the Audio lab, the Sample choice and the one session object",
+   "ok": true,
+   "detail": "0x2004d6d8"
+  },
+  {
+   "name": "repeated analyses: every fixture matches the reference (preview, or \"No onsets\" when none)",
+   "ok": true,
+   "detail": "{'a2e_imp_mono': {'ok': True, 'slot': 0, 'state': 'ERR', 'events': 0, 'expected': 0}, 'a2e_ramp_mono': {'ok': True, 'slot': 1, 'state': 'PREV', 'events': 6, 'expected': 6}, 'a2e_ramp_st': {'ok': True, 'slot': 3, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_clean': {'ok': True, 'slot': 5, 'state': 'PREV', 'events': 7, 'expected': 7}, 'a2e_rhy_hard': {'ok': True, 'slot': 7, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_st': {'ok': True, 'slot': 9, 'state': 'PREV', 'events': 7, 'expected': 7}}"
+  },
+  {
+   "name": "repeated analyses reuse the one session object (no further allocation)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "native stock import while the session is cancelled and Genesis is closed: the session neither runs nor reads PCM (phase CANCELLED, position frozen)",
+   "ok": true,
+   "detail": "phase CANCELLED -> CANCELLED, pos 5120 -> 5120; new pool entries {11: 'a2e_rhy_clean', 12: 'a2e_rhy_clean'}; existing entries whose identity changed: none"
+  },
+  {
+   "name": "after the native import every fixture and the newly imported entry are bound at begin and match the reference; same session object, no further allocation",
+   "ok": true,
+   "detail": "{'a2e_imp_mono': {'ok': True, 'slot': 0, 'state': 'ERR', 'events': 0, 'expected': 0}, 'a2e_ramp_mono': {'ok': True, 'slot': 1, 'state': 'PREV', 'events': 6, 'expected': 6}, 'a2e_ramp_st': {'ok': True, 'slot': 3, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_clean': {'ok': True, 'slot': 5, 'state': 'PREV', 'events': 7, 'expected': 7}, 'a2e_rhy_hard': {'ok': True, 'slot': 7, 'state': 'PREV', 'events': 2, 'expected': 2}, 'a2e_rhy_st': {'ok': True, 'slot': 9, 'state': 'PREV', 'events': 7, 'expected': 7}, 'new entry (a2e_rhy_clean re-imported)': {'ok': True, 'slot': 11, 'state': 'PREV', 'events': 7, 'expected': 7}}"
+  },
+  {
+   "name": "the Audio lab object came from _malloc_r(_impure_ptr, 1256) called by the extension, not from operator new",
+   "ok": true,
+   "detail": "[(1256, '0x6019b364', 0, '0x200015ec')]"
+  },
+  {
+   "name": "Audio lab allocations over the whole experiment: 1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "every fw_operator_new / malloc call after boot ran in thread mode (IPSR 0)",
+   "ok": true,
+   "detail": "547 operator new, 683 malloc; non-thread: 0"
+  },
+  {
+   "name": "no native edit and no Apply over the whole experiment",
+   "ok": true,
+   "detail": "edits 0 applies 0"
+  },
+  {
+   "name": "destination MIDI track unchanged",
+   "ok": true,
+   "detail": "track 8"
+  },
+  {
+   "name": "source PCM byte-identical (SHA-256 over every fixture channel)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "native \"Delete Unused Samples\" while the session is cancelled and Genesis is closed: the stock firmware removes pool entries; the session neither runs nor reads PCM (phase CANCELLED, position frozen)",
+   "ok": true,
+   "detail": "phase CANCELLED -> CANCELLED, pos 5120 -> 5120; entries before [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], after [0]; removed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]; changed in place []"
+  },
+  {
+   "name": "after the native deletion every former fixture slot gives \"No sample\" (no analysis started) or analyses the entry now in it; never the deleted PCM; same session object, no allocation",
+   "ok": true,
+   "detail": "{0: {'ok': True, 'slot': 0, 'was': 'a2e_imp_mono', 'now': 'a2e_imp_mono', 'want': 'a2e_imp_mono (0 events)', 'state': 'ERR', 'events': 0}, 1: {'ok': True, 'slot': 1, 'was': 'a2e_ramp_mono', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 3: {'ok': True, 'slot': 3, 'was': 'a2e_ramp_st', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 5: {'ok': True, 'slot': 5, 'was': 'a2e_rhy_clean', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 7: {'ok': True, 'slot': 7, 'was': 'a2e_rhy_hard', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 9: {'ok': True, 'slot': 9, 'was': 'a2e_rhy_st', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 11: {'ok': True, 'slot': 11, 'was': 'a2e_rhy_clean', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}, 12: {'ok': True, 'slot': 12, 'was': 'a2e_rhy_clean', 'now': None, 'want': 'No sample', 'state': 'ERR', 'events': 0}}"
+  },
+  {
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": "None"
+  }
+ ],
+ "passed": 31,
+ "total": 31,
+ "native_import": {
+  "pool_before": [
+   536981804,
+   2152551092
+  ],
+  "pool_after": [
+   536981804,
+   2152551092
+  ],
+  "new_entries": {
+   "11": "a2e_rhy_clean",
+   "12": "a2e_rhy_clean"
+  },
+  "new_fixture_entry": [
+   11,
+   12
+  ],
+  "filled_before": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "names_before": {
+   "0": "a2e_imp_mono",
+   "1": "a2e_ramp_mono",
+   "2": "a2e_ramp_mono",
+   "3": "a2e_ramp_st",
+   "4": "a2e_ramp_st",
+   "5": "a2e_rhy_clean",
+   "6": "a2e_rhy_clean",
+   "7": "a2e_rhy_hard",
+   "8": "a2e_rhy_hard",
+   "9": "a2e_rhy_st",
+   "10": "a2e_rhy_st"
+  },
+  "drawn": [
+   "Project",
+   "Back",
+   "Play",
+   "Perform",
+   "16",
+   "Track Length",
+   "Forward",
+   "Play Mode",
+   "Pattern 1",
+   "Live Rec",
+   "Menu",
+   "File",
+   "Samples",
+   "LFO",
+   "Matrix",
+   "Genesis",
+   "Synths",
+   "Scales",
+   "View Sample Pool",
+   "Load Sample Pack",
+   "Load Files or Folders",
+   "Delete Unused Samples",
+   "Slice",
+   "SD/Samples",
+   "/..",
+   "a2e_imp_mono.wav",
+   "a2e_ramp_mono.wav",
+   "a2e_ramp_st.wav",
+   "a2e_rhy_clean.wav",
+   "a2e_rhy_hard.wav",
+   "Memory 6%",
+   "Load Wav",
+   "Select Sample Folder",
+   "Six hot",
+   "<Add New Folder>",
+   "Loading samples",
+   "Memory 7%"
+  ],
+  "delete_unused": {
+   "before": {
+    "0": "a2e_imp_mono",
+    "1": "a2e_ramp_mono",
+    "2": "a2e_ramp_mono",
+    "3": "a2e_ramp_st",
+    "4": "a2e_ramp_st",
+    "5": "a2e_rhy_clean",
+    "6": "a2e_rhy_clean",
+    "7": "a2e_rhy_hard",
+    "8": "a2e_rhy_hard",
+    "9": "a2e_rhy_st",
+    "10": "a2e_rhy_st",
+    "11": "a2e_rhy_clean",
+    "12": "a2e_rhy_clean"
+   },
+   "after": {
+    "0": "a2e_imp_mono"
+   },
+   "drawn": [
+    "Menu",
+    "Project",
+    "Back",
+    "Play",
+    "Perform",
+    "File",
+    "Samples",
+    "LFO",
+    "Matrix",
+    "Genesis",
+    "Synths",
+    "Scales",
+    "View Sample Pool",
+    "Load Sample Pack",
+    "Load Files or Folders",
+    "Delete Unused Samples",
+    "Slice",
+    "Deleting samples",
+    "Live Rec",
+    "16",
+    "Track Length",
+    "Forward",
+    "Play Mode",
+    "Pattern 1"
+   ]
+  }
+ }
+}

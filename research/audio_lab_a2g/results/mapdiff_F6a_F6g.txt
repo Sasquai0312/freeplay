@@ -1,0 +1,5 @@
+extension 63228 -> 63256 (+28 B); budget 260 -> 232; cave 15910 -> 15910
+ delta   base   cand region symbol
+   +20     84    104 ext   genesis_heap_fits
+    +8     76     84 ext   genesis_audio_get
+sum of symbol deltas: ext +28, cave +0

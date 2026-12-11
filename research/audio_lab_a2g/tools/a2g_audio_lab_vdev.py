@@ -5,7 +5,11 @@ codegen). Emulator-only evidence. Derived from research/audio_lab_a2f/tools/a2f_
 only changes: the Audio lab allocation is now _malloc_r(_impure_ptr, 1256) called from the CFW
 extension, so _malloc_r entries whose caller lies in the extension window are recorded as allocations
 (operator new calls are recorded as before), one check that the session object came from that path,
-and the snapshot/output names.
+two authentic native pool changes while a cancelled session exists (§14): a stock import (then every
+fixture and the new entry are re-analysed) and the stock "Delete Unused Samples" (then every former
+fixture slot is re-analysed), and the snapshot/output names. Menus are reached with single encoder
+detents (menus remember their row), and the display-command log cap is raised so late text checks see
+the screen.
 
 Drives the real UI only (pads, buttons, encoder) through the stock main loop:
   stock import of the A2E fixtures -> Menu > Genesis -> Lab+ to "Audio" -> choose the Sample slot
@@ -18,7 +22,8 @@ afterwards), leaving Genesis from a running analysis, repeated analyses of every
 lab allocation in total, thread-mode allocation audit, source PCM untouched.
 
 Native Apply never executes. Never writes PCM. The only emulator memory written by the harness is
-the pool entry frame count during the invalidation case (restored). Progress, cancel, invalidation and
+the pool entry frame count during the invalidation case (restored). The stock deletion runs on the
+virtual card's synthetic fixtures, after the PCM audit. Progress, cancel, invalidation and
 exit cases pace genesis_audio_step (one real call per 60 emulated ms) so the RUN state lasts long
 enough to draw and to receive input; paced results are checked equal to unpaced ones.
 
@@ -50,6 +55,7 @@ BOOT_MS = 23000
 FIXTURES = ['a2e_imp_mono', 'a2e_ramp_mono', 'a2e_ramp_st', 'a2e_rhy_clean', 'a2e_rhy_hard', 'a2e_rhy_st']
 BTN_BACK, BTN_TOP, BTN_BOT, BTN_CLICK = 7, 0, 3, 6
 LAB_AUDIO = 7
+MENU_SAMPLES_DELETE_UNUSED = 3  # Samples submenu: View Sample Pool, Load Sample Pack, Load Files or Folders, Delete Unused
 ST = {0: 'CFG', 1: 'PREV', 2: 'ERR', 3: 'CONFIRM', 4: 'RUN'}
 OFF_ST, OFF_LAB, OFF_TRACK, OFF_LEN, OFF_DENS, OFF_GATE, OFF_ROOT = 4, 5, 7, 8, 9, 10, 11
 OFF_VMIN, OFF_VMAX, OFF_NEV, OFF_EVENTS = 14, 15, 29, 464
@@ -128,6 +134,7 @@ def main():
     import flows
     h = H(a.ppf, snap)
     d, s, vp = h.d, h.d.s, h.vp
+    vp.eve.max_log = 2_000_000  # the 20 000 default fills before the import case; marks then see no text
 
     allocs, mallocs, edits, applies, ticks = [], [], [0], [0], [0]
     ext_mallocs = []                              # (size, lr, ipsr, reent) for _malloc_r called from the extension
@@ -239,8 +246,12 @@ def main():
     check('Shift+Turn reaches the "Sample" parameter (Seed and Scale hidden in this lab)', found)
 
     def choose(slot):
-        cur = h.u8(OFF_ASRC)
-        h.turns(slot - cur)
+        # focus() trusts redrawn text; a turn that lands on another parameter leaves ASRC unchanged
+        for _ in range(3):
+            h.turns(slot - h.u8(OFF_ASRC))
+            if h.u8(OFF_ASRC) == slot:
+                break
+            h.focus('Sample', limit=60)
         return h.u8(OFF_ASRC)
 
     def progress_of(seen):
@@ -294,7 +305,18 @@ def main():
         return GA_PHASES[vp.mu.mem_read(vp.r32(base + OFF_AUDIO) + 33, 1)[0]]
 
     def reenter_audio_lab():
-        h.open_genesis()
+        """h.open_genesis, but reaching the menu top with single detents (see stock_import)."""
+        flows.close_menu(s)
+        vp.w32(h.d.sel + 0x0C, 1 << g5c2_interact.MIDI)
+        flows.open_menu(s)
+        s.run_ms(180)
+        for _ in range(24):
+            s.turn(-1, after_ms=60)
+        for _ in range(g5c2_interact.MENU_GENESIS):
+            s.turn(1, after_ms=120)
+        s.tap(flows.BTN_ENTER, after_ms=350)
+        s.run_ms(250)
+        h.ui()
         for _ in range(10):
             if h.u8(OFF_LAB) == LAB_AUDIO:
                 break
@@ -425,19 +447,103 @@ def main():
     n_alloc = len(allocs)
     reps = {}
     for n in FIXTURES:
-        choose(slots[n]['slot'])
+        got = choose(slots[n]['slot'])
         r = analyse()
         e = expected(n)
-        ok = r['events'] == e and (r['state'] == 'PREV' if e else r['state'] == 'ERR' and 'No onsets' in r['toasts'])
-        reps[n] = dict(ok=ok, state=r['state'], events=len(r['events']), expected=len(e))
+        ok = got == slots[n]['slot'] and r['events'] == e and (
+            r['state'] == 'PREV' if e else r['state'] == 'ERR' and 'No onsets' in r['toasts'])
+        reps[n] = dict(ok=ok, slot=got, state=r['state'], events=len(r['events']), expected=len(e))
         h.tap(BTN_BACK)
     check('repeated analyses: every fixture matches the reference (preview, or "No onsets" when none)',
           all(v['ok'] for v in reps.values()), reps)
     check('repeated analyses reuse the one session object (no further allocation)', len(allocs) == n_alloc,
           len(allocs) - n_alloc)
 
+    # ---- authentic native pool change while a cancelled session exists (A2G §14) ------------------
+    choose(slots['a2e_rhy_st']['slot'])
+    start_paced(60, 200)
+    press(BTN_BACK)
+    s.run_ms(150)
+    pacer['k'] = 0
+    ph0, pos0 = phase(), vp.r32(sess + 20)
+    press(BTN_BACK)
+    s.run_ms(400)
+    left = h.wmode() != wm
+    ids0 = {n: (entry(slots[n]['slot'])['chans'], entry(slots[n]['slot'])['frames']) for n in FIXTURES}
+    n_ext = len(ext_mallocs)
+    def stock_import(idx):
+        """flows.load_samples for one file, but reaching the top of the menu and of the browser with
+        single detents: after Genesis use the menu remembers the Genesis row and one turn(-64) does
+        not reach the top, so flows.enter_item would enter Genesis instead of Samples."""
+        def enter(index, after_ms):
+            for _ in range(24):
+                s.turn(-1, after_ms=60)
+            for _ in range(index):
+                s.turn(1, after_ms=120)
+            s.tap(flows.BTN_ENTER, after_ms=after_ms)
+        flows.close_menu(s)
+        flows.open_menu(s)
+        enter(flows.MENU_SAMPLES, 400)
+        enter(flows.SAMPLES_LOAD_FILES, 800)
+        for _ in range(24):
+            s.turn(-1, after_ms=60)
+        for _ in range(idx + 1):
+            s.turn(1, after_ms=150)
+        s.tap(flows.BTN_SOFT3, after_ms=800)
+        s.tap(flows.BTN_ENTER, after_ms=800)
+        s.tap(flows.BTN_SOFT3, after_ms=500)
+        s.tap(flows.BTN_ENTER, after_ms=3000)
+        flows.close_menu(s)
+
+    filled0 = {i for i in range(SLOTS) if entry(i)['frames']}
+    pool0 = vp.r32(proj + PROJ_POOL), vp.r32(vp.r32(proj + PROJ_POOL) + POOL_ENTRIES)
+    m_imp = h.mark()
+    stock_import(FIXTURES.index('a2e_rhy_clean'))  # browser rows are the fixtures in name order
+    drawn = list(dict.fromkeys(t for t in h.since(m_imp) if t.strip()))
+    pool1 = vp.r32(proj + PROJ_POOL), vp.r32(vp.r32(proj + PROJ_POOL) + POOL_ENTRIES)
+    ids1 = {n: (entry(slots[n]['slot'])['chans'], entry(slots[n]['slot'])['frames']) for n in FIXTURES}
+    moved = sorted(n for n in FIXTURES if ids0[n] != ids1[n])
+    for n in FIXTURES:
+        slots[n].update(entry(slots[n]['slot']))
+    new_slot = sorted({i for i in range(SLOTS) if entry(i)['frames']} - filled0)
+    new_names = {i: entry(i)['name'] for i in new_slot}
+    new_fx = [i for i in new_slot if entry(i)['name'].lower().startswith('a2e_rhy_clean') and entry(i)['chans']]
+    check('native stock import while the session is cancelled and Genesis is closed: the session neither '
+          'runs nor reads PCM (phase CANCELLED, position frozen)',
+          ph0 == 'CANCELLED' and left and phase() == 'CANCELLED' and vp.r32(sess + 20) == pos0
+          and len(ext_mallocs) == n_ext and bool(new_fx),
+          f'phase {ph0} -> {phase()}, pos {pos0} -> {vp.r32(sess + 20)}; new pool entries {new_names}; '
+          f'existing entries whose identity changed: {moved or "none"}')
+    log(f'INFO native import effect: pool/entries {pool0[0]:#x}/{pool0[1]:#x} -> {pool1[0]:#x}/{pool1[1]:#x}; '
+        f'new pool slots {new_slot}; text drawn during the import flow {drawn[:40]}')
+    import_info = dict(pool_before=pool0, pool_after=pool1, new_entries=new_names, new_fixture_entry=new_fx,
+                       filled_before=sorted(filled0), names_before={i: entry(i)['name'] for i in sorted(filled0)},
+                       drawn=drawn)
+    reenter_audio_lab()
+    reps2 = {}
+    for n in FIXTURES:
+        got = choose(slots[n]['slot'])
+        r = analyse()
+        e = expected(n)
+        ok = got == slots[n]['slot'] and r['events'] == e and (
+            r['state'] == 'PREV' if e else r['state'] == 'ERR' and 'No onsets' in r['toasts'])
+        reps2[n] = dict(ok=ok, slot=got, state=r['state'], events=len(r['events']), expected=len(e))
+        h.tap(BTN_BACK)
+    if new_fx:
+        got = choose(new_fx[0])
+        r = analyse()
+        e = expected('a2e_rhy_clean')
+        reps2['new entry (a2e_rhy_clean re-imported)'] = dict(
+            ok=got == new_fx[0] and r['state'] == 'PREV' and r['events'] == e, slot=got, state=r['state'],
+            events=len(r['events']), expected=len(e))
+        h.tap(BTN_BACK)
+    check('after the native import every fixture and the newly imported entry are bound at begin and match the '
+          'reference; same session object, no further allocation',
+          all(v['ok'] for v in reps2.values()) and vp.r32(h.base + OFF_AUDIO) == sess and len(ext_mallocs) == n_ext,
+          reps2)
+
     # ---- global audits -----------------------------------------------------------------------------
-    audio_allocs = [x for x in allocs if x[0] == GA_SIZE]
+    audio_allocs = [x for x in allocs if x[0] == GA_SIZE and EXT_LO <= x[1] < EXT_HI]
     check('the Audio lab object came from _malloc_r(_impure_ptr, 1256) called by the extension, not from '
           'operator new', len(ext_mallocs) == 1 and ext_mallocs[0][0] == GA_SIZE and ext_mallocs[0][3] == vp.r32(0x200015E8)
           and ext_mallocs[0][2] == 0,
@@ -451,13 +557,75 @@ def main():
           f'edits {edits[0]} applies {applies[0]}')
     check('destination MIDI track unchanged', h.notes(64) == dest0, f'track {trk}')
     check('source PCM byte-identical (SHA-256 over every fixture channel)', pcm_hash() == pcm0)
+
+    # ---- authentic native deletion ("Delete Unused Samples") while a cancelled session exists (A2G §14).
+    # After the PCM audit: deleted entries' PCM is no longer the fixtures'. Virtual card, synthetic fixtures only.
+    choose(slots['a2e_rhy_st']['slot'])
+    start_paced(60, 200)
+    press(BTN_BACK)
+    s.run_ms(150)
+    pacer['k'] = 0
+    ph0, pos0 = phase(), vp.r32(sess + 20)
+    press(BTN_BACK)
+    s.run_ms(400)
+    left = h.wmode() != wm
+    pool_before = {i: (entry(i)['name'], entry(i)['chans'], entry(i)['frames']) for i in range(SLOTS)
+                   if entry(i)['frames']}
+    n_ext, n_alloc = len(ext_mallocs), len(allocs)
+    flows.close_menu(s)
+    flows.open_menu(s)
+    m_del = h.mark()
+    for index, after in ((flows.MENU_SAMPLES, 400), (MENU_SAMPLES_DELETE_UNUSED, 3000)):
+        for _ in range(24):
+            s.turn(-1, after_ms=60)
+        for _ in range(index):
+            s.turn(1, after_ms=120)
+        s.tap(flows.BTN_ENTER, after_ms=after)
+    flows.close_menu(s)
+    drawn_del = list(dict.fromkeys(t for t in h.since(m_del) if t.strip()))
+    pool_after = {i: (entry(i)['name'], entry(i)['chans'], entry(i)['frames']) for i in range(SLOTS)
+                  if entry(i)['frames']}
+    gone = sorted(set(pool_before) - set(pool_after))
+    replaced = sorted(i for i in pool_before if i in pool_after and pool_before[i] != pool_after[i])
+    check('native "Delete Unused Samples" while the session is cancelled and Genesis is closed: the stock firmware '
+          'removes pool entries; the session neither runs nor reads PCM (phase CANCELLED, position frozen)',
+          ph0 == 'CANCELLED' and left and phase() == 'CANCELLED' and vp.r32(sess + 20) == pos0
+          and len(ext_mallocs) == n_ext and 'Deleting samples' in drawn_del and bool(gone or replaced),
+          f'phase {ph0} -> {phase()}, pos {pos0} -> {vp.r32(sess + 20)}; entries before {sorted(pool_before)}, '
+          f'after {sorted(pool_after)}; removed {gone}; changed in place {replaced}')
+    reenter_audio_lab()
+    reps3 = {}
+    for i in sorted(set(v['slot'] for v in slots.values()) | set(new_fx)):
+        got = choose(i)
+        r = analyse()
+        now = entry(i)
+        fx_now = next((n for n in FIXTURES if now['frames'] and now['chans'] and now['name'].lower().startswith(n)),
+                      None)
+        if fx_now is None:
+            ok = r['state'] == 'ERR' and 'No sample' in r['toasts'] and not r['trace']
+            want = 'No sample'
+        else:
+            e = expected(fx_now)
+            ok = r['events'] == e and (r['state'] == 'PREV' if e else r['state'] == 'ERR' and 'No onsets' in r['toasts'])
+            want = f'{fx_now} ({len(e)} events)'
+        reps3[i] = dict(ok=ok and got == i, slot=got, was=pool_before.get(i, ('',))[0], now=now['name'] or None,
+                        want=want, state=r['state'], events=len(r['events']))
+        h.tap(BTN_BACK)
+    check('after the native deletion every former fixture slot gives "No sample" (no analysis started) or analyses the '
+          'entry now in it; never the deleted PCM; same session object, no allocation',
+          all(v['ok'] for v in reps3.values()) and vp.r32(h.base + OFF_AUDIO) == sess
+          and len(ext_mallocs) == n_ext and all(x[2] == 0 for x in allocs[n_alloc:]), reps3)
+    import_info['delete_unused'] = dict(before={i: v[0] for i, v in pool_before.items()},
+                                        after={i: v[0] for i, v in pool_after.items()}, drawn=drawn_del)
     check('emulator still running, no fault', not vp.stopped, vp.stopped)
-    log(f'cfw_genesis_tick calls observed: {ticks[0]}; free list at end {free_list(vp)}')
+    log(f'cfw_genesis_tick calls observed: {ticks[0]}; free list at end {free_list(vp)}; '
+        f'display command log {len(vp.eve.cmd_log)} entries (cap {vp.eve.max_log})')
     npass = sum(ok for _, ok, _ in results)
     log(f'{npass}/{len(results)} passed')
     json.dump(dict(ppf=a.ppf, ppf_sha256=hashlib.sha256(open(a.ppf, 'rb').read()).hexdigest(), tempo=tempo,
                    pacing_note="progress/cancel/invalidation/exit cases pace genesis_audio_step (one real call per 60 emulated ms; held calls return GA_RUN without processing)",
-                   checks=[dict(name=n, ok=o, detail=dt) for n, o, dt in results], passed=npass, total=len(results)),
+                   checks=[dict(name=n, ok=o, detail=dt) for n, o, dt in results], passed=npass, total=len(results),
+                   native_import=import_info),
               open(os.path.join(a.out, 'a2g_audio_lab_vdev.json'), 'w'), indent=1)
     open(os.path.join(a.out, 'a2g_audio_lab_vdev_console.txt'), 'w').write('\n'.join(log_lines) + '\n')
     return 0 if npass == len(results) else 1

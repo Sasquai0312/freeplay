@@ -1,0 +1,87 @@
+PASS open melody ['16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap euclid ['16', 'Lab', 'Euclid', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap arp ['16', 'Lab', 'Arp', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap turing ['16', 'Lab', 'Turing', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap markov ['16', 'Lab', 'Markov', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap mutate ['16', 'Lab', 'Mutate', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap chords ['16', 'Lab', 'Chords', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap audio (A2F: eighth lab) ['16', 'Lab', 'Audio', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS tap wrap to melody ['Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS back on turing 
+PASS focus phrase 
+PASS length floor 1 1
+PASS length ceiling is native (16, 16)
+PASS turing preview ['D3', 'G3', 'C#3', 'reg', '8', 'hits', '8', 'Bottom: Apply']
+PASS preview writes no notes 
+PASS repeat preview identical 
+PASS repeat preview writes no notes 
+PASS back from preview stays 
+PASS focus evolve 
+PASS edit invalidates preview 
+PASS markov is a direct lab 
+PASS markov discards turing proposal 
+PASS focus style 
+PASS style Step 0
+PASS style Motif 1
+PASS style Bass 2
+PASS style Expl 3
+PASS style Learn 4
+PASS empty learn ['pat', '16', 'Style', 'Learn', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen', 'ERR']
+PASS learn error shown ['trk', '9', 'len', '16', 'pat', '16', 'Style', 'Learn', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen', 'ERR']
+PASS learn did not publish 
+PASS error back stays 
+PASS preset after empty (0, 1, ['C3', 'hits', '13', 'Bottom: Apply'])
+PASS preset is not pending 
+PASS mutate is a direct lab 
+PASS mutate mode 2
+PASS focus rot 
+PASS signed rotate -1 -1
+PASS rotate floor -15
+PASS rotate ceiling 15
+PASS focus attr 
+PASS attr pitch bit 1
+PASS attr pitch+rhythm 3
+PASS attr all bits 
+PASS attr none 
+PASS pads protect 1 and 4 [18, 0, 0, 0, 0, 0, 0, 0]
+PASS pad clears step 1 
+PASS focus clear 
+PASS clear steps ['Now', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS reverse plus step blocked ['pat', '16', 'Rev', 'On', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen', 'ERR']
+PASS full grid no displacement ['C4', 'C4', 'C4', 'C4', 'C4', 'hits', '16', 'Bottom: Apply']
+PASS mutation preview writes no notes 
+PASS turing lab again 
+PASS phrase length 1 (1, 1, ['8', 'hits', '8', 'Bottom: Apply'])
+PASS len 128 clamped (16, 16)
+PASS len 0 becomes default or native 16
+PASS native 32 (32, 32, 32, 32, ['8', 'hits', '8', 'Bottom: Apply'])
+PASS page 32 1
+PASS native 64 (64, 64, 64, 64, ['8', 'hits', '8', 'Bottom: Apply'])
+PASS page 64 1
+PASS mutate lab for step 16 
+PASS step cursor page (16, 1)
+PASS protect step 16 [0, 0, 1, 0, 0, 0, 0, 0]
+PASS apply once ['16', 'Lab', 'Turing', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS apply advanced register 
+PASS second apply refused ['Generate first']
+PASS restore failure toast ['Lab', 'Turing', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen', 'LOCK']
+PASS restore sets recovery 
+PASS restore does not apply session 
+PASS restore dropped preview 
+PASS retry blocked ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen', 'LOCK']
+PASS error back keeps recovery 
+PASS second back leaves 
+PASS lock survives leave ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen', 'LOCK']
+PASS lab change cannot clear recovery ['Recovery required']
+PASS shift back keeps lock ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen', 'LOCK']
+PASS turing after unlock 
+PASS reset toast ['Now', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS reset changes register 
+PASS reset writes no notes 
+PASS reset is not apply 
+PASS lock visible 
+PASS returned to stock 
+PASS native length stops at 64 64
+PASS native 128 unavailable 64
+TOTAL 85 FAIL 0
+EXIT=0
