@@ -1,0 +1,34 @@
+diff --git a/cfw/targets/playplus-1.3.0/symbols.ld b/cfw/targets/playplus-1.3.0/symbols.ld
+index 133d8f0..0ed6db9 100644
+--- a/cfw/targets/playplus-1.3.0/symbols.ld
++++ b/cfw/targets/playplus-1.3.0/symbols.ld
+@@ -80,3 +80,6 @@ fw_inst_vt_sample      = 0x600892e4; /* sample instrument vtable */
+ fw_menu_build_cc       = 0x600e7cf9; /* (ctx, menu, channel): a channel's 8 CC rows (MIDI > CC Mapping) */
+ fw_step_toggle         = 0x600de6f1; /* (selection, track, step): as a step pad: default step + on, or off */
+ fw_chord_in_scale      = 0x6010d07d; /* (pair {scale, root pc}, note, chord id) -> 1 if every tone fits */
++fw_malloc_free_list    = 0x20039b54; /* newlib-nano __malloc_free_list (literal 0x60150cd8): {size, next} chunks, first fit */
++fw_heap_lo             = 0x2003b264; /* _sbrk initial heap end = end of .bss (literal 0x60171418) */
++fw_heap_hi             = 0x2005ca64; /* _sbrk limit (literal 0x601714a4) */
+diff --git a/cfw/targets/playplus-1.3.0/target.json b/cfw/targets/playplus-1.3.0/target.json
+index 3cf3d6d..4206983 100644
+--- a/cfw/targets/playplus-1.3.0/target.json
++++ b/cfw/targets/playplus-1.3.0/target.json
+@@ -19,7 +19,8 @@
+       ],
+       "include": [
+         ".",
+-        "../../../genesis/include"
++        "../../../genesis/include",
++        "../../src/sys"
+       ],
+       "symbols": [
+         "symbols.ld"
+@@ -265,6 +266,8 @@
+           "../../../genesis/engine/evolve.c",
+           "../../src/genesis_adapt.c",
+           "../../src/genesis_aeabi.c",
++          "../../../genesis/engine/al_rhythm.c",
++          "../../src/genesis_audio.c",
+           "../../src/genesis_ui.c"
+         ]
+       }

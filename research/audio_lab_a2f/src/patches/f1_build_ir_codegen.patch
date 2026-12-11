@@ -1,0 +1,52 @@
+diff --git a/cfw/tools/build.py b/cfw/tools/build.py
+index b5e62c2..9a064fd 100644
+--- a/cfw/tools/build.py
++++ b/cfw/tools/build.py
+@@ -43,15 +43,46 @@ def compile_image(tdir, img, bdir, key='sources'):
+     objs = []
+     inc = [f'-I{os.path.join(CFW, "src")}'] + [f'-I{os.path.normpath(os.path.join(tdir, d))}'
+                                                for d in img.get('include', ['.'])]
++    mode = os.environ.get('CFW_EXT_CODEGEN', '') if img['name'].endswith('_ext') else ''
+     for src in img.get(key, []):
+         sp = os.path.normpath(os.path.join(tdir, src))
+         op = os.path.join(bdir, f'{img["name"]}_{os.path.splitext(os.path.basename(sp))[0]}.o')
+-        cmd = [cc] + img['cpu'] + CFLAGS + inc + ['-c', sp, '-o', op]
++        if mode:
++            op = op[:-2] + '.bc'
++        cmd = [cc] + img['cpu'] + CFLAGS + inc + (['-emit-llvm'] if mode else []) + ['-c', sp, '-o', op]
+         subprocess.run(cmd, check=True)
+         objs.append(op)
++    if mode:
++        objs = [ir_codegen(cc, img, bdir, objs, mode == 'irint')]
+     return objs
+ 
+ 
++def ir_codegen(cc, img, bdir, bcs, internalize):
++    """Opt-in (CFW_EXT_CODEGEN=irmerge|irint): merge the extension's IR modules with llvm-link and
++    generate code once with the same flags. irint also internalises every symbol that the cave
++    objects, the hooks, entry_points or gc_keep lists do not name."""
++    merged = os.path.join(bdir, f'{img["name"]}_merged.bc')
++    subprocess.run(['llvm-link'] + bcs + ['-o', merged], check=True)
++    if internalize:
++        keep = set(img.get('entry_points', [])) | set(img.get('gc_keep', [])) | set(img.get('gc_keep_diag', []))
++        keep |= {hk['symbol'] for hk in img.get('hooks', []) if 'symbol' in hk}
++        cave_prefix = img['name'][:-len('_ext')] + '_'
++        for f in os.listdir(bdir):
++            if f.startswith(cave_prefix) and not f.startswith(img['name']) and f.endswith('.o'):
++                out = subprocess.run(['llvm-nm', '-u', os.path.join(bdir, f)], capture_output=True, text=True).stdout
++                keep.update(x for x in out.split() if x != 'U')
++        out = subprocess.run(['llvm-nm', '--defined-only', merged], capture_output=True, text=True).stdout
++        keep.update(ln.split()[-1] for ln in out.splitlines()
++                    if ln.split()[-1].startswith('__aeabi') or ln.split()[-1] in ('memcpy', 'memset', 'memmove'))
++        inter = os.path.join(bdir, f'{img["name"]}_internal.bc')
++        subprocess.run(['opt', '-passes=internalize,globaldce', '-internalize-public-api-list=' + ','.join(sorted(keep)),
++                        merged, '-o', inter], check=True)
++        merged = inter
++    obj = os.path.join(bdir, f'{img["name"]}_merged.o')
++    subprocess.run([cc] + img['cpu'] + CFLAGS + ['-c', merged, '-o', obj], check=True)
++    return obj
++
++
+ def lld_crosscheck(base, syms, objs, image, fixed=None):
+     """Link the same objects with ld.lld -O0 and compare the main blob and every fixed section."""
+     # clang-18 + ext-region layouts historically disagree with ld.lld blob size; allow skip.
