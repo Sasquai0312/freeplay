@@ -1,0 +1,42 @@
+++ make -C research/audio_lab_a1 test
+++ tail -8
+make: Entering directory '/agent/repos/freeplay/research/audio_lab_a1'
+python3 tools/make_fixtures.py
+wrote fixtures under /agent/repos/freeplay/research/audio_lab_a1/fixtures/dev, /agent/repos/freeplay/research/audio_lab_a1/fixtures/holdout, /agent/repos/freeplay/research/audio_lab_a1/fixtures/malformed
+./bin/test_audio_lab
+test_audio_lab: ok
+make: Leaving directory '/agent/repos/freeplay/research/audio_lab_a1'
+++ make -C research/audio_lab_a2c frozen
+++ tail -12
+    272	      0	      0	    272	    110	results/thumb/thumb_stubs_Oz.o
+CORE_OBJ_TEXT_Oz 5686
+CORE_PLUS_ACQ_OBJ_TEXT_Oz 6546
+STUBS_OBJ_TEXT_Oz 272
+PROJECTED_LINKED_CORE_PLUS_STUBS_Oz 5958  # projected, not measured ELF
+PROJECTED_LINKED_CORE_ACQ_PLUS_STUBS_Oz 6818
+COMPARE_G6D_FEATURE_BUDGET_2212  # core alone exceeds tip free feature budget
+LINKED_ELF: BLOCKED (no arm-capable ld.lld/ld.bfd for thumbv7em on this host)
+Projected linked ≈ object text sums below; not a measured Play+ image increment.
+Wrote results/thumb/al_core_Oz.a (archive of objects; not flashable)
+make[1]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2b'
+make: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2c'
+++ tail -12
+++ make -C research/audio_lab_a2d frozen test-e2e
+alp_state_bytes=2144
+sizeof(alp_state)=2144
+sizeof(alp_note)=20
+ALP_RING_MAX=1024
+make[1]: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2c'
+cd /agent/repos/freeplay && research/audio_lab_a2d/results/test_a2d_e2e
+direct F1=1.0000 hyp=7
+session F1=1.0000 hyp=7
+session_bytes=104
+hard direct F1=0.5714 session F1=0.5714
+a2d e2e OK (host synthetic/mock reader — not firmware-backed)
+make: Leaving directory '/agent/repos/freeplay/research/audio_lab_a2d'
+++ tail -12
+++ make -C genesis test
+++ grep -iE 'pass|fail|ok|error'
+All Genesis tests passed
+All evolution tests passed
+All evolution session tests passed

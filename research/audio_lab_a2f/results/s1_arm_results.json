@@ -1,0 +1,49 @@
+{
+ "variants": {
+  "frozen": {
+   "image_bytes": 1430,
+   "engine_undefined": [
+    "__aeabi_ul2f",
+    "__aeabi_uldivmod",
+    "memset"
+   ],
+   "helpers_linked": [
+    "__aeabi_ul2f",
+    "__aeabi_uldivmod"
+   ]
+  },
+  "s1": {
+   "image_bytes": 1218,
+   "engine_undefined": [
+    "memset"
+   ],
+   "helpers_linked": []
+  }
+ },
+ "cases": 324,
+ "identical": 324,
+ "events": 2721,
+ "outcomes": {
+  "init=0 st=0": 287,
+  "init=-1 st=0": 12,
+  "init=0 st=-3": 7,
+  "init=0 st=-2": 18
+ },
+ "helper_calls": {
+  "frozen": 56936,
+  "s1": 0
+ },
+ "profile": {
+  "frozen": {
+   "insns_1024_frames_4x256": 45044,
+   "helper_calls": 4,
+   "stack_bytes": 256
+  },
+  "s1": {
+   "insns_1024_frames_4x256": 41088,
+   "helper_calls": 0,
+   "stack_bytes": 200
+  }
+ },
+ "diffs": []
+}

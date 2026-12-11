@@ -1,0 +1,28 @@
+--- research/audio_lab_a2c/src/al_rhythm_min.c	2026-12-10 13:02:53.319284684 +0000
++++ research/audio_lab_a2f/src/al_rhythm_s1.c	2026-12-11 06:10:22.179512805 +0000
+@@ -1,3 +1,5 @@
++/* A2F S1 variant of research/audio_lab_a2c/src/al_rhythm_min.c: identical except the hop energy
++ * accumulation and the hop RMS division, both narrowed to 32 bits inside the proven value range. */
+ #include "al_rhythm_min.h"
+ #include <string.h>
+ 
+@@ -62,14 +64,17 @@
+             acc += v < 0 ? -v : v;
+         }
+         /* mean abs over channels, Q0 int */
+-        s->hop_energy_q += (uint64_t)(acc / (int32_t)ch);
++        /* Invariant: hop_energy_q <= hop_fill * 32768 and hop_fill <= hop <= 65535, so every partial sum
++         * is < 2^31 and the 32-bit sum equals the 64-bit one (ARITHMETIC_EQUIVALENCE_REPORT.md). */
++        s->hop_energy_q = (uint32_t)s->hop_energy_q + (uint32_t)(acc / (int32_t)ch);
+         s->hop_fill++;
+         s->frame++;
+ 
+         if (s->hop_fill < s->hop)
+             continue;
+ 
+-        rms = (float)(s->hop_energy_q / (uint64_t)s->hop_fill) / 32768.0f;
++        /* Same invariant: the 32-bit quotient equals the 64-bit one; no __aeabi_uldivmod / __aeabi_ul2f. */
++        rms = (float)((uint32_t)s->hop_energy_q / s->hop_fill) / 32768.0f;
+         s->hop_fill = 0;
+         s->hop_energy_q = 0;
+         if (rms > s->peak_energy)

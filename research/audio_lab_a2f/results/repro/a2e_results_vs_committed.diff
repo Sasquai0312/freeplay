@@ -1,0 +1,29 @@
+diff --git a/research/audio_lab_a2e/results/a2e_vdev_console.txt b/research/audio_lab_a2e/results/a2e_vdev_console.txt
+index bd8e48b..9fa78a2 100644
+--- a/research/audio_lab_a2e/results/a2e_vdev_console.txt
++++ b/research/audio_lab_a2e/results/a2e_vdev_console.txt
+@@ -1,3 +1,5 @@
++booting G6D image with A2E fixtures on the card (one-off) ...
++boot stage ended: None; 103s
+ heap after boot: {'sbrk_start': 537113188, 'heap_end': 537250380, 'heap_base': 537113188, 'limit': 537250404, 'arena': 137216, 'sbrk_used': 137192, 'sbrk_headroom': 24, 'free_list_chunks': 20, 'free_list_bytes': 60588, 'free_list_largest': 54108, 'live_bytes_upper': 76604, 'oom_flag': 1}
+ PASS cfw_app_update is executed by the emulated stock main loop: 6622 calls in 500 emulated ms (13244/s)
+ stock sample load: 369 fw_operator_new calls; heap {'sbrk_start': 537113188, 'heap_end': 537250380, 'heap_base': 537113188, 'limit': 537250404, 'arena': 137216, 'sbrk_used': 137192, 'sbrk_headroom': 24, 'free_list_chunks': 15, 'free_list_bytes': 60232, 'free_list_largest': 54108, 'live_bytes_upper': 76960, 'oom_flag': 1}
+diff --git a/research/audio_lab_a2e/results/a2e_vdev_results.json b/research/audio_lab_a2e/results/a2e_vdev_results.json
+index 6c530dc..ec53131 100644
+--- a/research/audio_lab_a2e/results/a2e_vdev_results.json
++++ b/research/audio_lab_a2e/results/a2e_vdev_results.json
+@@ -1,5 +1,5 @@
+ {
+- "ppf": "/tmp/a2e-g6d-build/PlayPlus_FreePlay_01.ppf",
++ "ppf": "/tmp/a2f-repro/g6d/PlayPlus_FreePlay_01.ppf",
+  "ppf_sha256": "b2150cebc8d5744bbcaaa280301ed550c9d66a5db8abb18e874fe0a1334c9121",
+  "harness_base": 1619001344,
+  "harness_size": 2666,
+@@ -546,5 +546,5 @@
+  ],
+  "passed": 33,
+  "total": 33,
+- "wall_s": 162.29658365249634
++ "wall_s": 271.67635130882263
+ }
+\ No newline at end of file

@@ -1,0 +1,41 @@
+image /agent/repos/freeplay/PlayPlus_v1.3.0.ppf: 1444452 bytes from 0x60030000
+
+## malloc lock / unlock (called by _malloc_r at 0x60150c1e and 0x60150c9a / 0x60150ccc)
+60153118: ldr      r0, [pc, #4]
+6015311a: b.w      #0x601509e4
+6015311e: nop      
+
+60153124: ldr      r0, [pc, #4]
+60153126: b.w      #0x601509e8
+6015312a: nop      
+
+601509e4: bx       lr
+601509e6: bx       lr
+601509e8: bx       lr
+
+601509e8: bx       lr
+601509ea: vtbl.8   d20, {d15, d16, d17, d18}, d2
+601509ee: mov      r1, r0
+
+## literal words equal to the OOM flag address 0x20004c94
+literal at 0x600ad6a4
+literal at 0x600ad8dc
+
+## PC-relative loads of those literals and the next 6 instructions
+0x600ad676: ldr r3, [pc, #0x2c]; ldrb r3, [r3]; cmp r3, #0; beq #0x600ad672; mov r4, r0; ldr r5, [pc, #0x24]; ldr r7, [pc, #0x28]
+0x600ad7fa: ldr r3, [pc, #0xe0]; strb r2, [r3]; bl #0x600c83dc; ldr r3, [r4]; mov r5, r0; ldr r0, [pc, #0xd8]; ldr.w fp, [r3]
+
+loads followed by a store within 6 instructions: ['0x600ad7fa']
+context before the writer at 0x600ad7fa:
+  600ad7f2: bl       #0x600aaa4c
+  600ad7f6: mov.w    r2, #1
+  600ad7fa: ldr      r3, [pc, #0xe0]
+  600ad7fc: strb     r2, [r3]
+
+## direct calls into the allocator
+fw_operator_new thunk: 1070 direct call sites
+thunk 2: 100 direct call sites
+operator new: 11 direct call sites
+_malloc_r: 14 direct call sites
+exception vectors pointing straight at an allocator entry: none
+exception handlers in the vector table (first 176 entries): 163 distinct addresses

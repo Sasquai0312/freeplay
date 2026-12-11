@@ -1,0 +1,5 @@
+frozen: image 1430 B, engine object undefined symbols ['__aeabi_ul2f', '__aeabi_uldivmod', 'memset'], 64-bit helpers linked ['__aeabi_ul2f', '__aeabi_uldivmod']
+s1: image 1218 B, engine object undefined symbols ['memset'], 64-bit helpers linked []
+ARM differential: 324/324 cases bit-identical (status, events, final state); events compared 2721; outcomes {'init=0 st=0': 287, 'init=-1 st=0': 12, 'init=0 st=-3': 7, 'init=0 st=-2': 18}
+64-bit helper calls executed: frozen 56936, s1 0
+instruction profile (driver+engine, 1024 stereo frames as 4x256): {'frozen': {'insns_1024_frames_4x256': 45044, 'helper_calls': 4, 'stack_bytes': 256}, 's1': {'insns_1024_frames_4x256': 41088, 'helper_calls': 0, 'stack_bytes': 200}}
