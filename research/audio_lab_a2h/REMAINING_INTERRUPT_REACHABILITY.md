@@ -1,6 +1,6 @@
 # A2H §12: the seven remaining interrupt call sites
 
-**Result: four of the seven sites are now closed exactly. Vector 116 and the three USB sites stay
+**Result: three of the seven sites are now closed exactly. Vector 116 and the three USB sites stay
 `PARTIALLY_RESOLVED` (static; emulator observations support but do not decide).**
 
 - **Closed exactly, no allocator reach:** the two eDMA downstream sites and newlib `_raise_r`. All 16 eDMA

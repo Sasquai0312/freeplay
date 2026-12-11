@@ -15,6 +15,15 @@ Evidence:
 - `results/baseline/image_sha256.txt` and `results/baseline/build_provenance/`;
 - `verify.py` run by `build.py` (report `.md`) and again standalone (`results/baseline/verify_*.txt`).
 
+Overhead and runtime budget, unchanged from A2G:
+
+| Item | Value |
+|---|---|
+| Audio Lab overhead | F6g − F1a = 2 416 B |
+| Static RAM | `cfw_ram` layout `0xcf080100` is unchanged; no new static data |
+| Heap | One 1 256 B request (a 1 264 B chunk) per `cfw_ram` lifetime. Every A2H Apply case observes exactly this one allocation in thread mode |
+| Stack | No new frames; A2H added no code |
+
 `verify.py` is unchanged (`30019d8d…`) and the reserve is unchanged. C2 was not used, and no feature was
 removed.
 

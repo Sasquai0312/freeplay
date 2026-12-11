@@ -76,6 +76,19 @@ interrupt allocator existed, the Audio Lab would add one exposure window, of the
 | Device evidence (does vector 116 fire; which USB class callbacks run) | No (P1/P2 not authorised; and P1 is read-only heap measurement, not tracing) | — |
 | Mask interrupts or add a heap lock | **No** (§24) | — |
 
+## 4a. Coverage of the §13 list
+
+| Item | Finding |
+|---|---|
+| Allocator reentrancy | Not reentrant against interrupts: the lock hooks are empty and nothing masks interrupts (§1). Reentrancy within thread mode does not arise, because there is one main loop |
+| Shared `_impure_ptr` | One global reent structure, shared by all callers including the Audio Lab. `_malloc_r` uses it only for `errno` and the lock argument. The free-list head and `sbrk` state are globals, not per-reent, so a second reent would not isolate anything |
+| Lock or synchronisation behaviour | No functional lock; see the `alloc_lock_scan` evidence |
+| Task and callback scheduling | No RTOS or scheduler found. Deferred work runs from the main loop. Interrupt-context callbacks are the vector 116 callable and the USB class callbacks, which are the open items |
+| Interrupt-context heap mutation | Excluded for 34 of 38 first-level sites plus all eDMA and audio. Not excluded for vectors 116, 128 and 129 |
+| Free-list consistency | Mid-update preemption can corrupt the list. Corruption that is already present when the Audio Lab check walks the list is handled fail-closed (193/193) |
+| Allocation bookkeeping | Chunk size word at ptr−4, or ptr−8 with a negative alignment pad. No in-use bit; "free" means on the list. Updated non-atomically across several stores |
+| Heap growth | `sbrk` moves the heap end `0x2003b198` within the arena `0x2003b264`–`0x2005ca64`, unprotected. The Audio Lab check accounts for the `sbrk` tail as A2G specified; a concurrent `sbrk` falls under the same unprotected window |
+
 ## 5. Decision input
 
 - **Offline Audio Lab allocation safety** (size, check, NULL handling, ownership): supported, unchanged
