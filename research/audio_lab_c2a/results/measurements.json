@@ -1,0 +1,15 @@
+{
+  "phase": "C2-A",
+  "decision": "C2A_BASELINE_ADOPTED_OFFLINE",
+  "selected": "c2noj_keep",
+  "c2s_tip": "de6c777f46ea665882e361c99cc2054a8bd6338e",
+  "a2i_tip": "2e400d50024f0291aa9afc13631dd3b2134d3c8f",
+  "limit_bytes": 63488,
+  "verify_py_sha256": "30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d",
+  "clang": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "builds": {
+    "c1": {"ext": 63468, "margin": 20, "ppf_sha256": "6caa65a6c925fc6e0b1a2dfe012c7dff599681ccfff680e270ced7fa3adb9fce", "tbb": 19},
+    "c2noj": {"ext": 62984, "margin": 504, "ppf_sha256": "85611cd2f8957061074d7e1beeec8fe1059b56839b1d101b5d71bc518de7065e", "tbb": 0, "check_code_errs": 0, "emu_slice": "43/43", "apply_hard": "49/49", "apply_full": "261/263", "selected": false},
+    "c2noj_keep": {"ext": 63056, "margin": 432, "ppf_sha256": "4485aa14846ca020181290f01e0e5e18a3cb4b4ade790a75e64f78da09fb70e0", "tbb": 0, "check_code_errs": 0, "emu_slice": "43/43", "apply_hard": "49/49", "apply_full": "263/263", "selected": true}
+  }
+}

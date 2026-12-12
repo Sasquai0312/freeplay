@@ -1,0 +1,56 @@
+fixtures in pool slots [('a2e_imp_mono', 0), ('a2e_ramp_mono', 1), ('a2e_ramp_st', 3), ('a2e_rhy_clean', 5), ('a2e_rhy_hard', 7), ('a2e_rhy_st', 9), ('a2h_dense', 11), ('a2h_edges', 13), ('a2h_long', 15), ('a2h_multi', 17)]; tempo 120.0; empty slot 19
+==== case l16_edges (1s)
+PASS [l16_edges] stock Track Length knob sets the destination to 16 steps: 16
+PASS [l16_edges] Genesis open on the Audio lab, destination MIDI track 9 (index 8): (537188152, 7, 8)
+PASS [l16_edges] configure: Sample = a2h_edges, Phrase 16, {}: {'asrc': 13, 'root': 60}
+PASS [l16_edges] analysis -> preview equal to the S1 engine reference (tick, note, velocity, duration): PREV, 4 events, steps [0, 1, 7, 15]
+PASS [l16_edges] preview: zero pattern changes (all 16 tracks x 64 steps), no Apply entry, no native edit: apply entries 0, edits []
+PASS [l16_edges] confirmed Apply: toast "Applied 4 t09", state CFG, applied flag set: ['14 a2h_edges', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS [l16_edges] native readback of the destination equals the oracle (empty; region 0..15; 4 events; note, velocity, quantized step, native duration, chord None): []
+PASS [l16_edges] unrelated tracks unchanged (15 tracks x 64 steps, all fields): []
+PASS [l16_edges] destination steps outside the region unchanged (all fields): []
+PASS [l16_edges] track lengths and source PCM unchanged
+PASS [l16_edges] write audit: only the destination track, only inside the region, only note/velocity/duration/chord: {'writes': 20, 'toggles': 4, 'params': [0, 1, 6, 10], 'outside': []}
+PASS [l16_edges] native writer entered through the production Apply path (genesis_midi_apply_ex), one undo edit "Genesis": ([{'phase': 'apply', 'track': 8, 'step0': 0, 'n': 4, 'policy': 0, 'fail_at': 0}], [('apply', 'Genesis')])
+PASS [l16_edges] no Audio lab allocation outside the analysis; any allocation in thread mode: [(1256, 0)]
+PASS [l16_edges] playback model (opt-in LPUART4 completion, firmware handler): sequencer starts; the firmware emits transport CC 123 on 16 channels; no MIDI-track note message is dispatched in the vdev: {'wmode': 0, 'played': True, 'bytes': 48, 'messages': 16, 'notes': 0, 'usb_calls': 16}
+PASS [l16_edges] emulator still running, no fault: None
+==== case policy_replace (69s)
+PASS [policy_replace] stock Track Length knob sets the destination to 16 steps: 16
+PASS [policy_replace] Genesis open on the Audio lab, destination MIDI track 9 (index 8): (537188152, 7, 8)
+PASS [policy_replace] configure: Sample = a2h_multi, Phrase 16, {}: {'asrc': 17, 'root': 60}
+PASS [policy_replace] analysis -> preview equal to the S1 engine reference (tick, note, velocity, duration): PREV, 4 events, steps [2, 6, 10, 13]
+PASS [policy_replace] preview: zero pattern changes (all 16 tracks x 64 steps), no Apply entry, no native edit: apply entries 0, edits []
+PASS [policy_replace] first Bottom on an occupied region: "Replace? Apply again", CONFIRM, zero changes, no write: (['C4', 'hits', '4', 'Apply=replace  Back=cancel'], 'CONFIRM')
+PASS [policy_replace] confirmed Apply: toast "Applied 4 t09", state CFG, applied flag set: ['18 a2h_multi', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+PASS [policy_replace] native readback of the destination equals the oracle (replace; region 2..13; 4 events; note, velocity, quantized step, native duration, chord None): []
+PASS [policy_replace] unrelated tracks unchanged (15 tracks x 64 steps, all fields): []
+PASS [policy_replace] destination steps outside the region unchanged (all fields): []
+PASS [policy_replace] track lengths and source PCM unchanged
+PASS [policy_replace] write audit: only the destination track, only inside the region, only note/velocity/duration/chord: {'writes': 24, 'toggles': 6, 'params': [0, 1, 6, 10], 'outside': []}
+PASS [policy_replace] native writer entered through the production Apply path (genesis_midi_apply_ex), one undo edit "Genesis": ([{'phase': 'apply', 'track': 8, 'step0': 0, 'n': 4, 'policy': 0, 'fail_at': 0}, {'phase': 'confirm', 'track': 8, 'step0': 0, 'n': 4, 'policy': 1, 'fail_at': 0}], [('confirm', 'Genesis')])
+PASS [policy_replace] no Audio lab allocation outside the analysis; any allocation in thread mode: [(1256, 0)]
+PASS [policy_replace] emulator still running, no fault: None
+==== case stale_destination (117s)
+PASS [stale_destination] stock Track Length knob sets the destination to 16 steps: 16
+PASS [stale_destination] Genesis open on the Audio lab, destination MIDI track 9 (index 8): (537188152, 7, 8)
+PASS [stale_destination] destination occupancy changed after the preview: "Stale preview", preview dropped, no native write: (['Click: Generate', 'Shift+Click: Regen'], 'CFG')
+PASS [stale_destination] emulator still running, no fault: None
+==== case stale_note_only (160s)
+PASS [stale_note_only] stock Track Length knob sets the destination to 16 steps: 16
+PASS [stale_note_only] Genesis open on the Audio lab, destination MIDI track 9 (index 8): (537188152, 7, 8)
+PASS [stale_note_only] note-only edit after preview: Stale preview, no native write, pattern unchanged from the edit: (['Apply=replace  Back=cancel'], ['Shift+Click: Regen'], (1, 90, 80, 120, 128), (1, 90, 80, 120, 128), 1)
+PASS [stale_note_only] emulator still running, no fault: None
+==== case source_changed_after_preview (204s)
+PASS [source_changed_after_preview] stock Track Length knob sets the destination to 16 steps: 16
+PASS [source_changed_after_preview] Genesis open on the Audio lab, destination MIDI track 9 (index 8): (537188152, 7, 8)
+PASS [source_changed_after_preview] source change after preview: Stale preview, zero writes, pattern unchanged, no allocation at Apply: ['Click: Generate', 'Shift+Click: Regen']
+PASS [source_changed_after_preview] emulator still running, no fault: None
+==== case isolation (246s)
+PASS [isolation] stock Track Length knob sets the destination to 32 steps: 32
+PASS [isolation] Genesis open on the Audio lab, destination MIDI track 9 (index 8): (537188152, 7, 8)
+PASS [isolation] isolation: every operation before the confirmation leaves all 16 tracks unchanged, with no native write and no Apply entry: [{'op': 'select source', 'unchanged': True, 'state': 'CFG', 'apply_entries': 0, 'writes': 0}, {'op': 'configure Phrase/Root/V.min/V.max/Gate%/Sens', 'unchanged': True, 'state': 'CFG', 'apply_entries': 0, 'writes': 0}, {'op': 'analysis started (paced)', 'unchanged': True, 'state': 'RUN', 'apply_entries': 0, 'writes': 0}, {'op': 'analysis progress', 'unchanged': True, 'state': 'RUN', 'apply_entries': 0, 'writes': 0}, {'op': 'analysis cancelled (Back)', 'unchanged': True, 'state': 'CFG', 'apply_entries': 0, 'writes': 0}, {'op': 're-analysis -> preview', 'unchanged': True, 'state': 'PREV', 'apply_entries': 0, 'writes': 0}, {'op': 'preview page 2', 'unchanged': True, 'state': 'PREV', 'apply_entries': 0, 'writes': 0}, {'op': 'preview page 1', 'unchanged': True, 'state': 'PREV', 'apply_entries': 0, 'writes': 0}, {'op': 'parameter change after preview (preview dropped)', 'unchanged': True, 'state': 'CFG', 'apply_entries': 0, 'writes': 0}, {'op': 'confirmed Apply (empty region)', 'unchanged': False, 'state': 'CFG', 'apply_entries': 1}]
+PASS [isolation] isolation: the single confirmation performs exactly one Apply: 1
+PASS [isolation] rapid navigation, leaving and re-entering Genesis after Apply: no further write
+PASS [isolation] emulator still running, no fault: None
+49/49 passed; 360s

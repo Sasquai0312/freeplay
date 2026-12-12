@@ -1,0 +1,45 @@
+PASS  root ctor stores CFW root builder
+PASS  root builder adj == 0 (non-virtual)
+PASS  version getter returns CFW string
+PASS  root menu items
+PASS  snapshot taken on open
+PASS  Samples builder is CFW
+PASS  Samples items: stock + Slice
+PASS  Slice is a submenu
+PASS  Slice builder is CFW
+PASS  Slice parent is Samples
+PASS  stock Samples items untouched (actions)
+PASS  back-to-root keeps snapshot
+PASS  Slice items
+PASS  action items: type 2, capture=ctx, stock manager, CFW invoker, flag 0
+PASS  x16: Start/End per step
+PASS  x16: untouched steps have no lock
+PASS  x16: order close, undo, irq..., toast
+PASS  x16: undo label
+PASS  x16: toast text
+PASS  x16: dirty flags
+PASS  x16: irq lock balanced
+PASS  x16: pad refresh 8x16 + 8x4
+PASS  x16: menu closed with ctx
+PASS  x4: wraps every 4 steps
+PASS  x4: toast
+PASS  x64: first 16 of 64
+PASS  = Steps: N = 16
+PASS  = Steps toast
+PASS  last slice ends at 32767
+PASS  skip: 3 trigged sample steps sliced in step order
+PASS  skip: empty step untouched
+PASS  skip: synth step untouched (no lock)
+PASS  skip: toast
+PASS  multi-track: per-track = Steps
+PASS  multi-track toast
+PASS  empty snapshot on open
+PASS  clipboard: sliced
+PASS  clipboard: toast
+PASS  nothing: no undo, no lock
+PASS  nothing: toast
+PASS  nothing: menu closed
+PASS  synth only: toast
+PASS  corrupt pair count ignored
+43/43 passed
+EXIT:0

@@ -1,0 +1,16 @@
+config=F6_a2i_c2a mode=c2noj_keep codegen=irint
+repo_head=de6c777f46ea665882e361c99cc2054a8bd6338e
+a2i_frozen=2e400d50024f0291aa9afc13631dd3b2134d3c8f
+c2s_tip=de6c777f46ea665882e361c99cc2054a8bd6338e
+date_utc=2026-12-12T05:23:59Z
+policy=transient_ppf_shredded_unless_C2A_KEEP_PPF; C2A research; not for flash/production release
+Ubuntu clang version 18.1.3 (1ubuntu1)
+verify.py 30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d
+stock 535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876
+CFW_EXT_CFLAGS=-fno-jump-tables (global C→bc + codegen)
+build exit 0
+ext_span_bytes 63056
+report_sha256 b47ef644b09403342db5d5dc5ebb12c16efdace79adb88c8e839c935eb89173f
+ppf_sha256 4485aa14846ca020181290f01e0e5e18a3cb4b4ade790a75e64f78da09fb70e0
+tbb_tbh_count 0
+no_ppf=1

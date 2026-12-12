@@ -1,0 +1,555 @@
+{
+ "ppf": "/tmp/c2a-ppf-c2noj/c2noj.ppf",
+ "ppf_sha256": "85611cd2f8957061074d7e1beeec8fe1059b56839b1d101b5d71bc518de7065e",
+ "tempo": 120.0,
+ "slots": {
+  "a2e_imp_mono": 0,
+  "a2e_ramp_mono": 1,
+  "a2e_ramp_st": 3,
+  "a2e_rhy_clean": 5,
+  "a2e_rhy_hard": 7,
+  "a2e_rhy_st": 9,
+  "a2h_dense": 11,
+  "a2h_edges": 13,
+  "a2h_long": 15,
+  "a2h_multi": 17
+ },
+ "checks": [
+  {
+   "case": "setup",
+   "name": "every fixture imported by the stock importer",
+   "ok": true,
+   "detail": {
+    "a2e_imp_mono": 0,
+    "a2e_ramp_mono": 1,
+    "a2e_ramp_st": 3,
+    "a2e_rhy_clean": 5,
+    "a2e_rhy_hard": 7,
+    "a2e_rhy_st": 9,
+    "a2h_dense": 11,
+    "a2h_edges": 13,
+    "a2h_long": 15,
+    "a2h_multi": 17
+   }
+  },
+  {
+   "case": "l16_edges",
+   "name": "stock Track Length knob sets the destination to 16 steps",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "case": "l16_edges",
+   "name": "Genesis open on the Audio lab, destination MIDI track 9 (index 8)",
+   "ok": true,
+   "detail": [
+    537188152,
+    7,
+    8
+   ]
+  },
+  {
+   "case": "l16_edges",
+   "name": "configure: Sample = a2h_edges, Phrase 16, {}",
+   "ok": true,
+   "detail": {
+    "asrc": 13,
+    "root": 60
+   }
+  },
+  {
+   "case": "l16_edges",
+   "name": "analysis -> preview equal to the S1 engine reference (tick, note, velocity, duration)",
+   "ok": true,
+   "detail": "PREV, 4 events, steps [0, 1, 7, 15]"
+  },
+  {
+   "case": "l16_edges",
+   "name": "preview: zero pattern changes (all 16 tracks x 64 steps), no Apply entry, no native edit",
+   "ok": true,
+   "detail": "apply entries 0, edits []"
+  },
+  {
+   "case": "l16_edges",
+   "name": "confirmed Apply: toast \"Applied 4 t09\", state CFG, applied flag set",
+   "ok": true,
+   "detail": [
+    "14 a2h_edges",
+    "Turn: value  Shift+Turn: param",
+    "Click: Generate",
+    "Shift+Click: Regen"
+   ]
+  },
+  {
+   "case": "l16_edges",
+   "name": "native readback of the destination equals the oracle (empty; region 0..15; 4 events; note, velocity, quantized step, native duration, chord None)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "case": "l16_edges",
+   "name": "unrelated tracks unchanged (15 tracks x 64 steps, all fields)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "case": "l16_edges",
+   "name": "destination steps outside the region unchanged (all fields)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "case": "l16_edges",
+   "name": "track lengths and source PCM unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "case": "l16_edges",
+   "name": "write audit: only the destination track, only inside the region, only note/velocity/duration/chord",
+   "ok": true,
+   "detail": {
+    "writes": 20,
+    "toggles": 4,
+    "params": [
+     0,
+     1,
+     6,
+     10
+    ],
+    "outside": []
+   }
+  },
+  {
+   "case": "l16_edges",
+   "name": "native writer entered through the production Apply path (genesis_midi_apply_ex), one undo edit \"Genesis\"",
+   "ok": true,
+   "detail": [
+    [
+     {
+      "phase": "apply",
+      "track": 8,
+      "step0": 0,
+      "n": 4,
+      "policy": 0,
+      "fail_at": 0
+     }
+    ],
+    [
+     [
+      "apply",
+      "Genesis"
+     ]
+    ]
+   ]
+  },
+  {
+   "case": "l16_edges",
+   "name": "no Audio lab allocation outside the analysis; any allocation in thread mode",
+   "ok": true,
+   "detail": [
+    [
+     1256,
+     0
+    ]
+   ]
+  },
+  {
+   "case": "l16_edges",
+   "name": "playback model (opt-in LPUART4 completion, firmware handler): sequencer starts; the firmware emits transport CC 123 on 16 channels; no MIDI-track note message is dispatched in the vdev",
+   "ok": true,
+   "detail": {
+    "wmode": 0,
+    "played": true,
+    "bytes": 48,
+    "messages": 16,
+    "notes": 0,
+    "usb_calls": 16
+   }
+  },
+  {
+   "case": "l16_edges",
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "case": "policy_replace",
+   "name": "stock Track Length knob sets the destination to 16 steps",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "case": "policy_replace",
+   "name": "Genesis open on the Audio lab, destination MIDI track 9 (index 8)",
+   "ok": true,
+   "detail": [
+    537188152,
+    7,
+    8
+   ]
+  },
+  {
+   "case": "policy_replace",
+   "name": "configure: Sample = a2h_multi, Phrase 16, {}",
+   "ok": true,
+   "detail": {
+    "asrc": 17,
+    "root": 60
+   }
+  },
+  {
+   "case": "policy_replace",
+   "name": "analysis -> preview equal to the S1 engine reference (tick, note, velocity, duration)",
+   "ok": true,
+   "detail": "PREV, 4 events, steps [2, 6, 10, 13]"
+  },
+  {
+   "case": "policy_replace",
+   "name": "preview: zero pattern changes (all 16 tracks x 64 steps), no Apply entry, no native edit",
+   "ok": true,
+   "detail": "apply entries 0, edits []"
+  },
+  {
+   "case": "policy_replace",
+   "name": "first Bottom on an occupied region: \"Replace? Apply again\", CONFIRM, zero changes, no write",
+   "ok": true,
+   "detail": [
+    [
+     "C4",
+     "hits",
+     "4",
+     "Apply=replace  Back=cancel"
+    ],
+    "CONFIRM"
+   ]
+  },
+  {
+   "case": "policy_replace",
+   "name": "confirmed Apply: toast \"Applied 4 t09\", state CFG, applied flag set",
+   "ok": true,
+   "detail": [
+    "18 a2h_multi",
+    "Turn: value  Shift+Turn: param",
+    "Click: Generate",
+    "Shift+Click: Regen"
+   ]
+  },
+  {
+   "case": "policy_replace",
+   "name": "native readback of the destination equals the oracle (replace; region 2..13; 4 events; note, velocity, quantized step, native duration, chord None)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "case": "policy_replace",
+   "name": "unrelated tracks unchanged (15 tracks x 64 steps, all fields)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "case": "policy_replace",
+   "name": "destination steps outside the region unchanged (all fields)",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "case": "policy_replace",
+   "name": "track lengths and source PCM unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "case": "policy_replace",
+   "name": "write audit: only the destination track, only inside the region, only note/velocity/duration/chord",
+   "ok": true,
+   "detail": {
+    "writes": 24,
+    "toggles": 6,
+    "params": [
+     0,
+     1,
+     6,
+     10
+    ],
+    "outside": []
+   }
+  },
+  {
+   "case": "policy_replace",
+   "name": "native writer entered through the production Apply path (genesis_midi_apply_ex), one undo edit \"Genesis\"",
+   "ok": true,
+   "detail": [
+    [
+     {
+      "phase": "apply",
+      "track": 8,
+      "step0": 0,
+      "n": 4,
+      "policy": 0,
+      "fail_at": 0
+     },
+     {
+      "phase": "confirm",
+      "track": 8,
+      "step0": 0,
+      "n": 4,
+      "policy": 1,
+      "fail_at": 0
+     }
+    ],
+    [
+     [
+      "confirm",
+      "Genesis"
+     ]
+    ]
+   ]
+  },
+  {
+   "case": "policy_replace",
+   "name": "no Audio lab allocation outside the analysis; any allocation in thread mode",
+   "ok": true,
+   "detail": [
+    [
+     1256,
+     0
+    ]
+   ]
+  },
+  {
+   "case": "policy_replace",
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "case": "stale_destination",
+   "name": "stock Track Length knob sets the destination to 16 steps",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "case": "stale_destination",
+   "name": "Genesis open on the Audio lab, destination MIDI track 9 (index 8)",
+   "ok": true,
+   "detail": [
+    537188152,
+    7,
+    8
+   ]
+  },
+  {
+   "case": "stale_destination",
+   "name": "destination occupancy changed after the preview: \"Stale preview\", preview dropped, no native write",
+   "ok": true,
+   "detail": [
+    [
+     "Click: Generate",
+     "Shift+Click: Regen"
+    ],
+    "CFG"
+   ]
+  },
+  {
+   "case": "stale_destination",
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "case": "stale_note_only",
+   "name": "stock Track Length knob sets the destination to 16 steps",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "case": "stale_note_only",
+   "name": "Genesis open on the Audio lab, destination MIDI track 9 (index 8)",
+   "ok": true,
+   "detail": [
+    537188152,
+    7,
+    8
+   ]
+  },
+  {
+   "case": "stale_note_only",
+   "name": "note-only edit after preview: Stale preview, no native write, pattern unchanged from the edit",
+   "ok": true,
+   "detail": [
+    [
+     "Apply=replace  Back=cancel"
+    ],
+    [
+     "Shift+Click: Regen"
+    ],
+    [
+     1,
+     90,
+     80,
+     120,
+     128
+    ],
+    [
+     1,
+     90,
+     80,
+     120,
+     128
+    ],
+    1
+   ]
+  },
+  {
+   "case": "stale_note_only",
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "case": "source_changed_after_preview",
+   "name": "stock Track Length knob sets the destination to 16 steps",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "case": "source_changed_after_preview",
+   "name": "Genesis open on the Audio lab, destination MIDI track 9 (index 8)",
+   "ok": true,
+   "detail": [
+    537188152,
+    7,
+    8
+   ]
+  },
+  {
+   "case": "source_changed_after_preview",
+   "name": "source change after preview: Stale preview, zero writes, pattern unchanged, no allocation at Apply",
+   "ok": true,
+   "detail": [
+    "Click: Generate",
+    "Shift+Click: Regen"
+   ]
+  },
+  {
+   "case": "source_changed_after_preview",
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "case": "isolation",
+   "name": "stock Track Length knob sets the destination to 32 steps",
+   "ok": true,
+   "detail": 32
+  },
+  {
+   "case": "isolation",
+   "name": "Genesis open on the Audio lab, destination MIDI track 9 (index 8)",
+   "ok": true,
+   "detail": [
+    537188152,
+    7,
+    8
+   ]
+  },
+  {
+   "case": "isolation",
+   "name": "isolation: every operation before the confirmation leaves all 16 tracks unchanged, with no native write and no Apply entry",
+   "ok": true,
+   "detail": [
+    {
+     "op": "select source",
+     "unchanged": true,
+     "state": "CFG",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "configure Phrase/Root/V.min/V.max/Gate%/Sens",
+     "unchanged": true,
+     "state": "CFG",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "analysis started (paced)",
+     "unchanged": true,
+     "state": "PREV",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "analysis progress",
+     "unchanged": true,
+     "state": "PREV",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "analysis cancelled (Back)",
+     "unchanged": true,
+     "state": "CFG",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "re-analysis -> preview",
+     "unchanged": true,
+     "state": "PREV",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "preview page 2",
+     "unchanged": true,
+     "state": "PREV",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "preview page 1",
+     "unchanged": true,
+     "state": "PREV",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "parameter change after preview (preview dropped)",
+     "unchanged": true,
+     "state": "CFG",
+     "apply_entries": 0,
+     "writes": 0
+    },
+    {
+     "op": "confirmed Apply (empty region)",
+     "unchanged": false,
+     "state": "CFG",
+     "apply_entries": 1
+    }
+   ]
+  },
+  {
+   "case": "isolation",
+   "name": "isolation: the single confirmation performs exactly one Apply",
+   "ok": true,
+   "detail": 1
+  },
+  {
+   "case": "isolation",
+   "name": "rapid navigation, leaving and re-entering Genesis after Apply: no further write",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "case": "isolation",
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "observations": [],
+ "passed": 49,
+ "total": 49
+}
