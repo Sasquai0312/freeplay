@@ -59,7 +59,7 @@ Unchanged present image: **61436** bytes, margin **2052**, reserve **2048**. sha
 
 ## PR restriction
 
-Branch pushed: `cursor/audio-lab-p1asf-flush-safety-3a35` at `3e270350306e949ac8d2cf2097d2bfcb8d9347dc`.
+Branch pushed: `cursor/audio-lab-p1asf-flush-safety-3a35`.
 GitHub PR creation failed: **must be a collaborator**. Open the PR from the GitHub UI if desired. Base: `cursor/audio-lab-a0-feasibility`.
 
 ## Owner action
