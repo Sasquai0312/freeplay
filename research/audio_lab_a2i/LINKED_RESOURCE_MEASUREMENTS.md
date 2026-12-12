@@ -3,7 +3,7 @@
 | Image | SHA-256 (prefix) | Extension bytes | vs F6g | vs limit 63488 | Margin |
 |---|---|---|---|---|---|
 | F6g (A2H baseline) | `0aea6919…` | 63 256 | 0 | −232 | **+232** |
-| F6i (A2I hardening) | `94e4a3da…` (see build md) | **63 468** | **+212** | −20 | **+20** |
+| F6i (A2I hardening) | `6caa65a6…` | **63 468** | **+212** | −20 | **+20** |
 
 Limit = F6g + prior margin = 63 256 + 232 = 63 488 (full 2 048 B reserve kept).
 
