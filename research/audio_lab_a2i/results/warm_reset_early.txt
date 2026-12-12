@@ -1,0 +1,4 @@
+ran to vp.ms 6000 stopped _ok
+seeded layout 0xcf080100 alive_ms 0x100 fw_millis 0x1334
+first writes (pc, addr, value): {'fw_millis': ('0x60030392', '0x200064c8', '0x0', 'vp.ms=1'), 'cfw_ram.alive_ms': ('0x6018f93e', '0x20002704', '0x78b', 'vp.ms=1962'), 'cfw_ram.tail': ('0x60192444', '0x200027fc', '0x200489f0', 'vp.ms=1962')}
+after: layout 0xcf080100 alive_ms 0x1750 tail 0x200489f0 fw_millis 0x1751

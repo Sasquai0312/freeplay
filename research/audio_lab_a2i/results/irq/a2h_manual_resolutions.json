@@ -1,0 +1,293 @@
+{
+ "_doc": "A2H \u00a712 manual resolutions: the A2G groups unchanged, plus the A2H groups for the remaining PARTIALLY_RESOLVED first-level sites. Consumed by research/audio_lab_a2g/tools/irq_inventory.py --pins. Static evidence on stock PlayPlus v1.3.0 (functions untouched by the CFW extension); nothing here is an emulator observation. Vector 116 site 0x600b1182 is deliberately NOT pinned (target not established).",
+ "groups": [
+  {
+   "name": "LPUART transfer-handle callback (vectors 36-43 via s_lpuartIsr)",
+   "sites": [
+    "0x600b97a0",
+    "0x600b9836",
+    "0x600b986a",
+    "0x600b98fa",
+    "0x600b99d4",
+    "0x600b9b2e"
+   ],
+   "candidates": [
+    "0x600afeed"
+   ],
+   "evidence": [
+    "All six sites in LPUART_TransferHandleIRQ (0x600b9740) call handle->callback loaded from a1+0x24 (a1 = the transfer handle passed by the vector stub through s_lpuartHandle[]).",
+    "The only store to handle+0x24 is LPUART_TransferCreateHandle (0x600b9da4): memset(handle, 0, 0x30) then `str.w r8, [r5, #0x24]` with r8 = its third argument (callback).",
+    "Linear sweep over the whole image: exactly one `bl 0x600b9da4` (at 0x600aff8e) and no `b.w` to it; that call passes r2 = literal 0x600afeed (pool word 0x600affc0).",
+    "The same create function is the only writer of s_lpuartIsr (0x20006cd0): `str r2, [r3]` with r2 = literal 0x600b9741 (pool word 0x600b9e40)."
+   ],
+   "residual": "A struct copy of the handle by unrecovered code is not excluded by construction; no such copy was found (no other store at offset 0x24 of an object at a0+0x10 of the owning class)."
+  },
+  {
+   "name": "LPUART shared ISR slot s_lpuartIsr (vectors 36-43)",
+   "sites": [
+    "0x600b9fc4",
+    "0x600b9fe4",
+    "0x600ba004",
+    "0x600ba024",
+    "0x600ba044",
+    "0x600ba064",
+    "0x600ba084",
+    "0x600ba0a4"
+   ],
+   "candidates": [
+    "0x600b9741"
+   ],
+   "evidence": [
+    "Slot 0x20006cd0 is written only at 0x600b9e02 and 0x600b9e22 (both in LPUART_TransferCreateHandle), each storing the literal 0x600b9741 (LPUART_TransferHandleIRQ); slot_writers.py finds no other direct, indexed or callee-parameter store that can reach the slot."
+   ],
+   "residual": "none beyond whole-image completeness of the linear sweep"
+  },
+  {
+   "name": "USDHC shared ISR slot s_usdhcIsr (vectors 126/127)",
+   "sites": [
+    "0x600bae3c",
+    "0x600bae5c"
+   ],
+   "candidates": [
+    "0x600ba471"
+   ],
+   "evidence": [
+    "Slot 0x20006d20 is written only inside USDHC_TransferCreateHandle (0x600bad98; stores at 0x600badde-0x600bae16), always with the literal USDHC_TransferHandleIRQ 0x600ba471."
+   ],
+   "residual": "none beyond whole-image completeness of the linear sweep"
+  },
+  {
+   "name": "USDHC transfer-handle callbacks (vectors 126/127)",
+   "sites": [
+    "0x600ba4ea",
+    "0x600ba51c",
+    "0x600ba596"
+   ],
+   "candidates": [
+    "0x600c0c49"
+   ],
+   "evidence": [
+    "USDHC_TransferCreateHandle (0x600bad98) memsets the 0x28-byte handle, then copies six callback words from the caller's struct to handle+0xc..+0x20 and userData to +0x24.",
+    "Its only caller (one bl at 0x600c10be, no b.w) passes a stack struct zeroed by three strd of r3=0 with only entry +0x10 set to literal 0x600c0c49 (pool word 0x600c10e0); entry +0x10 of the struct lands at handle+0x1c (TransferComplete).",
+    "0x600c0c49 maps the transfer status to an event bit and tail-calls 0x600c0bc8 (event set)."
+   ],
+   "residual": "Later writes to the handle's callback fields by unrecovered code are not excluded by construction; none found."
+  },
+  {
+   "name": "USDHC callbacks that registration leaves NULL (vectors 126/127)",
+   "sites": [
+    "0x600ba49a",
+    "0x600ba4a8",
+    "0x600ba4cc",
+    "0x600ba4ba"
+   ],
+   "candidates": [],
+   "never_written_nonnull": true,
+   "evidence": [
+    "handle+0x14, +0x18, +0x10 and +0x20 are zero after USDHC_TransferCreateHandle (struct entries 0x8, 0xc, 0x4 and 0x14 of the zeroed stack struct).",
+    "0x600ba49a, 0x600ba4a8 and 0x600ba4cc are NULL-guarded (cbz / cmp+beq). 0x600ba4ba (`ldrd r3, r1, [r5, #0x20]; blx r3`) is guarded only by an interrupt status bit, not by a NULL check: if that status ever fired it would branch to address 0 (a pre-existing stock fault path), which cannot reach the allocator."
+   ],
+   "residual": "same as above"
+  },
+  {
+   "name": "Vector 100 callback slot (0x20007568+8)",
+   "sites": [
+    "0x600c0a88"
+   ],
+   "candidates": [],
+   "never_written_nonnull": true,
+   "evidence": [
+    "The only direct writer is 0x600c0aaa (`str r0, [r3, #8]`, r3 = 0x20007568) in 0x600c0a9c(callback, userData); its only caller 0x600c0b56 forwards argument r1 of 0x600c0b10, whose only caller 0x600b0e42 passes r1 = r3 = 0 (NULL).",
+    "The indexed stores near the slot are bounded: 0x600be22c/0x600be518 loop over 16 words of 0x20007264 and store 0; 0x600be710/0x600bf306 index 16-byte entries by (n-1) <= 0xf and store 0; 0x600be52e indexes 0x20007250 by the FatFs volume number from 0x600bbf04 (-1 rejected, otherwise 0..4).",
+    "The call is NULL-guarded (cbz r2 at 0x600c0a7a)."
+   ],
+   "residual": "none beyond whole-image completeness of the linear sweep"
+  },
+  {
+   "name": "eDMA channel-handle callback (vectors 16-31, EDMA_HandleIRQ in ITCM 0x13e68)",
+   "sites": [
+    "0x13ece",
+    "0x13f18"
+   ],
+   "candidates": [
+    "0x13a81",
+    "0x600b8135",
+    "0x600ba0b9"
+   ],
+   "evidence": [
+    "ITCM 0x0-0x144f8 is a copy of flash 0x60176254-0x6018a74c (load image; bl offsets in that range are ITCM-relative).",
+    "handle->callback (+0) is written only by EDMA_CreateHandle (ITCM 0x13ca4: memset(handle, 0, 0x18)) and EDMA_SetCallback (ITCM 0x13d38: `strd r1, r2, [r0]`).",
+    "EDMA_SetCallback is reached by exactly three call sites: ITCM 0x13964 (bl, in the audio DMA set-up ITCM 0x13948; r1 = literal 0x13a81, handle 0x20006b48 = channel 0, SAI1), flash 0x600b8308 (bl to veneer 0x600b85d0; r1 = literal 0x600b8135) and flash 0x600ba1d4 (b.w to veneer 0x600ba228; r1 = literal 0x600ba0b9). No other literal 0x13d39 exists in flash or ITCM.",
+    "Booted state agrees: s_EDMAHandle (0x20006c2c) holds channel 0 = 0x20006b48 with callback 0x13a81 and channels 4/5 with callback NULL."
+   ],
+   "residual": "Inlined writes of handle+0 outside these functions are not excluded by construction; none found in the field-offset store index for the three handle objects."
+  },
+  {
+   "name": "Audio render hook (DMA completion callback ITCM 0x13a18)",
+   "sites": [
+    "0x13a54"
+   ],
+   "candidates": [
+    "0x600ad379"
+   ],
+   "evidence": [
+    "The hook slot 0x2000301c is written only by the audio DMA set-up (ITCM 0x13950, `str r1, [r3]`), whose only entry is veneer 0x600acb78 from 0x600acb4c in 0x600acb30, called only from 0x600b1084 with r1 = r7 = argument 0 of 0x600b0fc0, called only from 0x600ad7ea with r0 = literal 0x600ad379. Booted value 0x600ad379.",
+    "The NULL guard (cbz r6) covers the not-yet-registered case."
+   ],
+   "residual": "0x600ad379 dispatches through a virtual call on a global engine object (0x600ad394); the engine's own virtual dispatch is not resolved by this phase."
+  },
+  {
+   "name": "LPI2C callback slots (vectors 44-47)",
+   "sites": [
+    "0x600b7e84",
+    "0x600b7e9a",
+    "0x600b7ecc",
+    "0x600b7ee2",
+    "0x600b7f14",
+    "0x600b7f2a",
+    "0x600b7f5c",
+    "0x600b7f72"
+   ],
+   "candidates": [],
+   "never_written_nonnull": true,
+   "evidence": [
+    "Slots 0x20006b8c and 0x20006ba4 are materialized only by these handlers (literal pools 0x600b7ea8.. 0x600b7f88); slot_writers.py finds no direct store, no indexed store that can reach them, and the callee-parameter search finds no store at the needed offset for any base passed to a callee. Booted value 0.",
+    "Every call is NULL-guarded (cbz r3)."
+   ],
+   "residual": "none beyond whole-image completeness of the linear sweep"
+  },
+  {
+   "name": "Vectors 48-51 callback slots (two slots selected by ite mi)",
+   "sites": [
+    "0x600b8e48",
+    "0x600b8e74",
+    "0x600b8ea0",
+    "0x600b8ecc"
+   ],
+   "candidates": [],
+   "never_written_nonnull": true,
+   "evidence": [
+    "`ite mi; ldrmi r3, =0x20006bfc; ldrpl r3, =0x20006c00; ldr r3, [r3]; blx r3`: both slots are materialized only by these four handlers. The indexed stores near them are bounded: 0x600b81b4 indexes 8-byte entries of 0x20006bb8 by LPI2C_GetInstance (0x600b8710, returns 0..5, so at most 0x20006be4); 0x600b8adc stores the constant byte 0. Booted values 0.",
+    "These calls are NOT NULL-guarded: if the interrupt fired with the slot still 0 the core would branch to address 0 (a pre-existing stock fault path), which cannot reach the allocator."
+   ],
+   "residual": "none beyond whole-image completeness of the linear sweep"
+  },
+  {
+   "name": "Vectors 72-75 (SAI) callback slots",
+   "sites": [
+    "0x600b9278",
+    "0x600b928a",
+    "0x600b92cc",
+    "0x600b92de",
+    "0x600b9300",
+    "0x600b9320"
+   ],
+   "candidates": [],
+   "never_written_nonnull": true,
+   "evidence": [
+    "Slots 0x20006c24 and 0x20006c28 are materialized only by these handlers; no direct, reachable indexed or callee-parameter store (same bounded indexed stores as above). Booted values 0.",
+    "Not NULL-guarded (status-bit guarded only): a NULL call would fault, not allocate."
+   ],
+   "residual": "none beyond whole-image completeness of the linear sweep"
+  },
+  {
+   "name": "A2H eDMA LPSPI completion callback (0x600b8135 -> 0x600b8184)",
+   "sites": [
+    "0x600b8184"
+   ],
+   "candidates": [
+    "0x600afe49"
+   ],
+   "evidence": [
+    "0x600b8134 is LPSPI_MasterEdmaRxCallback: tail-calls handle->callback (handle+0x34) with userData handle+0x38.",
+    "handle+0x34/+0x38 are stored only by LPSPI_MasterTransferCreateHandleEDMA 0x600b818c (`strd r7, r6, [r4, #0x34]`, r7 = its r2).",
+    "Whole-image linear sweep: one bl to 0x600b818c (0x600b5822), no b.w, no literal; it passes r2 = literal 0x600afe49 (pool 0x600b588c) and handle 0x200069b8.",
+    "Other callees given 0x200069b8 (0x600b81c8 LPSPI_MasterTransferEDMA) store only +0x10/+0x14/+0x30; EDMA handles 0x20006988/0x200069a0 are 0x18-byte objects.",
+    "0x600afe49 calls LPSPI_MasterTransferAbortEDMA 0x600b8608 -> ITCM EDMA_AbortTransfer 0x13e2d (leaf, register stores only) and sets byte 0x20005e4c."
+   ],
+   "residual": "struct copy of the LPSPI handle by unrecovered code not excluded by construction; none found"
+  },
+  {
+   "name": "A2H eDMA SAI TX completion callback (0x600ba0b9 -> 0x600ba114)",
+   "sites": [
+    "0x600ba114"
+   ],
+   "candidates": [],
+   "evidence": [
+    "0x600ba0b8 is SAI_TxEdmaCallback: `cbz r5` on handle->callback (handle+0x10) before the tail call.",
+    "handle+0x10 is stored only by SAI_TransferTxCreateHandleEDMA 0x600ba168 (`strd sb, r8, [r4, #0x10]`, sb = its r2).",
+    "Linear sweep: one bl to 0x600ba168 (0x600b578a), no b.w, no literal; it passes r2 = r3 = 0 (callback NULL) for handle 0x20006a5c.",
+    "The other callee given 0x20006a5c (0x600ba238 SAI_TransferTxSetConfigEDMA) stores +0x14 only."
+   ],
+   "residual": "callback NULL by construction; the call is guarded by cbz"
+  },
+  {
+   "name": "A2H newlib _raise_r signal dispatch (vector 116 reachability)",
+   "sites": [
+    "0x601517a2"
+   ],
+   "candidates": [],
+   "evidence": [
+    "_raise_r 0x60151758 calls reent->_sig_func[sig] (reent+0x44) only when the table pointer is non-NULL; otherwise _kill_r.",
+    "The table is created only by newlib _init_signal_r via _malloc_r(reent, NSIG*4) and a store to reent+0x44.",
+    "All 13 bl callers and the single b.w tail caller (0x60153af0, realloc(NULL)) of _malloc_r enumerated: none stores the result to +0x44; no literal of _malloc_r exists.",
+    "slot_writers.py: no direct store to 0x20001630 (_impure_data+0x44).",
+    "raise 0x601517a8 has one caller, abort 0x60150814 (raise(SIGABRT) then _exit); _raise_r has no bl callers."
+   ],
+   "residual": "a store to offset 0x44 through an unrecovered alias of the reent pointer is not excluded by construction; none found"
+  },
+  {
+   "name": "A2H USB device callback (vectors 128/129)",
+   "sites": [
+    "0x600c25aa"
+   ],
+   "candidates": [
+    "0x600c5c85"
+   ],
+   "evidence": [
+    "Device handle 0x20008a00; +0x90 is deviceCallback, stored in USB_DeviceInit 0x600c268c (`str.w r8, [r5, #0x90]`, r8 = its r1).",
+    "Linear sweep: one bl to 0x600c268c (0x600c5d3a), no b.w, no literal; it passes r1 = literal 0x600c5c85.",
+    "slot_writers.py on 0x20008a90: the only other candidate store is OSA init on 0x20008a10 (12-byte object)."
+   ],
+   "residual": "struct copy of the device handle by unrecovered code not excluded by construction"
+  },
+  {
+   "name": "A2H USB controller interface control (vectors 128/129)",
+   "sites": [
+    "0x600c256e"
+   ],
+   "candidates": [
+    "0x600c1df5"
+   ],
+   "evidence": [
+    "[[handle+0xc]+0x14]: handle+0xc is stored only in USB_DeviceInit (`str r3, [r5, #0xc]`, r3 = literal 0x60077e24, the const EHCI interface table in flash).",
+    "Table word +0x14 = 0x600c1df5 (USB_DeviceEhciControl). The table is in flash (read-only)."
+   ],
+   "residual": "a store to offset 0xc of the device handle through an unrecovered alias is not excluded by construction"
+  },
+  {
+   "name": "A2H USB endpoint callbacks (vectors 128/129) - literal set, stack residual",
+   "sites": [
+    "0x600c253c"
+   ],
+   "candidates": [
+    "0x600c2f31",
+    "0x600c4115",
+    "0x600c3f45",
+    "0x600c44e1",
+    "0x600c4521",
+    "0x600c4501",
+    "0x600c4d25",
+    "0x600c4d05",
+    "0x600c4ce9",
+    "0x600c571d",
+    "0x600c56fd"
+   ],
+   "evidence": [
+    "handle+0x94+12*ep is stored non-zero only by USB_DeviceInitEndpoint 0x600c27c0 (0x600c27e8/0x600c27f2 from the caller struct); 0x600c2596/0x600c26ee/0x600c2882 store zero.",
+    "Linear sweep: 8 bl callers of 0x600c27c0, no b.w, no literal; each builds the callback struct on its stack from pc-relative literals listed as candidates."
+   ],
+   "residual": "callers 0x600c45e6 and 0x600c46ca store the callback word only on some loop paths (bulk/interrupt IN); on the other paths the stack word is whatever the previous iteration or frame left. This is NOT an exact set: A2H classifies the site PARTIALLY_RESOLVED regardless of the tool output."
+  }
+ ]
+}
