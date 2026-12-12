@@ -1,0 +1,10 @@
+{
+ "container_sha256": "d2a869cb623dbdb2ccc78bd52b79581dc97c25f579350710341859c46c987100",
+ "container_bytes": 4270809,
+ "frozen_match": true,
+ "replay_text_equal": true,
+ "payload_sha256": "851dded86868448064679a26f60b0536f96786cc226e1af5bcd6242d89177c67",
+ "payload_bytes": 1505888,
+ "artifact_path": "/opt/cursor/artifacts/PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf",
+ "package_path": "/tmp/p1p-package/PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf"
+}

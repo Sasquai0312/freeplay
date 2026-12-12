@@ -1,0 +1,32 @@
+{
+ "image_sha256": "d2a869cb623dbdb2ccc78bd52b79581dc97c25f579350710341859c46c987100",
+ "container_equals_frozen": true,
+ "undiagnosed_leave": {
+  "malloc": 10,
+  "flush": 1,
+  "type7": 0,
+  "render": 0,
+  "wmode": 0,
+  "free_list": "0x20042fe0"
+ },
+ "insufficient_contiguous": {
+  "rewritten": 7,
+  "walked": 17,
+  "diag": {
+   "magic": "0x47485031",
+   "count": 17,
+   "total": 472,
+   "largest": 48,
+   "fits": 0,
+   "status": 0
+  },
+  "line": [
+   "need MIDI",
+   "n17 f472 L48N"
+  ],
+  "malloc": 0,
+  "flush": 0,
+  "type7": 0,
+  "render": 1
+ }
+}

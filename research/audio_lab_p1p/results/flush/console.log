@@ -1,0 +1,14 @@
+opening genesis
+genesis base 0x2004d670 wmode 7
+A_idle {'flush': 0, 'refresh': 0, 'type7': 0, 'genesis_render': 0, 'ext_lr_alloc': 0, 'diag_texts': []}
+B_ordinary_redraw {'flush': 0, 'refresh': 1, 'type7': 0, 'genesis_render': 1, 'ext_lr_alloc': 0, 'diag_texts': []}
+C_capture_no_present {'flush': 0, 'refresh': 1, 'type7': 0, 'genesis_render': 1, 'ext_lr_alloc': 0, 'diag_texts': ['need MIDI', 'n17 f57048 L54108Y']}
+D_capture_present {'flush': 0, 'refresh': 1, 'type7': 0, 'genesis_render': 1, 'ext_lr_alloc': 0, 'diag_texts': ['need MIDI', 'n17 f57048 L54108Y']}
+E_dismiss {'flush': 1, 'refresh': 18, 'type7': 0, 'genesis_render': 1, 'ext_lr_alloc': 0, 'diag_texts': ['need MIDI', 'n17 f57048 L54108Y']}
+L_already_dirty {'flush': 0, 'refresh': 2, 'type7': 0, 'genesis_render': 2, 'ext_lr_alloc': 0, 'diag_texts': ['n17 f57048 L54108Y']}
+L_repeat {'flush': 0, 'refresh': 2, 'type7': 0, 'genesis_render': 2, 'ext_lr_alloc': 0, 'diag_texts': ['need MIDI', 'n17 f57048 L54108Y', 'need MIDI', 'n17 f57048 L54108Y']}
+L_rapid_dismiss {'flush': 1, 'refresh': 18, 'type7': 0, 'genesis_render': 1, 'ext_lr_alloc': 0, 'diag_texts': ['need MIDI', 'n17 f57048 L54108Y']}
+L_invalid_meta {'flush': 0, 'refresh': 1, 'type7': 0, 'genesis_render': 1, 'ext_lr_alloc': 0, 'diag_texts': ['need MIDI', 'heap bad']}
+L_small_chunk {'flush': 0, 'refresh': 1, 'type7': 0, 'genesis_render': 1, 'ext_lr_alloc': 0, 'diag_texts': ['need MIDI', 'n17 f57052 L54108Y']}
+wrote research/audio_lab_p1p/results/flush/flush_audit.json
+FLUSH_EXIT:0
