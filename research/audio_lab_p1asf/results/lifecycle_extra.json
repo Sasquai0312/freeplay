@@ -1,0 +1,10 @@
+{
+ "insufficient_contiguous": {
+  "method": "On a disposable snapshot, every free chunk with size>=64 was rewritten to 32 (metadata edit, not arena exhaustion).",
+  "status": 0,
+  "count": 17,
+  "largest": 48,
+  "fits": 0,
+  "line": "n17 f472 L48N"
+ }
+}

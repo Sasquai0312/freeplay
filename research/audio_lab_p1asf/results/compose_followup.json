@@ -1,0 +1,15 @@
+{
+ "dismiss_without_diagnostic": {
+  "compose": 4643,
+  "flush": 1,
+  "genesis_render": 0,
+  "malloc": 10
+ },
+ "present_only": {
+  "compose": 4273,
+  "flush": 0,
+  "genesis_render": 1,
+  "malloc": 0
+ },
+ "note": "compose is the steady display pump (0x600ab198). FLUSH method 0x600ab350 is not entered by diagnostic presentation."
+}

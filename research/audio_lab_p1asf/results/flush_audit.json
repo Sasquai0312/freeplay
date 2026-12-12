@@ -1,0 +1,1196 @@
+{
+ "image_sha256": "d2a869cb623dbdb2ccc78bd52b79581dc97c25f579350710341859c46c987100",
+ "no_ppf_written": true,
+ "static": {
+  "wmode_genesis_is_not_widget_type7": true,
+  "genesis_widget": "stock type-9 vtable 0x600770fc with render replaced by cfw_wave_render",
+  "type7_vtable": "0x600776b4",
+  "type7_begin": "0x600b43c8",
+  "type7_begin_alloc_witness": "type7 begin \u2192 sniprintf 0x601517e0 \u2192 _malloc_r (P1A-R static)",
+  "diagnostic_dirty_edge": "cfw_genesis_tick \u2192 DISP_REFRESH(vt+0x08) when dirty && elapsed>=40ms",
+  "note": "FLUSH walks the global dirty queue; type-7 begin runs only if a type-7 widget is dirty. Genesis panel is type-9."
+ },
+ "scenarios": {
+  "A_idle": {
+   "delta": {
+    "cfw_genesis_tick": 5637,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 0,
+    "cfw_wave_render": 0,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 0
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 0,
+   "genesis_render": 0,
+   "ext_lr_alloc": 0,
+   "diag_texts": [],
+   "diag_valid": 0,
+   "status": 0,
+   "free_list": "0x2004541c",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7
+  },
+  "B_ordinary_redraw": {
+   "delta": {
+    "cfw_genesis_tick": 3471,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 1,
+    "cfw_wave_render": 1,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 1
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 1,
+   "genesis_render": 1,
+   "ext_lr_alloc": 0,
+   "diag_texts": [],
+   "diag_valid": 0,
+   "status": 0,
+   "free_list": "0x2004541c",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7
+  },
+  "C_capture_no_present": {
+   "delta": {
+    "cfw_genesis_tick": 3992,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 1,
+    "cfw_wave_render": 1,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 1
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 1,
+   "genesis_render": 1,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "need MIDI",
+    "n17 f57048 L54108Y"
+   ],
+   "diag_valid": 1,
+   "status": 0,
+   "free_list": "0x2004541c",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7
+  },
+  "D_capture_present": {
+   "delta": {
+    "cfw_genesis_tick": 4273,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 1,
+    "cfw_wave_render": 1,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 1
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 1,
+   "genesis_render": 1,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "need MIDI",
+    "n17 f57048 L54108Y"
+   ],
+   "diag_valid": 1,
+   "status": 0,
+   "free_list": "0x2004541c",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7
+  },
+  "E_dismiss": {
+   "delta": {
+    "cfw_genesis_tick": 7458,
+    "operator_new_thunk": 9,
+    "operator_new": 10,
+    "_malloc_r": 10,
+    "DISP_REFRESH": 18,
+    "cfw_wave_render": 1,
+    "sniprintf": 0,
+    "FLUSH": 1,
+    "delete_a": 2,
+    "delete_b": 4,
+    "cfw_genesis_render": 1
+   },
+   "alloc_events": [
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9e7e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e7e",
+      "0x601944c4",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9e7e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e7e",
+      "0x601944c4",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9e7e"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9e94",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e94",
+      "0x60190258",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9e94",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e94",
+      "0x60190258",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9e94"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9eaa",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eaa",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9eaa",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eaa",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9eaa"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9ec0",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ec0",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9ec0",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ec0",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9ec0"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9ed6",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ed6",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9ed6",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ed6",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9ed6"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9eec",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eec",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9eec",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eec",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9eec"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x6018cb5c",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb5c",
+      "0x601054b0",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x6018cb5c",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb5c",
+      "0x601054b0",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x6018fe48",
+      "0x600aab64",
+      "0x6018cb5c"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x6018cb70",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb70",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x6018cb70",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb70",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x6018fe48",
+      "0x600aab64",
+      "0x6018cb70"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x6018cb7e",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb7e",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x6018cb7e",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb7e",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x6018fe48",
+      "0x600aab64",
+      "0x6018cb7e"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600ebf1e",
+     "ext_lr": false,
+     "stack": [
+      "0x600ebf1e",
+      "0x601054b0",
+      "0x600ebf80",
+      "0x601050e8"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600aab64",
+      "0x600ebf1e"
+     ],
+     "r1": 36
+    }
+   ],
+   "free_events": [
+    {
+     "phase": "E_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600e6368",
+     "ext_lr": false,
+     "stack": [
+      "0x600e6368",
+      "0x600ebecc",
+      "0x601054b0",
+      "0x601050c6"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "delete_a",
+     "lr": "0x600e639e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e639e",
+      "0x600ebecc",
+      "0x601054b0",
+      "0x601050c6"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600e639e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e639e",
+      "0x600ebecc",
+      "0x601054b0",
+      "0x601050c6"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600ebf0a",
+     "ext_lr": false,
+     "stack": [
+      "0x600ebf0a",
+      "0x601054b0",
+      "0x600ebf80",
+      "0x601050e8"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "delete_a",
+     "lr": "0x600b15ea",
+     "ext_lr": false,
+     "stack": [
+      "0x600b15ea",
+      "0x600ab388",
+      "0x6018e716",
+      "0x60104e98"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "E_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600b15ea",
+     "ext_lr": false,
+     "stack": [
+      "0x600b15ea",
+      "0x600ab388",
+      "0x6018e716",
+      "0x60104e98"
+     ],
+     "r1": null
+    }
+   ],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 1,
+   "refresh": 18,
+   "genesis_render": 1,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "need MIDI",
+    "n17 f57048 L54108Y"
+   ],
+   "diag_valid": 1,
+   "status": 0,
+   "free_list": "0x20042fe0",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 0,
+   "left": true
+  },
+  "L_already_dirty": {
+   "delta": {
+    "cfw_genesis_tick": 4503,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 2,
+    "cfw_wave_render": 2,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 2
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 2,
+   "genesis_render": 2,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "n17 f57048 L54108Y"
+   ],
+   "diag_valid": 1,
+   "status": 0,
+   "free_list": "0x2004541c",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7
+  },
+  "L_repeat": {
+   "delta": {
+    "cfw_genesis_tick": 6291,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 2,
+    "cfw_wave_render": 2,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 2
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 2,
+   "genesis_render": 2,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "need MIDI",
+    "n17 f57048 L54108Y",
+    "need MIDI",
+    "n17 f57048 L54108Y"
+   ],
+   "diag_valid": 1,
+   "status": 0,
+   "free_list": "0x2004541c",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7
+  },
+  "L_rapid_dismiss": {
+   "delta": {
+    "cfw_genesis_tick": 3647,
+    "operator_new_thunk": 9,
+    "operator_new": 10,
+    "_malloc_r": 10,
+    "DISP_REFRESH": 18,
+    "cfw_wave_render": 1,
+    "sniprintf": 0,
+    "FLUSH": 1,
+    "delete_a": 2,
+    "delete_b": 4,
+    "cfw_genesis_render": 1
+   },
+   "alloc_events": [
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9e7e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e7e",
+      "0x601944c4",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9e7e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e7e",
+      "0x601944c4",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9e7e"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9e94",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e94",
+      "0x60190258",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9e94",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9e94",
+      "0x60190258",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9e94"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9eaa",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eaa",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9eaa",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eaa",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x6018eb0e"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9eaa"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9ec0",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ec0",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9ec0",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ec0",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9ec0"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9ed6",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ed6",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9ed6",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9ed6",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9ed6"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x600e9eec",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eec",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600e9eec",
+     "ext_lr": false,
+     "stack": [
+      "0x600e9eec",
+      "0x60190258",
+      "0x6018cdb0",
+      "0x600e810c"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600e9eec"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x6018cb5c",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb5c",
+      "0x601054b0",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x6018cb5c",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb5c",
+      "0x601054b0",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x6018fe48",
+      "0x600aab64",
+      "0x6018cb5c"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x6018cb70",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb70",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x6018cb70",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb70",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x6018fe48",
+      "0x600aab64",
+      "0x6018cb70"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new_thunk",
+     "lr": "0x6018cb7e",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb7e",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x6018cb7e",
+     "ext_lr": false,
+     "stack": [
+      "0x6018cb7e",
+      "0x601054b0"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x6018fe48",
+      "0x600aab64",
+      "0x6018cb7e"
+     ],
+     "r1": 92
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "operator_new",
+     "lr": "0x600ebf1e",
+     "ext_lr": false,
+     "stack": [
+      "0x600ebf1e",
+      "0x601054b0",
+      "0x600ebf80",
+      "0x601050e8"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "_malloc_r",
+     "lr": "0x600ad670",
+     "ext_lr": false,
+     "stack": [
+      "0x600ad670",
+      "0x600aab64",
+      "0x600ebf1e"
+     ],
+     "r1": 36
+    }
+   ],
+   "free_events": [
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600e6368",
+     "ext_lr": false,
+     "stack": [
+      "0x600e6368",
+      "0x600ebecc",
+      "0x601054b0",
+      "0x601050c6"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "delete_a",
+     "lr": "0x600e639e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e639e",
+      "0x600ebecc",
+      "0x601054b0",
+      "0x601050c6"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600e639e",
+     "ext_lr": false,
+     "stack": [
+      "0x600e639e",
+      "0x600ebecc",
+      "0x601054b0",
+      "0x601050c6"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600ebf0a",
+     "ext_lr": false,
+     "stack": [
+      "0x600ebf0a",
+      "0x601054b0",
+      "0x600ebf80",
+      "0x601050e8"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "delete_a",
+     "lr": "0x600b15ea",
+     "ext_lr": false,
+     "stack": [
+      "0x600b15ea",
+      "0x600ab388",
+      "0x6018e716",
+      "0x60104e98"
+     ],
+     "r1": null
+    },
+    {
+     "phase": "L_rapid_dismiss",
+     "ev": "delete_b",
+     "lr": "0x600b15ea",
+     "ext_lr": false,
+     "stack": [
+      "0x600b15ea",
+      "0x600ab388",
+      "0x6018e716",
+      "0x60104e98"
+     ],
+     "r1": null
+    }
+   ],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 1,
+   "refresh": 18,
+   "genesis_render": 1,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "need MIDI",
+    "n17 f57048 L54108Y"
+   ],
+   "diag_valid": 1,
+   "status": 0,
+   "free_list": "0x20042fe0",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 0,
+   "wmode_after": 0
+  },
+  "L_invalid_meta": {
+   "delta": {
+    "cfw_genesis_tick": 3428,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 1,
+    "cfw_wave_render": 1,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 1
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 1,
+   "genesis_render": 1,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "need MIDI",
+    "heap bad"
+   ],
+   "diag_valid": 1,
+   "status": 1,
+   "free_list": "0x1",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7
+  },
+  "L_small_chunk": {
+   "delta": {
+    "cfw_genesis_tick": 3428,
+    "operator_new_thunk": 0,
+    "operator_new": 0,
+    "_malloc_r": 0,
+    "DISP_REFRESH": 1,
+    "cfw_wave_render": 1,
+    "sniprintf": 0,
+    "FLUSH": 0,
+    "delete_a": 0,
+    "delete_b": 0,
+    "cfw_genesis_render": 1
+   },
+   "alloc_events": [],
+   "free_events": [],
+   "type7": 0,
+   "sniprintf": 0,
+   "flush": 0,
+   "refresh": 1,
+   "genesis_render": 1,
+   "ext_lr_alloc": 0,
+   "diag_texts": [
+    "need MIDI",
+    "n17 f57052 L54108Y"
+   ],
+   "diag_valid": 1,
+   "status": 0,
+   "free_list": "0x2004541c",
+   "sbrk_end": "0x2005ca4c",
+   "wmode": 7,
+   "shrunk": true,
+   "fits": 1,
+   "head": "0x2004541c"
+  }
+ },
+ "elapsed_s": 30.2
+}
