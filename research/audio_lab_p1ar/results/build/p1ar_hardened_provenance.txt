@@ -1,0 +1,13 @@
+config=F1a_p1ar_probe codegen=irmerge
+repo_head=cf5d3b1827f489d1def066e000d2b0ba4a321247
+date_utc=2026-12-12T01:54:52Z
+policy=transient_ppf_shredded; not for flash
+verify.py 30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d
+build exit 0
+report_sha256 9e5d2fb765dd756a6cbf473b306b30772e4e0924c32059362cd40427226ec93c
+report_line | `0x6007b460` | Sample Start / End parameter descriptors vtable [0] value text | `0x600da3dd` | `0x6018e651` = `cfw_fmt_startend` |
+report_line - Keep the stock `PlayPlus_v1.3.0.ppf` in the SD card's `/Firmware` folder next to the CFW file.
+shred /tmp/p1ar-out2/PlayPlus_FreePlay_01.ppf
+f022213ff458156f44ae91b200f15a515160e5bcdebf0a08dd5aecc4bb6ed79d  /tmp/p1ar-out2/PlayPlus_FreePlay_01.ppf
+no_ppf_retained=1
+ext_span_bytes 61684
