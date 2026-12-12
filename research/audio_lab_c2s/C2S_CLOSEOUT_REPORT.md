@@ -19,6 +19,7 @@
 | Branch | `cursor/audio-lab-c2s-conservative-capacity` |
 | Base A2I | `2e400d50024f0291aa9afc13631dd3b2134d3c8f` |
 | C2-R | `04fd1e9f…` / evidence tip `0213dc7…` |
+| PR | **Blocked** — GitHub “must be a collaborator”; research branch pushed |
 
 ## C. Frozen baseline results
 
