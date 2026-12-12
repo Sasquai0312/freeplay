@@ -1,0 +1,14 @@
+PASS [activation] Genesis UI object found: 0x2004d670
+PASS [activation] wmode Genesis: 7
+PASS [activation] ST_CFG: 0
+PASS [activation] diag_valid clear before trigger: 
+PASS [activation] diag_valid set: 1
+PASS [activation] diag magic: 0x47485031
+PASS [activation] status is OK or fail-closed code: 0
+PASS [activation] fits_need matches largest>=1264: {'fits': 1, 'largest': 54108}
+PASS [activation] panel diagnostic text observed in EVE log: {'shown': True, 'texts': ['Genesis', 'need MIDI', 'Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param'], 'line': 'n17 f57048 L54108Y'}
+PASS [activation] no extension-LR malloc during capture phase: []
+PASS [activation] repeat keeps valid: 
+PASS [activation] repeat magic: 
+PASS [activation] Top without shift cycles lab: {'before': 0, 'after': 1}
+PASS [activation] left Genesis / restored non-genesis wmode: 0

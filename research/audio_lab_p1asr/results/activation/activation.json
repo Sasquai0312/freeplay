@@ -1,0 +1,378 @@
+{
+ "ppf": "/tmp/p1asr-out-pres/PlayPlus_FreePlay_01.ppf",
+ "ppf_sha256": "d2a869cb623dbdb2ccc78bd52b79581dc97c25f579350710341859c46c987100",
+ "passed": 14,
+ "total": 14,
+ "checks": [
+  {
+   "case": "activation",
+   "name": "Genesis UI object found",
+   "ok": true,
+   "detail": "0x2004d670"
+  },
+  {
+   "case": "activation",
+   "name": "wmode Genesis",
+   "ok": true,
+   "detail": 7
+  },
+  {
+   "case": "activation",
+   "name": "ST_CFG",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "case": "activation",
+   "name": "diag_valid clear before trigger",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "case": "activation",
+   "name": "diag_valid set",
+   "ok": true,
+   "detail": 1
+  },
+  {
+   "case": "activation",
+   "name": "diag magic",
+   "ok": true,
+   "detail": "0x47485031"
+  },
+  {
+   "case": "activation",
+   "name": "status is OK or fail-closed code",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "case": "activation",
+   "name": "fits_need matches largest>=1264",
+   "ok": true,
+   "detail": {
+    "fits": 1,
+    "largest": 54108
+   }
+  },
+  {
+   "case": "activation",
+   "name": "panel diagnostic text observed in EVE log",
+   "ok": true,
+   "detail": {
+    "shown": true,
+    "texts": [
+     "Genesis",
+     "need MIDI",
+     "Melody",
+     "trk",
+     "9",
+     "len",
+     "16",
+     "pat",
+     "0",
+     "Lab",
+     "Melody",
+     "Turn: value  Shift+Turn: param"
+    ],
+    "line": "n17 f57048 L54108Y"
+   }
+  },
+  {
+   "case": "activation",
+   "name": "no extension-LR malloc during capture phase",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "case": "activation",
+   "name": "repeat keeps valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "case": "activation",
+   "name": "repeat magic",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "case": "activation",
+   "name": "Top without shift cycles lab",
+   "ok": true,
+   "detail": {
+    "before": 0,
+    "after": 1
+   }
+  },
+  {
+   "case": "activation",
+   "name": "left Genesis / restored non-genesis wmode",
+   "ok": true,
+   "detail": 0
+  }
+ ],
+ "capture": {
+  "status": 0,
+  "count": 17,
+  "total": 57048,
+  "largest": 54108,
+  "fits": 1,
+  "line": "n17 f57048 L54108Y"
+ },
+ "allocs": [
+  {
+   "size": 56,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "arm"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 4,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 4,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 8,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 8,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 16,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 16,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 32,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 32,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 64,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 64,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 36,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 88,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 80,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 80,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 64,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 60,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 0,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 56,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 3244,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "open"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 92,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  },
+  {
+   "size": 36,
+   "lr": "0x600ad670",
+   "ext": false,
+   "phase": "dismiss"
+  }
+ ],
+ "eve_texts_sample": [
+  "Genesis",
+  "need MIDI",
+  "Melody",
+  "trk",
+  "9",
+  "len",
+  "16",
+  "pat",
+  "0",
+  "Lab",
+  "Melody",
+  "Turn: value  Shift+Turn: param",
+  "Click: Generate",
+  "Shift+Click: Regen",
+  "n17 f57048 L54108Y"
+ ],
+ "presentation_shown": true,
+ "elapsed_s": 46.5
+}

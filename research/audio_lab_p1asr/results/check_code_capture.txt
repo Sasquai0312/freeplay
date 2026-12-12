@@ -1,0 +1,5 @@
+check_code_errors 0
+tbb_related_errors 0
+verify_py /tmp/p1asr-wt-cap/cfw/tools/verify.py
+verify_py_sha256 30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d
+capture_exit:0
