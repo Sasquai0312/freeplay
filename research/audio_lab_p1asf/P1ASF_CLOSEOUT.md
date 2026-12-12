@@ -57,6 +57,11 @@ Unchanged present image: **61436** bytes, margin **2052**, reserve **2048**. sha
 - Transport-playing presentation was not run.
 - Compose is an indirect call pump; the type-7 conclusion is “not observed on this screen”, plus a static split between type-9 and type-7.
 
+## PR restriction
+
+Branch pushed: `cursor/audio-lab-p1asf-flush-safety-3a35` at `3e270350306e949ac8d2cf2097d2bfcb8d9347dc`.
+GitHub PR creation failed: **must be a collaborator**. Open the PR from the GitHub UI if desired. Base: `cursor/audio-lab-a0-feasibility`.
+
 ## Owner action
 
 Review `research/audio_lab_p1asf/`. A packaging review may now consider the diagnostic safety gates closed offline. Do not create, flash, or ship a package from this phase.
