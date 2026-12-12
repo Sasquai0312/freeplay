@@ -19,6 +19,8 @@
 | Branch | `cursor/audio-lab-p1as-alternative-diagnostics` |
 | C2-A tip | `cf73079b8c874903039c9542d7430ddce1dce9f3` |
 | P1A-R reference | `facf6e62…` / closeout `404c399` (not cherry-picked) |
+| Tip | `c9f54305c2738ba0cbea29e7f8a4a2c0c5b485da` |
+| PR | **Blocked** — GitHub “must be a collaborator”; branch pushed |
 
 ## C–K. Evidence pointers
 
