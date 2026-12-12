@@ -76,7 +76,7 @@ bash research/audio_lab_p1ar/tools/p1ar_build_linkonly.sh /tmp/p1ar-wt /tmp/p1ar
 
 ## L. Recommended owner action
 
-Do **not** authorize diagnostic packaging or physical execution. Optional follow-up: non-toast output research or UI quiescence proof before FLUSH. Await separate authorization.
+Do **not** authorize diagnostic packaging or physical execution. Ranked next design (not implemented): Genesis on-panel `text_f` of the 32-byte probe string, avoiding toast FLUSH (`ALTERNATIVE_OUTPUT_PATHS.md`). Await separate authorization before any implementation or packaging.
 
 ## M. Hardware deployment status
 
