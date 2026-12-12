@@ -105,7 +105,9 @@ When a later authorization exists, follow `OWNER_HARDWARE_TEST_PROTOCOL.md` and 
 
 ## PR restriction
 
-GitHub PR creation from this agent requires collaborator access on `Sasquai0312/freeplay`. Previous phases were refused with "must be a collaborator". This phase records the same limit if the create call fails. Open the PR from the GitHub UI against `cursor/audio-lab-p1asf-flush-safety-3a35` if the API refuses.
+GitHub PR creation from this agent was refused: **must be a collaborator** on `Sasquai0312/freeplay`. The branch is pushed. Open the PR from the GitHub UI against `cursor/audio-lab-p1asf-flush-safety-3a35`:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-p1asf-flush-safety-3a35...cursor/audio-lab-p1p-diagnostic-package-3a35
 
 ## Stop
 
