@@ -52,6 +52,12 @@ Deferred until those results are reviewed: project switching, sample playback, s
 | Parent | `cursor/audio-lab-p1d-artifact-delivery-3a35` at `b3259faa1ebe81094e0800abcdeb9302ab584e76` |
 | This branch | `cursor/audio-lab-p1b-preflash-review-3a35` |
 
+## PR restriction
+
+GitHub PR creation was refused: **must be a collaborator**. The branch is pushed. Open it against `cursor/audio-lab-p1d-artifact-delivery-3a35`:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-p1d-artifact-delivery-3a35...cursor/audio-lab-p1b-preflash-review-3a35
+
 ## Stop
 
 Preflash review stops here.
