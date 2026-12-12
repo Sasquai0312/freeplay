@@ -1,0 +1,21 @@
+{
+  "phase": "P1A-S",
+  "decision": "P1AS_CAPTURE_VALIDATED_PRESENTATION_PARTIAL",
+  "c2a_tip": "cf73079b8c874903039c9542d7430ddce1dce9f3",
+  "limit_bytes": 63488,
+  "baseline_ext": 63056,
+  "diag_ext": 63484,
+  "margin": 4,
+  "growth": 428,
+  "tbb": 0,
+  "ppf_sha256": "d1d0c30edd581532d9bf7b4680a2f8bdab33b1ea81dbad127aa86423091933fc",
+  "verify_py_sha256": "30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d",
+  "check_code_errs": 0,
+  "emu_slice": "43/43",
+  "apply_hard": "49/49",
+  "apply_full": "263/263",
+  "presentation": "not_implemented_partial",
+  "packaging": "BLOCKED",
+  "hardware": "BLOCKED",
+  "p2": "BLOCKED"
+}

@@ -1,0 +1,53 @@
+=== P1A-R toast redraw resolve ===
+PPF /tmp/freeplay-g6d/PlayPlus_v1.3.0.ppf
+redraw 0x600d9908  show 0x600d99c0  ctor 0x600d9758
+display manager vtable 0x60076b88
+
+Provenance (S): toast+0 = display manager; toast+8 = platform clock (UI+0x2f8 from controller vt+0x1c);
+toast+0xc/0x10/0x14 = widget slots (ctor CREATE types 0, 6, 0); toast+0x19 = msg[33].
+
+--- 12 sites ---
+0x600d991c blx r5: disp vt+0x18 (SET_POS) → 0x600aadec  // SET_POS(bg slot toast+0xc, x=0x2e, y=0x64)
+0x600d992a blx r5: disp vt+0x1c (SET_SIZE) → 0x600aae08  // SET_SIZE(bg slot, w=0xe4, h=0x28)
+0x600d9938 blx r3: disp vt+0x34 (SET_TEXT) → 0x600aaeac  // SET_TEXT(text slot toast+0x10, msg=toast+0x19)
+0x600d9948 blx r5: disp vt+0x18 (SET_POS) → 0x600aadec  // SET_POS(text slot, x=-1 keep, y=0x6c)
+0x600d9952 blx r3: disp vt+0x24 (SHOW) → 0x600aae48  // SHOW(text slot)
+0x600d995c blx r3: disp vt+0x24 (SHOW) → 0x600aae48  // SHOW(bg slot)
+0x600d9966 blx r3: disp vt+0x28 (HIDE) → 0x600aae60  // HIDE(aux slot toast+0x14)
+0x600d9970 blx r3: disp vt+0x8 (REFRESH) → 0x600ab134  // REFRESH(text slot)
+0x600d997a blx r3: disp vt+0x8 (REFRESH) → 0x600ab134  // REFRESH(bg slot)
+0x600d9982 blx r3: disp vt+0xc (MARK_COMPOSE) → 0x600aaf44  // MARK_COMPOSE(disp)
+0x600d998a blx r3: disp vt+0x14 (FLUSH) → 0x600ab350  // FLUSH(disp)
+0x600d9992 blx r3: clock vt+0 (get millis)  // clock->vt[0]() → store millis at toast+0x3c
+
+--- display methods: direct-edge allocator closure ---
+vt+08 REFRESH      0x600ab134  funcs=39  alloc=[]  indirect=10
+vt+0c MARK_COMPOSE 0x600aaf44  funcs=2  alloc=[]  indirect=0
+vt+14 FLUSH        0x600ab350  funcs=41  alloc=[]  indirect=13
+vt+18 SET_POS      0x600aadec  funcs=2  alloc=[]  indirect=8
+vt+1c SET_SIZE     0x600aae08  funcs=2  alloc=[]  indirect=8
+vt+24 SHOW         0x600aae48  funcs=2  alloc=[]  indirect=7
+vt+28 HIDE         0x600aae60  funcs=2  alloc=[]  indirect=7
+vt+34 SET_TEXT     0x600aaeac  funcs=2  alloc=[]  indirect=5
+
+--- SET_TEXT second hop: widget vt+0x10 (toast text slot is type 0) ---
+type0 vt+0x10 0x600b47e8 funcs=6 alloc=[]  (stock: str r1,[r0,#0x10]; bx lr)
+
+--- FLUSH → compose widget begin(+0)/render(+8): toast types 0 and 6 ---
+type0 begin  0x600b4808 funcs=57 alloc=[] indirect=7
+type0 render 0x600b4d40 funcs=31 alloc=[] indirect=7
+type6 begin  0x600b19fc funcs=42 alloc=[] indirect=7
+type6 render 0x600b1c38 funcs=31 alloc=[] indirect=7
+
+--- FLUSH residual: type 7 begin reaches allocator over direct edges ---
+type7 begin 0x600b43c8 funcs=110 alloc=[('0x600ad664', 'operator new'), ('0x60150bf4', '_malloc_r')] indirect=31
+witness path (S): type7 begin → 0x601517e0 (sniprintf) → 0x60153bf4 → _malloc_r
+Scope: FLUSH drains the global dirty queue; a dirty type-7 widget can run during toast show.
+
+--- clock get-time ---
+fw_millis reader 0x600b1394 funcs=1 alloc=[]
+Exact clock vtable word not recovered as a flash symbol; get-time is a counter read (S).
+
+VERDICT_HINT: PARTIAL — toast-owned type0/6 + display leaf methods have no direct alloc edge;
+FLUSH global compose can reach _malloc_r via dirty type-7 begin. Emulator observation (E): not run
+(toast/EVE path stubbed in cfw/tools/emu.py; no full EVE model offline).
