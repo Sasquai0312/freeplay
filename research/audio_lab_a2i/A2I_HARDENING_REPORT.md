@@ -36,6 +36,12 @@ Not accepted: full step snapshot (+372 B); rollover correction; interrupt maskin
 
 ## E. Validation evidence
 
+- Targeted hardening Apply suite (`apply_hard`): **49/49 PASS** (880s), including `stale_note_only`, `source_changed_after_preview`, `stale_destination`, `l16_edges`, `policy_replace`, `isolation`.
+- Evidence: `results/apply_hard/`.
+- Full 27-case / 263-check suite (`apply_final`) was still running at closeout commit; do not treat as complete until EXIT 0 is recorded.
+
+## E. Validation evidence
+
 Targeted and full Apply harness runs: `results/` / `/tmp/a2i-out/apply_*` (see console when complete). Design docs: `PREVIEW_STALENESS_BINDING.md`, interrupt/concurrency/reset reports.
 
 ## F. Resources
