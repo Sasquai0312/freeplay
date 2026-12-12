@@ -1,0 +1,464 @@
+{
+ "case": "identity_aba",
+ "slot": 17,
+ "slot_after": 19,
+ "content_after": "a2e_rhy_clean",
+ "pool_before": {
+  "0": [
+   [
+    "0x804d900c"
+   ],
+   1,
+   30000,
+   "a2e_imp_mono"
+  ],
+  "1": [
+   [
+    "0x804e7a6c"
+   ],
+   1,
+   40000,
+   "a2e_ramp_mono"
+  ],
+  "2": [
+   [
+    "0x804fb2ec"
+   ],
+   1,
+   40000,
+   "a2e_ramp_mono"
+  ],
+  "3": [
+   [
+    "0x8050eb6c",
+    "0x805187ac"
+   ],
+   2,
+   20000,
+   "a2e_ramp_st"
+  ],
+  "4": [
+   [
+    "0x805223ec",
+    "0x8052c02c"
+   ],
+   2,
+   20000,
+   "a2e_ramp_st"
+  ],
+  "5": [
+   [
+    "0x80535c6c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_clean"
+  ],
+  "6": [
+   [
+    "0x80560d7c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_clean"
+  ],
+  "7": [
+   [
+    "0x8058be8c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_hard"
+  ],
+  "8": [
+   [
+    "0x805b6f9c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_hard"
+  ],
+  "9": [
+   [
+    "0x805e20ac",
+    "0x8060d1bc"
+   ],
+   2,
+   88200,
+   "a2e_rhy_st"
+  ],
+  "10": [
+   [
+    "0x806382cc",
+    "0x806633dc"
+   ],
+   2,
+   88200,
+   "a2e_rhy_st"
+  ],
+  "11": [
+   [
+    "0x8068e4ec"
+   ],
+   1,
+   352800,
+   "a2h_dense"
+  ],
+  "12": [
+   [
+    "0x8073a92c"
+   ],
+   1,
+   352800,
+   "a2h_dense"
+  ],
+  "13": [
+   [
+    "0x807e6d6c"
+   ],
+   1,
+   352800,
+   "a2h_edges"
+  ],
+  "14": [
+   [
+    "0x808931ac"
+   ],
+   1,
+   352800,
+   "a2h_edges"
+  ],
+  "15": [
+   [
+    "0x8093f5ec"
+   ],
+   1,
+   396900,
+   "a2h_long"
+  ],
+  "16": [
+   [
+    "0x80a012b4"
+   ],
+   1,
+   396900,
+   "a2h_long"
+  ],
+  "17": [
+   [
+    "0x80ac2f7c"
+   ],
+   1,
+   88200,
+   "a2h_multi"
+  ],
+  "18": [
+   [
+    "0x80aee08c"
+   ],
+   1,
+   88200,
+   "a2h_multi"
+  ]
+ },
+ "pool_after_delete": [
+  0
+ ],
+ "pool_after": {
+  "0": [
+   [
+    "0x804d900c"
+   ],
+   1,
+   30000,
+   "a2e_imp_mono"
+  ],
+  "1": [
+   [
+    "0x804e7a6c"
+   ],
+   1,
+   30000,
+   "a2e_imp_mono"
+  ],
+  "2": [
+   [
+    "0x804f64cc"
+   ],
+   1,
+   30000,
+   "a2e_imp_mono"
+  ],
+  "3": [
+   [
+    "0x80504f2c"
+   ],
+   1,
+   40000,
+   "a2e_ramp_mono"
+  ],
+  "4": [
+   [
+    "0x805187ac"
+   ],
+   1,
+   40000,
+   "a2e_ramp_mono"
+  ],
+  "5": [
+   [
+    "0x8052c02c",
+    "0x80535c6c"
+   ],
+   2,
+   20000,
+   "a2e_ramp_st"
+  ],
+  "6": [
+   [
+    "0x8053f8ac",
+    "0x805494ec"
+   ],
+   2,
+   20000,
+   "a2e_ramp_st"
+  ],
+  "7": [
+   [
+    "0x8055312c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_clean"
+  ],
+  "8": [
+   [
+    "0x8057e23c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_clean"
+  ],
+  "9": [
+   [
+    "0x805a934c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_hard"
+  ],
+  "10": [
+   [
+    "0x805d445c"
+   ],
+   1,
+   88200,
+   "a2e_rhy_hard"
+  ],
+  "11": [
+   [
+    "0x805ff56c",
+    "0x8062a67c"
+   ],
+   2,
+   88200,
+   "a2e_rhy_st"
+  ],
+  "12": [
+   [
+    "0x8065578c",
+    "0x8068089c"
+   ],
+   2,
+   88200,
+   "a2e_rhy_st"
+  ],
+  "13": [
+   [
+    "0x806ab9ac"
+   ],
+   1,
+   352800,
+   "a2h_dense"
+  ],
+  "14": [
+   [
+    "0x80757dec"
+   ],
+   1,
+   352800,
+   "a2h_dense"
+  ],
+  "15": [
+   [
+    "0x8080422c"
+   ],
+   1,
+   352800,
+   "a2h_edges"
+  ],
+  "16": [
+   [
+    "0x808b066c"
+   ],
+   1,
+   352800,
+   "a2h_edges"
+  ],
+  "17": [
+   [
+    "0x8095caac"
+   ],
+   1,
+   396900,
+   "a2h_long"
+  ],
+  "18": [
+   [
+    "0x80a1e774"
+   ],
+   1,
+   396900,
+   "a2h_long"
+  ],
+  "19": [
+   [
+    "0x80ae043c"
+   ],
+   1,
+   88200,
+   "a2h_multi"
+  ],
+  "20": [
+   [
+    "0x80b0b54c"
+   ],
+   1,
+   88200,
+   "a2h_multi"
+  ]
+ },
+ "identical_identity_slots": [
+  0
+ ],
+ "identity_reuse": [
+  {
+   "identity": [
+    [
+     "0x804d900c"
+    ],
+    1,
+    30000
+   ],
+   "slot_before": 0,
+   "name_before": "a2e_imp_mono",
+   "slot_after": 0,
+   "name_after": "a2e_imp_mono"
+  }
+ ],
+ "aba": false,
+ "drawn_delete": [
+  "Menu",
+  "Project",
+  "Back",
+  "Play",
+  "Perform",
+  "File",
+  "Samples",
+  "LFO",
+  "Matrix",
+  "Genesis",
+  "Synths",
+  "Scales",
+  "View Sample Pool",
+  "Load Sample Pack",
+  "Load Files or Folders",
+  "Delete Unused Samples",
+  "Slice",
+  "Deleting samples",
+  "Live Rec",
+  "120 BPM",
+  "Tempo",
+  "-",
+  "Track Swing",
+  "Pattern 1"
+ ],
+ "writes_by_phase": {},
+ "observations": [
+  {
+   "case": "identity_aba",
+   "name": "identity tuples (channel pointers, channel count, frame count) that existed before Delete Unused and exist again after re-import",
+   "detail": [
+    {
+     "identity": [
+      [
+       "0x804d900c"
+      ],
+      1,
+      30000
+     ],
+     "slot_before": 0,
+     "name_before": "a2e_imp_mono",
+     "slot_after": 0,
+     "name_after": "a2e_imp_mono"
+    }
+   ]
+  },
+  {
+   "case": "identity_aba",
+   "name": "the old a2h_multi identity tuple now designates different PCM (ABA at the identity level)",
+   "detail": {
+    "aba": false,
+    "old_identity": [
+     [
+      "0x80ac2f7c"
+     ],
+     1,
+     88200
+    ],
+    "new_identity": [
+     [
+      "0x80ae043c"
+     ],
+     1,
+     88200
+    ],
+    "matches": []
+   }
+  }
+ ],
+ "apply_entries": [],
+ "edit_labels": [],
+ "allocations": [
+  [
+   1256,
+   0
+  ]
+ ],
+ "extension_operator_new": [
+  [
+   3216,
+   0,
+   "analysis"
+  ]
+ ],
+ "irq_watch": {
+  "writes": [],
+  "nvic_iser_writes": [],
+  "gpt1": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "holder": 0,
+  "callable": 0,
+  "sig_func": 0
+ }
+}

@@ -15,3 +15,6 @@
 | `src/genesis_integration/` | Audio Lab + `a2i_hardening.patch` |
 | `tools/` | build + Apply harness |
 | `results/` | IRQ pins, reproduction |
+
+- `results/apply_final/` — full Native Apply 263/263 (EXIT 0)
+- `results/apply_hard/` — targeted hardening 49/49

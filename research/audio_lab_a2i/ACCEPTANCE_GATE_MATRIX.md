@@ -13,7 +13,7 @@ Evidence: S static, E emulator, H host. No device evidence for hardening behavio
 | I7 Early warm-reset safety | **PARTIAL** | E, S | Gap confirmed as residual risk / deployment blocker |
 | I8 Rollover disposition | **PASS (deferred)** | E, S | Provisionally deferred; not classified fixed |
 | I9 Executable placement | **PASS** | S | 63 468 B, +20 B margin, reserve intact |
-| I10 Regressions | **PASS (targeted)** | E | Hardening suite 49/49 (`stale_note_only`, `source_changed_after_preview`, `stale_destination`, `l16_edges`, `policy_replace`, `isolation`). Full 27-case suite still running at closeout |
+| I10 Regressions | **PASS** | E | Full Native Apply **263/263** (2865s) + targeted hardening 49/49; evidence `results/apply_final/`, `results/apply_hard/` |
 
 ## Decisions
 
