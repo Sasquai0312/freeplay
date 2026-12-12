@@ -1,0 +1,29 @@
+{
+  "source_path": "/opt/cursor/artifacts/PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf",
+  "source_bytes": 4270809,
+  "source_sha256": "d2a869cb623dbdb2ccc78bd52b79581dc97c25f579350710341859c46c987100",
+  "source_matched_before_split": true,
+  "part_bytes_policy": 700000,
+  "part_bytes_reason": "1000000-byte parts base64-encode to 1333336 characters, above the 1000000-character upload cap. 700000 bytes encode to 933336 characters.",
+  "folder_id": "1BQZm8WqXoShU97nM-fGu9cLq4et2OKe3",
+  "folder_link": "https://drive.google.com/drive/folders/1BQZm8WqXoShU97nM-fGu9cLq4et2OKe3",
+  "folder_permission": "owner only",
+  "parts": [
+    {"seq": 1, "name": "PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf.part001", "bytes": 700000, "sha256": "eae162235ee724f927ba4f2ee7a269655606affafcdffcd0204dfd69942b66b5", "file_id": "12gesWKz28G_Tcf7E24eDn4eEp9JHC4ff", "retrieved_match": true},
+    {"seq": 2, "name": "PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf.part002", "bytes": 700000, "sha256": "a746c93f96cf837f7489aa41e9e0157c3a592de7456148bc443e0032df1cad90", "file_id": "1eOwK5iv7FnXi9vYOlHROQYIULSm23HZX", "retrieved_match": true},
+    {"seq": 3, "name": "PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf.part003", "bytes": 700000, "sha256": "041f4c30404d811b4ba3499ce7fddc2f55077c9cf4abeb5b35b3ba9f4f4297fb", "file_id": "16g-6RfAjCKdD9hJGQMiYw61PPdLJmZzN", "retrieved_match": true},
+    {"seq": 4, "name": "PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf.part004", "bytes": 700000, "sha256": "c0d9a68d8da63cb4f45e33573c8ced0ad56d23fac371cc4ac7b3ef769f71b65e", "file_id": "1oRxAhRQevtMqz0ZvW2jcXxXGm6i1RZ_G", "retrieved_match": true},
+    {"seq": 5, "name": "PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf.part005", "bytes": 700000, "sha256": "693d3f15759e676f48ec3bc49aec2ed7e377d542d7a1fd8a1ca5b33797bc5b8f", "file_id": "16HNE-GLEO1zQEHm_V9MYQyUTA3n0ghtK", "retrieved_match": true},
+    {"seq": 6, "name": "PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf.part006", "bytes": 700000, "sha256": "fc86c2253e3bdb06d05a5645e940e0c223c1aa501e4341c0027436e1b82ce6f2", "file_id": "17Oj0Ale-XK9HJnPO8nOW1LGpxojkQmdy", "retrieved_match": true},
+    {"seq": 7, "name": "PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf.part007", "bytes": 70809, "sha256": "65ba741fe4847985016fcec3de18ede14c10117d0dc8b090c0b09fe43102d00e", "file_id": "1uNfPiezLNZGXhsoBluK0GU3Lv6lQFnvU", "retrieved_match": true}
+  ],
+  "reconstructed_bytes": 4270809,
+  "reconstructed_sha256": "d2a869cb623dbdb2ccc78bd52b79581dc97c25f579350710341859c46c987100",
+  "byte_equal_to_original": true,
+  "payload_sha256": "851dded86868448064679a26f60b0536f96786cc226e1af5bcd6242d89177c67",
+  "payload_bytes": 1505888,
+  "pk9": "PENDING_OWNER",
+  "pk10": "PASS",
+  "delivery_decision": "P1_DIAGNOSTIC_DELIVERY_VALIDATED",
+  "installation": "BLOCKED"
+}
