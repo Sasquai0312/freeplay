@@ -66,9 +66,15 @@ See `ACCEPTANCE_GATE_MATRIX.md` (R1–R12). Primary PARTIAL driven by R6 present
 4. Audio Lab Apply suites not run on diagnostic-only image (by design).
 5. No physical hardware / packaging.
 
+## PR restriction
+
+Branch pushed: `cursor/audio-lab-p1asr-independent-diagnostic-3a35`.  
+GitHub PR create failed: **must be a collaborator** (same restriction as P1A-S). Owner can open the PR from the GitHub UI or grant collaborator rights.
+
 ## Recommended owner action
 
 1. Review this package under `research/audio_lab_p1asr/`.
 2. Do **not** authorize packaging until FLUSH residual is closed or an alternative presentation without dirty/FLUSH is accepted.
 3. Keep C2-A Audio Lab baseline frozen for any future Audio Lab work.
 4. Optional follow-on: FLUSH-safe presentation research (not A2J/P2).
+5. Open PR manually if desired (base `cursor/audio-lab-a0-feasibility`).
