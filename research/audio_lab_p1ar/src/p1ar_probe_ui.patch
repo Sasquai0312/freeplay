@@ -1,0 +1,43 @@
+diff --git a/cfw/src/genesis_ui.c b/cfw/src/genesis_ui.c
+--- a/cfw/src/genesis_ui.c
++++ b/cfw/src/genesis_ui.c
+@@ -3,6 +3,7 @@
+ #include "genesis_ui.h"
+ #include "genesis_adapt.h"
+ #include "genesis_evo.h"
++#include "genesis_heap_probe.h"
+ #include "slice.h"
+ #include "dlw.h"
+ #include <stddef.h>
+@@ -266,6 +267,17 @@
+     fw_toast_show((char *)PTR(PTR(ctx, MENU_CTX_CTRL), CTRL_UI) + UI_TOAST, msg);
+ }
+ 
++/* P1A: allocation-free heap probe toast (no static/bss). */
++static void heap_probe_toast(void *ctx)
++{
++    genesis_heap_probe pr;
++    char line[32];
++    genesis_heap_probe_run(&pr);
++    genesis_heap_probe_format(&pr, line, sizeof line, 0);
++    say(ctx, line, "");
++}
++
++
+ static s32 clampi(s32 v, s32 lo, s32 hi)
+ {
+     return v < lo ? lo : v > hi ? hi : v;
+@@ -1579,6 +1591,13 @@
+                 say(ctx, "Recovery required", "");
+                 return 1;
+             }
++            /* P1A provisional: Shift+Top in config runs the allocation-free heap probe.
++             * Final trigger is an owner-review item (P1_DIAGNOSTIC_SPECIFICATION §3.4). */
++            if (v->shift && g->st == ST_CFG) {
++                heap_probe_toast(ctx);
++                g->dirty = 1;
++                return 1;
++            }
+             g->lab = (u8)((g->lab + 1) % LAB_N);
+             g->param = P_LAB;
+             bind_lab(g);

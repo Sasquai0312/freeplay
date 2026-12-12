@@ -1,5 +1,8 @@
 """Direct-call closure of stock fw_toast_show (0x600d99c0): does it reach an allocator over direct edges,
-and which indirect calls remain. Recursive descent per function over conditional/unconditional branches."""
+and which indirect calls remain. Recursive descent per function over conditional/unconditional branches.
+
+P1A-R resolves the 12 redraw blx sites in research/audio_lab_p1ar/tools/toast_redraw_resolve.py
+(see research/audio_lab_p1ar/TOAST_REDRAW_CALL_GRAPH.md)."""
 import sys,struct
 sys.path[:0]=['/agent/repos/freeplay/research/audio_lab_a2g/tools']
 from slot_writers import load, BASE
