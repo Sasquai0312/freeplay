@@ -20,6 +20,8 @@
 | C2-S tip | `de6c777f46ea665882e361c99cc2054a8bd6338e` |
 | A2I C1 | `2e400d50024f0291aa9afc13631dd3b2134d3c8f` |
 | Evidence | `research/audio_lab_c2a/` |
+| Tip | `668bfff572776092262a5fc9296e409fa6932976` |
+| PR | **Blocked** — GitHub “must be a collaborator”; branch pushed |
 
 ## C. Candidate differentiation
 
