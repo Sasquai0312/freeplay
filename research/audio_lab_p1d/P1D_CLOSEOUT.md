@@ -46,6 +46,10 @@ Private folder, owner-only: https://drive.google.com/drive/folders/1BQZm8WqXoShU
 
 The documentation commit sits on that P1P commit. Firmware sources were not edited.
 
+GitHub PR creation was refused: **must be a collaborator**. The branch is pushed. Open it against `cursor/audio-lab-p1p-diagnostic-package-3a35`:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-p1p-diagnostic-package-3a35...cursor/audio-lab-p1d-artifact-delivery-3a35
+
 ## Stop
 
 Delivery and the verification instructions stop here. A physical install still needs a separate owner authorization after PK9 is confirmed on the owner's own files.
