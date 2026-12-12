@@ -1,0 +1,7 @@
+{
+  "base": "0x1000",
+  "tbb": "0x1002",
+  "expect_production": "tbb table could not be sized",
+  "expect_experimental": "tbb table could not be sized",
+  "note": "no cmp/cmp.w; first table byte 0x00"
+}

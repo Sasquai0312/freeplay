@@ -1,26 +1,34 @@
-# C2-R: linked resource measurements (A2I tip)
+# C2-R: linked resource measurements
 
-Toolchain: Clang/LLVM 18.1.3. Production `verify.py` unchanged (`30019d8d…`). All research `.ppf` shredded.
+All sizes are production `link.py` extension spans `0x60190b00..end` from retained `link.map` artifacts. Candidate `.ppf` files were shredded after hashing; not flashable deliverables. Reserve **2 048 B** kept. A2I limit = **63 488 B**.
 
-| Image | Codegen | Ext bytes | vs A2I C1 | Margin vs 63 488 cap* | Production code-check notes |
+## Summary
+
+| Image | Codegen | Ext B | vs C1 A2I (63 468) | Margin vs 63 488 | Production tbb sweep |
 |---|---|---|---|---|---|
-| F6 A2I C1 (frozen) | irmerge | **63 468** | 0 | **+20** | Hash `6caa65a6…` matches A2I F6i |
-| F6 A2I C2 research | irint | **62 648** | **−820** | **+840** | LFO `tbb` sites use plain `cmp` (sizable); full emu verify hung in env |
-| F0/G6D C2 (A2F repro) | irint | **59 704** | n/a | — | FAIL `tbb` @ `0x601959e6` (`cmp.w` not tracked) |
+| **F6i C1 (frozen A2I)** | `irmerge` | **63 468** | 0 | **+20** | PASS |
+| F6i C2 | `irint` | **62 648** | **−820** | **+840** | PASS (18 sites; no unsized tbb) |
+| F6i C2 + `-fno-jump-tables` (CFLAGS) | `irint` | **62 984** | −484 | **+504** | PASS (0 tbb) |
+| F1 C1 (A2F) | `irmerge` | 60 840 | — | — | PASS |
+| F1 C2 | `irint` | 59 704 | — | — | **FAIL** `0x601959e6` |
+| F1 C2 + `-fno-jump-tables` (CFLAGS) | `irint` | 60 112 | — | — | PASS (0 tbb) |
 
-\*Cap = F6g 63 256 + 232 feature margin with full 2 048 B reserve kept (= 63 488).
+Preferred extra-margin goal ≥512 B: **met by F6i C2 irint (+840)**; F6i C2+nojumps lands at +504 (under goal, still positive vs limit).
 
-## Goals
+## Toolchain (all builds)
 
-| Goal | Result |
+| Item | Value |
 |---|---|
-| Prefer ≥512 B additional feature margin vs C1 | **Met numerically** (+820 B) **if** C2 were verifier-accepted — **not authorized** |
-| Unchanged production verifier accepts C2 | **Not established** for shipping (F1int fails; F6int full verify incomplete offline) |
-| C2 adoption | **Not done** |
+| Clang / LLVM | Ubuntu **18.1.3** |
+| Capstone / Unicorn | 5.0.7 / 2.1.4 |
+| `verify.py` | SHA-256 `30019d8d…` **unchanged** |
+| G6D | `5fbdddf9…` |
+| Research tip | `2e400d5` (A2I frozen hardening reference) |
 
-## Rejected / deferred alternatives
+## Notes
 
-| Alternative | Note |
-|---|---|
-| `-fno-jump-tables` (A2F) | Larger image |
-| Production `verify.py` edit | Forbidden; experimental tool only under `tools/experimental_verify_tbb.py` |
+- Applying `-fno-jump-tables` only at **bitcode→object** codegen is a no-op (identical `.o` hashes). It must be on **CFLAGS for C→bitcode** as well.
+- F6i C2 saves **820 B** vs frozen C1 without changing production `verify.py` and without removing features or cutting reserve.
+- **C2 is not adopted into production.** C1 `irmerge` remains the approved codegen.
+
+Machine-readable copy: `results/measurements.json`.

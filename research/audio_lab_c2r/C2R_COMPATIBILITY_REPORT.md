@@ -1,68 +1,74 @@
-# C2-R closeout: compiler / verifier compatibility research
+# C2-R compatibility report
 
-## A. Status and primary decisions
+## A. Status and decision
 
 | Item | Value |
 |---|---|
-| C2 decision | **`C2_COMPATIBILITY_PARTIAL`** |
-| Recommendation | **Retain C1**; optionally **review a separately validated verifier extension** (cmp.w TBB sizing) — does **not** authorize adoption |
-| C2 adoption | **Not authorized / not performed** |
-| Production verifier | **Unchanged** |
+| Decision | **`C2_COMPATIBILITY_PARTIAL`** |
+| TBB at F1int `0x601959e6` | **VERIFIER_LIMITATION** (table structurally safe) |
+| C2 production adoption | **No** — C1 `irmerge` remains the only approved codegen |
+| Production `verify.py` | **Unchanged** (`30019d8d…`) |
+| Reserve | **2 048 B kept** |
+| Features | No removals |
 
-## B. Git provenance
+## B. Provenance
 
-| Ref | Value |
+| Ref | SHA |
 |---|---|
+| Research worktree tip (A2I frozen hardening) | `2e400d50024f0291aa9afc13631dd3b2134d3c8f` |
+| G6D | `5fbdddf9c755f8a3c8cc57de5d6688840e7ad01c` |
 | Branch | `cursor/audio-lab-c2r-verifier-compatibility` |
-| Base A2I tip | `2e400d50024f0291aa9afc13631dd3b2134d3c8f` |
-| A2H | `48fcd380…` |
+| Clang / LLVM | 18.1.3 |
 
-## C. Frozen baseline
+## C. Failure reproduction (A2F C2 / F1int)
 
-A2I F6 C1 rebuild: **63 468 B**, sha `6caa65a6…` (byte-identical to A2I F6i).
+- Codegen: `CFW_EXT_CODEGEN=irint` via `f1_build_ir_codegen.patch`.
+- Linked size: **59 704 B**.
+- Production message: `ERROR: 0x601959e6: tbb table could not be sized` in `cfw_lfo_input`.
+- Slice/menu historical record: **43/43** still passed under that FAIL (A2F build log).
+- Root cause: Capstone mnemonic `cmp.w` is not tracked by `verify.sweep`; heuristic then consumes pad byte `0x00` → `end <= t0`.
+- Details: `C2_FAILURE_ANALYSIS.md`, `JUMP_TABLE_VALIDATION.md`.
 
-## D. Investigation results
+## D. Jump-table validation
 
-1. **Reproduced A2F F1int failure:** `0x601959e6: tbb table could not be sized` on `cfw_lfo_input`; root cause = production `sweep` ignores Capstone `cmp.w` while a correct `cmp.w sl, #4` / `bhi` bound exists.
-2. **Jump table validation (F1int):** five targets in-ext, Thumb-aligned, valid instructions (`JUMP_TABLE_VALIDATION.md`).
-3. **A2I F6 irint:** **62 648 B** (−820 vs C1). LFO TBBs use plain `cmp` and size under production rules in isolation. Full-image verify/emu **hung** in this environment (same class of blocker as A2I I1).
-4. **Experimental verifier:** `tools/experimental_verify_tbb.py` accepts `cmp.w` for sizing only; no blanket LFO whitelist; production file untouched.
+Five-entry TBB after `cmp.w sl, #4` / `bhi`: all targets halfword-aligned Thumb inside the function; index domain `{0..4}`. **Not unsafe codegen** for this site. See `JUMP_TABLE_VALIDATION.md`.
 
-## E. Experimental changes
+## E. Production-compatible alternatives (verify.py frozen)
 
-Research-only build wrappers + experimental verify helper. No production tree edits for C2.
+| Lever | Effect on F1 | Effect on F6i | Verifier |
+|---|---|---|---|
+| `-fno-jump-tables` only at bitcode→`.o` | No change (identical hash) | No change | — |
+| `-fno-jump-tables` on **CFLAGS** (C→bc + codegen) | 60 112 B; **0** tbb; sweep PASS | 62 984 B; **0** tbb; sweep PASS | Unchanged |
+| Leave irint as-is on F6i | — | **62 648 B**; 18 tbb sites; sweep PASS | Unchanged |
 
-## F. Tests / evidence
+LFO-only attribute / selective opts: feasible in principle at C compile of `lfoui.c`, but irint internalization inflates `cfw_lfo_input` on F1; CFLAGS-wide nojumps is the measured whole-extension lever.
 
-Static disassembly + sweep; linked size from reports; F1int historical sha `9f0dd602…` reproduced. Native Apply 263/263 **not re-run** on C2 (C2 not a ship candidate). LFO behavioural suite **NOT_TESTED** on F6int.
+## F. Capacity vs frozen C1 A2I
 
-## G. Resources
+| Build | Ext B | Margin vs 63 488 |
+|---|---|---|
+| Frozen C1 A2I | **63 468** | +20 |
+| C2 irint | **62 648** | +840 |
+| C2 + nojumps CFLAGS | **62 984** | +504 |
 
-See `LINKED_RESOURCE_MEASUREMENTS.md`.
+Preferred ≥512 extra margin: satisfied by plain F6i C2. **Not a license to adopt C2 or weaken safety.**
 
-## H. Acceptance gates
+## G. Experimental verifier (research only)
 
-See `ACCEPTANCE_GATE_MATRIX.md`.
+`tools/experimental_verify_tbb.py` mirrors production `sweep` but also records `cmp.w` immediate bounds. On F1int `cfw_lfo_input`:
 
-## I. Remaining blockers
+- production_cmp_only_errors: `[0x601959e6: tbb table could not be sized]`
+- experimental_cmp_w_errors: `[]`
 
-- Production-verifier-clean C2 path not closed for ship
-- Full F6int verify/emu incomplete offline
-- Even with capacity, A2J safety work still required before deployment
+Negative fixtures: `tools/gen_neg_fixtures.py` / `fixtures/`. **Do not merge this into `cfw/tools/verify.py`.**
 
-## J–K. Artifacts / reproduction
+## H. Blockers / residuals (why PARTIAL, not OFFLINE_VALIDATED or SUPPORTED)
 
-```bash
-bash research/audio_lab_c2r/tools/c2r_build.sh F0 irint /tmp/c2r-wt-F0 /tmp/c2r-out-F0
-bash research/audio_lab_c2r/tools/c2r_a2i_build.sh irmerge /tmp/wt-c1 /tmp/out-c1
-bash research/audio_lab_c2r/tools/c2r_a2i_build.sh irint /tmp/wt-c2 /tmp/out-c2
-# reconstruct from patch.json only as needed; shred all ppf
-```
+- F1-class irint still **FAIL**s unchanged production verify.
+- F6-class irint clears static tbb sizing here, but full Unicorn end-to-end verify was not closed in this environment (known hang risk).
+- Owner policy: no C2 adoption in this phase.
+- Allocator / interrupt / warm-reset residuals from A2I remain open (see `A2J_IMPLEMENTATION_RECOMMENDATION.md`).
 
-## L. Recommended owner action
+## I. Shredding
 
-Retain C1 as approved reference. If capacity for A2J is required, review experimental `cmp.w` verifier extension under a **separate** safety review — not a silent production swap. Do not adopt C2 from this phase.
-
-## M. Hardware deployment status
-
-Nothing flashed or merged. P2 BLOCKED.
+Every research `.ppf` produced under `/tmp/c2r-out-*` and `/tmp/c2r-build/FORBIDDEN_PPF/` was shredded (`shred -u` or zeroed). Measurements retained from `link.map`, reports, and ELF/objects only.

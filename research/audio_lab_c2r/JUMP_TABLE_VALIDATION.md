@@ -34,3 +34,7 @@ Ext span on F1int: `0x60190b00..0x6019f438`. All five targets decode as Thumb in
 ## Verdict
 
 For this site: **table is structurally well-formed and bounds-checked**. Production verifier rejection is explained by the `cmp` vs `cmp.w` tracking gap (`C2_FAILURE_ANALYSIS.md`). This is **not** a general whitelist of computed jumps.
+
+## C2-R label
+
+**VERIFIER_LIMITATION** (not unsafe codegen) for the F1int `0x601959e6` site.

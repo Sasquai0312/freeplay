@@ -1,0 +1,7 @@
+F6int: 18 jump-table sites across text
+F6int RESULT PASS (0 funcs)
+F1int: 18 jump-table sites across text
+ FAIL .text.cfw_lfo_input @ 0x60195878: ['0x601959e6: tbb table could not be sized']
+F1int RESULT FAIL (1 funcs)
+F6c1: 19 jump-table sites across text
+F6c1 RESULT PASS (0 funcs)
