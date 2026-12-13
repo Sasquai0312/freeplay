@@ -1,0 +1,22 @@
+edge	prerequisite	dependent	evidence	confidence	kind	what_would_resolve_it
+E01	sdram_frames_mapped_for_ga_run	acquisition_reads	genesis_audio_step loads ch0 only in GA_RUN after same_source	high	mandatory	trace a free or remap during a multi-tick GA_RUN
+E02	no_native_pcm_writer_during_chunk	acquisition_byte_stability	A2J-A2 found no CFW store into the channel buffer; SI2 shows a synthetic store is invisible	low	mandatory	name the writer with an address, or show the voice and importer do not store during the tick
+E03	acquisition_reads	ga_done_vel	alr_process reduces frames to energy and onsets; vel[] has no pointer	high	mandatory	none for the dataflow; E02 still bounds the bytes that were folded
+E04	cancel_phase_gate	unpublished_partial	genesis_audio_cancel and step's phase test; SI10	high	mandatory	already observed for the stepper; voice release is E14
+E05	ga_done_vel	preview_events	generate_audio reads vel[]	high	mandatory	none
+E06	destination_hash	native_apply	A2I preflight	high	mandatory	keep the existing Apply tests
+E07	preview_events	native_apply	Apply writes the event list	high	mandatory	none
+E08	tuple_recheck	native_apply	source_matches on Apply	high	architecture_A	owner acceptance of B removes this edge
+E09	project_object_readable	tuple_recheck	cfw_sample_get follows ctx project then pool	medium	architecture_A	one authentic project-load trace before any pointer chase
+E10	leave_tick	preview_dropped	A2J-A leave patch; SL7 toast Generate first	high	mandatory_for_current_visit_rule	none
+E11	project_load_skipping_leave	project_object_readable	not executed; A2I assumed leave and A2J-A2 withdrew that assumption	low	blocker	the load trace in E09
+E12	voice_retains_sdram	native_writer_or_reader	fw_inst_vt_sample exists; playback coexistence not traced	low	unknown	follow the sample voice's pointer separately from session.ch0
+E13	one_thread_mode_malloc	session_object	A2G; chunk 1264	high	mandatory	device confirmation is still blocked by E15
+E14	cancel_does_not_clear_ch	stored_pointer_is_not_a_load	step returns when phase is not GA_RUN	high	mandatory	do not treat the stored words as a live reference
+E15	unresolved_irq_116_128_129	malloc_interrupt_safety	A2I reachability; locks are bx lr	medium	mandatory_for_device_alloc_claim	pin those callbacks or accept the residual in writing
+E16	dtcm_malloc	sdram_frame_lifetime	different addresses; A2E SDRAM versus arena 0x2003b264	high	not_a_prerequisite	keep the two races separate
+E17	detected_reset_zeroes_cfw_ram	session_must_be_rebuilt	A2H rollover	high	mandatory	none
+E18	undetected_early_warm_reset	session_pointer_trust	A2I residual	medium	mandatory	a reset experiment that fixes the timing gap, or a written acceptance
+E19	millis_wrap_leaks	long_uptime	A2H 7728 bytes orphaned, emulator	high	mandatory	owner acceptance of the leak, already the A2H disposition
+E20	204_byte_margin	any_new_linked_check	A2J-A image 63284; no A2J-D0 link	high	mandatory_before_adopt	measure the authorized patch; do not estimate it into the image
+E21	native_apply_and_voice_and_reset	hardware_readiness	P2 blocked; diagnostic heap is not this claim	high	mandatory	owner authorization after the contract and the open edges for that contract
