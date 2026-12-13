@@ -1,0 +1,11 @@
+phase	path	pc_or_source	addr	size	count	ctx	note
+import-fill	cpu-store	0x60150a52	0x804d900c span	1	512	thread	byte copy loop
+import-fill	host-mem_write	disk_read	0x804d91e0	512	1	host	SD read path, invisible to the CPU write hook
+import-fill	host-mem_write	disk_read	0x804d93e0	512	1	host	SD read path, invisible to the CPU write hook
+import-fill	host-mem_write	disk_read	0x804d95e0	512	1	host	SD read path, invisible to the CPU write hook
+import-fill	host-mem_write	disk_read	0x804d97e0	512	1	host	SD read path, invisible to the CPU write hook
+import-fill	host-mem_write	disk_read	0x804d99e0	512	1	host	SD read path, invisible to the CPU write hook
+import-fill	host-mem_write	disk_read	0x804d9be0	512	1	host	SD read path, invisible to the CPU write hook
+import-fill	host-mem_write	disk_read	0x804d9de0	512	1	host	SD read path, invisible to the CPU write hook
+playback	cpu-store		0x804d900c	4096	0	audio-callback-cpu and thread	checksum unchanged
+playback	checksum		0x804d900c	4096	0		sha256 23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445 matches probe.wav payload

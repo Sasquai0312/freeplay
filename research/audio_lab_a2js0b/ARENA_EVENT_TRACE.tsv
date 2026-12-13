@@ -1,0 +1,135 @@
+phase	kind	ms	pc_or_lr	arena	size	cursor	remaining	value	ctx	note
+boot	cursor-store	1	0x60030392					0x0	ipsr-0	
+boot	reset	32	0x600ab642	0x20004d10		0x0			ipsr-0	cursor was 0 before reset
+boot	cursor-store	32	0x600ab642					0x80000000	ipsr-0	
+boot	alloc	32	0x600b0ea3	0x20004d10	10240	0x80000000	0x2000000		ipsr-0	
+boot	cursor-store	32	0x600ab620					0x80002800	ipsr-0	
+boot	alloc	44	0x600ad7c5	0x20004d10	7728	0x80002800	0x1ffd800		ipsr-0	
+boot	cursor-store	44	0x600ab620					0x80004630	ipsr-0	
+boot	alloc	1796	0x600ad817	0x20004d10	3231266	0x80004630	0x1ffb9d0		ipsr-0	
+boot	cursor-store	1796	0x600ab620					0x80319454	ipsr-0	
+boot	alloc	1868	0x60101ecd	0x20004d10	131072	0x80319454	0x1ce6bac		ipsr-0	
+boot	cursor-store	1868	0x600ab620					0x80339454	ipsr-0	
+boot	alloc	1869	0x600dda0d	0x20004d10	20736	0x80339454	0x1cc6bac		ipsr-0	
+boot	cursor-store	1869	0x600ab620					0x8033e554	ipsr-0	
+boot	alloc	1869	0x600dda25	0x20004d10	1024	0x8033e554	0x1cc1aac		ipsr-0	
+boot	cursor-store	1869	0x600ab620					0x8033e954	ipsr-0	
+boot	alloc	1871	0x60104cfb	0x20004d10	20480	0x8033e954	0x1cc16ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x80343954	ipsr-0	
+boot	alloc	1871	0x60107ea7	0x20004d10	20736	0x80343954	0x1cbc6ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x80348a54	ipsr-0	
+boot	alloc	1871	0x60107ebb	0x20004d10	20736	0x80348a54	0x1cb75ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x8034db54	ipsr-0	
+boot	alloc	1871	0x60107ecf	0x20004d10	1024	0x8034db54	0x1cb24ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x8034df54	ipsr-0	
+boot	alloc	1871	0x60107ee3	0x20004d10	1024	0x8034df54	0x1cb20ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x8034e354	ipsr-0	
+boot	alloc	1871	0x60107ef9	0x20004d10	256	0x8034e354	0x1cb1cac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x8034e454	ipsr-0	
+boot	alloc	1871	0x60105c83	0x20004d10	1024	0x8034e454	0x1cb1bac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x8034e854	ipsr-0	
+boot	alloc	1871	0x60105c9b	0x20004d10	256	0x8034e854	0x1cb17ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x8034e954	ipsr-0	
+boot	alloc	1871	0x60107c5f	0x20004d10	20736	0x8034e954	0x1cb16ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x80353a54	ipsr-0	
+boot	alloc	1871	0x60107c79	0x20004d10	1024	0x80353a54	0x1cac5ac		ipsr-0	
+boot	cursor-store	1871	0x600ab620					0x80353e54	ipsr-0	
+boot	alloc	1873	0x600e1db7	0x20004d10	20736	0x80353e54	0x1cac1ac		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x80358f54	ipsr-0	
+boot	alloc	1873	0x600e1dcd	0x20004d10	1024	0x80358f54	0x1ca70ac		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x80359354	ipsr-0	
+boot	alloc	1873	0x600de97d	0x20004d10	2052	0x80359354	0x1ca6cac		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x80359b58	ipsr-0	
+boot	alloc	1873	0x600de991	0x20004d10	2052	0x80359b58	0x1ca64a8		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8035a35c	ipsr-0	
+boot	alloc	1873	0x600dea03	0x20004d10	49152	0x8035a35c	0x1ca5ca4		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8036635c	ipsr-0	
+boot	alloc	1873	0x600dea13	0x20004d10	49152	0x8036635c	0x1c99ca4		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8037235c	ipsr-0	
+boot	alloc	1873	0x600dea25	0x20004d10	320	0x8037235c	0x1c8dca4		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8037249c	ipsr-0	
+boot	alloc	1873	0x600f2df3	0x20004d10	20736	0x8037249c	0x1c8db64		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8037759c	ipsr-0	
+boot	alloc	1873	0x600f2e07	0x20004d10	1024	0x8037759c	0x1c88a64		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8037799c	ipsr-0	
+boot	alloc	1873	0x600f2e1b	0x20004d10	20736	0x8037799c	0x1c88664		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8037ca9c	ipsr-0	
+boot	alloc	1873	0x600f2e2f	0x20004d10	1024	0x8037ca9c	0x1c83564		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x8037ce9c	ipsr-0	
+boot	alloc	1873	0x600f2e55	0x20004d10	47952	0x8037ce9c	0x1c83164		ipsr-0	
+boot	cursor-store	1873	0x600ab620					0x803889ec	ipsr-0	
+boot	alloc	1886	0x600f2e75	0x20004d10	2500	0x803889ec	0x1c77614		ipsr-0	
+boot	cursor-store	1886	0x600ab620					0x803893b0	ipsr-0	
+boot	alloc	1886	0x600ecf85	0x20004d10	808768	0x803893b0	0x1c76c50		ipsr-0	
+boot	cursor-store	1886	0x600ab620					0x8044eaf0	ipsr-0	
+boot	alloc	1886	0x600ecfa1	0x20004d10	50548	0x8044eaf0	0x1bb1510		ipsr-0	
+boot	cursor-store	1886	0x600ab620					0x8045b064	ipsr-0	
+boot	alloc	1886	0x600cbcc5	0x20004d10	50548	0x8045b064	0x1ba4f9c		ipsr-0	
+boot	cursor-store	1886	0x600ab620					0x804675d8	ipsr-0	
+boot	alloc	1886	0x600cbceb	0x20004d10	47952	0x804675d8	0x1b98a28		ipsr-0	
+boot	cursor-store	1886	0x600ab620					0x80473128	ipsr-0	
+boot	alloc	1899	0x600cbd0f	0x20004d10	20736	0x80473128	0x1b8ced8		ipsr-0	
+boot	cursor-store	1899	0x600ab620					0x80478228	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x80478228	0x1b87dd8		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x80478e80	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x80478e80	0x1b87180		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x80479ad8	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x80479ad8	0x1b86528		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047a730	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047a730	0x1b858d0		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047b388	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047b388	0x1b84c78		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047bfe0	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047bfe0	0x1b84020		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047cc38	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047cc38	0x1b833c8		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047d890	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047d890	0x1b82770		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047e4e8	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047e4e8	0x1b81b18		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047f140	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047f140	0x1b80ec0		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x8047fd98	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x8047fd98	0x1b80268		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804809f0	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x804809f0	0x1b7f610		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x80481648	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x80481648	0x1b7e9b8		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804822a0	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x804822a0	0x1b7dd60		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x80482ef8	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x80482ef8	0x1b7d108		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x80483b50	ipsr-0	
+boot	alloc	1900	0x600ecc0d	0x20004d10	3159	0x80483b50	0x1b7c4b0		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804847a8	ipsr-0	
+boot	alloc	1900	0x600ecc23	0x20004d10	3159	0x804847a8	0x1b7b858		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x80485400	ipsr-0	
+boot	alloc	1900	0x600c906d	0x20004d10	114688	0x80485400	0x1b7ac00		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804a1400	ipsr-0	
+boot	alloc	1900	0x600c90bb	0x20004d10	155316	0x804a1400	0x1b5ec00		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804c72b4	ipsr-0	
+boot	alloc	1900	0x600cadbd	0x20004d10	36864	0x804c72b4	0x1b38d4c		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804d02b4	ipsr-0	
+boot	alloc	1900	0x600c9e63	0x20004d10	20480	0x804d02b4	0x1b2fd4c		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804d52b4	ipsr-0	
+boot	alloc	1900	0x600c9e77	0x20004d10	14336	0x804d52b4	0x1b2ad4c		ipsr-0	
+boot	cursor-store	1900	0x600ab620					0x804d8ab4	ipsr-0	
+boot	alloc	1901	0x600c9ea7	0x20004d10	1368	0x804d8ab4	0x1b2754c		ipsr-0	
+boot	cursor-store	1901	0x600ab620					0x804d900c	ipsr-0	
+boot	alloc	1901	0x600c9ecd	0x20004d10	28466804	0x804d900c	0x1b26ff4		ipsr-0	
+boot	cursor-store	1901	0x600ab620					0x81ffee80	ipsr-0	
+AV1	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV2	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV5	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV6	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV7	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV8	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV9	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV10	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV3	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV4	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV11	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV12	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV13	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV14	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0
+AV15	boundary					0x81ffee80->0x81ffee80	0x1180->0x1180			consistent True allocs 0 resets 0

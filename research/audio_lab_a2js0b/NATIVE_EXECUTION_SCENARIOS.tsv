@@ -1,0 +1,16 @@
+id	execution	cursor_before	cursor_after	allocs	resets	pcm_cpu_writes	result	remaining_uncertainty
+AV1	authentic stock boot snapshot; pool empty	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV2	authentic import; no new bump; bytes not watched in this row	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV5	authentic play start; audio callback on; span not watched in this row	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV6	same transport continued	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV7	Play pressed again	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV8	unsupported; no audition gesture	0x81ffee80	0x81ffee80	0	0	0	unsupported	No Audition string in the stock image. No verified sample-preview gesture in the
+AV9	two pads pressed; channel pointer was not parsed so no reader match	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV10	unsupported; no sample-edit gesture	0x81ffee80	0x81ffee80	0	0	0	unsupported	Stock image has no Normalize, Trim, or Edit Sample string. Reverse at 0x6007a000
+AV3	authentic Delete Unused; toast shown; slot 0 kept	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV4	authentic second import; extra probe entries; pointers not captured	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV11	menu reached Open Project and /Beta; save prompt not dismissed; load did not run	0x81ffee80	0x81ffee80	0	0	0	observed	
+AV12	unsupported; session image absent	0x81ffee80	0x81ffee80	0	0	0	unsupported	Frozen session image 74461dbee7d777e5fe5bf6c34c9dd26812a2aafa6eac9882fba4fd78354
+AV13	unsupported as an Audio Lab run; stock playback is in the follow-up	0x81ffee80	0x81ffee80	0	0	0	unsupported	Same missing image. Playback coexistence was observed on stock firmware in AV5, 
+AV14	unsupported; GA_RUN not re-executed	0x81ffee80	0x81ffee80	0	0	0	unsupported	Same missing image. Cancellation during GA_RUN was not re-executed.
+AV15	unsupported; session image absent	0x81ffee80	0x81ffee80	0	0	0	unsupported	Same missing image. Exit and reentry were not re-executed.
