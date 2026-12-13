@@ -1,0 +1,5 @@
+{
+ "kind": "blocked",
+ "status": "BLOCKED",
+ "reason": "No verified native project-load gesture is wired in the emulator harness. The session pointer is not keyed by project. A project switch that does not pass the leave tick was not executed."
+}

@@ -1,0 +1,16 @@
+{
+ "kind": "synthetic_inplace_pcm",
+ "analysis_st": "PREV",
+ "events": 4,
+ "apply_toasts": [
+  "18 a2h_multi",
+  "Turn: value  Shift+Turn: param",
+  "Click: Generate",
+  "Shift+Click: Regen"
+ ],
+ "apply_entries": 1,
+ "ext_allocs_during_apply": 0,
+ "wrote": true,
+ "stale_toast": false,
+ "status": "RAN"
+}

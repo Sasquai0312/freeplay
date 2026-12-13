@@ -1,0 +1,87 @@
+--- a/cfw/src/genesis_ui.c
++++ b/cfw/src/genesis_ui.c
+@@ -726,6 +726,8 @@
+     return GEN_OK;
+ }
+ 
++static void audio_retire_done(void *audio);
++
+ static void adjust(struct genesis_ui *g, s32 d)
+ {
+     u8 p = g->param, *ptr, mx;
+@@ -813,6 +815,10 @@
+         refresh_track(g);
+     if (p == P_EMODE)
+         gen_evo_set_mode(&g->evo, g->evo_mode);
++    /* A completed analysis is bound to the sample slot, length and sensitivity
++     * captured at begin. A later change must not be previewed from that result. */
++    if (g->lab == LAB_AUDIO && (p == P_ASRC || p == P_LEN || p == P_DENS))
++        audio_retire_done(g->audio);
+     invalidate(g);
+ }
+ 
+@@ -1151,6 +1157,34 @@
+ 
+ #define GEN_AUDIO_STARTED ((gen_status)1)
+ 
++/* Drop a finished-but-unconsumed analysis. The session object stays. No malloc, no free. */
++static void audio_retire_done(void *audio)
++{
++    struct genesis_audio *a = audio;
++    if (a && a->magic == GA_MAGIC && a->phase == GA_DONE)
++        a->phase = GA_CANCELLED;
++}
++
++/* 1 when this GA_DONE result still belongs to the current slot, length, sensitivity,
++ * pool identity and tempo. Pointer equality alone is not accepted: the slot and the
++ * captured channel pointers, frame count and channel count all have to agree. */
++static int audio_binding_ok(const struct genesis_ui *g, const struct genesis_audio *a, void *ctx)
++{
++    struct sample s;
++    float bpm, expect;
++    if (!a || a->magic != GA_MAGIC || a->src != g->asrc || a->steps != g->len || a->pad != g->dens)
++        return 0;
++    if (!genesis_audio_source_matches(a, ctx))
++        return 0;
++    if (!cfw_sample_get(ctx, a->src, &s))
++        return 0;
++    bpm = project_bpm(ctx);
++    if (!(bpm >= 20.0f && bpm <= 400.0f))
++        return 0;
++    expect = s.rate * 15.0f / bpm;
++    return expect == a->step_frames;
++}
++
+ /* Without a finished analysis this starts one (cfw_genesis_tick advances it) and returns
+  * GEN_AUDIO_STARTED. With one, it turns the per-step onsets into events for the shared preview. */
+ __attribute__((noinline)) static gen_status generate_audio(struct genesis_ui *g, void *ctx, gen_buf *buf)
+@@ -1159,6 +1193,8 @@
+     gen_event e;
+     gen_status st = GEN_ERR_EMPTY;
+     u32 i;
++    if (a && a->phase == GA_DONE && !audio_binding_ok(g, a, ctx))
++        a->phase = GA_CANCELLED;
+     if (!a || a->phase != GA_DONE) {
+         a = genesis_audio_get(&g->audio);
+         g->st = ST_ERR;
+@@ -1168,6 +1204,7 @@
+         else if (genesis_audio_begin(a, ctx, g->asrc, g->len, project_bpm(ctx), (float)g->dens / 100.0f) != GA_RUN)
+             say(ctx, "No sample", "");
+         else {
++            a->pad = g->dens;
+             g->st = ST_RUN;
+             say(ctx, "Analyzing", "");
+         }
+@@ -1568,6 +1605,12 @@
+             genesis_audio_cancel(g->audio);
+             g->st = ST_CFG;
+         }
++        /* The widget is gone. A finished analysis must not be previewed on the next visit. */
++        audio_retire_done(g->audio);
++        g->prev.valid = 0;
++        g->dest_fp_hash = 0;
++        if (g->st == ST_PREV || g->st == ST_CONFIRM)
++            g->st = ST_CFG;
+         g->lit = 0;
+         g->scr = 0;
+         return;

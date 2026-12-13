@@ -1,0 +1,25 @@
+{
+ "kind": "authentic_encoder",
+ "analysis_st": "PREV",
+ "events": 4,
+ "after": {
+  "ui": "0x2004d738",
+  "st": "CFG",
+  "lab": 7,
+  "asrc": 5,
+  "lit": 1,
+  "prev_valid": 0,
+  "n_ev": 0,
+  "wmode": 7,
+  "audio": "0x2004e3d0",
+  "phase": "IDLE",
+  "bound_src": 17,
+  "bound_steps": 16,
+  "magic": "0x47414131"
+ },
+ "apply_toasts": [
+  "Generate first"
+ ],
+ "wrote": false,
+ "status": "RAN"
+}

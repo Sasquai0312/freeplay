@@ -1,0 +1,84 @@
+{
+ "kind": "authentic",
+ "note": "authentic menu, Shift is not required; Click generates; Back leaves",
+ "after_analysis": {
+  "ui": "0x2004d738",
+  "st": "PREV",
+  "lab": 7,
+  "asrc": 17,
+  "lit": 1,
+  "prev_valid": 0,
+  "n_ev": 4,
+  "wmode": 7,
+  "audio": "0x2004e3d0",
+  "phase": "IDLE",
+  "bound_src": 17,
+  "bound_steps": 16,
+  "magic": "0x47414131"
+ },
+ "leave": {
+  "before": {
+   "free_list": "0x20045fbc",
+   "sbrk_end": "0x2005ca4c",
+   "ext_allocs": 1,
+   "all_mallocs": 20
+  },
+  "after": {
+   "free_list": "0x20042fe0",
+   "sbrk_end": "0x2005ca4c",
+   "ext_allocs": 1,
+   "all_mallocs": 30
+  },
+  "mallocs": 10,
+  "ext_allocs": 0,
+  "state": {
+   "ui": "0x2004d738",
+   "st": "CFG",
+   "lab": 7,
+   "asrc": 17,
+   "lit": 0,
+   "prev_valid": 0,
+   "n_ev": 0,
+   "wmode": 0,
+   "audio": "0x2004e3d0",
+   "phase": "IDLE",
+   "bound_src": 17,
+   "bound_steps": 16,
+   "magic": "0x47414131"
+  }
+ },
+ "reopened": {
+  "ui": "0x2004d738",
+  "st": "CFG",
+  "lab": 7,
+  "asrc": 17,
+  "lit": 1,
+  "prev_valid": 0,
+  "n_ev": 0,
+  "wmode": 7,
+  "audio": "0x2004e3d0",
+  "phase": "IDLE",
+  "bound_src": 17,
+  "bound_steps": 16,
+  "magic": "0x47414131"
+ },
+ "second_st": "PREV",
+ "second_events": 4,
+ "first_events": 4,
+ "first_toasts": [
+  "C4",
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "second_toasts": [
+  "C4",
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "same_events": true,
+ "same_object": true,
+ "consumed_without_new_run": false,
+ "status": "RAN"
+}

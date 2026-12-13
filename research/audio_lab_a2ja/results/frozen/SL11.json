@@ -1,0 +1,32 @@
+{
+ "kind": "authentic",
+ "fail_st": "ERR",
+ "fail_toasts": [
+  "Click: Generate",
+  "Shift+Click: Regen",
+  "ERR"
+ ],
+ "fail_state": {
+  "ui": "0x2004d738",
+  "st": "ERR",
+  "lab": 7,
+  "asrc": 19,
+  "lit": 1,
+  "prev_valid": 0,
+  "n_ev": 0,
+  "wmode": 7,
+  "audio": "0x2004e3d0",
+  "phase": "ERR_READ",
+  "bound_src": 0,
+  "bound_steps": 0,
+  "magic": "0x47414131"
+ },
+ "retry_st": "PREV",
+ "retry_events": 4,
+ "retry_toasts": [
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "status": "RAN"
+}

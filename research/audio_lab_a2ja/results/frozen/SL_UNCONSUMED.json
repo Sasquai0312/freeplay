@@ -1,0 +1,29 @@
+{
+ "kind": "synthetic_track_poke_then_authentic_generate",
+ "poked": true,
+ "held": {
+  "ui": "0x2004d738",
+  "st": "ERR",
+  "lab": 7,
+  "asrc": 17,
+  "lit": 1,
+  "prev_valid": 0,
+  "n_ev": 0,
+  "wmode": 7,
+  "audio": "0x2004e3d0",
+  "phase": "DONE",
+  "bound_src": 17,
+  "bound_steps": 16,
+  "magic": "0x47414131"
+ },
+ "second_st": "PREV",
+ "second_events": 4,
+ "second_toasts": [
+  "C4",
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "consumed_without_analyzing": true,
+ "status": "RAN"
+}
