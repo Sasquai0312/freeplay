@@ -47,3 +47,9 @@ Per-scenario JSON sits beside the summaries. The live `a2h_multi` pool entry is 
 - The 15 ms click does not catch `GA_RUN`. SI10 and SL6 do.
 - Observed cancel is the Audio Lab phase store. It does not show a stock voice dropping the channel buffer.
 - No hardware, no flash, no package, no production merge. P2 stays blocked. A2J-B does not start.
+
+## Pull request
+
+Creating the pull request against `cursor/audio-lab-a2ja-session-lifecycle-3a35` was refused: the GitHub account must be a collaborator. The branch is on the remote. Compare:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-a2ja-session-lifecycle-3a35...cursor/audio-lab-a2ja2-source-integrity-3a35
