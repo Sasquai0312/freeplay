@@ -48,3 +48,9 @@ VPLAY_DIR=/tmp/a2ja-vplay python3 research/audio_lab_a2ja/tools/a2ja_lifecycle.p
 ```
 
 Suite commands are in `LIFECYCLE_REGRESSION_RESULTS.md`.
+
+## Pull request
+
+Creating the pull request against `cursor/audio-lab-c2a-controlled-adoption` was refused: the GitHub account must be a collaborator. The branch is on the remote. Compare:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-c2a-controlled-adoption...cursor/audio-lab-a2ja-session-lifecycle-3a35
