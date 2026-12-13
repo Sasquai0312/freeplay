@@ -1,0 +1,17 @@
+operation	during_GA_RUN	class	evidence	confidence
+Audio Lab PCM load in genesis_audio_step	yes, by design	Observed during acquisition	source: loads only while GA_RUN; SI10 stopped the loads on Back	historical emulator, not re-run
+Voice sample read at 0x60112eae	possible, IRQ 0 is enabled	Potentially concurrent	static read loop; not traced against a live GA_RUN	static
+Voice mix store through the output cursor	possible	Potentially concurrent	stores are not indexed through the sample pointer in that loop	static
+Bump allocate 0x600ab610	main thread, UI swallowed while ST_RUN	Excluded by verified UI interception	A2G: import and Delete Unused did not run while ST_RUN; the panel returns before stock handlers	historical emulator for the panel; the allocator itself has no lock
+Bump reset 0x600ab63c	only direct caller is boot	Excluded by verified execution ordering for that caller	one direct bl at 0x600ad756; an indirect caller was not excluded	static
+operator delete / free of a DTCM block	possible for DTCM objects	Excluded by verified execution ordering for the sample frames	sample frames are the SDRAM bump, not this heap	static plus A2E size argument
+Delete Unused removing pool entries	no while the Genesis view is ST_RUN	Excluded by verified UI interception	A2G after cancel only; cursor not recorded	historical
+Import replacing a pool slot	no while ST_RUN	Excluded by verified UI interception	A2G; a new bump would move the cursor forward if it ran	historical
+Destructive sample editor	unknown	NOT_TESTED	no store into the sample index was isolated; absence from the voice loop is not exclusion of every function	static gap
+Project load rewinding the arena or the pool	unknown	NOT_TESTED	no project-open gesture in the harness; reset's only direct caller is boot	not executed
+Transport stop clearing RD_DATA	unknown	NOT_TESTED	firmware notes say Stop does not end a sample voice; the one completion store clears +0x18 and not +0x1c	static
+Edit lock masking the voice reader	not taken by Audio Lab	Excluded by a native synchronization mechanism only while some other caller holds it	depth at 0x2001daf4; Audio Lab does not increment it	source
+same_source pointer compare before a chunk	yes	Observed during acquisition	compares pointers and counts, not bytes; does not detect a writer that keeps the pointer	source
+Generate or Apply loading PCM after GA_DONE	no	Excluded by verified execution ordering	those paths use vel[64] and scalars	source, A2J-S0
+Cancellation publishing a partial analysis	no	Excluded by verified execution ordering	publication is the tick that sees GA_DONE; cancel between ticks does not publish	source, A2J-S0
+SDRAM address reuse after delete	unknown during GA_RUN	NOT_TESTED	allocator has no free; snapshots in hand do not rewind; delete was not paired with a cursor read	static plus snapshots
