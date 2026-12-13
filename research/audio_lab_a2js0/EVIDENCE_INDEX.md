@@ -88,4 +88,6 @@ File hashes below are SHA-256 of the deliverables before this index was added. T
 
 ## Pull request
 
-Recorded after the push attempt. See the commit that follows this file if creation is refused.
+Creating the pull request against `cursor/audio-lab-a2jd0-dependency-audit-3a35` was refused: the GitHub account must be a collaborator. The branch is on the remote. Compare:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-a2jd0-dependency-audit-3a35...cursor/audio-lab-a2js0-snapshot-acquisition-3a35
