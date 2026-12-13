@@ -98,3 +98,11 @@ VPLAY_SNAP=SNAP VPLAY_DIR=/tmp/p1asr-vplay python3 /tmp/freeplay-g6d/research/g6
 `research/audio_lab_p1asr/tools/p1asr_inject.py` clears `diag_valid` and zeroes `g->diag` on the leave tick. SHA-256 of that file at authoring: `df69c51ec7929ac18364119224032226ec94bbd28232b018a5484f6b4b0a9b4e`.
 
 `research/audio_lab_p1asr/tools/p1asr_activation_vdev.py` is unchanged. C2-A is unchanged. `verify.py` is unchanged.
+
+## Pull request
+
+GitHub PR creation was refused: must be a collaborator. The branch is pushed. Open it against `cursor/audio-lab-p1b-preflash-review-3a35`:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-p1b-preflash-review-3a35...cursor/audio-lab-p1br-lifecycle-fidelity-3a35
+
+Branch name on the remote is `cursor/audio-lab-p1br-lifecycle-fidelity-3a35`. The requested short name `cursor/audio-lab-p1br-lifecycle-fidelity` is the same branch with the required suffix.
