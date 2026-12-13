@@ -57,3 +57,9 @@ Source reads, not builds: `research/audio_lab_a2i/src/genesis_integration/genesi
 - Project load was not executed.
 - No new link map exists, so every proposed footprint is an estimate except the 63,284-byte baseline.
 - Hardware heap figures are from the diagnostic image at P1B-R, not from the A2J-A container.
+
+## Pull request
+
+Creating the pull request against `cursor/audio-lab-a2ja2-source-integrity-3a35` was refused: the GitHub account must be a collaborator. The branch is on the remote. Compare:
+
+https://github.com/Sasquai0312/freeplay/compare/cursor/audio-lab-a2ja2-source-integrity-3a35...cursor/audio-lab-a2jd0-dependency-audit-3a35
