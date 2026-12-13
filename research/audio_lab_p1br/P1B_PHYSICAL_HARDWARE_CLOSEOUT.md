@@ -68,9 +68,23 @@ The owner restored `1.3.0-FreePlay0.2g`.
 | External MIDI | PASS |
 | Unexpected behavior | NONE |
 
-Melody Lab stays UNCONFIRMED. The owner response for that row retained both PASS and FAIL, so this closeout does not assign either result.
+Melody Lab stays UNCONFIRMED in the table above. The owner response for that row retained both PASS and FAIL at the time of the P1B-R closeout, so that table does not assign either result.
 
 Rollback is owner-confirmed by the restored version string and the checks above. The rollback SD card hash output was not supplied. The card-file digest is not independently verified.
+
+## Subsequent owner clarification
+
+Appended after the P1B-R closeout. The table in the Rollback section is the original observation and is unchanged. Provenance: owner clarification accepted at the start of A2J-A, after commit `afdbe237a37d4a571b6c24dee870a6c4e4abb613`.
+
+| Item | Clarified result |
+|---|---|
+| Melody Lab | PASS |
+| Existing Genesis labs | 7/7 PASS |
+| Unexpected post-rollback behavior | NONE |
+| Restored firmware | `1.3.0-FreePlay0.2g` |
+| Rollback SD card hash | NOT SUPPLIED |
+
+The clarification supersedes the UNCONFIRMED Melody Lab row for recovery status. The card-file digest remains unverified.
 
 ## What this closeout does not claim
 
