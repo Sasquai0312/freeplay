@@ -1,0 +1,474 @@
+{
+ "case": "rollover_wrap",
+ "before": {
+  "pg": 537168368,
+  "ui": 537188152,
+  "audio": 537191376,
+  "layout": 3473408256,
+  "alive_ms": 139439,
+  "fw_millis": 139440
+ },
+ "after_wrap": {
+  "pg": 537177224,
+  "ui": 0,
+  "audio": 0,
+  "layout": 3473408256,
+  "alive_ms": 2498,
+  "fw_millis": 2499
+ },
+ "after_reopen": {
+  "pg": 537177224,
+  "ui": 537199360,
+  "audio": 537202584,
+  "layout": 3473408256,
+  "alive_ms": 10499,
+  "fw_millis": 10500
+ },
+ "chunks": {
+  "pg": {
+   "start": "0x200489ec",
+   "size": 212,
+   "in_use": true,
+   "user_off": 4
+  },
+  "ui": {
+   "start": "0x2004d734",
+   "size": 3224,
+   "in_use": true,
+   "user_off": 4
+  },
+  "audio": {
+   "start": "0x2004e3cc",
+   "size": 1264,
+   "in_use": true,
+   "user_off": 4
+  }
+ },
+ "owned_before": {
+  "0x20048960": [
+   "cfw_ram+0xa8",
+   "0x50545331",
+   148
+  ],
+  "0x200489f0": [
+   "cfw_ram+0xfc",
+   "0x50414731",
+   212
+  ],
+  "0x2004ced0": [
+   "cfw_ram+0xfc -> +0xa8",
+   "0x434f4c31",
+   1956
+  ],
+  "0x2004a818": [
+   "cfw_ram+0xfc -> +0xac",
+   "0x4d4f4431",
+   928
+  ],
+  "0x2004d738": [
+   "cfw_ram+0xfc -> +0xb8",
+   "0x47454e31",
+   3224
+  ],
+  "0x2004e3d0": [
+   "cfw_ram+0xfc -> +0xb8 -> +3208 (Audio lab session)",
+   "0x47414131",
+   1264
+  ]
+ },
+ "owned_after_wrap": {
+  "0x2004abf8": [
+   "cfw_ram+0xa8",
+   "0x50545331",
+   148
+  ],
+  "0x2004ac88": [
+   "cfw_ram+0xfc",
+   "0x50414731",
+   212
+  ],
+  "0x2004fa98": [
+   "cfw_ram+0xfc -> +0xa8",
+   "0x434f4c31",
+   1956
+  ],
+  "0x2004f6f8": [
+   "cfw_ram+0xfc -> +0xac",
+   "0x4d4f4431",
+   928
+  ]
+ },
+ "stock_refs_before": {
+  "0x20046608": [
+   "cfw_ram+0x98",
+   "0x60190414",
+   64
+  ]
+ },
+ "free_at_case_start": {
+  "0x20048960": false,
+  "0x200489f0": false,
+  "0x2004ced0": false,
+  "0x2004a818": false,
+  "0x2004d738": true,
+  "0x2004e3d0": true
+ },
+ "leaked_bytes": 7732,
+ "leaked_chunks": [
+  [
+   "0x20048958",
+   148
+  ],
+  [
+   "0x200489ec",
+   212
+  ],
+  [
+   "0x2004cec8",
+   1956
+  ],
+  [
+   "0x2004a814",
+   928
+  ],
+  [
+   "0x2004d734",
+   3224
+  ],
+  [
+   "0x2004e3cc",
+   1264
+  ]
+ ],
+ "operator_new_during_wrap": [
+  [
+   204,
+   0,
+   "rollover"
+  ],
+  [
+   920,
+   0,
+   "rollover"
+  ],
+  [
+   1948,
+   0,
+   "rollover"
+  ]
+ ],
+ "operator_new_total": [
+  [
+   3216,
+   0,
+   "setup"
+  ],
+  [
+   204,
+   0,
+   "rollover"
+  ],
+  [
+   920,
+   0,
+   "rollover"
+  ],
+  [
+   1948,
+   0,
+   "rollover"
+  ],
+  [
+   3216,
+   0,
+   "reopen"
+  ]
+ ],
+ "mallocs": [
+  [
+   1256,
+   0
+  ],
+  [
+   1256,
+   0
+  ]
+ ],
+ "refs": [
+  {
+   "value": "0x2004e3d0",
+   "at": "0x20040190",
+   "where": "allocated heap chunk (value already present at case start while the target chunk was free: a stale word, not a reference to the object)",
+   "chunk": {
+    "start": "0x20040174",
+    "size": 32,
+    "first": "0x20004d50"
+   }
+  }
+ ],
+ "writes_by_phase": {
+  "apply": [
+   [
+    "toggle",
+    8,
+    2,
+    null,
+    null
+   ],
+   [
+    "set",
+    8,
+    2,
+    6,
+    60
+   ],
+   [
+    "set",
+    8,
+    2,
+    0,
+    110
+   ],
+   [
+    "set",
+    8,
+    2,
+    1,
+    60
+   ],
+   [
+    "set",
+    8,
+    2,
+    10,
+    0
+   ],
+   [
+    "toggle",
+    8,
+    6,
+    null,
+    null
+   ],
+   [
+    "set",
+    8,
+    6,
+    6,
+    60
+   ],
+   [
+    "set",
+    8,
+    6,
+    0,
+    110
+   ],
+   [
+    "set",
+    8,
+    6,
+    1,
+    60
+   ],
+   [
+    "set",
+    8,
+    6,
+    10,
+    0
+   ],
+   [
+    "toggle",
+    8,
+    10,
+    null,
+    null
+   ],
+   [
+    "set",
+    8,
+    10,
+    6,
+    60
+   ],
+   [
+    "set",
+    8,
+    10,
+    0,
+    102
+   ],
+   [
+    "set",
+    8,
+    10,
+    1,
+    60
+   ],
+   [
+    "set",
+    8,
+    10,
+    10,
+    0
+   ],
+   [
+    "toggle",
+    8,
+    13,
+    null,
+    null
+   ],
+   [
+    "set",
+    8,
+    13,
+    6,
+    60
+   ],
+   [
+    "set",
+    8,
+    13,
+    0,
+    110
+   ],
+   [
+    "set",
+    8,
+    13,
+    1,
+    60
+   ],
+   [
+    "set",
+    8,
+    13,
+    10,
+    0
+   ]
+  ]
+ },
+ "observations": [
+  {
+   "case": "rollover_wrap",
+   "name": "stock-owned objects cfw_ram referred to before the wrap (vtable-headed: kept alive by their stock container, forgotten by CFW), with their chunk state after the wrap",
+   "detail": {
+    "0x20046608": [
+     "cfw_ram+0x98",
+     "0x60190414",
+     64,
+     true
+    ]
+   }
+  },
+  {
+   "case": "rollover_wrap",
+   "name": "heap objects reachable from cfw_ram after the wrap (re-created by their owners)",
+   "detail": {
+    "0x2004abf8": [
+     "cfw_ram+0xa8",
+     "0x50545331",
+     148
+    ],
+    "0x2004ac88": [
+     "cfw_ram+0xfc",
+     "0x50414731",
+     212
+    ],
+    "0x2004fa98": [
+     "cfw_ram+0xfc -> +0xa8",
+     "0x434f4c31",
+     1956
+    ],
+    "0x2004f6f8": [
+     "cfw_ram+0xfc -> +0xac",
+     "0x4d4f4431",
+     928
+    ]
+   }
+  },
+  {
+   "case": "rollover_wrap",
+   "name": "leaked bytes per wrap (sum of chunk sizes of the objects cfw_ram owned before the wrap)",
+   "detail": {
+    "total": 7732,
+    "objects": 6,
+    "audio_lab": 4488
+   }
+  }
+ ],
+ "apply_entries": [
+  {
+   "phase": "apply",
+   "track": 8,
+   "step0": 0,
+   "n": 4,
+   "policy": 0,
+   "fail_at": 0
+  }
+ ],
+ "edit_labels": [
+  [
+   "apply",
+   "Genesis"
+  ]
+ ],
+ "allocations": [
+  [
+   1256,
+   0
+  ],
+  [
+   1256,
+   0
+  ]
+ ],
+ "extension_operator_new": [
+  [
+   3216,
+   0,
+   "setup"
+  ],
+  [
+   204,
+   0,
+   "rollover"
+  ],
+  [
+   920,
+   0,
+   "rollover"
+  ],
+  [
+   1948,
+   0,
+   "rollover"
+  ],
+  [
+   3216,
+   0,
+   "reopen"
+  ]
+ ],
+ "irq_watch": {
+  "writes": [],
+  "nvic_iser_writes": [],
+  "gpt1": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "holder": 0,
+  "callable": 0,
+  "sig_func": 0
+ }
+}

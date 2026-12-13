@@ -1,0 +1,307 @@
+{
+ "ppf": "/tmp/a2ja-img/a2ja_session.ppf",
+ "ppf_sha256": "74461dbee7d777e5fe5bf6c34c9dd26812a2aafa6eac9882fba4fd78354b5d1c",
+ "pool_entry": {
+  "hex": "e0ab0420e4ab0420e4ab04208858010000442c476132685f6d756c7469000000000000000000000000000000000000000000000000000000",
+  "ch_begin": "0x2004abe0",
+  "ch_end": "0x2004abe4",
+  "word8": "0x2004abe4",
+  "frames": 88200,
+  "name": "a2h_multi"
+ },
+ "scenarios": {
+  "SI1": {
+   "kind": "synthetic_pool_frame_count",
+   "poked": true,
+   "held_phase": "DONE",
+   "second_st": "PREV",
+   "second_events": 4,
+   "second_toasts": [
+    "C4",
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "consumed_without_analyzing": false,
+   "status": "RAN"
+  },
+  "SI2": {
+   "kind": "synthetic_inplace_pcm_before_consume",
+   "poked": true,
+   "held_phase": "DONE",
+   "second_st": "PREV",
+   "second_events": 4,
+   "second_toasts": [
+    "C4",
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "consumed_without_analyzing": true,
+   "status": "RAN"
+  },
+  "SI3": {
+   "kind": "synthetic_inplace_pcm_after_preview",
+   "analysis_st": "PREV",
+   "events": 4,
+   "apply_toasts": [
+    "18 a2h_multi",
+    "Turn: value  Shift+Turn: param",
+    "Click: Generate",
+    "Shift+Click: Regen"
+   ],
+   "wrote": true,
+   "stale_toast": false,
+   "status": "RAN"
+  },
+  "SI4": {
+   "kind": "synthetic_same_tuple_different_pcm",
+   "analysis_st": "PREV",
+   "events": 4,
+   "phase_before_apply": "IDLE",
+   "tuple": [
+    2158767996,
+    1,
+    88200
+   ],
+   "word_changed": true,
+   "wrote": true,
+   "stale_toast": false,
+   "apply_toasts": [
+    "18 a2h_multi",
+    "Turn: value  Shift+Turn: param",
+    "Click: Generate",
+    "Shift+Click: Regen"
+   ],
+   "status": "RAN"
+  },
+  "SI5": {
+   "kind": "blocked",
+   "status": "BLOCKED",
+   "reason": "No verified project-load call is wired in the emulator. Menu > File > Delete Project does not touch /workspace, the open project. flows.py can load samples into the open project and cannot replace it. A project switch that skips the Genesis leave tick was not executed."
+  },
+  "SI6": {
+   "kind": "synthetic_rate_metadata",
+   "poked": true,
+   "held_phase": "DONE",
+   "consume": {
+    "st": "PREV",
+    "events": 4,
+    "toasts": [
+     "C4",
+     "hits",
+     "4",
+     "Bottom: Apply"
+    ],
+    "consumed_without_analyzing": false
+   },
+   "preview_st": "PREV",
+   "preview_events": 4,
+   "apply_toasts": [
+    "18 a2h_multi",
+    "Turn: value  Shift+Turn: param",
+    "Click: Generate",
+    "Shift+Click: Regen"
+   ],
+   "wrote": true,
+   "stale_toast": false,
+   "status": "RAN"
+  },
+  "SI7": {
+   "kind": "blocked",
+   "status": "BLOCKED",
+   "reason": "fw_undo_push records a sequencer edit, not sample PCM. No verified sample-content undo or redo notification exists in the CFW surface. A PCM undo was not executed."
+  },
+  "SI8": {
+   "kind": "authentic_encoder_then_synthetic_pcm",
+   "encoder": {
+    "analysis_st": "PREV",
+    "events": 4,
+    "wrote": false,
+    "toasts": [
+     "Generate first"
+    ],
+    "phase": "IDLE",
+    "st_after": "CFG",
+    "n_ev": 0
+   },
+   "pcm": {
+    "analysis_st": "PREV",
+    "events": 4,
+    "wrote": true,
+    "stale": false,
+    "toasts": [
+     "18 a2h_multi",
+     "Turn: value  Shift+Turn: param",
+     "Click: Generate",
+     "Shift+Click: Regen"
+    ]
+   },
+   "status": "RAN"
+  },
+  "SI9": {
+   "kind": "authentic_rapid",
+   "during_phase": "IDLE",
+   "during_st": "PREV",
+   "saw_run": false,
+   "leave_phase": "IDLE",
+   "leave_ext": 0,
+   "leave_mallocs": 10,
+   "reopened_phase": "IDLE",
+   "second_st": "PREV",
+   "second_events": 4,
+   "second_toasts": [
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "status": "RAN"
+  },
+  "SI10": {
+   "kind": "authentic_back_while_run",
+   "saw_run": true,
+   "order": [
+    {
+     "event": "observed_before_back",
+     "state": {
+      "ui": "0x2004d738",
+      "st": "RUN",
+      "lab": 7,
+      "asrc": 17,
+      "lit": 1,
+      "prev_valid": 0,
+      "prev_valid_139": 0,
+      "n_ev": 0,
+      "wmode": 7,
+      "audio": "0x2004e3d0",
+      "phase": "RUN",
+      "bound_src": 17,
+      "bound_steps": 16,
+      "magic": "0x47414131"
+     }
+    },
+    {
+     "event": "back_while_run",
+     "toasts": [
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+     ],
+     "state": {
+      "ui": "0x2004d738",
+      "st": "CFG",
+      "lab": 7,
+      "asrc": 17,
+      "lit": 1,
+      "prev_valid": 0,
+      "prev_valid_139": 0,
+      "n_ev": 0,
+      "wmode": 7,
+      "audio": "0x2004e3d0",
+      "phase": "CANCELLED",
+      "bound_src": 17,
+      "bound_steps": 16,
+      "magic": "0x47414131"
+     }
+    },
+    {
+     "event": "leave_after_cancel",
+     "state": {
+      "ui": "0x2004d738",
+      "st": "CFG",
+      "lab": 7,
+      "asrc": 17,
+      "lit": 0,
+      "prev_valid": 0,
+      "prev_valid_139": 0,
+      "n_ev": 0,
+      "wmode": 0,
+      "audio": "0x2004e3d0",
+      "phase": "CANCELLED",
+      "bound_src": 17,
+      "bound_steps": 16,
+      "magic": "0x47414131"
+     },
+     "ext": 0,
+     "mallocs": 10,
+     "sbrk_before": "0x2005ca4c",
+     "sbrk_after": "0x2005ca4c"
+    },
+    {
+     "event": "reopen",
+     "state": {
+      "ui": "0x2004d738",
+      "st": "CFG",
+      "lab": 7,
+      "asrc": 17,
+      "lit": 1,
+      "prev_valid": 0,
+      "prev_valid_139": 0,
+      "n_ev": 0,
+      "wmode": 7,
+      "audio": "0x2004e3d0",
+      "phase": "CANCELLED",
+      "bound_src": 17,
+      "bound_steps": 16,
+      "magic": "0x47414131"
+     }
+    },
+    {
+     "event": "generate_after",
+     "st": "PREV",
+     "events": 4,
+     "toasts": [
+      "C4",
+      "hits",
+      "4",
+      "Bottom: Apply"
+     ]
+    }
+   ],
+   "leave_ext": 0,
+   "leave_mallocs": 10,
+   "second_st": "PREV",
+   "second_events": 4,
+   "cancelled_on_back": true,
+   "status": "RAN"
+  },
+  "SI11": {
+   "kind": "synthetic_hold_then_authentic_generate",
+   "poked": true,
+   "held_phase": "DONE",
+   "second_st": "PREV",
+   "second_events": 4,
+   "second_toasts": [
+    "C4",
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "consumed_without_analyzing": true,
+   "status": "RAN"
+  },
+  "SI12": {
+   "kind": "authentic",
+   "analysis_st": "PREV",
+   "events": 4,
+   "gen_toasts": [
+    "C4",
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "wrote": true,
+   "apply_entries": 1,
+   "apply_toasts": [
+    "18 a2h_multi",
+    "Turn: value  Shift+Turn: param",
+    "Click: Generate",
+    "Shift+Click: Regen"
+   ],
+   "ext_allocs_during_apply": 0,
+   "stale_toast": false,
+   "status": "RAN"
+  }
+ },
+ "elapsed_s": 586.6
+}

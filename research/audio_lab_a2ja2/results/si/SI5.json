@@ -1,0 +1,5 @@
+{
+ "kind": "blocked",
+ "status": "BLOCKED",
+ "reason": "No verified project-load call is wired in the emulator. Menu > File > Delete Project does not touch /workspace, the open project. flows.py can load samples into the open project and cannot replace it. A project switch that skips the Genesis leave tick was not executed."
+}

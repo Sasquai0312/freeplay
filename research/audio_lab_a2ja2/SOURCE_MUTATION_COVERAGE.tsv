@@ -1,0 +1,14 @@
+path	class	native_mechanism	observed_effect_on_pool_tuple	pcm_bytes	audio_lab_invalidation	notes
+sample_load_fw_import_files	statically_supported	fw_import_files adds pool entries from files	usually new pointers or frame count; same-tuple reload is the ABA case and is not signaled	new buffers when the importer allocates	source_matches fails when pointers, channels, or frames change	stock Load Wav path used by flows.load_samples; no Genesis callback
+sample_replacement_same_slot	synthetically_reproduced	harness writes the frame count at entry+0x0c	frames change, so the tuple fails	unchanged	A2J-A consume path starts a new analysis	SI1; not a stock editor gesture
+in_place_pcm	synthetically_reproduced	harness xors one PCM word at the channel pointer	tuple unchanged	changed	Apply still writes; a held GA_DONE is still consumed	SI2 SI3 SI4; no verified native writer of those bytes
+destructive_sample_edit	not_found	no CFW function stores into the channel buffer	n/a	n/a	n/a	Start/End is a step parameter, not this path
+step_start_end_trim	statically_supported	cfw_startend_input writes step params 10 and 11	pool entry unchanged	unchanged	analysis uses pool frames, not the step window	NOT an Audio Lab source mutation
+resample_or_pcm_op	not_found	no verified resample, normalize, or reverse of pool PCM	n/a	n/a	n/a	NOT_TESTED because the operation is not in the CFW surface
+sample_delete	synthetically_known	Delete Unused Samples, used by identity_aba	slot becomes empty; cfw_sample_get fails	buffers dropped by stock	source_matches fails	A2J-A identity_aba; reimport then binds to the new PCM
+undo_sequencer	statically_supported	fw_undo_push plus dirty flags around setParam	does not touch the pool	unchanged	no sample-content undo	SI7 BLOCKED for PCM
+redo	not_found	soft-key string only in G1 notes	unknown	unknown	none	NOT_TESTED
+project_load	blocked	no wired call; open project is /workspace	unknown	unknown	leave tick only if the view closes	SI5 BLOCKED
+project_replace_same_indices	blocked	would require a load that keeps slot numbers	unknown	unknown	not observed	SI5
+pool_reinit	not_tested	a new project object would replace project+0x418	would drop the old pool if the object is replaced	unknown	unsafe to chase the old channel pointers	no load was executed
+delete_saved_project_folder	observed_unrelated	delproj.c deletes /Projects/<name> only	open pool unchanged	unchanged	none	vdev_delproj; workspace stays

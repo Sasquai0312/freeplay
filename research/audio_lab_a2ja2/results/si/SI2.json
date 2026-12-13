@@ -1,0 +1,15 @@
+{
+ "kind": "synthetic_inplace_pcm_before_consume",
+ "poked": true,
+ "held_phase": "DONE",
+ "second_st": "PREV",
+ "second_events": 4,
+ "second_toasts": [
+  "C4",
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "consumed_without_analyzing": true,
+ "status": "RAN"
+}

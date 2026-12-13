@@ -1,0 +1,21 @@
+{
+ "kind": "synthetic_same_tuple_different_pcm",
+ "analysis_st": "PREV",
+ "events": 4,
+ "phase_before_apply": "IDLE",
+ "tuple": [
+  2158767996,
+  1,
+  88200
+ ],
+ "word_changed": true,
+ "wrote": true,
+ "stale_toast": false,
+ "apply_toasts": [
+  "18 a2h_multi",
+  "Turn: value  Shift+Turn: param",
+  "Click: Generate",
+  "Shift+Click: Regen"
+ ],
+ "status": "RAN"
+}

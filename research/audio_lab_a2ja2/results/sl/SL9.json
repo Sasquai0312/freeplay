@@ -1,0 +1,13 @@
+{
+ "kind": "authentic_pad_toggle",
+ "analysis_st": "PREV",
+ "events": 4,
+ "apply_toasts": [
+  "Turn: value  Shift+Turn: param",
+  "Click: Generate",
+  "Shift+Click: Regen"
+ ],
+ "wrote": false,
+ "stale": true,
+ "status": "RAN"
+}

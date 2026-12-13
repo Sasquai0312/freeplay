@@ -1,0 +1,27 @@
+{
+ "kind": "synthetic_rate_metadata",
+ "poked": true,
+ "held_phase": "DONE",
+ "consume": {
+  "st": "PREV",
+  "events": 4,
+  "toasts": [
+   "C4",
+   "hits",
+   "4",
+   "Bottom: Apply"
+  ],
+  "consumed_without_analyzing": false
+ },
+ "preview_st": "PREV",
+ "preview_events": 4,
+ "apply_toasts": [
+  "18 a2h_multi",
+  "Turn: value  Shift+Turn: param",
+  "Click: Generate",
+  "Shift+Click: Regen"
+ ],
+ "wrote": true,
+ "stale_toast": false,
+ "status": "RAN"
+}

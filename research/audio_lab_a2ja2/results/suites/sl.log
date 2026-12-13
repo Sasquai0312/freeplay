@@ -1,0 +1,44 @@
+slots [('a2e_imp_mono', 0), ('a2e_ramp_mono', 1), ('a2e_ramp_st', 3), ('a2e_rhy_clean', 5), ('a2e_rhy_hard', 7), ('a2e_rhy_st', 9), ('a2h_dense', 11), ('a2h_edges', 13), ('a2h_long', 15), ('a2h_multi', 17)] empty 19
+==== SL1
+PASS [SL1] stock Track Length knob sets the destination to 16 steps: 16
+SL1 RAN {'second_st': 'PREV', 'same_events': True, 'consumed_without_new_run': False}
+==== SL2
+PASS [SL2] stock Track Length knob sets the destination to 16 steps: 16
+SL2 RAN {'second_st': 'PREV', 'same_events': True}
+==== SL3
+PASS [SL3] stock Track Length knob sets the destination to 16 steps: 16
+SL3 RAN {'second_st': 'PREV', 'same_events': False}
+==== SL4
+PASS [SL4] stock Track Length knob sets the destination to 16 steps: 16
+SL4 RAN {'wrote': True, 'stale_toast': False}
+==== SL5
+SL5 BLOCKED {'reason': 'No verified native project-load gesture is wired in the emulator harness. The session pointer is not keyed by project. A project switch that does not pass the leave tick was not executed.'}
+==== SL6
+PASS [SL6] stock Track Length knob sets the destination to 16 steps: 16
+SL6 RAN {'second_st': 'PREV'}
+==== SL7
+PASS [SL7] stock Track Length knob sets the destination to 16 steps: 16
+SL7 RAN {'preview_survived': False}
+==== SL8
+PASS [SL8] stock Track Length knob sets the destination to 16 steps: 16
+SL8 RAN {'wrote': False}
+==== SL9
+PASS [SL9] stock Track Length knob sets the destination to 16 steps: 16
+SL9 RAN {'wrote': False, 'stale': True}
+==== SL10
+PASS [SL10] stock Track Length knob sets the destination to 16 steps: 16
+SL10 RAN {}
+==== SL11
+PASS [SL11] stock Track Length knob sets the destination to 16 steps: 16
+SL11 RAN {'fail_st': 'ERR', 'retry_st': 'PREV'}
+==== SL12
+PASS [SL12] stock Track Length knob sets the destination to 16 steps: 16
+SL12 RAN {'second_st': 'PREV'}
+==== SL_UNCONSUMED
+PASS [SL_UNCONSUMED] stock Track Length knob sets the destination to 16 steps: 16
+SL_UNCONSUMED RAN {'second_st': 'PREV'}
+==== SL_LEAVE_DONE
+PASS [SL_LEAVE_DONE] stock Track Length knob sets the destination to 16 steps: 16
+SL_LEAVE_DONE RAN {'second_st': 'PREV'}
+wrote /tmp/a2ja2-results/sl 768.2
+SL_EXIT:0

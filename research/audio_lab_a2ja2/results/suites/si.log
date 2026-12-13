@@ -1,0 +1,38 @@
+entry {'hex': 'e0ab0420e4ab0420e4ab04208858010000442c476132685f6d756c7469000000000000000000000000000000000000000000000000000000', 'ch_begin': '0x2004abe0', 'ch_end': '0x2004abe4', 'word8': '0x2004abe4', 'frames': 88200, 'name': 'a2h_multi'}
+==== SI1
+PASS [SI1] stock Track Length knob sets the destination to 16 steps: 16
+SI1 RAN {'held_phase': 'DONE', 'second_st': 'PREV', 'consumed_without_analyzing': False}
+==== SI2
+PASS [SI2] stock Track Length knob sets the destination to 16 steps: 16
+SI2 RAN {'held_phase': 'DONE', 'second_st': 'PREV', 'consumed_without_analyzing': True}
+==== SI3
+PASS [SI3] stock Track Length knob sets the destination to 16 steps: 16
+SI3 RAN {'wrote': True, 'stale_toast': False}
+==== SI4
+PASS [SI4] stock Track Length knob sets the destination to 16 steps: 16
+SI4 RAN {'wrote': True, 'stale_toast': False}
+==== SI5
+SI5 BLOCKED {'reason': 'No verified project-load call is wired in the emulator. Menu > File > Delete Project does not touch /workspace, the open project. flows.py can load samples into the open project and cannot replace it. A project switch that skips the Genesis leave tick was not executed.'}
+==== SI6
+PASS [SI6] stock Track Length knob sets the destination to 16 steps: 16
+SI6 RAN {'held_phase': 'DONE', 'wrote': True, 'stale_toast': False}
+==== SI7
+SI7 BLOCKED {'reason': 'fw_undo_push records a sequencer edit, not sample PCM. No verified sample-content undo or redo notification exists in the CFW surface. A PCM undo was not executed.'}
+==== SI8
+PASS [SI8] stock Track Length knob sets the destination to 16 steps: 16
+PASS [SI8b] stock Track Length knob sets the destination to 16 steps: 16
+SI8 RAN {}
+==== SI9
+PASS [SI9] stock Track Length knob sets the destination to 16 steps: 16
+SI9 RAN {'saw_run': False, 'second_st': 'PREV'}
+==== SI10
+PASS [SI10] stock Track Length knob sets the destination to 16 steps: 16
+SI10 RAN {'saw_run': True, 'second_st': 'PREV', 'cancelled_on_back': True}
+==== SI11
+PASS [SI11] stock Track Length knob sets the destination to 16 steps: 16
+SI11 RAN {'held_phase': 'DONE', 'second_st': 'PREV', 'consumed_without_analyzing': True}
+==== SI12
+PASS [SI12] stock Track Length knob sets the destination to 16 steps: 16
+SI12 RAN {'wrote': True, 'stale_toast': False}
+wrote /tmp/a2ja2-results/si 586.6
+SI_EXIT:0

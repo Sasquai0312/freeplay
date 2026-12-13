@@ -1,0 +1,31 @@
+{
+ "kind": "synthetic_pool_metadata_while_closed",
+ "after_analysis": {
+  "ui": "0x2004d738",
+  "st": "PREV",
+  "lab": 7,
+  "asrc": 17,
+  "lit": 1,
+  "prev_valid": 0,
+  "prev_valid_139": 0,
+  "n_ev": 4,
+  "wmode": 7,
+  "audio": "0x2004e3d0",
+  "phase": "IDLE",
+  "bound_src": 17,
+  "bound_steps": 16,
+  "magic": "0x47414131"
+ },
+ "second_st": "PREV",
+ "first_events": 4,
+ "second_events": 4,
+ "same_events": true,
+ "second_toasts": [
+  "C4",
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "phase_on_reopen_generate": "IDLE",
+ "status": "RAN"
+}

@@ -1,0 +1,28 @@
+{
+ "case": "identity_aba",
+ "writes_by_phase": {},
+ "observations": [],
+ "apply_entries": [],
+ "edit_labels": [],
+ "allocations": [],
+ "extension_operator_new": [],
+ "irq_watch": {
+  "writes": [],
+  "nvic_iser_writes": [],
+  "gpt1": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "holder": 0,
+  "callable": 0,
+  "sig_func": 0
+ }
+}

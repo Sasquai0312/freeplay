@@ -1,0 +1,15 @@
+{
+ "kind": "synthetic_pool_frame_count",
+ "poked": true,
+ "held_phase": "DONE",
+ "second_st": "PREV",
+ "second_events": 4,
+ "second_toasts": [
+  "C4",
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "consumed_without_analyzing": false,
+ "status": "RAN"
+}

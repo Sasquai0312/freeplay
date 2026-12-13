@@ -1,0 +1,22 @@
+{
+ "kind": "authentic",
+ "analysis_st": "PREV",
+ "events": 4,
+ "gen_toasts": [
+  "C4",
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "wrote": true,
+ "apply_entries": 1,
+ "apply_toasts": [
+  "18 a2h_multi",
+  "Turn: value  Shift+Turn: param",
+  "Click: Generate",
+  "Shift+Click: Regen"
+ ],
+ "ext_allocs_during_apply": 0,
+ "stale_toast": false,
+ "status": "RAN"
+}

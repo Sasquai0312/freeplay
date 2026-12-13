@@ -1,0 +1,181 @@
+{
+ "kind": "authentic",
+ "visits": [
+  {
+   "i": 0,
+   "st": "PREV",
+   "events": 4,
+   "toasts": [
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "state": {
+    "ui": "0x2004d738",
+    "st": "PREV",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 1,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 4,
+    "wmode": 7,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   },
+   "leave": {
+    "ui": "0x2004d738",
+    "st": "CFG",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 0,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 0,
+    "wmode": 0,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   },
+   "reopened": {
+    "ui": "0x2004d738",
+    "st": "CFG",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 1,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 0,
+    "wmode": 7,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   }
+  },
+  {
+   "i": 1,
+   "st": "PREV",
+   "events": 4,
+   "toasts": [
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "state": {
+    "ui": "0x2004d738",
+    "st": "PREV",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 1,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 4,
+    "wmode": 7,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   },
+   "leave": {
+    "ui": "0x2004d738",
+    "st": "CFG",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 0,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 0,
+    "wmode": 0,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   },
+   "reopened": {
+    "ui": "0x2004d738",
+    "st": "CFG",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 1,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 0,
+    "wmode": 7,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   }
+  },
+  {
+   "i": 2,
+   "st": "PREV",
+   "events": 4,
+   "toasts": [
+    "hits",
+    "4",
+    "Bottom: Apply"
+   ],
+   "state": {
+    "ui": "0x2004d738",
+    "st": "PREV",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 1,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 4,
+    "wmode": 7,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   },
+   "leave": {
+    "ui": "0x2004d738",
+    "st": "CFG",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 0,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 0,
+    "wmode": 0,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   },
+   "reopened": {
+    "ui": "0x2004d738",
+    "st": "CFG",
+    "lab": 7,
+    "asrc": 17,
+    "lit": 1,
+    "prev_valid": 0,
+    "prev_valid_139": 0,
+    "n_ev": 0,
+    "wmode": 7,
+    "audio": "0x2004e3d0",
+    "phase": "IDLE",
+    "bound_src": 17,
+    "bound_steps": 16,
+    "magic": "0x47414131"
+   }
+  }
+ ],
+ "same_ui": true,
+ "status": "RAN"
+}

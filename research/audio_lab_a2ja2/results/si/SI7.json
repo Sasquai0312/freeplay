@@ -1,0 +1,5 @@
+{
+ "kind": "blocked",
+ "status": "BLOCKED",
+ "reason": "fw_undo_push records a sequencer edit, not sample PCM. No verified sample-content undo or redo notification exists in the CFW surface. A PCM undo was not executed."
+}

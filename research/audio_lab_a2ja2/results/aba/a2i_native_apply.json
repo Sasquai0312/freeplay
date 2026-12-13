@@ -1,0 +1,199 @@
+{
+ "ppf": "/tmp/a2ja-img/a2ja_session.ppf",
+ "ppf_sha256": "74461dbee7d777e5fe5bf6c34c9dd26812a2aafa6eac9882fba4fd78354b5d1c",
+ "tempo": 120.0,
+ "slots": {
+  "a2e_imp_mono": 0,
+  "a2e_ramp_mono": 1,
+  "a2e_ramp_st": 3,
+  "a2e_rhy_clean": 5,
+  "a2e_rhy_hard": 7,
+  "a2e_rhy_st": 9,
+  "a2h_dense": 11,
+  "a2h_edges": 13,
+  "a2h_long": 15,
+  "a2h_multi": 17
+ },
+ "checks": [
+  {
+   "case": "setup",
+   "name": "every fixture imported by the stock importer",
+   "ok": true,
+   "detail": {
+    "a2e_imp_mono": 0,
+    "a2e_ramp_mono": 1,
+    "a2e_ramp_st": 3,
+    "a2e_rhy_clean": 5,
+    "a2e_rhy_hard": 7,
+    "a2e_rhy_st": 9,
+    "a2h_dense": 11,
+    "a2h_edges": 13,
+    "a2h_long": 15,
+    "a2h_multi": 17
+   }
+  },
+  {
+   "case": "identity_aba",
+   "name": "before: the a2h_multi pool entry holds the a2h_multi PCM",
+   "ok": true,
+   "detail": {
+    "slot": 17,
+    "identity": [
+     [
+      "0x80ac2f7c"
+     ],
+     1,
+     88200
+    ]
+   }
+  },
+  {
+   "case": "identity_aba",
+   "name": "private card copy: /Samples/a2h_multi.wav now holds the a2e_rhy_clean bytes (same size, same clusters)",
+   "ok": true,
+   "detail": [
+    176444,
+    176444,
+    176444,
+    345
+   ]
+  },
+  {
+   "case": "identity_aba",
+   "name": "stock \"Delete Unused Samples\" removed the fixture entries",
+   "ok": true,
+   "detail": [
+    0
+   ]
+  },
+  {
+   "case": "identity_aba",
+   "name": "re-import: every fixture name is back in the pool",
+   "ok": true,
+   "detail": {
+    "before": [
+     "a2e_imp_mono",
+     "a2e_ramp_mono",
+     "a2e_ramp_mono",
+     "a2e_ramp_st",
+     "a2e_ramp_st",
+     "a2e_rhy_clean",
+     "a2e_rhy_clean",
+     "a2e_rhy_hard",
+     "a2e_rhy_hard",
+     "a2e_rhy_st",
+     "a2e_rhy_st",
+     "a2h_dense",
+     "a2h_dense",
+     "a2h_edges",
+     "a2h_edges",
+     "a2h_long",
+     "a2h_long",
+     "a2h_multi",
+     "a2h_multi"
+    ],
+    "after": [
+     "a2e_imp_mono",
+     "a2e_imp_mono",
+     "a2e_imp_mono",
+     "a2e_ramp_mono",
+     "a2e_ramp_mono",
+     "a2e_ramp_st",
+     "a2e_ramp_st",
+     "a2e_rhy_clean",
+     "a2e_rhy_clean",
+     "a2e_rhy_hard",
+     "a2e_rhy_hard",
+     "a2e_rhy_st",
+     "a2e_rhy_st",
+     "a2h_dense",
+     "a2h_dense",
+     "a2h_edges",
+     "a2h_edges",
+     "a2h_long",
+     "a2h_long",
+     "a2h_multi",
+     "a2h_multi"
+    ]
+   }
+  },
+  {
+   "case": "identity_aba",
+   "name": "the stock importer loaded the replaced bytes for /Samples/a2h_multi.wav",
+   "ok": true,
+   "detail": {
+    "slot_before": 17,
+    "slot_after": 19,
+    "content": "a2e_rhy_clean"
+   }
+  },
+  {
+   "case": "identity_aba",
+   "name": "stock Track Length knob sets the destination to 16 steps",
+   "ok": true,
+   "detail": 16
+  },
+  {
+   "case": "identity_aba",
+   "name": "a new analysis of the re-imported entry binds to its current content (preview equals the reference for the PCM the pool now holds)",
+   "ok": true,
+   "detail": [
+    "PREV",
+    7,
+    7,
+    "a2e_rhy_clean"
+   ]
+  },
+  {
+   "case": "identity_aba",
+   "name": "emulator still running, no fault",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "observations": [
+  {
+   "case": "identity_aba",
+   "name": "identity tuples (channel pointers, channel count, frame count) that existed before Delete Unused and exist again after re-import",
+   "detail": [
+    {
+     "identity": [
+      [
+       "0x804d900c"
+      ],
+      1,
+      30000
+     ],
+     "slot_before": 0,
+     "name_before": "a2e_imp_mono",
+     "slot_after": 0,
+     "name_after": "a2e_imp_mono"
+    }
+   ]
+  },
+  {
+   "case": "identity_aba",
+   "name": "the old a2h_multi identity tuple now designates different PCM (ABA at the identity level)",
+   "detail": {
+    "aba": false,
+    "old_identity": [
+     [
+      "0x80ac2f7c"
+     ],
+     1,
+     88200
+    ],
+    "new_identity": [
+     [
+      "0x80ae043c"
+     ],
+     1,
+     88200
+    ],
+    "matches": []
+   }
+  }
+ ],
+ "passed": 9,
+ "total": 9
+}

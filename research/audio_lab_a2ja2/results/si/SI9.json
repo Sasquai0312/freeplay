@@ -1,0 +1,18 @@
+{
+ "kind": "authentic_rapid",
+ "during_phase": "IDLE",
+ "during_st": "PREV",
+ "saw_run": false,
+ "leave_phase": "IDLE",
+ "leave_ext": 0,
+ "leave_mallocs": 10,
+ "reopened_phase": "IDLE",
+ "second_st": "PREV",
+ "second_events": 4,
+ "second_toasts": [
+  "hits",
+  "4",
+  "Bottom: Apply"
+ ],
+ "status": "RAN"
+}

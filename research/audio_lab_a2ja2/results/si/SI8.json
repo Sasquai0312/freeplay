@@ -1,0 +1,27 @@
+{
+ "kind": "authentic_encoder_then_synthetic_pcm",
+ "encoder": {
+  "analysis_st": "PREV",
+  "events": 4,
+  "wrote": false,
+  "toasts": [
+   "Generate first"
+  ],
+  "phase": "IDLE",
+  "st_after": "CFG",
+  "n_ev": 0
+ },
+ "pcm": {
+  "analysis_st": "PREV",
+  "events": 4,
+  "wrote": true,
+  "stale": false,
+  "toasts": [
+   "18 a2h_multi",
+   "Turn: value  Shift+Turn: param",
+   "Click: Generate",
+   "Shift+Click: Regen"
+  ]
+ },
+ "status": "RAN"
+}
