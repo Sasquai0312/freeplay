@@ -1,0 +1,156 @@
+{
+ "meta_boot": null,
+ "pool_before": {
+  "entries": "0x804d52b4",
+  "rows": []
+ },
+ "pool_after_import": {
+  "entries": "0x804d52b4",
+  "rows": [
+   {
+    "slot": 0,
+    "entry": "0x804d52b4",
+    "words": [
+     "0x200454e8",
+     "0x200454ec",
+     "0x200454ec",
+     "0x800",
+     "0x472c4400",
+     "0x626f7270",
+     "0x65",
+     "0x0"
+    ],
+    "name": "probe",
+    "frames": "0x800",
+    "chans": [
+     "0x804d900c"
+    ]
+   }
+  ]
+ },
+ "span": {
+  "ptr": "0x804d900c",
+  "nbytes": 4096
+ },
+ "write_samples": [],
+ "write_count": 0,
+ "during_play_writes": 0,
+ "checksums": {
+  "after_import": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445",
+  "file_payload": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445",
+  "match_file": true,
+  "during_play": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445",
+  "after_stop": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+ },
+ "voices": [
+  {
+   "addr": "0x2001b138",
+   "active_byte": 180
+  },
+  {
+   "addr": "0x200402cc",
+   "active_byte": 0
+  },
+  {
+   "addr": "0x200403d8",
+   "active_byte": 16
+  },
+  {
+   "addr": "0x200454e8",
+   "active_byte": 12
+  }
+ ],
+ "audio_blocks": 3535,
+ "open_project": {
+  "dialog": [
+   "Save Project As",
+   "",
+   "Export",
+   "",
+   "Open",
+   "",
+   "",
+   "Project",
+   "Back",
+   "Play",
+   "Perform",
+   "/..",
+   "/Beta",
+   "Do you want to save",
+   "the current project?",
+   ""
+  ],
+  "after_no": [
+   "Do you want to save",
+   "the current project?",
+   "",
+   "SD/Projects",
+   "",
+   "SD/Projects",
+   "",
+   "Project",
+   "Back",
+   "Play",
+   "",
+   "/..",
+   "/Beta",
+   "Do you want to save",
+   "the current project?",
+   "Save"
+  ],
+  "after_enter": [
+   "Project",
+   "Back",
+   "Play",
+   "Save",
+   "/..",
+   "/Beta",
+   "/..",
+   "/Beta",
+   "/..",
+   "/Beta",
+   "/..",
+   "/Beta",
+   "/..",
+   "/Beta",
+   "Do you want to save",
+   "the current project?"
+  ],
+  "meta": {
+   "cursor": "0x81ffee80",
+   "remaining": "0x1180",
+   "consistent": true
+  },
+  "pool": {
+   "entries": "0x804d52b4",
+   "rows": [
+    {
+     "slot": 0,
+     "entry": "0x804d52b4",
+     "words": [
+      "0x200454e8",
+      "0x200454ec",
+      "0x200454ec",
+      "0x800",
+      "0x472c4400",
+      "0x626f7270",
+      "0x65",
+      "0x0"
+     ],
+     "name": "probe",
+     "frames": "0x800",
+     "chans": [
+      "0x804d900c"
+     ]
+    }
+   ]
+  },
+  "stopped": null
+ },
+ "elapsed": 112.5,
+ "meta_end": {
+  "cursor": "0x81ffee80",
+  "remaining": "0x1180",
+  "consistent": true
+ }
+}

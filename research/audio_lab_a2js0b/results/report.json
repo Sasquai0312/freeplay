@@ -1,0 +1,829 @@
+{
+ "ppf": "/tmp/freeplay-g6d/PlayPlus_v1.3.0.ppf",
+ "ppf_sha256": "535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876",
+ "started": "2026-12-13T17:42:15Z",
+ "static": {
+  "edges": {
+   "0x600ab610": [],
+   "0x600ab63c": [
+    {
+     "at": "0x600ad756",
+     "kind": "BL"
+    }
+   ]
+  },
+  "literals": [
+   {
+    "at": "0x60076be8",
+    "value": "0x600ab611"
+   },
+   {
+    "at": "0x600ad624",
+    "value": "0x60076be8"
+   }
+  ]
+ },
+ "card_files": [
+  "/Projects/Beta/0.patch",
+  "/Projects/Beta/1.patch",
+  "/Projects/Beta/2.patch",
+  "/Projects/Beta/PATTERNS/0.pattern",
+  "/Projects/Beta/SAMPLES/000 a2e_imp_mono.wav",
+  "/Projects/Beta/SAMPLES/001 a2e_ramp_mono.wav",
+  "/Projects/Beta/SAMPLES/002 a2e_ramp_mono.wav",
+  "/Projects/Beta/SAMPLES/003 a2e_ramp_st.wav",
+  "/Projects/Beta/SAMPLES/004 a2e_ramp_st.wav",
+  "/Projects/Beta/SAMPLES/005 a2e_rhy_clean.wav",
+  "/Projects/Beta/SAMPLES/006 a2e_rhy_clean.wav",
+  "/Projects/Beta/SAMPLES/007 a2e_rhy_hard.wav",
+  "/Projects/Beta/SAMPLES/008 a2e_rhy_hard.wav",
+  "/Projects/Beta/SAMPLES/009 a2e_rhy_st.wav",
+  "/Projects/Beta/SAMPLES/010 a2e_rhy_st.wav",
+  "/Projects/Beta/SAMPLES/011 a2h_dense.wav",
+  "/Projects/Beta/SAMPLES/012 a2h_dense.wav",
+  "/Projects/Beta/SAMPLES/013 a2h_edges.wav",
+  "/Projects/Beta/SAMPLES/014 a2h_edges.wav",
+  "/Projects/Beta/SAMPLES/015 a2h_long.wav",
+  "/Projects/Beta/SAMPLES/016 a2h_long.wav",
+  "/Projects/Beta/SAMPLES/017 a2h_multi.wav",
+  "/Projects/Beta/SAMPLES/018 a2h_multi.wav",
+  "/Projects/Beta/SAMPLES/samplesMetadata",
+  "/Projects/Beta/SETTINGS",
+  "/Samples/probe.wav"
+ ],
+ "coverage": {
+  "host_write_seen_by_host_log": true,
+  "host_write_seen_by_cpu_hook": 0,
+  "cpu_store_detected": true,
+  "cpu_store_pc": "0x2007e000",
+  "negative_call_added_cpu_hits": 0,
+  "fake_alloc_return": "0x2007f080",
+  "fake_cursor_after_alloc": "0x2007f088",
+  "fake_remaining_after_alloc": 56,
+  "alloc_enter_seen": true,
+  "reset_enter_seen": true,
+  "fake_cursor_after_reset": "0x80000000",
+  "fake_remaining_after_reset": "0x2000000"
+ },
+ "boot": {
+  "resets": 1,
+  "allocs": 58,
+  "reset_arenas": [
+   "0x20004d10"
+  ],
+  "first_cursor": 0,
+  "last_cursor": "0x804d900c",
+  "rewind": true,
+  "pcm_write_groups": 0,
+  "final": {
+   "cursor": "0x81ffee80",
+   "remaining": "0x1180",
+   "consistent": true,
+   "aligned": true,
+   "in_arena": true,
+   "rem_ok": true,
+   "lock": 0
+  }
+ },
+ "scenarios": [
+  {
+   "id": "AV1",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 1
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 1
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "pool": {
+     "proj": "0x2001cc08",
+     "pool": "0x2001b12c",
+     "entries": "0x804d52b4",
+     "rows": []
+    }
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV2",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 1
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "pool": {
+     "proj": "0x2001cc08",
+     "pool": "0x2001b12c",
+     "entries": "0x804d52b4",
+     "rows": [
+      {
+       "slot": 0,
+       "entry": "0x804d52b4",
+       "frames": "0x800",
+       "chans": [],
+       "name": "probe"
+      }
+     ]
+    },
+    "checksums": [],
+    "texts": [
+     "",
+     "Project",
+     "Back",
+     "Play",
+     "Perform",
+     "120 BPM",
+     "Tempo",
+     "-",
+     "Track Swing",
+     "",
+     "Pattern 1",
+     "Live Rec"
+    ]
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV5",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "voices": [],
+    "audio_blocks": "0x110",
+    "note": "transport started, 500 ms with the audio callback enabled"
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV6",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "voices": [],
+    "audio_blocks": "0x42f",
+    "note": "continued the same transport so a short sample can reach its end"
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV7",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "voices": [],
+    "audio_blocks": "0x4bd",
+    "note": "Play pressed again, which stops the transport"
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV8",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "status": "unsupported",
+    "reason": "No Audition string in the stock image. No verified sample-preview gesture in the harness."
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV9",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "voices_during": [],
+    "voices_after": [],
+    "note": "two step pads on row 0; not a second sample track"
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV10",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "status": "unsupported",
+    "reason": "Stock image has no Normalize, Trim, or Edit Sample string. Reverse at 0x6007a000 sits beside Forward in a pattern-preset list."
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV3",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "before": [
+     {
+      "slot": 0,
+      "name": "probe",
+      "frames": "0x800",
+      "chans": []
+     }
+    ],
+    "after": [
+     {
+      "slot": 0,
+      "name": "probe",
+      "frames": "0x800",
+      "chans": []
+     }
+    ],
+    "checksums_before": [],
+    "checksums_after": [],
+    "texts": [
+     "Delete Unused Samples",
+     "",
+     "Deleting samples",
+     "Deleting samples",
+     "",
+     "Project",
+     "Live Rec",
+     "Play",
+     "Perform",
+     "120 BPM",
+     "Tempo",
+     "-",
+     "Track Swing",
+     "",
+     "Pattern 1"
+    ]
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV4",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "pool": {
+     "proj": "0x2001cc08",
+     "pool": "0x2001b12c",
+     "entries": "0x804d52b4",
+     "rows": [
+      {
+       "slot": 0,
+       "entry": "0x804d52b4",
+       "frames": "0x800",
+       "chans": [],
+       "name": "probe"
+      },
+      {
+       "slot": 1,
+       "entry": "0x804d52ec",
+       "frames": "0x800",
+       "chans": [],
+       "name": "probe"
+      },
+      {
+       "slot": 2,
+       "entry": "0x804d5324",
+       "frames": "0x800",
+       "chans": [],
+       "name": "probe"
+      }
+     ]
+    }
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV11",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "file_menu_texts": [
+     "File",
+     "",
+     "Samples",
+     "",
+     "Synths",
+     "",
+     "Scales",
+     "",
+     "MIDI",
+     "",
+     "Settings",
+     "",
+     "File",
+     "",
+     "",
+     "File",
+     "Project",
+     "Back",
+     "Play",
+     "Perform",
+     "New Project",
+     "",
+     "Open Project",
+     "",
+     "Save Project",
+     "",
+     "Save Project As",
+     "",
+     "Export",
+     ""
+    ],
+    "opened_label": true,
+    "tries": [
+     [
+      "New Project",
+      "",
+      "",
+      "Project",
+      "Back",
+      "Play",
+      "Perform",
+      "/..",
+      "/Beta",
+      "Do you want to save",
+      "the current project?",
+      ""
+     ],
+     [
+      "/..",
+      "/Beta",
+      "/..",
+      "/Beta",
+      "/..",
+      "/Beta",
+      "/..",
+      "/Beta",
+      "/..",
+      "/Beta",
+      "Do you want to save",
+      "the current project?"
+     ],
+     [
+      "SD/Projects",
+      "",
+      "SD/Projects",
+      "",
+      "Project",
+      "Back",
+      "Play",
+      "Save",
+      "/..",
+      "/Beta",
+      "Do you want to save",
+      "the current project?"
+     ],
+     [
+      "",
+      "Project",
+      "Back",
+      "Play",
+      "Save",
+      "/Firmware",
+      "/Patches",
+      "/Projects",
+      "/Sample Packs",
+      "/Samples",
+      "Do you want to save",
+      "the current project?"
+     ],
+     [
+      "the current project?",
+      "SD/Samples",
+      "",
+      "SD/Samples",
+      "",
+      "Project",
+      "Back",
+      "Play",
+      "Save",
+      "/..",
+      "Do you want to save",
+      "the current project?"
+     ],
+     [
+      "",
+      "Project",
+      "Back",
+      "Play",
+      "Save",
+      "/Firmware",
+      "/Patches",
+      "/Projects",
+      "/Sample Packs",
+      "/Samples",
+      "Do you want to save",
+      "the current project?"
+     ],
+     [
+      "the current project?",
+      "SD/Samples",
+      "",
+      "SD/Samples",
+      "",
+      "Project",
+      "Back",
+      "Play",
+      "Save",
+      "/..",
+      "Do you want to save",
+      "the current project?"
+     ],
+     [
+      "",
+      "Project",
+      "Back",
+      "Play",
+      "Save",
+      "/Firmware",
+      "/Patches",
+      "/Projects",
+      "/Sample Packs",
+      "/Samples",
+      "Do you want to save",
+      "the current project?"
+     ]
+    ],
+    "status": "Open Project list did not show Beta"
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV12",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "status": "unsupported",
+    "reason": "Frozen session image 74461dbee7d777e5fe5bf6c34c9dd26812a2aafa6eac9882fba4fd78354b5d1c is not on disk. Linking is not authorized."
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV13",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "status": "unsupported",
+    "reason": "Same missing image. Playback coexistence was observed on stock firmware in AV5, not during GA_RUN."
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV14",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "status": "unsupported",
+    "reason": "Same missing image. Cancellation during GA_RUN was not re-executed."
+   },
+   "stopped": null
+  },
+  {
+   "id": "AV15",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true,
+    "aligned": true,
+    "in_arena": true,
+    "rem_ok": true,
+    "lock": 0
+   },
+   "allocs": [],
+   "resets": [],
+   "meta_writes": 0,
+   "pcm_writes": 0,
+   "host_writes": 0,
+   "pcm_by_span": {},
+   "extra": {
+    "status": "unsupported",
+    "reason": "Same missing image. Exit and reentry were not re-executed."
+   },
+   "stopped": null
+  }
+ ],
+ "elapsed_s": 459.3,
+ "span_count": 0,
+ "pcm_samples": [],
+ "host_pcm": []
+}
