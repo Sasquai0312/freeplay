@@ -1,0 +1,52 @@
+object	field	offset	size	class	after_GA_DONE	notes
+genesis_audio	magic	0	4	persistent lifecycle	keep	GA_MAGIC 0x47414131. Not a sample generation
+genesis_audio	ch0	4	4	native PCM reference	logically retire	Left channel. Loaded only while GA_RUN. Stored address is not a load
+genesis_audio	ch1	8	4	native PCM reference	logically retire	Right channel, or a copy of ch0 for mono. Same rule as ch0
+genesis_audio	channels	12	4	acquisition metadata	scalar, do not re-read	Copied in begin from the pool entry
+genesis_audio	frames	16	4	acquisition metadata	scalar, do not re-read	Copied in begin. Not a substitute for the PCM bytes
+genesis_audio	pos	20	4	acquisition progress	ignore	Frames consumed. Not snapshot data
+genesis_audio	limit	24	4	acquisition progress	ignore	min(frames, step_frames * steps) captured at begin
+genesis_audio	step_frames	28	4	analysis configuration	scalar	rate * 15 / bpm at begin. The quantize grid of this snapshot
+genesis_audio	src	32	1	analysis configuration	scalar	Pool slot copied at begin. A different UI slot invalidates
+genesis_audio	phase	33	1	persistent lifecycle	publication gate only	GA_DONE may publish. GA_RUN, CANCELLED, and ERR_* must not. Today Generate stores GA_IDLE on consume
+genesis_audio	steps	34	1	analysis configuration	scalar	Phrase length captured at begin
+genesis_audio	pad	35	1	analysis configuration	scalar	Sensitivity percent stored by A2J-A after a successful begin
+genesis_audio	vel	36	64	completed snapshot data	the transcription	One byte per step. 0 means no onset. Sufficient for Generate and Regenerate note placement together with UI root, gate, vmin, and vmax
+genesis_audio	st.cfg.sample_rate	104	4	acquisition working state	ignore	Inside alr_state. Not a PCM pointer
+genesis_audio	st.cfg.channels	108	2	acquisition working state	ignore	
+genesis_audio	st.cfg.hop	110	2	acquisition working state	ignore	
+genesis_audio	st.cfg.sensitivity	112	4	acquisition working state	ignore	Copy of the begin sensitivity
+genesis_audio	st.cfg.silence_amp	116	4	acquisition working state	ignore	
+genesis_audio	st.cfg.min_onset_ms	120	4	acquisition working state	ignore	
+genesis_audio	st.cfg.rhythm_note	124	1	acquisition working state	ignore	
+genesis_audio	st.cfg.default_velocity	125	1	acquisition working state	ignore	
+genesis_audio	st.frame	128	4	derived rhythm working state	ignore	
+genesis_audio	st.hop	132	4	derived rhythm working state	ignore	
+genesis_audio	st.hop_fill	136	4	derived rhythm working state	ignore	
+genesis_audio	st.hop_energy_q	144	8	derived rhythm working state	ignore	Four bytes of alignment padding at session offset 140
+genesis_audio	st.energy_ema	152	4	derived rhythm working state	ignore	
+genesis_audio	st.peak_energy	156	4	derived rhythm working state	ignore	
+genesis_audio	st.last_onset_energy	160	4	derived rhythm working state	ignore	
+genesis_audio	st.last_onset_frame	164	4	derived rhythm working state	ignore	
+genesis_audio	st.min_onset_frames	168	4	derived rhythm working state	ignore	
+genesis_audio	st.have_onset	172	4	derived rhythm working state	ignore	
+genesis_audio	st.cancel	176	4	acquisition working state	ignore	genesis_audio_cancel does not store this field
+genesis_audio	st.events_emitted	180	4	derived rhythm working state	ignore	
+genesis_audio	ev	184	48	acquisition working state	ignore	Four alr_event values, 12 bytes each. onset_frame, midi, velocity, pad, onset_conf. Not retained as the snapshot
+genesis_audio	buf	232	1024	acquisition working state	ignore	One stereo chunk, 256 frames times 2. A copy, not a native pointer
+genesis_ui	asrc	3206	1	analysis configuration	UI selection	Not inside the 1256-byte session. Slot the user selected
+genesis_ui	audio	3208	4	persistent lifecycle	session pointer	Points at the DTCM session. Not the SDRAM frames
+genesis_ui	dest_fp_hash	3212	4	destination binding	keep for Apply	FNV-1a of destination steps. Cleared on leave
+genesis_ui	prev	not in session	gen_preview	preview information	invalidate with the snapshot	Lives in the UI object. prev.valid is not session byte 139
+genesis_ui	events	not in session	gen_event array	preview information	built from vel[]	Exact events Apply writes
+genesis_ui	n_ev	29	1	preview information	required at Apply	Static assert: n_ev follows the bytes before it. Offset 29 is from the UI struct, not the session
+genesis_ui	pattern_id	not in session	4	destination binding	keep for Apply	Apply refuses a different pattern
+genesis_ui	track	7	1	destination binding	keep for Apply	
+genesis_ui	root	11	1	preview rendering	does not require a new acquisition	Applied when vel[] is turned into notes
+genesis_ui	vmin	14	1	preview rendering	does not require a new acquisition	Clamps vel[i]
+genesis_ui	vmax	15	1	preview rendering	does not require a new acquisition	Clamps vel[i]
+genesis_ui	gate	10	1	preview rendering	does not require a new acquisition	Duration of preview events
+genesis_ui	len	8	1	analysis configuration	change requires a new analysis	Compared with session.steps
+genesis_ui	dens	9	1	analysis configuration	change requires a new analysis	Compared with session.pad
+genesis_ui	st	4	1	persistent lifecycle	UI state	ST_RUN is acquisition. ST_PREV is a preview, which is not itself the snapshot
+genesis_ui	recovery	28	1	destination binding	keep for Apply	Recovery lock blocks Apply until the next power-on
