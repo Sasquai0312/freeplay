@@ -1,0 +1,137 @@
+{
+ "ppf": "/opt/cursor/artifacts/PlayPlus_FreePlay_Genesis_P1_Diagnostic.ppf",
+ "ppf_sha256": "d2a869cb623dbdb2ccc78bd52b79581dc97c25f579350710341859c46c987100",
+ "trace": [
+  {
+   "tag": "entered",
+   "wmode": 7,
+   "base": "0x2004d670",
+   "lit": 1,
+   "st": 0,
+   "diag_valid": 0,
+   "magic": "0x0",
+   "count": 0,
+   "total": 0,
+   "largest": 0,
+   "fits": 0,
+   "lines": [
+    "need MIDI"
+   ],
+   "mallocs": 28
+  },
+  {
+   "tag": "capture",
+   "wmode": 7,
+   "base": "0x2004d670",
+   "lit": 1,
+   "st": 0,
+   "diag_valid": 1,
+   "magic": "0x47485031",
+   "count": 17,
+   "total": 57048,
+   "largest": 54108,
+   "fits": 1,
+   "lines": [
+    "need MIDI",
+    "n17 f57048 L54108Y"
+   ],
+   "mallocs": 0
+  },
+  {
+   "tag": "repeat",
+   "wmode": 7,
+   "base": "0x2004d670",
+   "lit": 1,
+   "st": 0,
+   "diag_valid": 1,
+   "magic": "0x47485031",
+   "count": 17,
+   "total": 57048,
+   "largest": 54108,
+   "fits": 1,
+   "lines": [
+    "need MIDI",
+    "n17 f57048 L54108Y"
+   ],
+   "mallocs": 0
+  },
+  {
+   "tag": "after_back",
+   "wmode": 0,
+   "base": "0x2004d670",
+   "lit": 0,
+   "st": 0,
+   "diag_valid": 1,
+   "magic": "0x47485031",
+   "count": 17,
+   "total": 57048,
+   "largest": 54108,
+   "fits": 1,
+   "lines": [],
+   "mallocs": 10
+  },
+  {
+   "tag": "after_leave_ticks",
+   "wmode": 0,
+   "base": "0x2004d670",
+   "lit": 0,
+   "st": 0,
+   "diag_valid": 1,
+   "magic": "0x47485031",
+   "count": 17,
+   "total": 57048,
+   "largest": 54108,
+   "fits": 1,
+   "lines": [],
+   "mallocs": 10
+  },
+  {
+   "tag": "reopened",
+   "wmode": 7,
+   "base": "0x2004d670",
+   "lit": 1,
+   "st": 0,
+   "diag_valid": 1,
+   "magic": "0x47485031",
+   "count": 17,
+   "total": 57048,
+   "largest": 54108,
+   "fits": 1,
+   "lines": [
+    "need MIDI",
+    "n17 f57048 L54108Y",
+    "n17 f57048 L54108Y",
+    "n17 f57048 L54108Y",
+    "n17 f57048 L54108Y",
+    "n17 f57048 L54108Y",
+    "n17 f57048 L54108Y",
+    "n17 f57048 L54108Y"
+   ],
+   "mallocs": 2
+  },
+  {
+   "tag": "recapture",
+   "wmode": 7,
+   "base": "0x2004d670",
+   "lit": 1,
+   "st": 0,
+   "diag_valid": 1,
+   "magic": "0x47485031",
+   "count": 17,
+   "total": 57048,
+   "largest": 54108,
+   "fits": 1,
+   "lines": [
+    "n17 f57048 L54108Y"
+   ],
+   "mallocs": 2
+  }
+ ],
+ "same_object_after_reopen": true,
+ "line_visible_on_reopen_without_new_capture": true,
+ "diag_valid_on_reopen": 1,
+ "lit_after_leave": 0,
+ "reproduces_hardware_stale_line": true,
+ "line_during_back_gesture": false,
+ "elapsed_s": 22.9
+}

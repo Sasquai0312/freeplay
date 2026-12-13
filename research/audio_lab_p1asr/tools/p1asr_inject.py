@@ -38,6 +38,28 @@ CAPTURE = """\
             }
 """
 
+# The display widget is destroyed on leave. The genesis_ui object is not.
+# Clear the visit's diagnostic arm at the same tick boundary that drops lit.
+LEAVE_CLEAR_OLD = """\
+        g->lit = 0;
+        g->scr = 0;
+        return;
+"""
+
+LEAVE_CLEAR_NEW = """\
+        g->lit = 0;
+        g->scr = 0;
+        /* P1BR: object outlives the widget. Drop this visit's diagnostic arm
+         * here so the next enter does not paint the previous line. */
+        g->diag_valid = 0;
+        {
+            u32 di;
+            for (di = 0; di < sizeof g->diag; di++)
+                ((volatile u8 *)&g->diag)[di] = 0;
+        }
+        return;
+"""
+
 RENDER = """\
         /* Deferred numeric diagnostic line (presentation gate separate). */
         if (g->diag_valid) {
@@ -149,6 +171,12 @@ def patch_ui(path: pathlib.Path) -> None:
             1,
         )
         print("injected Shift+Top capture")
+
+    if "P1BR: object outlives the widget" not in t:
+        if LEAVE_CLEAR_OLD not in t:
+            raise SystemExit("genesis leave boundary missing")
+        t = t.replace(LEAVE_CLEAR_OLD, LEAVE_CLEAR_NEW, 1)
+        print("clear diag_valid on view leave")
 
     if "Deferred numeric diagnostic line" not in t:
         marker = '        text(&d, TILE_TEXT_X, 176, C_DIM, 0, "Shift+Click: Regen");\n'
