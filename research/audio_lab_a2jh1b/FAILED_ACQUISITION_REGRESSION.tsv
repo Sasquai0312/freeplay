@@ -1,0 +1,15 @@
+id	failure	evidence	phase_before	valid_before	nev_before	phase_after	prev_valid	n_ev	preview_event_count	dest_hash	confirm	recovery	apply_opens	dest_before	dest_after	fil_alloc	fil_free	file_opens	file_reads	file_closes	fclose_injected	ui_status
+HB1	missing record	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	0	2	0	ERR
+HB2	invalid magic	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB3	invalid checksum	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB4	truncated record	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	1	2	0	ERR
+HB5	trailing bytes	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB6	phrase-length mismatch (knob)	actual UI Generate and Bottom; injected where named	DONE	1	7	ERR_CHANGED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB7	sensitivity mismatch (knob)	actual UI Generate and Bottom; injected where named	DONE	1	7	ERR_CHANGED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB6F	phrase-length mismatch (fixture poke, UI Generate)	actual UI Generate and Bottom; injected where named	DONE	1	7	ERR_CHANGED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB7F	sensitivity mismatch (fixture poke, UI Generate)	actual UI Generate and Bottom; injected where named	DONE	1	7	ERR_CHANGED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB8	tempo mismatch	actual UI Generate and Bottom; injected where named	DONE	1	7	ERR_CHANGED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB9	injected native read failure	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	1	2	0	ERR
+HB10	injected native close failure	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	1	ERR
+HB11	unsupported record version	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR
+HB12	valid checksum, flags byte 1	actual UI Generate and Bottom; injected where named	DONE	1	7	CANCELLED	0	0	7	0	0	0	0	empty	empty	[592]	[592]	1	2	2	0	ERR

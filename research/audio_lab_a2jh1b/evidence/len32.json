@@ -1,0 +1,581 @@
+[
+  {
+    "name": "preview_does_not_write",
+    "before": [],
+    "after": []
+  },
+  {
+    "name": "apply_readback",
+    "after": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 1,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1041684543,
+      "pattern_id": 0,
+      "native_len": 32
+    }
+  },
+  {
+    "name": "open len32",
+    "texts": [
+      "16",
+      "pat",
+      "0",
+      "Lab",
+      "Audio",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 16,
+      "dens": 70,
+      "gate": 100,
+      "root": 60,
+      "vmin": 64,
+      "vmax": 110,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 0
+    },
+    "audio": {
+      "ptr": 0
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 0,
+      "step0": 0,
+      "length": 0,
+      "seed": 0,
+      "event_count": 0,
+      "generator": 0,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "track_length": 32,
+    "tempo_after": 120.0
+  },
+  {
+    "name": "configure",
+    "texts": [
+      "True",
+      "True",
+      "True",
+      "True",
+      "True",
+      "True"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 32
+    },
+    "audio": {
+      "ptr": 0
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 0,
+      "step0": 0,
+      "length": 0,
+      "seed": 0,
+      "event_count": 0,
+      "generator": 0,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "generate",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "32",
+      "pg",
+      "1",
+      "/",
+      "2",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1041684543,
+      "pattern_id": 0,
+      "native_len": 32
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 32,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 32,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 0,
+      "step0": 0,
+      "length": 0,
+      "seed": 0,
+      "event_count": 0,
+      "generator": 0,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "apply",
+    "texts": [
+      "Applied 7 t09",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "32",
+      "pat",
+      "32",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 1,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1041684543,
+      "pattern_id": 0,
+      "native_len": 32
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 32,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 32,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ]
+  }
+]
