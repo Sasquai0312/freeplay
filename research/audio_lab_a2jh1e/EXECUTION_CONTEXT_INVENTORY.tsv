@@ -1,0 +1,13 @@
+context	entry	exception	priority_known	can_preempt_audio_lab	allocates	filesystem	sync	class	evidence
+main_loop	firmware main, including UI dispatch	thread, IPSR 0	n/a	no, one thread	yes, direct	yes, direct file calls	none around the heap	serialized_among_thread_callers	this phase: every hooked entry had IPSR 0
+audio_lab_ui	Genesis button dispatch into generate_audio	thread	n/a	no	yes, session and FIL	yes, fw_file_open	preflight is not a lock	serialized_among_thread_callers	HE3–HE7, HE12
+systick	vector 15 handler 0x600b154d	exception 15	not remeasured	yes, between instructions when PRIMASK is clear	not on exact edges	not on exact edges	none	allocator_not_reachable_on_exact_edges	A2H inventory; emulator raises it between 1 ms chunks
+audio_dma	vector 16 handler 0x600b4e11, callback 0x13a18	exception 16 on device	IRQ 0	yes on device	no exact or over-approx reach	no	fw_audio_irq_off clears only this IRQ	allocator_not_reachable	A2H; this phase host tick ran the callback and recorded no allocator LR inside it
+gpio2	vector 98 handler 0x600ae37d	exception 98	not remeasured	yes if the pin fires	arms GPT1; the callable target is not established	not shown	none	deferred_to_vector_116	A2H; holders stayed 0 in this trace
+gpt1	vector 116 handler 0x600b1169, indirect 0x600b1182	exception 116	not remeasured	yes if armed	unresolved indirect	unresolved	none	unresolved_indirect	holder 0x200064c0 stayed 0; not closed by this trace
+usb_otg	vector 129 handler 0x600c61b1	exception 129	not remeasured	yes when ISER enables IRQ 113	unresolved downstream	unresolved	none for the heap	unresolved_indirect	exact first level, class layer over-approx
+usb_other	vector 128 handler 0x600c61c5	exception 128	not remeasured	yes if that IRQ is enabled	same class layer as 129	unresolved	none for the heap	unresolved_indirect	same three first-level sites
+usb_task	main-loop call 0x600aacf8	thread	n/a	no	not observed; the emulator replaces the body with a return	not the IRQ path	none	main_loop_stub	323828 entries, IPSR 0; not a device USB callback
+storage_irq	USDHC handler from the A2H inventory	exception, not raised here	not remeasured	yes if the card IRQ fires	exact edges do not reach the allocator	the IRQ is the controller, not disk_read	not shown to cover the heap	allocator_not_reachable_on_exact_edges	disk_read in this emulator is the card fill
+edma_other	vectors 17–31	exception	not remeasured	yes	closed exact, including former partials	some storage DMA	none	allocator_not_reachable	A2H/A2I preserved
+scheduler	none found	n/a	n/a	no RTOS	n/a	n/a	n/a	not_present	A2H; this image has no second thread
