@@ -1,0 +1,14 @@
+id	scenario	result	class	notes	audio	phase	valid	hash	heap_head	pages	alive_ms
+HG1	Clean cold boot then Generate	PASS	cold_start	Boot snapshot process. Preview valid=1 hash=882377695 phase DONE. Session 0x20046648.	0x20046648	DONE	1	882377695	0x2004541c	0x200489f0	29483
+HG2	Synthetic warm reset long alive (detected)	PASS	synthetic_warm_reset	first layout write pc 0x6018f932 zeros cfw_ram including pages. Later boot allocates fresh pages 0x2004bff0.	0x0			0x20042fe0	0x0_at_check_then_0x2004bff0	1951
+HG3	Synthetic warm reset after Genesis allocation short alive	PASS	synthetic_warm_reset	EARLY MISS: alive stamped at 0x6018f93e; layout not zeroed. Seeded pages not cleared by check.	0x0			0x20042fe0	seed_uncleared_by_check	1951
+HG4	Synthetic warm reset after session allocation short alive	PASS	synthetic_retained_memory	Same early miss. Allocator .bss rebuilt. Seeded owner pointer not cleared by cfw_ram_check.	0x20046648_seed			0x20042fe0	0x200489f0_seed	1951
+HG5	Synthetic warm reset with valid snapshot owners	PASS	synthetic_retained_memory	Snapshot phase lives in heap session. Early miss leaves pages owner uncleared by check.	0x20046648_seed	2_planted		0x20042fe0	0x200489f0_seed	1951
+HG6	Synthetic warm reset with valid preview owners	PASS	synthetic_retained_memory	Pre-reset preview valid observed on live Lab. Early miss does not retire preview via cfw_ram_check.	0x20046648	DONE_before	0	882377695	0x20042fe0	0x200489f0_seed	1951
+HG7	Reset with replacement confirmation pending	NOT_TESTED	limitation	Apply on empty destination cleared preview without confirm=1. Confirm path not reached.						
+HG8	Synthetic warm reset while recovery-locked	PASS	synthetic_retained_memory	Recovery poked to 1 before short-alive seed. Recovery is heap UI state; check miss does not define recovery policy.	0x20046648	DONE_before	0	882377695	0x20042fe0	0x200489f0_seed	1951
+HG9	Normal Genesis exit without reset	PASS	leave_tick	Leave: valid 0 hash 0 phase CANCELLED; session pointer retained 0x20046648; pages retained.	0x20046648	CANCELLED	0	0	0x20042fe0	0x200489f0	30503
+HG10	Reset before extension initialization completes	NOT_TESTED	limitation	Cannot interrupt stock startup mid-check with authentic reset. First check ~1951 ms virtual.						
+HG11	Repeated detected synthetic warm resets	PASS	synthetic_warm_reset	Three long-alive seeds each zero layout/pages at 0x6018f932 before later fresh pages alloc.	0x0			0x20042fe0	cleared_at_check	1951
+HG12	First Generate after cold start following reset characterization	PASS	cold_start	Fresh Lab Generate succeeded. Preview valid. Seven labs remain on the menu.	0x20046648	DONE	1	882377695	0x2004541c	0x200489f0	29483
+AUTH	Native AIRCR / physical rear-reset	BLOCKED	limitation	No authentic warm-reset peripheral model in the emulator.						

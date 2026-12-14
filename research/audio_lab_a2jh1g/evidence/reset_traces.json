@@ -1,0 +1,607 @@
+{
+  "rows": [
+    {
+      "id": "HG1",
+      "scenario": "Clean cold boot then Generate",
+      "result": "PASS",
+      "class": "cold_start",
+      "notes": "Fresh process from boot snapshot. Preview valid after Generate.",
+      "audio": "0x20046648",
+      "phase": 0,
+      "valid": 1,
+      "hash": 882377695,
+      "heap_head": "0x2004541c",
+      "pages": "0x200489f0",
+      "alive_ms": 29483
+    },
+    {
+      "id": "HG9",
+      "scenario": "Normal Genesis exit (no reset)",
+      "result": "FAIL",
+      "class": "leave_tick",
+      "notes": "Leave retires snapshot; session pointer retained.",
+      "audio": "0x20046648",
+      "phase": 0,
+      "valid": 0,
+      "hash": 0,
+      "heap_head": "0x20042fe0",
+      "pages": "0x200489f0",
+      "alive_ms": 30503
+    },
+    {
+      "id": "HG3",
+      "scenario": "Synthetic warm reset after Genesis allocation (short alive)",
+      "result": "PARTIAL",
+      "class": "synthetic_warm_reset",
+      "notes": "Retains pages pointer when alive_ms was below first-check time. Not an authentic NVIC reset.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 5968
+    },
+    {
+      "id": "HG2",
+      "scenario": "Synthetic warm reset before first Genesis entry (long alive)",
+      "result": "FAIL",
+      "class": "synthetic_warm_reset",
+      "notes": "Detected: cfw_ram zeroed; pages cleared. Pre-seeded pages discarded.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 5968
+    },
+    {
+      "id": "HG4",
+      "scenario": "Synthetic warm reset after session allocation (short alive, retained owners)",
+      "result": "PARTIAL",
+      "class": "synthetic_retained_memory",
+      "notes": "Allocator heads cleared; cfw_ram pages pointer retained. Address match is not ownership.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 5968
+    },
+    {
+      "id": "HG6",
+      "scenario": "Synthetic warm reset with valid preview owners retained",
+      "result": "PARTIAL",
+      "class": "synthetic_retained_memory",
+      "notes": "Pre-reset valid=0 hash=882377695. After synthetic miss, pages retained; heap empty. No live Lab view.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 5968
+    },
+    {
+      "id": "HG5",
+      "scenario": "Synthetic warm reset with valid snapshot owners retained",
+      "result": "PARTIAL",
+      "class": "synthetic_retained_memory",
+      "notes": "Same short-alive miss as HG6; snapshot phase lived in heap object, not in cfw_ram.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 5968
+    },
+    {
+      "id": "HG7",
+      "scenario": "Reset with replacement confirmation pending",
+      "result": "NOT_TESTED",
+      "class": "limitation",
+      "notes": "Confirm was 0 before synthetic miss. Confirm is heap UI state, not cfw_ram.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 5968
+    },
+    {
+      "id": "HG8",
+      "scenario": "Synthetic warm reset while recovery-locked",
+      "result": "PARTIAL",
+      "class": "synthetic_retained_memory",
+      "notes": "Recovery is a heap UI byte. Retained pages pointer does not clear recovery policy by itself.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 5968
+    },
+    {
+      "id": "HG11",
+      "scenario": "Repeated detected synthetic warm resets",
+      "result": "FAIL",
+      "class": "synthetic_warm_reset",
+      "notes": "Three long-alive seeds; pages cleared each time.",
+      "audio": "0x0",
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": "0x20042fe0",
+      "pages": "0x2004bff0",
+      "alive_ms": 4968
+    },
+    {
+      "id": "HG12",
+      "scenario": "First Generate following cold start after prior detected-reset characterization",
+      "result": "PASS",
+      "class": "cold_start",
+      "notes": "Fresh Lab after HG11. Seven Genesis labs remain reachable through the same menu.",
+      "audio": "0x20046648",
+      "phase": 0,
+      "valid": 1,
+      "hash": 882377695,
+      "heap_head": "0x2004541c",
+      "pages": "0x200489f0",
+      "alive_ms": 29483
+    },
+    {
+      "id": "HG10",
+      "scenario": "Reset before extension initialization completes",
+      "result": "NOT_TESTED",
+      "class": "limitation",
+      "notes": "Emulator cannot interrupt stock startup mid-cfw_ram_check with an authentic reset. First check observed near vp.ms 1962.",
+      "audio": null,
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": null,
+      "pages": null,
+      "alive_ms": null
+    },
+    {
+      "id": "AUTH",
+      "scenario": "Native AIRCR / physical rear-reset",
+      "result": "BLOCKED",
+      "class": "limitation",
+      "notes": "No authentic warm-reset peripheral model. Synthetic retained-cfw_ram model is the established offline stand-in.",
+      "audio": null,
+      "phase": null,
+      "valid": null,
+      "hash": null,
+      "heap_head": null,
+      "pages": null,
+      "alive_ms": null
+    }
+  ],
+  "traces": {
+    "HG1": {
+      "entered": {
+        "layout": "0xcf080100",
+        "alive_ms": 28623,
+        "fw_millis": 28624,
+        "pages": "0x200489f0",
+        "ui": "0x2004d670",
+        "audio": "0x0",
+        "ga_magic": "0x0",
+        "phase": null,
+        "heap_head": "0x2004541c",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": 7,
+        "st": 0,
+        "valid": 0,
+        "nev": 0,
+        "hash": 0,
+        "confirm": 0,
+        "recovery": 0,
+        "lit": 1,
+        "vp_ms": 28655
+      },
+      "preview": {
+        "layout": "0xcf080100",
+        "alive_ms": 29483,
+        "fw_millis": 29484,
+        "pages": "0x200489f0",
+        "ui": "0x2004d670",
+        "audio": "0x20046648",
+        "ga_magic": "0x47414131",
+        "phase": 0,
+        "heap_head": "0x2004541c",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": 7,
+        "st": 1,
+        "valid": 1,
+        "nev": 7,
+        "hash": 882377695,
+        "confirm": 0,
+        "recovery": 0,
+        "lit": 1,
+        "vp_ms": 29515
+      }
+    },
+    "HG9": {
+      "layout": "0xcf080100",
+      "alive_ms": 30503,
+      "fw_millis": 30504,
+      "pages": "0x200489f0",
+      "ui": "0x2004d670",
+      "audio": "0x20046648",
+      "ga_magic": "0x47414131",
+      "phase": 0,
+      "heap_head": "0x20042fe0",
+      "heap_sbrk": "0x2003b264",
+      "heap_end": "0x2005ca4c",
+      "wmode": 0,
+      "st": 0,
+      "valid": 0,
+      "nev": 0,
+      "hash": 0,
+      "confirm": 0,
+      "recovery": 0,
+      "lit": 0,
+      "vp_ms": 30535
+    },
+    "HG3": {
+      "seed_layout": "0xcf080100",
+      "seed_alive": 256,
+      "seed_pages": "0x200489f0",
+      "first": {
+        "fw_millis": {
+          "pc": "0x60030392",
+          "addr": "0x200064c8",
+          "val": "0x0",
+          "vp_ms": 1
+        },
+        "alive_ms": {
+          "pc": "0x6018f93e",
+          "addr": "0x20002704",
+          "val": "0x780",
+          "vp_ms": 1951
+        },
+        "pages": {
+          "pc": "0x601922bc",
+          "addr": "0x200027fc",
+          "val": "0x2004bff0",
+          "vp_ms": 1951
+        }
+      },
+      "after": {
+        "layout": "0xcf080100",
+        "alive_ms": 5968,
+        "fw_millis": 5969,
+        "pages": "0x2004bff0",
+        "ui": "0x0",
+        "audio": "0x0",
+        "ga_magic": "0x0",
+        "phase": null,
+        "heap_head": "0x20042fe0",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": null,
+        "st": null,
+        "valid": null,
+        "nev": null,
+        "hash": null,
+        "confirm": null,
+        "recovery": null,
+        "lit": null,
+        "vp_ms": 6000
+      },
+      "detected_reset": false,
+      "early_miss": false
+    },
+    "HG2": {
+      "seed_layout": "0xcf080100",
+      "seed_alive": 4026531840,
+      "seed_pages": "0x200489f0",
+      "first": {
+        "fw_millis": {
+          "pc": "0x60030392",
+          "addr": "0x200064c8",
+          "val": "0x0",
+          "vp_ms": 1
+        },
+        "layout": {
+          "pc": "0x6018f932",
+          "addr": "0x20002700",
+          "val": "0x0",
+          "vp_ms": 1951
+        },
+        "alive_ms": {
+          "pc": "0x6018f932",
+          "addr": "0x20002704",
+          "val": "0x0",
+          "vp_ms": 1951
+        },
+        "pages": {
+          "pc": "0x6018f932",
+          "addr": "0x200027fc",
+          "val": "0x0",
+          "vp_ms": 1951
+        }
+      },
+      "after": {
+        "layout": "0xcf080100",
+        "alive_ms": 5968,
+        "fw_millis": 5969,
+        "pages": "0x2004bff0",
+        "ui": "0x0",
+        "audio": "0x0",
+        "ga_magic": "0x0",
+        "phase": null,
+        "heap_head": "0x20042fe0",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": null,
+        "st": null,
+        "valid": null,
+        "nev": null,
+        "hash": null,
+        "confirm": null,
+        "recovery": null,
+        "lit": null,
+        "vp_ms": 6000
+      },
+      "detected_reset": false,
+      "early_miss": false
+    },
+    "HG4": {
+      "after": {
+        "layout": "0xcf080100",
+        "alive_ms": 5968,
+        "fw_millis": 5969,
+        "pages": "0x2004bff0",
+        "ui": "0x0",
+        "audio": "0x0",
+        "ga_magic": "0x0",
+        "phase": null,
+        "heap_head": "0x20042fe0",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": null,
+        "st": null,
+        "valid": null,
+        "nev": null,
+        "hash": null,
+        "confirm": null,
+        "recovery": null,
+        "lit": null,
+        "vp_ms": 6000
+      },
+      "deref": {
+        "pages_now": "0x2004bff0",
+        "pages_eq_seed": false,
+        "heap_head_zero": false,
+        "marker_err": null
+      },
+      "seed_audio": "0x20046648",
+      "seed_pages": "0x200489f0"
+    },
+    "HG5_8": {
+      "pre": {
+        "layout": "0xcf080100",
+        "alive_ms": 29483,
+        "fw_millis": 29484,
+        "pages": "0x200489f0",
+        "ui": "0x2004d670",
+        "audio": "0x20046648",
+        "ga_magic": "0x47414131",
+        "phase": 0,
+        "heap_head": "0x2004541c",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": 7,
+        "st": 1,
+        "valid": 1,
+        "nev": 7,
+        "hash": 882377695,
+        "confirm": 0,
+        "recovery": 0,
+        "lit": 1,
+        "vp_ms": 29515
+      },
+      "after_apply": {
+        "layout": "0xcf080100",
+        "alive_ms": 29943,
+        "fw_millis": 29944,
+        "pages": "0x200489f0",
+        "ui": "0x2004d670",
+        "audio": "0x20046648",
+        "ga_magic": "0x47414131",
+        "phase": 0,
+        "heap_head": "0x2004541c",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": 7,
+        "st": 0,
+        "valid": 0,
+        "nev": 0,
+        "hash": 882377695,
+        "confirm": 0,
+        "recovery": 0,
+        "lit": 1,
+        "vp_ms": 29975
+      },
+      "locked": {
+        "layout": "0xcf080100",
+        "alive_ms": 29943,
+        "fw_millis": 29944,
+        "pages": "0x200489f0",
+        "ui": "0x2004d670",
+        "audio": "0x20046648",
+        "ga_magic": "0x47414131",
+        "phase": 0,
+        "heap_head": "0x2004541c",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": 7,
+        "st": 0,
+        "valid": 0,
+        "nev": 0,
+        "hash": 882377695,
+        "confirm": 0,
+        "recovery": 1,
+        "lit": 1,
+        "vp_ms": 29975
+      },
+      "after_reset": {
+        "layout": "0xcf080100",
+        "alive_ms": 5968,
+        "fw_millis": 5969,
+        "pages": "0x2004bff0",
+        "ui": "0x0",
+        "audio": "0x0",
+        "ga_magic": "0x0",
+        "phase": null,
+        "heap_head": "0x20042fe0",
+        "heap_sbrk": "0x2003b264",
+        "heap_end": "0x2005ca4c",
+        "wmode": null,
+        "st": null,
+        "valid": null,
+        "nev": null,
+        "hash": null,
+        "confirm": null,
+        "recovery": null,
+        "lit": null,
+        "vp_ms": 6000
+      },
+      "confirm_before": 0,
+      "valid_before": 0,
+      "hash_before": 882377695,
+      "audio_before": "0x20046648"
+    },
+    "HG11": [
+      {
+        "i": 0,
+        "detected": false,
+        "pages": "0x2004bff0",
+        "alive": 4968
+      },
+      {
+        "i": 1,
+        "detected": false,
+        "pages": "0x2004bff0",
+        "alive": 4968
+      },
+      {
+        "i": 2,
+        "detected": false,
+        "pages": "0x2004bff0",
+        "alive": 4968
+      }
+    ],
+    "HG12": {
+      "layout": "0xcf080100",
+      "alive_ms": 29483,
+      "fw_millis": 29484,
+      "pages": "0x200489f0",
+      "ui": "0x2004d670",
+      "audio": "0x20046648",
+      "ga_magic": "0x47414131",
+      "phase": 0,
+      "heap_head": "0x2004541c",
+      "heap_sbrk": "0x2003b264",
+      "heap_end": "0x2005ca4c",
+      "wmode": 7,
+      "st": 1,
+      "valid": 1,
+      "nev": 7,
+      "hash": 882377695,
+      "confirm": 0,
+      "recovery": 0,
+      "lit": 1,
+      "vp_ms": 29515
+    }
+  },
+  "live": {
+    "audio": "0x20046648",
+    "pages": "0x200489f0",
+    "ui": "0x2004d670",
+    "alive": 29483,
+    "heap_heads": [
+      "0x2004541c",
+      "0x2003b264",
+      "0x2005ca4c"
+    ]
+  },
+  "early_window": {
+    "long": {
+      "alive_seed": 4026531840,
+      "pages_seed": "0x200489f0",
+      "stopped": "after_check",
+      "ms": 1952,
+      "first": {
+        "fw_millis": {
+          "pc": "0x60030392",
+          "val": "0x0",
+          "ms": 1
+        },
+        "layout": {
+          "pc": "0x6018f932",
+          "val": "0x0",
+          "ms": 1951
+        },
+        "alive_ms": {
+          "pc": "0x6018f932",
+          "val": "0x0",
+          "ms": 1951
+        },
+        "pages": {
+          "pc": "0x6018f932",
+          "val": "0x0",
+          "ms": 1951
+        }
+      },
+      "layout": "0xcf080100",
+      "alive": 1920,
+      "pages": "0x0",
+      "heap_head": "0x20042fe0",
+      "pages_eq_seed": false,
+      "detected": true,
+      "early_miss": false
+    },
+    "short": {
+      "alive_seed": 256,
+      "pages_seed": "0x200489f0",
+      "stopped": "after_check",
+      "ms": 1952,
+      "first": {
+        "fw_millis": {
+          "pc": "0x60030392",
+          "val": "0x0",
+          "ms": 1
+        },
+        "alive_ms": {
+          "pc": "0x6018f93e",
+          "val": "0x780",
+          "ms": 1951
+        },
+        "pages": {
+          "pc": "0x601922bc",
+          "val": "0x2004bff0",
+          "ms": 1951
+        }
+      },
+      "layout": "0xcf080100",
+      "alive": 1920,
+      "pages": "0x2004bff0",
+      "heap_head": "0x20042fe0",
+      "pages_eq_seed": false,
+      "detected": false,
+      "early_miss": true
+    }
+  },
+  "classification": "early_miss_reproduced_on_hybrid"
+}
