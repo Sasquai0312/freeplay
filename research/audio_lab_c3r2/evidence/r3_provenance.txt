@@ -1,0 +1,21 @@
+config=C3R2_measure mode=r3 codegen=irint base_script=a2ja_build.sh
+repo_head=a8d68cd5d76de5ad507232783caaeb2ceebdf5db
+parent_c3r=a8d68cd5d76de5ad507232783caaeb2ceebdf5db
+a2i_frozen=2e400d50024f0291aa9afc13631dd3b2134d3c8f
+date_utc=2026-12-14T02:20:02Z
+policy=transient_ppf_shredded_unless_C2A_KEEP_PPF; C3-R2 measurement; not for flash/packaging/production
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Ubuntu LLD 18.1.3 (compatible with GNU linkers)
+verify.py 30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d
+stock 535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876
+mode_header a90ab4a47828b4b6c3a8692b5381585c1aaa767176a8babf7ddbbfd2615dbec9
+genesis_audio.c 39f84536ff98024b7273787097f0bb6dfd5607b73a1c774e49826b4c92541a65
+CFW_EXT_CFLAGS=-fno-jump-tables (global C→bc + codegen)
+build exit 0
+ext_span_bytes 63176
+report_sha256 9f2f8cb826f4a1b77cbbe9ba42122d31415b63b94bf333efe688d2ba4876f70f
+ppf_sha256 7371d05bd27549fbfa643d6ec27c81e8163128011bce505ef2d53996d756a4eb
+link_map_sha256 c99e6cf2ab2171c65a262cd85d731aa4f153ed1bd29741b2021fee1454398524
+merged_object_tbb_tbh 0
+shred /tmp/c3r2-out-r3/PlayPlus_FreePlay_01.ppf
+no_ppf=0
