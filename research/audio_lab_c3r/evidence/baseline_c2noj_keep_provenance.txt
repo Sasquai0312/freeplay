@@ -1,0 +1,17 @@
+config=F6_a2i_c2a_a2ja mode=c2noj_keep codegen=irint
+repo_head=30e29d7692a154841265f8e688a40e7fb7eccdcd
+a2i_frozen=2e400d50024f0291aa9afc13631dd3b2134d3c8f
+c2s_tip=de6c777f46ea665882e361c99cc2054a8bd6338e
+date_utc=2026-12-14T01:01:55Z
+policy=transient_ppf_shredded_unless_C2A_KEEP_PPF; A2JA session lifecycle; not for flash/packaging/production
+Ubuntu clang version 18.1.3 (1ubuntu1)
+verify.py 30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d
+stock 535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876
+CFW_EXT_CFLAGS=-fno-jump-tables (global C→bc + codegen)
+build exit 0
+ext_span_bytes 63284
+report_sha256 891ac926cfb0d1818ee80ab72aebf3fcfe797b22c9f824dd5638f19aab704993
+ppf_sha256 74461dbee7d777e5fe5bf6c34c9dd26812a2aafa6eac9882fba4fd78354b5d1c
+tbb_tbh_count 0
+shred /tmp/c3r-out-base/PlayPlus_FreePlay_01.ppf
+no_ppf=0

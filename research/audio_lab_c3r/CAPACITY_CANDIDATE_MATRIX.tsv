@@ -1,0 +1,12 @@
+candidate	disposition	condition	linked_span	delta_vs_63284	margin_under_63488	reserve	persistent_ram	tbb_tbh	adopted
+reproduced_c2noj_keep	measured_baseline	A2J-A sources, five audio names in gc_keep	63284	0	204	2048	unchanged	0	no_this_is_the_baseline
+step_keep	measured_not_adopted	gc_keep contains only genesis_audio_step; pacer symbol remains	63240	-44	248	2048	no .data/.bss/.rodata size change	0	no
+c2noj_drop_all_keep	not_rerun	unchanged: dropping genesis_audio_step removes the Apply pacer bind; C2-A full Apply was 261/263	62984_on_C2A_image	not_rebuilt	not_rebuilt	2048	not_rebuilt	0_historical	no
+c2_irint_with_jump_tables	not_rerun	unchanged: verify.py still cannot size tbb in cfw_lfo_input; verifier hash unchanged	62648_historical	not_rebuilt	840_historical	2048	not_rebuilt	18_historical	no
+c2noj_lfo	not_rerun	unchanged: selective no-jump-tables did not clear tables; byte-identical to c2noj_lfo_bc	62664_historical	not_rebuilt	824_historical	2048	not_rebuilt	not_zero	no
+c1noj	not_rerun	unchanged: irmerge plus global no-jump-tables exceeded the ceiling	63824_historical	not_rebuilt	-336_historical	2048	not_rebuilt	not_counted_over_budget	no
+duplicate_function_bodies	no_candidate	197 functions of at least 8 instructions, 0 duplicate groups	n/a	0	204	2048	n/a	0	no
+duplicate_strings	no_candidate	171 strings of at least 8 bytes in .rodata.str1.1, 0 duplicates	n/a	0	204	2048	n/a	0	no
+lld_o2_relayout	not_measured	production layout is link.py; ld.lld in this tree is an -O0 crosscheck and is skipped	n/a	n/a	n/a	2048	n/a	n/a	no
+reserve_reduction	forbidden	2,048-byte reserve stays	n/a	n/a	n/a	2048	n/a	n/a	no
+remove_safety_or_lab	not_authorized	Melody, Euclidean, Arp, Turing, Markov, Mutation, Chord, Audio Lab, scale, seed, preview, Apply, staleness, recovery lock, allocation-failure handling stay	n/a	n/a	n/a	2048	n/a	n/a	no
