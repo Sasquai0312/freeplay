@@ -70,6 +70,11 @@ int a2jh1_check_rhythm(const u8 *rec, u32 n, u8 *vel, u16 *bpm_x10, u8 *steps, u
 extern int fw_file_open(void *file, const char *path, u32 mode);
 extern int fw_file_read(void *file, void *dst, u32 n);
 extern int fw_file_close(void *file);
+extern int genesis_heap_fits(u32 n);
+
+/* Payload bytes fw_file_open passes to operator new. The heap inspection
+ * adds the allocator's own alignment and header. */
+#define FIL_PAYLOAD 0x250u
 
 int a2jh1_read_rhythm(u8 *vel, u16 *bpm_x10, u8 *steps, u8 *sens)
 {
@@ -79,6 +84,8 @@ int a2jh1_read_rhythm(u8 *vel, u16 *bpm_x10, u8 *steps, u8 *sens)
     int n, n2, closed, i;
     for (i = 0; i < (int)sizeof fil; i++)
         fil[i] = 0;
+    if (!genesis_heap_fits(FIL_PAYLOAD))
+        return 0;
     if (!fw_file_open(fil, GAR_PATH, 0x01u))
         return 0;
     n = fw_file_read(fil, rec, RHYTHM_BYTES);

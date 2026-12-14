@@ -1,0 +1,609 @@
+[
+  {
+    "id": "generate",
+    "class": "actual UI",
+    "heap": "live",
+    "request": 592,
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "fil_alloc": 1,
+    "fil_free": 1,
+    "phase": "DONE",
+    "valid": 1,
+    "nev": 7,
+    "dest_hash": 882377695,
+    "confirm": 0,
+    "recovery": 0,
+    "st": 1,
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "notable": [
+      "Click: Generate",
+      "Click: Generate",
+      "Bottom: Apply"
+    ],
+    "dest_same": true,
+    "dest": [],
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "fits": [
+      {
+        "payload": 84,
+        "injected": false
+      },
+      {
+        "payload": 592,
+        "injected": false,
+        "returned": 1
+      }
+    ],
+    "malloc_skipped": [],
+    "error": null
+  },
+  {
+    "id": "fail4",
+    "class": "actual UI, diagnostic poke 4",
+    "heap": "none",
+    "request": 592,
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "fil_alloc": 0,
+    "fil_free": 0,
+    "phase": "DONE",
+    "valid": 1,
+    "nev": 7,
+    "dest_hash": 882377695,
+    "confirm": 0,
+    "recovery": 0,
+    "st": 1,
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "notable": [
+      "Click: Generate",
+      "Bottom: Apply",
+      "Bottom: Apply"
+    ],
+    "dest_same": true,
+    "dest": [],
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "fits": [],
+    "malloc_skipped": [],
+    "error": null
+  },
+  {
+    "id": "preview_for_lock",
+    "class": "actual UI",
+    "heap": "live",
+    "request": 592,
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "fil_alloc": 0,
+    "fil_free": 0,
+    "phase": "DONE",
+    "valid": 1,
+    "nev": 7,
+    "dest_hash": 882377695,
+    "confirm": 0,
+    "recovery": 0,
+    "st": 1,
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "notable": [
+      "Bottom: Apply",
+      "Bottom: Apply",
+      "Bottom: Apply"
+    ],
+    "dest_same": true,
+    "dest": [],
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "fits": [],
+    "malloc_skipped": [],
+    "error": null
+  },
+  {
+    "id": "fail7",
+    "class": "actual UI, diagnostic poke 7",
+    "heap": "none",
+    "request": 592,
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "fil_alloc": 0,
+    "fil_free": 0,
+    "phase": "DONE",
+    "valid": 0,
+    "nev": 0,
+    "dest_hash": 0,
+    "confirm": 0,
+    "recovery": 1,
+    "st": 2,
+    "texts": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "LOCK"
+    ],
+    "notable": [
+      "Bottom: Apply",
+      "Bottom: Apply",
+      "Click: Generate"
+    ],
+    "dest_same": false,
+    "dest": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ],
+    "events": [],
+    "fits": [],
+    "malloc_skipped": [],
+    "error": null
+  },
+  {
+    "id": "apply_while_locked",
+    "class": "actual UI",
+    "heap": "none",
+    "request": 592,
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "fil_alloc": 0,
+    "fil_free": 0,
+    "phase": "DONE",
+    "valid": 0,
+    "nev": 0,
+    "dest_hash": 0,
+    "confirm": 0,
+    "recovery": 1,
+    "st": 2,
+    "texts": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "LOCK"
+    ],
+    "notable": [
+      "Click: Generate",
+      "Recovery required",
+      "Click: Generate"
+    ],
+    "dest_same": true,
+    "dest": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ],
+    "events": [],
+    "fits": [],
+    "malloc_skipped": [],
+    "error": null
+  },
+  {
+    "id": "HD5",
+    "class": "actual UI, recovery lock already set, injected preflight armed",
+    "heap": "injected, not reached if the lock returns first",
+    "request": 592,
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "fil_alloc": 0,
+    "fil_free": 0,
+    "phase": "DONE",
+    "valid": 0,
+    "nev": 0,
+    "dest_hash": 0,
+    "confirm": 0,
+    "recovery": 1,
+    "st": 2,
+    "texts": [
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "LOCK",
+      "Recovery required"
+    ],
+    "notable": [
+      "Recovery required",
+      "Click: Generate",
+      "Recovery required"
+    ],
+    "dest_same": true,
+    "dest": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ],
+    "events": [],
+    "fits": [],
+    "malloc_skipped": [],
+    "error": null
+  }
+]
