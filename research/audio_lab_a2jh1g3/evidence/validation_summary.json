@@ -1,0 +1,8 @@
+{
+  "memory_ok": true,
+  "abi_ok": true,
+  "short_cleared": true,
+  "long_cleared": true,
+  "mod_live_false": true,
+  "tail_bl": true
+}

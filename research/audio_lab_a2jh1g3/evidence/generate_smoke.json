@@ -1,0 +1,4 @@
+{
+  "error": "RuntimeError('invalid instruction ldrb r6, [r2, #8] at 0x387a')",
+  "tb": "Traceback (most recent call last):\n  File \"<stdin>\", line 17, in <module>\n  File \"/tmp/a2jh1g3-repo/research/audio_lab_a2jh1f/tools/a2jh1f_lifecycle.py\", line 117, in boot\n    lab = ui.Lab(ppf, syms.get('cfw_sample_get', 0))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/a2jh1g3-repo/research/audio_lab_a2jh1b/tools/a2jh1b_ui.py\", line 127, in __init__\n    self.h = gi.H(ppf, SRC_SNAP)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/a2jh1g3-repo/research/g5c_2/diagnostics/g5c2_interact.py\", line 55, in __init__\n    self.d.s.run_ms(150)\n  File \"/tmp/a2jh1g3-repo/cfw/tests/../vdev/session.py\", line 26, in run_ms\n    raise RuntimeError(vp.stopped)\nRuntimeError: invalid instruction ldrb r6, [r2, #8] at 0x387a\n"
+}

@@ -1,0 +1,14 @@
+id	alive_seed	after_stub_layout	after_stub_pages	check_layout	check_pages	cleared_before_check	stale_pages_at_check	libc_count	final_layout	final_pages	exec_class	note
+HG3-01	0			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	cold-ish seed zeros
+HG3-02	256			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	short-alive early miss seed
+HG3-03	1951			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	alive == first-check-ish
+HG3-04	1950			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	alive just below first-check
+HG3-05	500000			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	long-alive
+HG3-06	256			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	retained pages pointer
+HG3-07	256			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	retained genesis-ish magic word
+HG3-08	256			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	nonzero view
+HG3-09	256			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	preview-ish markers
+HG3-10.0	256			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	cycle 0
+HG3-10.1	257			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	cycle 1
+HG3-10.2	258			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	cycle 2
+HG3-11	256			0x0	0x0	True	False	1	0xcf080100	0x2004bff0	synthetic_emulator	longer run for repeated checks

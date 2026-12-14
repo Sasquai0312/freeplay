@@ -1,0 +1,508 @@
+{
+  "disasm": {
+    "bl_bytes": "5ff1d6fa",
+    "bl_dis": "bl #0x6018f950",
+    "stub": [
+      "0x6018f950\t0020      \tmovs\tr0, #0",
+      "0x6018f952\t0549      \tldr\tr1, [pc, #0x14]",
+      "0x6018f954\t0022      \tmovs\tr2, #0",
+      "0x6018f956\tb2f5807f  \tcmp.w\tr2, #0x100",
+      "0x6018f95a\t02d0      \tbeq\t#0x6018f962",
+      "0x6018f95c\t8854      \tstrb\tr0, [r1, r2]",
+      "0x6018f95e\t0132      \tadds\tr2, #1",
+      "0x6018f960\tf9e7      \tb\t#0x6018f956",
+      "0x6018f962\tc0f7dbbf  \tb.w\t#0x6015091c",
+      "0x6018f966\t00bf      \tnop\t",
+      "0x6018f968\t0027      \tmovs\tr7, #0",
+      "0x6018f96a\t0020      \tmovs\tr0, #0"
+    ]
+  },
+  "abi": {
+    "hits": [
+      {
+        "name": "reset",
+        "addr": "0x6003032c",
+        "layout": "0xcf080100",
+        "alive": 256,
+        "pages": "0x200489f0",
+        "millis": 4916,
+        "ms": 0,
+        "cfw_nonzero": 8
+      },
+      {
+        "name": "bss",
+        "addr": "0x60030392",
+        "layout": "0xcf080100",
+        "alive": 256,
+        "pages": "0x200489f0",
+        "millis": 4916,
+        "ms": 1,
+        "cfw_nonzero": 8
+      },
+      {
+        "name": "bl",
+        "addr": "0x600303a0",
+        "layout": "0xcf080100",
+        "alive": 256,
+        "pages": "0x200489f0",
+        "millis": 0,
+        "ms": 3,
+        "cfw_nonzero": 8
+      },
+      {
+        "name": "stub",
+        "addr": "0x6018f950",
+        "layout": "0xcf080100",
+        "alive": 256,
+        "pages": "0x200489f0",
+        "millis": 0,
+        "ms": 3,
+        "cfw_nonzero": 8
+      },
+      {
+        "name": "libc",
+        "addr": "0x6015091c",
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 0,
+        "ms": 3,
+        "cfw_nonzero": 0
+      },
+      {
+        "name": "cpsie",
+        "addr": "0x600303a4",
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 0,
+        "ms": 31,
+        "cfw_nonzero": 0
+      },
+      {
+        "name": "main",
+        "addr": "0x600303a6",
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 0,
+        "ms": 31,
+        "cfw_nonzero": 0
+      }
+    ],
+    "libc_count": 1,
+    "after_cpsie": {
+      "layout": "0x0",
+      "alive": 0,
+      "pages": "0x0",
+      "millis": 69,
+      "ms": 100,
+      "cfw_nonzero": 0
+    }
+  },
+  "memory": {
+    "stub_writes": 256,
+    "min": "0x20002700",
+    "max": "0x200027ff",
+    "all_in_window": true,
+    "cfw_zero": true,
+    "below_intact": true,
+    "layout": "0x0",
+    "pages": "0x0"
+  },
+  "mod_live_after_stub": {
+    "before": {
+      "layout": "0xcf080100",
+      "view0": 1
+    },
+    "layout": "0x0",
+    "view_ext": 0,
+    "mod_live": false,
+    "millis": 0,
+    "alive": 0
+  },
+  "baseline_short_control": {
+    "0x6018f910": {
+      "layout": "0xcf080100",
+      "alive": 256,
+      "pages": "0x200489f0",
+      "millis": 1920,
+      "ms": 1951,
+      "cfw_nonzero": 17
+    },
+    "0x6018f93e": {
+      "layout": "0xcf080100",
+      "alive": 256,
+      "pages": "0x200489f0",
+      "millis": 1920,
+      "ms": 1951,
+      "cfw_nonzero": 17
+    }
+  },
+  "scenarios": [
+    {
+      "id": "HG3-01",
+      "note": "cold-ish seed zeros",
+      "alive_seed": 0,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 3968,
+        "pages": "0x2004bff0",
+        "millis": 3969,
+        "ms": 4000,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-02",
+      "note": "short-alive early miss seed",
+      "alive_seed": 256,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-03",
+      "note": "alive == first-check-ish",
+      "alive_seed": 1951,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-04",
+      "note": "alive just below first-check",
+      "alive_seed": 1950,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-05",
+      "note": "long-alive",
+      "alive_seed": 500000,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-06",
+      "note": "retained pages pointer",
+      "alive_seed": 256,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-07",
+      "note": "retained genesis-ish magic word",
+      "alive_seed": 256,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-08",
+      "note": "nonzero view",
+      "alive_seed": 256,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-09",
+      "note": "preview-ish markers",
+      "alive_seed": 256,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-10.0",
+      "note": "cycle 0",
+      "alive_seed": 256,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-10.1",
+      "note": "cycle 1",
+      "alive_seed": 257,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-10.2",
+      "note": "cycle 2",
+      "alive_seed": 258,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 2468,
+        "pages": "0x2004bff0",
+        "millis": 2469,
+        "ms": 2500,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    },
+    {
+      "id": "HG3-11",
+      "note": "longer run for repeated checks",
+      "alive_seed": 256,
+      "before_layout": "0xcf080100",
+      "before_pages": "0x200489f0",
+      "after_stub": {},
+      "at_first_check": {
+        "layout": "0x0",
+        "alive": 0,
+        "pages": "0x0",
+        "millis": 1920,
+        "ms": 1951,
+        "cfw_nonzero": 9
+      },
+      "libc_count": 1,
+      "final": {
+        "layout": "0xcf080100",
+        "alive": 4968,
+        "pages": "0x2004bff0",
+        "millis": 4969,
+        "ms": 5000,
+        "cfw_nonzero": 31
+      },
+      "exec_class": "synthetic_emulator",
+      "stale_pages_at_check": false,
+      "cleared_before_check": true
+    }
+  ]
+}
