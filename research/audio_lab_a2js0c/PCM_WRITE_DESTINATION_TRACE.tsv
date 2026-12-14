@@ -1,0 +1,13 @@
+operation	execution	writer	pc_or_path	address	length_bytes	count	bytes_total	coverage_note
+PL1 import bb_long	authentic native	CPU byte store	0x60150a52	0x804d900c	1	952	952	Unaligned head and tail around the SD reads. Thread context, ipsr 0.
+PL1 import bb_long	authentic native	emulator SD disk_read mem_write	host mu.mem_write	0x804d91e0	512	1	512	Not visible to UC_HOOK_MEM_WRITE.
+PL1 import bb_long	authentic native	emulator SD disk_read mem_write	host mu.mem_write	0x804d93e0	512	1	512	
+PL1 import bb_long	authentic native	emulator SD disk_read mem_write	host mu.mem_write	0x804d95e0	512	1	512	
+PL1 import bb_long	authentic native	emulator SD disk_read mem_write	host mu.mem_write	0x804d97e0	512	1	512	952+2048=3000. Hash matches the WAV payload.
+PL2 import cc_new, both copies	authentic native	CPU byte store	0x60150a52	0x804d9bc4 .. 0x804da204	1	1600	1600	No host write into the sample buffer. The file fit in the staging read. Both copies hashed to the source.
+PL3 delete tail slots	authentic native	none observed	n/a	sample buffer	0	0	0	Pool metadata and the internal cursor changed. PCM bytes were not stored to.
+PL4 import probe, both copies	authentic native	CPU byte store	0x60150a52	0x804d9bc4 .. 0x804dbbc4	1	1024	1024	Head and tail of each copy.
+PL4 import probe, both copies	authentic native	emulator SD disk_read mem_write	host mu.mem_write	0x804d9d98 and 13 further 512-byte destinations	512	14	7168	1024+7168=8192. Both copies hash to 23ab465e…, the S0B probe payload.
+PL11 playback	authentic native	none observed	audio callback via host call_fn	sample buffer	0	0	0	316 callback blocks. Hash unchanged. Callback is not an IRQ entry in this emulator.
+project load Gamma	authentic native	CPU stores plus host SD reads	same placement function 0x600ca5fc; CPU program counter not logged separately on this run	0x804d900c	1600	1 span	1600	576 CPU bytes + 1024 host bytes. Resulting 1600-byte hash is the gamma payload, replacing bb_long at the same pointer. No bump call.
+unmodeled	not observed	sample-buffer eDMA	not hooked	n/a	n/a	0	0	No store into the watched span occurred outside the CPU hook and the wrapped host mem_write during import, delete, playback, or the load. LED DMA and the dropped audio DAC are unrelated to this span. A hardware DMA writer is outside this emulator.

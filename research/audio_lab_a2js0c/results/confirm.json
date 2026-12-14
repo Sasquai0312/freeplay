@@ -1,0 +1,70 @@
+{
+ "before": {
+  "project": "Project",
+  "base": "0x804d900c",
+  "hw": "0x804d9bc4",
+  "rows": [
+   {
+    "slot": 0,
+    "name": "bb_long",
+    "frames": 1500,
+    "chans": [
+     "0x804d900c"
+    ],
+    "entry": "0x804d52b4"
+   }
+  ]
+ },
+ "before_hash": [
+  {
+   "ptr": "0x804d900c",
+   "nbytes": 3000,
+   "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+  }
+ ],
+ "opened_prompt": true,
+ "after": {
+  "project": "Gamma01",
+  "base": "0x804d900c",
+  "hw": "0x804d964c",
+  "rows": [
+   {
+    "slot": 0,
+    "name": "gamma",
+    "frames": 800,
+    "chans": [
+     "0x804d900c"
+    ],
+    "entry": "0x804d52b4"
+   }
+  ]
+ },
+ "after_hash": [
+  {
+   "ptr": "0x804d900c",
+   "nbytes": 1600,
+   "sha256": "a0aa500fae18361e762b7ec42f670a9497c0be899b6e0742976f37535fda3f78"
+  }
+ ],
+ "calls": [
+  "place:0x0"
+ ],
+ "cpu_bytes": 576,
+ "host_bytes": 1024,
+ "cursor": "0x81ffee80",
+ "remaining": "0x1180",
+ "texts": [
+  "Opening project",
+  "",
+  "Gamma01",
+  "Live Rec",
+  "Play",
+  "Perform",
+  "120 BPM",
+  "Tempo",
+  "-",
+  "Track Swing",
+  "",
+  "Pattern 1"
+ ]
+}
