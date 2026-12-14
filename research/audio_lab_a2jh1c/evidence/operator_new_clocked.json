@@ -1,0 +1,80 @@
+{
+  "class": "controlled fw_file_open, injected 592-byte null, emulator clock running",
+  "oom_flag": 1,
+  "instructions": 1700000,
+  "seen": {
+    "injected": 1,
+    "open_after": 0,
+    "spin": 9,
+    "loop": 32508,
+    "past_wait0": 1,
+    "past_wait1": 1,
+    "state2_clear": 1,
+    "poll_return": 1
+  },
+  "stages": [
+    {
+      "n": 1,
+      "obj": "0x20004d84",
+      "b0": 0,
+      "b8": 1,
+      "ms": 50436
+    },
+    {
+      "n": 5000,
+      "obj": "0x20004d84",
+      "b0": 0,
+      "b8": 1,
+      "ms": 50439
+    },
+    {
+      "n": 10000,
+      "obj": "0x20004d84",
+      "b0": 0,
+      "b8": 1,
+      "ms": 50441
+    },
+    {
+      "n": 15000,
+      "obj": "0x20004d84",
+      "b0": 0,
+      "b8": 1,
+      "ms": 50443
+    },
+    {
+      "n": 20000,
+      "obj": "0x20004d84",
+      "b0": 0,
+      "b8": 1,
+      "ms": 50446
+    },
+    {
+      "n": 25000,
+      "obj": "0x20004d84",
+      "b0": 0,
+      "b8": 1,
+      "ms": 50448
+    },
+    {
+      "n": 30000,
+      "obj": "0x20004d84",
+      "b0": 0,
+      "b8": 1,
+      "ms": 50450
+    }
+  ],
+  "poll_exit": {
+    "obj": "0x20004d84",
+    "b0": 0,
+    "b8": 0,
+    "stacked_return": "0x600ad6a0",
+    "lr_register": "0x600afdb6"
+  },
+  "spin_hits_before_extra": 1,
+  "spin_hits_after_eight": 9,
+  "pc": "0x600ad6a0",
+  "open_continued": false,
+  "self_branch_stayed_for_eight": true,
+  "stopped": "trace stop: branch-to-self reached",
+  "wrapper_fil": "0x0"
+}
