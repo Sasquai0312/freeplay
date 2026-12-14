@@ -1,0 +1,4 @@
+{
+  "generate": null,
+  "error": "RuntimeError('invalid instruction ldrb r6, [r2, #8] at 0x387a')"
+}

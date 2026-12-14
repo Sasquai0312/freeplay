@@ -1,0 +1,37 @@
+{
+  "checks_sample": [
+    {
+      "ms": 1951,
+      "layout": "0x0",
+      "pages": "0x0",
+      "alive": 0
+    },
+    {
+      "ms": 1952,
+      "layout": "0xcf080100",
+      "pages": "0x2004bff0",
+      "alive": 1920
+    },
+    {
+      "ms": 1953,
+      "layout": "0xcf080100",
+      "pages": "0x2004bff0",
+      "alive": 1921
+    },
+    {
+      "ms": 1953,
+      "layout": "0xcf080100",
+      "pages": "0x2004bff0",
+      "alive": 1922
+    },
+    {
+      "ms": 1954,
+      "layout": "0xcf080100",
+      "pages": "0x2004bff0",
+      "alive": 1922
+    }
+  ],
+  "n_checks": 53376,
+  "pages_stable": true,
+  "layout_stays": false
+}

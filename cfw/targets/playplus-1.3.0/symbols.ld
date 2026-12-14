@@ -37,6 +37,7 @@ fw_eve_wp              = 0x20002816; /* u16 RAM_CMD write offset (DAT_20002816) 
 fw_audio_out           = 0x2000281c; /* s16[2][128][2] audio DMA buffer, final output (audio IRQ 0x13a18) */
 fw_edit_lock_depth     = 0x2001daf4; /* nesting counter for the audio-IRQ edit lock */
 cfw_ram                = 0x20002700; /* 256 B scratch in the unused DTCM gap 0x200022E8..0x200027FF */
+fw_libc_init_array     = 0x6015091d; /* Reset_Handler BL 0x600303a0: stock __libc_init_array */
 
 /* screen brightness / dim (screen.c) */
 fw_app_update          = 0x600c84f5; /* app vtable 0x60078224 slot 1: called once per main-loop pass */

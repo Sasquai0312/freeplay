@@ -179,6 +179,18 @@ void cfw_ram_check(void)
     cfw_ram.alive_ms = now;
 }
 
+/* Reset_Handler BL at 0x600303a0 (stock __libc_init_array). Zero the CFW scratch window after
+ * stock .bss clear and before cpsie/main so retained warm-reset owners cannot survive into this
+ * lifetime. Does not publish CFW_RAM_LAYOUT; cfw_ram_check still owns current-lifetime stamping.
+ * Does not free heap objects or touch memory outside cfw_ram. */
+extern void fw_libc_init_array(void);
+void cfw_reset_init(void)
+{
+    for (u32 i = 0; i < sizeof cfw_ram; i++)
+        ((volatile u8 *)&cfw_ram)[i] = 0;
+    fw_libc_init_array();
+}
+
 #ifdef CFW_MOD
 /* The voice layer's hooks (mod.c, past the image end). They run in the audio interrupt, also while the
  * firmware boots, before the main loop has checked cfw_ram: only a checked block of this boot counts. */

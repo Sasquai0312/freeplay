@@ -1,0 +1,50 @@
+{
+  "short_alive": {
+    "hits": {
+      "0x6018f910": {
+        "ms": 1962,
+        "layout": "0xcf080100",
+        "pages": "0x200489f0",
+        "alive": 256,
+        "millis": 1931
+      },
+      "0x6018f93e": {
+        "ms": 1962,
+        "layout": "0xcf080100",
+        "pages": "0x200489f0",
+        "alive": 256,
+        "millis": 1931
+      }
+    },
+    "final_pages": "0x200489f0",
+    "final_layout": "0xcf080100"
+  },
+  "long_alive": {
+    "hits": {
+      "0x6018f910": {
+        "ms": 1951,
+        "layout": "0xcf080100",
+        "pages": "0x200489f0",
+        "alive": 500000,
+        "millis": 1920
+      },
+      "0x6018f932": {
+        "ms": 1951,
+        "layout": "0xcf080100",
+        "pages": "0x200489f0",
+        "alive": 500000,
+        "millis": 1920
+      },
+      "0x6018f93e": {
+        "ms": 1951,
+        "layout": "0xcf080100",
+        "pages": "0x0",
+        "alive": 0,
+        "millis": 1920
+      }
+    },
+    "final_pages": "0x2004bff0",
+    "final_layout": "0xcf080100"
+  },
+  "note": "unchanged baseline; short should stamp without zero; long should zero"
+}

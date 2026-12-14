@@ -151,6 +151,13 @@
           "vtable": "0x60076eb8"
         },
         {
+          "what": "Reset_Handler: __libc_init_array after .bss clear (CFW scratch ownership init)",
+          "kind": "bl",
+          "addr": "0x600303a0",
+          "expect": "0x6015091c",
+          "symbol": "cfw_reset_init"
+        },
+        {
           "what": "sample reader block: gain (fade in / out) call",
           "kind": "bl",
           "addr": "0x60112e3e",
