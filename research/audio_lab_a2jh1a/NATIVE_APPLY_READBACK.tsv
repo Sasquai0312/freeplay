@@ -1,0 +1,266 @@
+source	step	when	internal_step	on	note	velocity	duration	chord	track	pattern_id	dest_hash	recovery	applied	ui_state
+happy	preview_does_not_write	after		0										
+happy	preview_does_not_write	before		0										
+happy	apply_readback	after	2	1	60	127	30	0			882377695	0	1	0
+happy	apply_readback	after	4	1	60	126	30	0			882377695	0	1	0
+happy	apply_readback	after	6	1	60	126	30	0			882377695	0	1	0
+happy	apply_readback	after	8	1	60	126	30	0			882377695	0	1	0
+happy	apply_readback	after	10	1	60	126	30	0			882377695	0	1	0
+happy	apply_readback	after	12	1	60	126	30	0			882377695	0	1	0
+happy	apply_readback	after	14	1	60	126	30	0			882377695	0	1	0
+happy	apply_readback	before		0							882377695	0	1	0
+fail	seed_preview	dest_before		0					8	0	882377695	0	0	1
+fail	seed_preview	dest_after		0					8	0	882377695	0	0	1
+fail	regen_plain	dest_before		0					8	0	882377695	0	0	1
+fail	regen_plain	dest_after		0					8	0	882377695	0	0	1
+fail	missing	dest_before		0					8	0	882377695	0	0	2
+fail	missing	dest_after		0					8	0	882377695	0	0	2
+fail	missing_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	missing_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	magic	dest_before		0					8	0	882377695	0	0	2
+fail	magic	dest_after		0					8	0	882377695	0	0	2
+fail	magic_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	magic_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	checksum	dest_before		0					8	0	882377695	0	0	2
+fail	checksum	dest_after		0					8	0	882377695	0	0	2
+fail	checksum_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	checksum_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	truncated	dest_before		0					8	0	882377695	0	0	2
+fail	truncated	dest_after		0					8	0	882377695	0	0	2
+fail	truncated_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	truncated_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	trailing	dest_before		0					8	0	882377695	0	0	2
+fail	trailing	dest_after		0					8	0	882377695	0	0	2
+fail	trailing_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	trailing_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	mismatch	dest_before		0					8	0	882377695	0	0	2
+fail	mismatch	dest_after		0					8	0	882377695	0	0	2
+fail	mismatch_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	mismatch_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	read_fail	dest_before		0					8	0	882377695	0	0	2
+fail	read_fail	dest_after		0					8	0	882377695	0	0	2
+fail	read_fail_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	read_fail_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	close_fail	dest_before		0					8	0	882377695	0	0	2
+fail	close_fail	dest_after		0					8	0	882377695	0	0	2
+fail	close_fail_bottom	dest_before		0					8	0	882377695	0	0	2
+fail	close_fail_bottom	dest_after		0					8	0	882377695	0	0	2
+fail	reacquire_good	dest_before		0					8	0	882377695	0	0	1
+fail	reacquire_good	dest_after		0					8	0	882377695	0	0	1
+fail	phrase_32_old_record	dest_before		0					8	0	0	0	0	2
+fail	phrase_32_old_record	dest_after		0					8	0	0	0	0	2
+fail	phrase_32_matching	dest_before		0					8	0	882377695	0	0	1
+fail	phrase_32_matching	dest_after		0					8	0	882377695	0	0	1
+fail	sens_15_old_record	dest_before		0					8	0	0	0	0	2
+fail	sens_15_old_record	dest_after		0					8	0	0	0	0	2
+fail	sens_55_reacquire	dest_before		0					8	0	0	0	0	2
+fail	sens_55_reacquire	dest_after		0					8	0	0	0	0	2
+fail	tempo_110_old_record	dest_before		0					8	0	0	0	0	2
+fail	tempo_110_old_record	dest_after		0					8	0	0	0	0	2
+fail	tempo_110_sixtyfour_record	dest_before		0					8	0	0	0	0	2
+fail	tempo_110_sixtyfour_record	dest_after		0					8	0	0	0	0	2
+fail	tempo_110_matching	dest_before		0					8	0	0	0	0	2
+fail	tempo_110_matching	dest_after		0					8	0	0	0	0	2
+fail	sample_slot_generate	dest_before		0					8	0	0	0	0	2
+fail	sample_slot_generate	dest_after		0					8	0	0	0	0	2
+tempo	generate	dest_before		0					8	0	882377695	0	0	1
+tempo	generate	dest_after		0					8	0	882377695	0	0	1
+tempo	tempo_110_matching	dest_before		0					8	0	882377695	0	0	1
+tempo	tempo_110_matching	dest_after		0					8	0	882377695	0	0	1
+tempo	sens_15_matching	dest_before		0					8	0	882377695	0	0	1
+tempo	sens_15_matching	dest_after		0					8	0	882377695	0	0	1
+tempo	sample_slot_generate	dest_before		0					8	0	882377695	0	0	1
+tempo	sample_slot_generate	dest_after		0					8	0	882377695	0	0	1
+tempo	missing_after_valid	dest_before		0					8	0	882377695	0	0	2
+tempo	missing_after_valid	dest_after		0					8	0	882377695	0	0	2
+tempo	reacquire_after_back	dest_before		0					8	0	882377695	0	0	1
+tempo	reacquire_after_back	dest_after		0					8	0	882377695	0	0	1
+tempo	preview_before_read_inject	dest_before		0					8	0	882377695	0	0	1
+tempo	preview_before_read_inject	dest_after		0					8	0	882377695	0	0	1
+tempo	read_after_open_bottom	dest_before		0					8	0	882377695	0	0	2
+tempo	read_after_open_bottom	dest_after		0					8	0	882377695	0	0	2
+len16	preview_does_not_write	after		0										
+len16	preview_does_not_write	before		0										
+len16	apply_readback	after	2	1	60	127	60	0	8	0	1813530031	0	1	0
+len16	apply_readback	after	4	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply_readback	after	6	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply_readback	after	8	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply_readback	after	10	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply_readback	after	12	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply_readback	after	14	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	generate	dest_before		0					8	0	1813530031	0	0	1
+len16	generate	dest_after		0					8	0	1813530031	0	0	1
+len16	apply	dest_before		0					8	0	1813530031	0	1	0
+len16	apply	dest_after	2	1	60	127	60	0	8	0	1813530031	0	1	0
+len16	apply	dest_after	4	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply	dest_after	6	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply	dest_after	8	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply	dest_after	10	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply	dest_after	12	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	apply	dest_after	14	1	60	126	60	0	8	0	1813530031	0	1	0
+len16	preview_for_exit	dest_before	2	1	60	127	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_before	4	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_before	6	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_before	8	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_before	10	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_before	12	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_before	14	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_after	2	1	60	127	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_after	4	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_after	6	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_after	8	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_after	10	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_after	12	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	preview_for_exit	dest_after	14	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_before	2	1	60	127	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_before	4	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_before	6	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_before	8	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_before	10	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_before	12	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_before	14	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_after	2	1	60	127	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_after	4	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_after	6	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_after	8	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_after	10	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_after	12	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	generate_after_preview_back	dest_after	14	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_before	2	1	60	127	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_before	4	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_before	6	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_before	8	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_before	10	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_before	12	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_before	14	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_after	2	1	60	127	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_after	4	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_after	6	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_after	8	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_after	10	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_after	12	1	60	126	60	0	8	0	3322610363	0	0	1
+len16	reenter_generate	dest_after	14	1	60	126	60	0	8	0	3322610363	0	0	1
+len32	preview_does_not_write	after		0										
+len32	preview_does_not_write	before		0										
+len32	apply_readback	after	2	1	60	127	30	0	8	0	1041684543	0	1	0
+len32	apply_readback	after	4	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply_readback	after	6	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply_readback	after	8	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply_readback	after	10	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply_readback	after	12	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply_readback	after	14	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	generate	dest_before		0					8	0	1041684543	0	0	1
+len32	generate	dest_after		0					8	0	1041684543	0	0	1
+len32	apply	dest_before		0					8	0	1041684543	0	1	0
+len32	apply	dest_after	2	1	60	127	30	0	8	0	1041684543	0	1	0
+len32	apply	dest_after	4	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply	dest_after	6	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply	dest_after	8	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply	dest_after	10	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply	dest_after	12	1	60	126	30	0	8	0	1041684543	0	1	0
+len32	apply	dest_after	14	1	60	126	30	0	8	0	1041684543	0	1	0
+occupied	replace_readback	after	2	1	60	127	30	0	8	0	2790610664	0	1	0
+occupied	replace_readback	after	4	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	replace_readback	after	6	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	replace_readback	after	8	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	replace_readback	after	10	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	replace_readback	after	12	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	replace_readback	after	14	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	generate	dest_before	2	1	40	20	10	0	8	0	2790610664	0	0	1
+occupied	generate	dest_after	2	1	40	20	10	0	8	0	2790610664	0	0	1
+occupied	apply_empty_only	dest_before	2	1	40	20	10	0	8	0	2790610664	0	0	3
+occupied	apply_empty_only	dest_after	2	1	40	20	10	0	8	0	2790610664	0	0	3
+occupied	apply_replace	dest_before	2	1	40	20	10	0	8	0	2790610664	0	1	0
+occupied	apply_replace	dest_after	2	1	60	127	30	0	8	0	2790610664	0	1	0
+occupied	apply_replace	dest_after	4	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	apply_replace	dest_after	6	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	apply_replace	dest_after	8	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	apply_replace	dest_after	10	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	apply_replace	dest_after	12	1	60	126	30	0	8	0	2790610664	0	1	0
+occupied	apply_replace	dest_after	14	1	60	126	30	0	8	0	2790610664	0	1	0
+stale	generate	dest_before		0					8	0	882377695	0	0	1
+stale	generate	dest_after		0					8	0	882377695	0	0	1
+stale	preview_note	dest_before		0					8	0	882377695	0	0	1
+stale	preview_note	dest_after		0					8	0	882377695	0	0	1
+stale	apply_note	dest_before		0					8	0	0	0	0	0
+stale	apply_note	dest_after		0					8	0	0	0	0	0
+stale	preview_velocity	dest_before		0					8	0	1338032867	0	0	1
+stale	preview_velocity	dest_after		0					8	0	1338032867	0	0	1
+stale	apply_velocity	dest_before		0					8	0	0	0	0	0
+stale	apply_velocity	dest_after		0					8	0	0	0	0	0
+stale	preview_duration	dest_before		0					8	0	2412394681	0	0	1
+stale	preview_duration	dest_after		0					8	0	2412394681	0	0	1
+stale	apply_duration	dest_before		0					8	0	0	0	0	0
+stale	apply_duration	dest_after		0					8	0	0	0	0	0
+stale	preview_activation	dest_before		0					8	0	222247198	0	0	1
+stale	preview_activation	dest_after		0					8	0	222247198	0	0	1
+stale	apply_activation	dest_before	5	1	42	30	20	0	8	0	0	0	0	0
+stale	apply_activation	dest_after	5	1	42	30	20	0	8	0	0	0	0	0
+stale	preview_pattern	dest_before	5	1	42	30	20	0	8	0	3117964987	0	0	1
+stale	preview_pattern	dest_after	5	1	42	30	20	0	8	0	3117964987	0	0	1
+stale	apply_pattern	dest_before	5	1	42	30	20	0	8	1	0	0	0	0
+stale	apply_pattern	dest_after	5	1	42	30	20	0	8	1	0	0	0	0
+stale	apply_after_track_knob	dest_before	5	1	42	30	20	0	9	1	0	0	0	0
+stale	apply_after_track_knob	dest_after	5	1	42	30	20	0	9	1	0	0	0	0
+recovery	generate	dest_before		0					8	0	882377695	0	0	1
+recovery	generate	dest_after		0					8	0	882377695	0	0	1
+recovery	fail_after_first_write	dest_before		0					8	0	882377695	0	0	1
+recovery	fail_after_first_write	dest_after		0					8	0	882377695	0	0	1
+recovery	preview_for_lock	dest_before		0					8	0	882377695	0	0	1
+recovery	preview_for_lock	dest_after		0					8	0	882377695	0	0	1
+recovery	fail_during_restore	dest_before		0					8	0	0	1	0	2
+recovery	fail_during_restore	dest_after	2	1	60	127	30	0	8	0	0	1	0	2
+recovery	fail_during_restore	dest_after	4	1	60	126	30	0	8	0	0	1	0	2
+recovery	fail_during_restore	dest_after	6	1	60	126	30	0	8	0	0	1	0	2
+recovery	fail_during_restore	dest_after	8	1	60	126	30	0	8	0	0	1	0	2
+recovery	fail_during_restore	dest_after	10	1	60	126	30	0	8	0	0	1	0	2
+recovery	fail_during_restore	dest_after	12	1	60	126	30	0	8	0	0	1	0	2
+recovery	fail_during_restore	dest_after	14	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_before	2	1	60	127	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_before	4	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_before	6	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_before	8	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_before	10	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_before	12	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_before	14	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_after	2	1	60	127	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_after	4	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_after	6	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_after	8	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_after	10	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_after	12	1	60	126	30	0	8	0	0	1	0	2
+recovery	apply_while_locked	dest_after	14	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_before	2	1	60	127	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_before	4	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_before	6	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_before	8	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_before	10	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_before	12	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_before	14	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_after	2	1	60	127	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_after	4	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_after	6	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_after	8	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_after	10	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_after	12	1	60	126	30	0	8	0	0	1	0	2
+recovery	generate_while_locked	dest_after	14	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_before	2	1	60	127	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_before	4	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_before	6	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_before	8	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_before	10	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_before	12	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_before	14	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_after	2	1	60	127	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_after	4	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_after	6	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_after	8	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_after	10	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_after	12	1	60	126	30	0	8	0	0	1	0	2
+recovery	reload_while_locked	dest_after	14	1	60	126	30	0	8	0	0	1	0	2
+alloc	malloc_null_session	dest_before		0					8	0	0	0	0	2
+alloc	malloc_null_session	dest_after		0					8	0	0	0	0	2
+alloc	generate_after_malloc_null	dest_before		0					8	0	882377695	0	0	1
+alloc	generate_after_malloc_null	dest_after		0					8	0	882377695	0	0	1
+alloc	malloc_null_during_open	dest_before		0					8	0	882377695	0	0	1
+alloc	malloc_null_during_open	dest_after		0					8	0	882377695	0	0	1
