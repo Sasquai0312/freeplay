@@ -1,0 +1,20 @@
+{
+  "bss_table_addr": "0x600302dc",
+  "bss_dst": "0x20002800",
+  "bss_size": "0x000389e0",
+  "bss_end": "0x2003b1e0",
+  "cfw_region": [
+    "0x20002700",
+    "0x200027ff"
+  ],
+  "data_table_start": "0x600302a0",
+  "bss_table_end_marker": "0x60030304",
+  "libc_init": "0x6015091c",
+  "libc_init_bl_site": "0x600303a0",
+  "libc_init_bl_bytes": "20f1bcfa",
+  "cpsie_site": "0x600303a4",
+  "main_bl": "0x600303a6",
+  "main": "0x600ad708",
+  "msp": "0x20060000",
+  "ppf_sha256_unchanged": "3840fb65d8532c4ae0740f0d2310cd7480b196f4bd584c5979b0e758e25e08cb"
+}
