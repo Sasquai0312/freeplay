@@ -1,0 +1,17 @@
+id	scenario	result	class	notes
+HG1A	Clean cold boot	NOT_TESTED	blocked_before_correction	Marker ownership blocked; correction not linked. Cold-start behavior remains as A2J-H1G HG1.
+HG1B	Short-alive retained CFW state	PASS	synthetic_defect_repro	Early miss reproduced: alive stamp 0x6018f93e; pages not cleared by check.
+HG1C	Previous alive equal to first-check time	NOT_TESTED	blocked_before_correction	No correction to evaluate.
+HG1D	Previous alive just below first-check time	PASS	synthetic_defect_repro	Covered by short-alive seed 0x100 vs check ~1951 ms.
+HG1E	Long-alive retained CFW state	PASS	synthetic_defect_repro	Detect path zeros at 0x6018f932; pages 0 after check.
+HG1F	Retained Pages pointer with plausible magic	NOT_TESTED	blocked_before_correction	No correction; H1G planted-marker analysis stands as prior research.
+HG1G	Retained Genesis UI and Audio session markers	NOT_TESTED	blocked_before_correction	No correction.
+HG1H	Reset-sensitive marker cleared, CFW state retained	BLOCKED	marker_audit	No qualified marker exists to clear.
+HG1I	Valid matching ownership marker	BLOCKED	marker_audit	No qualified marker exists to match.
+HG1J	Layout mismatch	NOT_TESTED	blocked_before_correction	Existing detect path unchanged; not re-run as a correction gate.
+HG1K	Repeated ordinary initialization checks	NOT_TESTED	blocked_before_correction	No correction.
+HG1L	Repeated synthetic reset cycles	NOT_TESTED	blocked_before_correction	A2J-H1G HG11 detect cycles stand; no new correction.
+HG1M	Interrupt-side validity before initialization	NOT_TESTED	blocked_before_correction	Assessed in INTERRUPT_ACCESS_AUDIT; not instrumented.
+HG1N	Interrupt-side validity after initialization	NOT_TESTED	blocked_before_correction	No correction.
+HG1O	Partial handshake publication state	BLOCKED	marker_audit	No handshake to publish.
+AUTH	Native AIRCR / physical rear-reset	BLOCKED	limitation	Unchanged from A2J-H1G.
