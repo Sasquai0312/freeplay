@@ -1,0 +1,23 @@
+class	symbol	location	baseline_section_bytes	role	retirement_in_measurement
+A	PCM interleave in genesis_audio_step	cfw/src/genesis_integration/genesis_audio.c	part of the 808-byte step	Loads int16 frames from ch0 and ch1 into the session buffer	Removed in R2. Replaced with a memset of the session buffer so the rhythm engine still has a defined input. The engine itself stays.
+A	ch0 and ch1 stores in genesis_audio_begin	genesis_audio.c begin	part of the 440-byte begin	Copies native channel pointers out of the pool tuple	Cleared to null in R2. The pool lookup stays.
+B	cfw_sample_get call in genesis_audio_begin	genesis_audio.c and the 10-byte thunk at 0x6018dbc8	thunk 10; call inside begin	Resolves the selected sample and reads rate, channels, and frame count	Kept in R2, R3, and R4. Removed from the reader models, which take rate and channels from the file header.
+B	cfw_sample_get re-read in audio_binding_ok	genesis_ui.c	inlined into generate_audio	Re-reads the pool rate and checks rate*15/bpm against step_frames	Kept in every candidate. It is analysis configuration, not a pointer-identity check.
+C	same_source	genesis_audio.c	66	Compares the live ch0 and ch1 pointers with the pointers stored at begin	Removed in R3 and in every later candidate.
+C	genesis_audio_source_matches	genesis_audio.c	24	Session magic plus same_source	Symbol kept by gc_keep. After R3 the body returns success after the magic check. The two call sites are removed.
+C	source_matches call in preflight_apply	genesis_ui.c, inlined into do_apply	part of the 1,092-byte do_apply	Refuses Apply when the live pointers no longer match	Call removed in R3. Destination-hash refusal stays.
+C	source_matches call in audio_binding_ok	genesis_ui.c, inlined into generate_audio	part of the 396-byte generate_audio	Refuses to continue a preview when the live pointers no longer match	Call removed in R3. Slot, length, sensitivity, and tempo checks stay.
+D	alr_init and alr_process	inlined into begin and step; no alr_ symbol survives irint	most of the 808-byte step	Shared rhythm analysis	Kept. Deleting the call would delete the engine and overstate the recovery.
+D	fold_onsets	measurement helper inside step on reader models	inlined into the reader step	Folds engine onsets into vel[64] the same way the baseline step does	Present on reader models so the engine output still has a consumer.
+E	audio_retire_done	genesis_ui.c	32	Turns GA_DONE into GA_CANCELLED on project and widget changes and clears the preview binding	Kept.
+E	GA_DONE publication in step	genesis_audio.c step	inside step	Marks analysis complete	The code remains in the reader models. The fail-closed guard returns before it on any execution of these images.
+E	widget-exit cancel and retire	genesis_ui.c	inside the view handler	Cancels a running analysis and retires a completed one when the widget closes	Kept.
+F	generate_audio	genesis_ui.c	396	Builds the MIDI preview from vel[] or starts analysis	Kept. Reader models do not set prev.valid.
+G	hash_dest and dest_fp_hash	genesis_ui.c	hash_dest 128	Destination pattern fingerprint	Kept. Apply still refuses a stale destination.
+G	pattern id, track length, recovery check in do_apply	genesis_ui.c	inside the 1,092-byte do_apply	Apply preconditions	Kept. do_apply loses only the source_matches call in R3.
+G	native channel-pointer acquisition	fw_sample pool via cfw_sample_get	n/a	The current acquisition mechanism	Retired only inside R2 and later measurement bodies.
+H	genesis_heap_fits and the malloc failure path	genesis_audio_get	inside the 156-byte get	Refuses a session when the heap walk fails or malloc returns null	Kept. The requested size becomes 1,368 on reader models.
+H	recovery lock	genesis_ui.c	unchanged section	Blocks Apply while recovery is held	Kept.
+H	production verifier	cfw/tools/verify.py	unchanged file	Image acceptance	Unchanged. Not weakened.
+I	do_generate and the other six labs	genesis_ui.c	do_generate remains the shared generator	Melody, drums, and the other labs	Kept. No lab branch was deleted.
+I	scale, seed, and param_visible	genesis_ui.c	unchanged	Existing generator controls. Audio hides seed and scale in the Audio view.	Kept.
