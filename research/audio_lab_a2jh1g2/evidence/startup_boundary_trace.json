@@ -1,0 +1,458 @@
+{
+  "ppf_sha256": "3840fb65d8532c4ae0740f0d2310cd7480b196f4bd584c5979b0e758e25e08cb",
+  "bl_at_600303a0": "20f1bcfa",
+  "bl_target": "0x6015091c",
+  "expect_libc_init": "0x6015091c",
+  "reset_disassembly": [
+    {
+      "addr": "0x6003032c",
+      "bytes": "72b6",
+      "mnem": "cpsid",
+      "op": "i"
+    },
+    {
+      "addr": "0x6003032e",
+      "bytes": "1f4b",
+      "mnem": "ldr",
+      "op": "r3, [pc, #0x7c]"
+    },
+    {
+      "addr": "0x60030330",
+      "bytes": "83f30888",
+      "mnem": "msr",
+      "op": "msp, r3"
+    },
+    {
+      "addr": "0x60030334",
+      "bytes": "1e4b",
+      "mnem": "ldr",
+      "op": "r3, [pc, #0x78]"
+    },
+    {
+      "addr": "0x60030336",
+      "bytes": "1f4a",
+      "mnem": "ldr",
+      "op": "r2, [pc, #0x7c]"
+    },
+    {
+      "addr": "0x60030338",
+      "bytes": "5a64",
+      "mnem": "str",
+      "op": "r2, [r3, #0x44]"
+    },
+    {
+      "addr": "0x6003033a",
+      "bytes": "1a6c",
+      "mnem": "ldr",
+      "op": "r2, [r3, #0x40]"
+    },
+    {
+      "addr": "0x6003033c",
+      "bytes": "42f00402",
+      "mnem": "orr",
+      "op": "r2, r2, #4"
+    },
+    {
+      "addr": "0x60030340",
+      "bytes": "1a64",
+      "mnem": "str",
+      "op": "r2, [r3, #0x40]"
+    },
+    {
+      "addr": "0x60030342",
+      "bytes": "87f04df8",
+      "mnem": "bl",
+      "op": "#0x600b73e0"
+    },
+    {
+      "addr": "0x60030346",
+      "bytes": "1c4b",
+      "mnem": "ldr",
+      "op": "r3, [pc, #0x70]"
+    },
+    {
+      "addr": "0x60030348",
+      "bytes": "1c4a",
+      "mnem": "ldr",
+      "op": "r2, [pc, #0x70]"
+    },
+    {
+      "addr": "0x6003034a",
+      "bytes": "9c46",
+      "mnem": "mov",
+      "op": "ip, r3"
+    },
+    {
+      "addr": "0x6003034c",
+      "bytes": "9342",
+      "mnem": "cmp",
+      "op": "r3, r2"
+    },
+    {
+      "addr": "0x6003034e",
+      "bytes": "0ed2",
+      "mnem": "bhs",
+      "op": "#0x6003036e"
+    },
+    {
+      "addr": "0x60030350",
+      "bytes": "dce90004",
+      "mnem": "ldrd",
+      "op": "r0, r4, [ip]"
+    },
+    {
+      "addr": "0x60030354",
+      "bytes": "0cf10c0c",
+      "mnem": "add.w",
+      "op": "ip, ip, #0xc"
+    },
+    {
+      "addr": "0x60030358",
+      "bytes": "5cf8041c",
+      "mnem": "ldr",
+      "op": "r1, [ip, #-0x4]"
+    },
+    {
+      "addr": "0x6003035c",
+      "bytes": "29b1",
+      "mnem": "cbz",
+      "op": "r1, #0x6003036a"
+    },
+    {
+      "addr": "0x6003035e",
+      "bytes": "0023",
+      "mnem": "movs",
+      "op": "r3, #0"
+    },
+    {
+      "addr": "0x60030360",
+      "bytes": "c558",
+      "mnem": "ldr",
+      "op": "r5, [r0, r3]"
+    },
+    {
+      "addr": "0x60030362",
+      "bytes": "e550",
+      "mnem": "str",
+      "op": "r5, [r4, r3]"
+    },
+    {
+      "addr": "0x60030364",
+      "bytes": "0433",
+      "mnem": "adds",
+      "op": "r3, #4"
+    },
+    {
+      "addr": "0x60030366",
+      "bytes": "9942",
+      "mnem": "cmp",
+      "op": "r1, r3"
+    },
+    {
+      "addr": "0x60030368",
+      "bytes": "fad8",
+      "mnem": "bhi",
+      "op": "#0x60030360"
+    },
+    {
+      "addr": "0x6003036a",
+      "bytes": "9445",
+      "mnem": "cmp",
+      "op": "ip, r2"
+    },
+    {
+      "addr": "0x6003036c",
+      "bytes": "f0d3",
+      "mnem": "blo",
+      "op": "#0x60030350"
+    },
+    {
+      "addr": "0x6003036e",
+      "bytes": "144b",
+      "mnem": "ldr",
+      "op": "r3, [pc, #0x50]"
+    },
+    {
+      "addr": "0x60030370",
+      "bytes": "9c45",
+      "mnem": "cmp",
+      "op": "ip, r3"
+    },
+    {
+      "addr": "0x60030372",
+      "bytes": "15d2",
+      "mnem": "bhs",
+      "op": "#0x600303a0"
+    },
+    {
+      "addr": "0x60030374",
+      "bytes": "013b",
+      "mnem": "subs",
+      "op": "r3, #1"
+    },
+    {
+      "addr": "0x60030376",
+      "bytes": "0cf11002",
+      "mnem": "add.w",
+      "op": "r2, ip, #0x10"
+    },
+    {
+      "addr": "0x6003037a",
+      "bytes": "0cf10804",
+      "mnem": "add.w",
+      "op": "r4, ip, #8"
+    },
+    {
+      "addr": "0x6003037e",
+      "bytes": "0020",
+      "mnem": "movs",
+      "op": "r0, #0"
+    },
+    {
+      "addr": "0x60030380",
+      "bytes": "a3eb0c0c",
+      "mnem": "sub.w",
+      "op": "ip, r3, ip"
+    },
+    {
+      "addr": "0x60030384",
+      "bytes": "2cf0070c",
+      "mnem": "bic",
+      "op": "ip, ip, #7"
+    },
+    {
+      "addr": "0x60030388",
+      "bytes": "9444",
+      "mnem": "add",
+      "op": "ip, r2"
+    },
+    {
+      "addr": "0x6003038a",
+      "bytes": "54e90212",
+      "mnem": "ldrd",
+      "op": "r1, r2, [r4, #-0x8]"
+    },
+    {
+      "addr": "0x6003038e",
+      "bytes": "22b1",
+      "mnem": "cbz",
+      "op": "r2, #0x6003039a"
+    },
+    {
+      "addr": "0x60030390",
+      "bytes": "0023",
+      "mnem": "movs",
+      "op": "r3, #0"
+    }
+  ],
+  "libc_init_head": [
+    {
+      "addr": "0x6015091c",
+      "bytes": "70b5",
+      "mnem": "push",
+      "op": "{r4, r5, r6, lr}"
+    },
+    {
+      "addr": "0x6015091e",
+      "bytes": "0d4d",
+      "mnem": "ldr",
+      "op": "r5, [pc, #0x34]"
+    },
+    {
+      "addr": "0x60150920",
+      "bytes": "0d4c",
+      "mnem": "ldr",
+      "op": "r4, [pc, #0x34]"
+    },
+    {
+      "addr": "0x60150922",
+      "bytes": "641b",
+      "mnem": "subs",
+      "op": "r4, r4, r5"
+    },
+    {
+      "addr": "0x60150924",
+      "bytes": "a410",
+      "mnem": "asrs",
+      "op": "r4, r4, #2"
+    },
+    {
+      "addr": "0x60150926",
+      "bytes": "0026",
+      "mnem": "movs",
+      "op": "r6, #0"
+    },
+    {
+      "addr": "0x60150928",
+      "bytes": "a642",
+      "mnem": "cmp",
+      "op": "r6, r4"
+    },
+    {
+      "addr": "0x6015092a",
+      "bytes": "09d1",
+      "mnem": "bne",
+      "op": "#0x60150940"
+    },
+    {
+      "addr": "0x6015092c",
+      "bytes": "0b4d",
+      "mnem": "ldr",
+      "op": "r5, [pc, #0x2c]"
+    },
+    {
+      "addr": "0x6015092e",
+      "bytes": "0c4c",
+      "mnem": "ldr",
+      "op": "r4, [pc, #0x30]"
+    },
+    {
+      "addr": "0x60150930",
+      "bytes": "57f72cfb",
+      "mnem": "bl",
+      "op": "#0x600a7f8c"
+    },
+    {
+      "addr": "0x60150934",
+      "bytes": "641b",
+      "mnem": "subs",
+      "op": "r4, r4, r5"
+    },
+    {
+      "addr": "0x60150936",
+      "bytes": "a410",
+      "mnem": "asrs",
+      "op": "r4, r4, #2"
+    },
+    {
+      "addr": "0x60150938",
+      "bytes": "0026",
+      "mnem": "movs",
+      "op": "r6, #0"
+    },
+    {
+      "addr": "0x6015093a",
+      "bytes": "a642",
+      "mnem": "cmp",
+      "op": "r6, r4"
+    },
+    {
+      "addr": "0x6015093c",
+      "bytes": "05d1",
+      "mnem": "bne",
+      "op": "#0x6015094a"
+    },
+    {
+      "addr": "0x6015093e",
+      "bytes": "70bd",
+      "mnem": "pop",
+      "op": "{r4, r5, r6, pc}"
+    },
+    {
+      "addr": "0x60150940",
+      "bytes": "55f8043b",
+      "mnem": "ldr",
+      "op": "r3, [r5], #4"
+    },
+    {
+      "addr": "0x60150944",
+      "bytes": "9847",
+      "mnem": "blx",
+      "op": "r3"
+    },
+    {
+      "addr": "0x60150946",
+      "bytes": "0136",
+      "mnem": "adds",
+      "op": "r6, #1"
+    }
+  ],
+  "hit_order": [
+    "0x6003032c",
+    "0x60030392",
+    "0x600303a0",
+    "0x6015091c",
+    "0x600303a4",
+    "0x600303a6",
+    "0x6018f910",
+    "0x6018f93e"
+  ],
+  "hits": [
+    {
+      "addr": "0x6003032c",
+      "name": "reset",
+      "ms": 0,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 4916,
+      "primask": 0
+    },
+    {
+      "addr": "0x60030392",
+      "name": "bss_store",
+      "ms": 1,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 4916,
+      "primask": 0
+    },
+    {
+      "addr": "0x600303a0",
+      "name": "libc_init_bl",
+      "ms": 3,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 0,
+      "primask": 0
+    },
+    {
+      "addr": "0x6015091c",
+      "name": "libc_init_entry",
+      "ms": 3,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 0,
+      "primask": 0
+    },
+    {
+      "addr": "0x600303a4",
+      "name": "cpsie",
+      "ms": 31,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 0,
+      "primask": 0
+    },
+    {
+      "addr": "0x600303a6",
+      "name": "main_bl",
+      "ms": 31,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 0,
+      "primask": 0
+    },
+    {
+      "addr": "0x6018f910",
+      "name": "cfw_ram_check",
+      "ms": 1951,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 1920,
+      "primask": 0
+    },
+    {
+      "addr": "0x6018f93e",
+      "name": "check_stamp",
+      "ms": 1951,
+      "cfw_layout": "0xcf080100",
+      "pages": "0x200489f0",
+      "millis": 1920,
+      "primask": 0
+    }
+  ],
+  "final_layout": "0xcf080100",
+  "final_pages": "0x2004bff0",
+  "final_ms": 2500,
+  "stopped": "_ok"
+}

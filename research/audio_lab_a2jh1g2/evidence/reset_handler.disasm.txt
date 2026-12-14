@@ -1,0 +1,53 @@
+0x6003032c  72b6        cpsid i
+0x6003032e  1f4b        ldr r3, [pc, #0x7c]
+0x60030330  83f30888    msr msp, r3
+0x60030334  1e4b        ldr r3, [pc, #0x78]
+0x60030336  1f4a        ldr r2, [pc, #0x7c]
+0x60030338  5a64        str r2, [r3, #0x44]
+0x6003033a  1a6c        ldr r2, [r3, #0x40]
+0x6003033c  42f00402    orr r2, r2, #4
+0x60030340  1a64        str r2, [r3, #0x40]
+0x60030342  87f04df8    bl #0x600b73e0
+0x60030346  1c4b        ldr r3, [pc, #0x70]
+0x60030348  1c4a        ldr r2, [pc, #0x70]
+0x6003034a  9c46        mov ip, r3
+0x6003034c  9342        cmp r3, r2
+0x6003034e  0ed2        bhs #0x6003036e
+0x60030350  dce90004    ldrd r0, r4, [ip]
+0x60030354  0cf10c0c    add.w ip, ip, #0xc
+0x60030358  5cf8041c    ldr r1, [ip, #-0x4]
+0x6003035c  29b1        cbz r1, #0x6003036a
+0x6003035e  0023        movs r3, #0
+0x60030360  c558        ldr r5, [r0, r3]
+0x60030362  e550        str r5, [r4, r3]
+0x60030364  0433        adds r3, #4
+0x60030366  9942        cmp r1, r3
+0x60030368  fad8        bhi #0x60030360
+0x6003036a  9445        cmp ip, r2
+0x6003036c  f0d3        blo #0x60030350
+0x6003036e  144b        ldr r3, [pc, #0x50]
+0x60030370  9c45        cmp ip, r3
+0x60030372  15d2        bhs #0x600303a0
+0x60030374  013b        subs r3, #1
+0x60030376  0cf11002    add.w r2, ip, #0x10
+0x6003037a  0cf10804    add.w r4, ip, #8
+0x6003037e  0020        movs r0, #0
+0x60030380  a3eb0c0c    sub.w ip, r3, ip
+0x60030384  2cf0070c    bic ip, ip, #7
+0x60030388  9444        add ip, r2
+0x6003038a  54e90212    ldrd r1, r2, [r4, #-0x8]
+0x6003038e  22b1        cbz r2, #0x6003039a
+0x60030390  0023        movs r3, #0
+0x60030392  c850        str r0, [r1, r3]
+0x60030394  0433        adds r3, #4
+0x60030396  9a42        cmp r2, r3
+0x60030398  fbd8        bhi #0x60030392
+0x6003039a  0834        adds r4, #8
+0x6003039c  6445        cmp r4, ip
+0x6003039e  f4d1        bne #0x6003038a
+0x600303a0  20f1bcfa    bl #0x6015091c
+0x600303a4  62b6        cpsie i
+0x600303a6  7df0aff9    bl #0x600ad708
+0x600303aa  fee7        b #0x600303aa
+0x600303ac  0000        movs r0, r0
+0x600303ae  0620        movs r0, #6
