@@ -1,0 +1,701 @@
+[
+  {
+    "id": "setup",
+    "ret": 537159256,
+    "obj": 537159256,
+    "stopped": null,
+    "heap_huge": 0
+  },
+  {
+    "id": "HJ1",
+    "ret": 2,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537264032,
+    "stopped": "_ok",
+    "phase": 2,
+    "steps": 64,
+    "pad": 55,
+    "bpm": 1200,
+    "vel": [
+      [
+        2,
+        127
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        6,
+        126
+      ],
+      [
+        8,
+        126
+      ],
+      [
+        10,
+        126
+      ],
+      [
+        12,
+        126
+      ],
+      [
+        14,
+        126
+      ]
+    ],
+    "allocs": [
+      592,
+      592
+    ],
+    "frees": [
+      592,
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ15",
+    "ret": 2,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537264024,
+    "stopped": "_ok",
+    "phase": 2,
+    "steps": 64,
+    "pad": 55,
+    "bpm": 1200,
+    "vel": [
+      [
+        2,
+        127
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        6,
+        126
+      ],
+      [
+        8,
+        126
+      ],
+      [
+        10,
+        126
+      ],
+      [
+        12,
+        126
+      ],
+      [
+        14,
+        126
+      ]
+    ],
+    "allocs": [
+      592,
+      140,
+      204,
+      920,
+      592,
+      1948,
+      592
+    ],
+    "frees": [
+      592,
+      592,
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ16",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263960,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ2",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263960,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ3",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263904,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ4",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263944,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ5",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263944,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ6",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263904,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ7",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263888,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ8",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537264016,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ9",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263984,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ10",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537264016,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ11",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263944,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ12",
+    "ret": 6,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263240,
+    "stopped": "_ok",
+    "phase": 6,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 2,
+    "fclose_fired": 1
+  },
+  {
+    "id": "HJ19_steps",
+    "ret": 4,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263904,
+    "stopped": "_ok",
+    "phase": 4,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ19_tempo",
+    "ret": 4,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263904,
+    "stopped": "_ok",
+    "phase": 4,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ19_sens",
+    "ret": 4,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537263984,
+    "stopped": "_ok",
+    "phase": 4,
+    "steps": 0,
+    "pad": 0,
+    "bpm": 0,
+    "vel": [],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ17_reload",
+    "ret": 2,
+    "ms": 1,
+    "ins": 100000,
+    "sp": 537264000,
+    "stopped": "_ok",
+    "phase": 2,
+    "steps": 64,
+    "pad": 55,
+    "bpm": 1200,
+    "vel": [
+      [
+        2,
+        127
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        6,
+        126
+      ],
+      [
+        8,
+        126
+      ],
+      [
+        10,
+        126
+      ],
+      [
+        12,
+        126
+      ],
+      [
+        14,
+        126
+      ]
+    ],
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_n": 0,
+    "fclose_fired": 0
+  },
+  {
+    "id": "HJ20",
+    "ret": 537159274,
+    "phase": 6,
+    "vel": 0,
+    "ms": 1,
+    "stopped": "_ok"
+  },
+  {
+    "id": "HJ18_events",
+    "root60": [
+      {
+        "index": 0,
+        "ret": 2147647292,
+        "note": 60,
+        "vel": 127,
+        "step": 2,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 1,
+        "ret": 2147778108,
+        "note": 60,
+        "vel": 126,
+        "step": 4,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 2,
+        "ret": 2147909180,
+        "note": 60,
+        "vel": 126,
+        "step": 6,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 3,
+        "ret": 2148040252,
+        "note": 60,
+        "vel": 126,
+        "step": 8,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 4,
+        "ret": 2148171324,
+        "note": 60,
+        "vel": 126,
+        "step": 10,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 5,
+        "ret": 2148302396,
+        "note": 60,
+        "vel": 126,
+        "step": 12,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 6,
+        "ret": 2148433468,
+        "note": 60,
+        "vel": 126,
+        "step": 14,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 7,
+        "ret": 0,
+        "note": 0,
+        "vel": 0,
+        "step": 0,
+        "valid": false,
+        "ms": 1,
+        "stopped": "_ok"
+      }
+    ],
+    "root67": [
+      {
+        "index": 0,
+        "ret": 2147640387,
+        "note": 67,
+        "vel": 100,
+        "step": 2,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 1,
+        "ret": 2147771459,
+        "note": 67,
+        "vel": 100,
+        "step": 4,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 2,
+        "ret": 2147902531,
+        "note": 67,
+        "vel": 100,
+        "step": 6,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 3,
+        "ret": 2148033603,
+        "note": 67,
+        "vel": 100,
+        "step": 8,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 4,
+        "ret": 2148164675,
+        "note": 67,
+        "vel": 100,
+        "step": 10,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 5,
+        "ret": 2148295747,
+        "note": 67,
+        "vel": 100,
+        "step": 12,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 6,
+        "ret": 2148426819,
+        "note": 67,
+        "vel": 100,
+        "step": 14,
+        "valid": true,
+        "ms": 1,
+        "stopped": "_ok"
+      },
+      {
+        "index": 7,
+        "ret": 0,
+        "note": 0,
+        "vel": 0,
+        "step": 0,
+        "valid": false,
+        "ms": 1,
+        "stopped": "_ok"
+      }
+    ]
+  },
+  {
+    "id": "HJ17_grid",
+    "vel": [
+      [
+        2,
+        127
+      ],
+      [
+        4,
+        126
+      ],
+      [
+        6,
+        126
+      ],
+      [
+        8,
+        126
+      ],
+      [
+        10,
+        126
+      ],
+      [
+        12,
+        126
+      ],
+      [
+        14,
+        126
+      ]
+    ]
+  },
+  {
+    "id": "symbols",
+    "genesis_heap_fits": "0x6019a74c",
+    "genesis_audio_get": "0x6019a7b4",
+    "genesis_audio_retire": "0x6019a800",
+    "genesis_audio_load": "0x6019a8a8",
+    "genesis_audio_begin": "0x6019aa7c",
+    "genesis_audio_event_word": "0x6019ab22"
+  }
+]
