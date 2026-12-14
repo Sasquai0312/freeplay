@@ -1,0 +1,138 @@
+source	step	ui_state	lab	phrase	sens	gate	root	track	preview_valid	n_ev	phase	opens	reads	closes	alloc_bytes	free_bytes	malloc_null	applied	recovery	dest_hash	pattern_id	event_summary	dest_after	status_text
+happy	preview_does_not_write																							
+happy	apply_readback	0	7	64	55	50	60		0	0								1	0	882377695			2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	
+happy	open happy	0	7	16	70	100	60		0	0		0	0	0				0	0	0				Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+happy	configure	0	7	64	55	50	60		0	0		0	0	0				0	0	0				True | True | True | True
+happy	generate	1	7	64	55	50	60		0	7	DONE	1	2	2	592	592		0	0	882377695		2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+happy	generate_again	1	7	64	55	50	60		0	7	DONE	0	0	0				0	0	882377695		2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+happy	root_67	1	7	64	55	50	67		0	7	DONE	0	0	0				0	0	882377695		2:67/127/t960/d240 4:67/126/t1920/d240 6:67/126/t2880/d240 8:67/126/t3840/d240 10:67/126/t4800/d240 12:67/126/t5760/d240 14:67/126/t6720/d240		G4 | hits | 7 | Bottom: Apply
+happy	clamp_100	1	7	64	55	50	67		0	7	DONE	0	0	0				0	0	882377695		2:67/100/t960/d240 4:67/100/t1920/d240 6:67/100/t2880/d240 8:67/100/t3840/d240 10:67/100/t4800/d240 12:67/100/t5760/d240 14:67/100/t6720/d240		G4 | hits | 7 | Bottom: Apply
+happy	gate_80	1	7	64	55	80	67		0	7	DONE	0	0	0				0	0	882377695		2:67/100/t960/d384 4:67/100/t1920/d384 6:67/100/t2880/d384 8:67/100/t3840/d384 10:67/100/t4800/d384 12:67/100/t5760/d384 14:67/100/t6720/d384		G4 | hits | 7 | Bottom: Apply
+happy	gate_25	1	7	64	55	25	67		0	7	DONE	0	0	0				0	0	882377695		2:67/100/t960/d120 4:67/100/t1920/d120 6:67/100/t2880/d120 8:67/100/t3840/d120 10:67/100/t4800/d120 12:67/100/t5760/d120 14:67/100/t6720/d120		G4 | hits | 7 | Bottom: Apply
+happy	sample_slot	1	7	64	55	25	67		0	7	DONE	0	0	0				0	0	882377695		2:67/100/t960/d120 4:67/100/t1920/d120 6:67/100/t2880/d120 8:67/100/t3840/d120 10:67/100/t4800/d120 12:67/100/t5760/d120 14:67/100/t6720/d120		G4 | hits | 7 | Bottom: Apply
+happy	restore_root_gate	1	7	64	55	50	60		0	7	DONE	0	0	0				0	0	882377695		2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+happy	apply_empty	0	7	64	55	50	60		0	0	DONE	0	0	0				1	0	882377695				50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+fail	tempo_poke_before_generate	2	7	32	15	50	60	8	0	0								0	0	0	0			
+fail	open fail	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+fail	configure	0	7	64	55	50	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+fail	seed_preview	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+fail	regen_plain	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+fail	regen_shift	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+fail	missing	2	7	64	55	50	60	8	1	7	CANCELLED	1	0	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	missing_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	magic	2	7	64	55	50	60	8	1	7	CANCELLED	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	magic_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	checksum	2	7	64	55	50	60	8	1	7	CANCELLED	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	checksum_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	truncated	2	7	64	55	50	60	8	1	7	CANCELLED	1	1	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	truncated_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	trailing	2	7	64	55	50	60	8	1	7	CANCELLED	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	trailing_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	mismatch	2	7	64	55	50	60	8	1	7	ERR_CHANGED	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	mismatch_bottom	2	7	64	55	50	60	8	1	7	ERR_CHANGED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	read_fail	2	7	64	55	50	60	8	1	7	CANCELLED	1	0	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	read_fail_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	close_fail	2	7	64	55	50	60	8	1	7	CANCELLED	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	close_fail_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+fail	reacquire_good	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+fail	phrase_32	0	7	32	55	50	60	8	0	0	CANCELLED	0	0	0				0	0	0	0			True
+fail	phrase_32_old_record	2	7	32	55	50	60	8	0	0	ERR_CHANGED	1	2	2	592	592		0	0	0	0			Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	phrase_32_matching	1	7	32	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+fail	sens_15	0	7	32	15	50	60	8	0	0	CANCELLED	0	0	0				0	0	0	0			True
+fail	sens_15_old_record	2	7	32	15	50	60	8	0	0	ERR_CHANGED	1	2	2	592	592		0	0	0	0			Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	sens_restore	2	7	32	15	50	60	8	0	0	ERR_CHANGED	0	0	0				0	0	0	0			False
+fail	sens_55_reacquire	2	7	32	15	50	60	8	0	0	ERR_CHANGED	1	2	2	592	592		0	0	0	0			Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	tempo_110_old_record	2	7	32	15	50	60	8	0	0	ERR_CHANGED	1	2	2	592	592		0	0	0	0			Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	tempo_110_sixtyfour_record	2	7	32	15	50	60	8	0	0	ERR_CHANGED	1	2	2	592	592		0	0	0	0			Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+fail	phrase_back_64	2	7	32	15	50	60	8	0	0	ERR_CHANGED	0	0	0				0	0	0	0			False
+fail	tempo_110_matching	2	7	32	15	50	60	8	0	0	ERR_CHANGED	1	2	2	592	592		0	0	0	0			
+fail	sample_slot	2	7	32	15	50	60	8	0	0	ERR_CHANGED	0	0	0				0	0	0	0			False
+fail	sample_slot_generate	2	7	32	15	50	60	8	0	0	ERR_CHANGED	1	2	2	592	592		0	0	0	0			
+tempo	after_tempo_poke	1	7	64	55	50	60	8	1	7	DONE							0	0	882377695	0			
+tempo	open tempo	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+tempo	configure	0	7	64	55	50	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+tempo	generate	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+tempo	tempo_110_matching	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 7:60/126/t3360/d240 9:60/126/t4320/d240 11:60/126/t5280/d240 13:60/126/t6240/d240		C4 | hits | 7 | Bottom: Apply
+tempo	sens_15	0	7	64	15	50	60	8	0	0	CANCELLED	0	0	0				0	0	0	0			True
+tempo	sens_15_matching	1	7	64	15	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+tempo	sample_slot	0	7	64	15	50	60	8	0	0	DONE	0	0	0				0	0	0	0			True
+tempo	sample_slot_generate	1	7	64	15	50	60	8	1	7	DONE	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+tempo	missing_after_valid	2	7	64	15	50	60	8	1	7	CANCELLED	1	0	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+tempo	back_from_error	0	7	64	15	50	60	8	0	0	CANCELLED	0	0	0				0	0	0	0			2 Empty | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+tempo	dens_back	0	7	64	55	50	60	8	0	0	CANCELLED	0	0	0				0	0	0	0			True
+tempo	reacquire_after_back	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+tempo	preview_before_read_inject	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+tempo	read_after_open	2	7	64	55	50	60	8	1	7	CANCELLED	1	1	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+tempo	read_after_open_bottom	2	7	64	55	50	60	8	1	7	CANCELLED	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
+len16	preview_does_not_write																							
+len16	apply_readback	0	7	16	55	100	60	8	0	0								1	0	1813530031	0		2:60/127/d60/c0 4:60/126/d60/c0 6:60/126/d60/c0 8:60/126/d60/c0 10:60/126/d60/c0 12:60/126/d60/c0 14:60/126/d60/c0	
+len16	after_leave	0	7	16	55	100	60	8	0	0	CANCELLED							0	0	0	0			
+len16	menu_after_leave																							Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	gamma_copied																							
+len16	project_menu_attempt										CANCELLED													Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	open len16	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	configure	0	7	16	55	100	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+len16	generate	1	7	16	55	100	60	8	1	7	DONE	1	2	2	592	592		0	0	1813530031	0	2:60/127/t960/d480 4:60/126/t1920/d480 6:60/126/t2880/d480 8:60/126/t3840/d480 10:60/126/t4800/d480 12:60/126/t5760/d480 14:60/126/t6720/d480		C4 | hits | 7 | Bottom: Apply
+len16	apply	0	7	16	55	100	60	8	0	0	DONE	0	0	0				1	0	1813530031	0		2:60/127/d60/c0 4:60/126/d60/c0 6:60/126/d60/c0 8:60/126/d60/c0 10:60/126/d60/c0 12:60/126/d60/c0 14:60/126/d60/c0	127 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	preview_for_exit	1	7	16	55	100	60	8	1	7	DONE	0	0	0				0	0	3322610363	0	2:60/127/t960/d480 4:60/126/t1920/d480 6:60/126/t2880/d480 8:60/126/t3840/d480 10:60/126/t4800/d480 12:60/126/t5760/d480 14:60/126/t6720/d480	2:60/127/d60/c0 4:60/126/d60/c0 6:60/126/d60/c0 8:60/126/d60/c0 10:60/126/d60/c0 12:60/126/d60/c0 14:60/126/d60/c0	C4 | hits | 7 | Bottom: Apply
+len16	back_from_preview	0	7	16	55	100	60	8	0	0	DONE	0	0	0				0	0	0	0			127 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	generate_after_preview_back	1	7	16	55	100	60	8	1	7	DONE	0	0	0				0	0	3322610363	0	2:60/127/t960/d480 4:60/126/t1920/d480 6:60/126/t2880/d480 8:60/126/t3840/d480 10:60/126/t4800/d480 12:60/126/t5760/d480 14:60/126/t6720/d480	2:60/127/d60/c0 4:60/126/d60/c0 6:60/126/d60/c0 8:60/126/d60/c0 10:60/126/d60/c0 12:60/126/d60/c0 14:60/126/d60/c0	C4 | hits | 7 | Bottom: Apply
+len16	back_clears_preview	0	7	16	55	100	60	8	0	0	DONE	0	0	0				0	0	0	0			127 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	leave	0	7	16	55	100	60	8	0	0	CANCELLED	0	0	0	92,92,92,92,92,92,92,92,92	92,56		0	0	0	0			Synths |  | Scales | 
+len16	reenter	0	7	16	55	100	60	8	0	0	CANCELLED	0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	reconfigure	0	7	16	55	100	60	8	0	0	CANCELLED	0	0	0				0	0	0	0			True | True | True | True
+len16	reenter_generate	1	7	16	55	100	60	8	1	7	DONE	1	2	2	592	592		0	0	3322610363	0	2:60/127/t960/d480 4:60/126/t1920/d480 6:60/126/t2880/d480 8:60/126/t3840/d480 10:60/126/t4800/d480 12:60/126/t5760/d480 14:60/126/t6720/d480	2:60/127/d60/c0 4:60/126/d60/c0 6:60/126/d60/c0 8:60/126/d60/c0 10:60/126/d60/c0 12:60/126/d60/c0 14:60/126/d60/c0	C4 | hits | 7 | Bottom: Apply
+len16	back_before_project	0	7	16	55	100	60	8	0	0	DONE	0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len16	leave_for_project	0	7	16	55	100	60	8	0	0	CANCELLED	0	0	0	92,92,92,92,92,92,92,92,92	92,56		0	0	0	0			Synths |  | Scales | 
+len32	preview_does_not_write																							
+len32	apply_readback	0	7	32	55	50	60	8	0	0								1	0	1041684543	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	
+len32	open len32	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+len32	configure	0	7	32	55	50	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+len32	generate	1	7	32	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	1041684543	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+len32	apply	0	7	32	55	50	60	8	0	0	DONE	0	0	0				1	0	1041684543	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+occupied	prefill																							
+occupied	replace_readback	0	7	64	55	50	60	8	0	0								1	0	2790610664	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	
+occupied	open occupied	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+occupied	configure	0	7	64	55	50	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+occupied	generate	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	2790610664	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240	2:40/20/d10/c0	C4 | hits | 7 | Bottom: Apply
+occupied	apply_empty_only	3	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	2790610664	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240	2:40/20/d10/c0	C4 | hits | 7 | Apply=replace  Back=cancel
+occupied	apply_replace	0	7	64	55	50	60	8	0	0	DONE	0	0	0				1	0	2790610664	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+stale	mutated_note								1															
+stale	mutated_velocity								1															
+stale	mutated_duration								1															
+stale	mutated_activation								1															
+stale	mutated_pattern								1															
+stale	open stale	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+stale	configure	0	7	64	55	50	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+stale	generate	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+stale	preview_note	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+stale	apply_note	0	7	64	55	50	60	8	0	0	DONE	0	0	0				0	0	0	0			50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+stale	preview_velocity	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	1338032867	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+stale	apply_velocity	0	7	64	55	50	60	8	0	0	DONE	0	0	0				0	0	0	0			50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+stale	preview_duration	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	2412394681	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+stale	apply_duration	0	7	64	55	50	60	8	0	0	DONE	0	0	0				0	0	0	0			50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+stale	preview_activation	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	222247198	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+stale	apply_activation	0	7	64	55	50	60	8	0	0	DONE	0	0	0				0	0	0	0		5:42/30/d20/c0	50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+stale	preview_pattern	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	3117964987	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240	5:42/30/d20/c0	C4 | hits | 7 | Bottom: Apply
+stale	apply_pattern	0	7	64	55	50	60	8	0	0	DONE	0	0	0				0	0	0	1		5:42/30/d20/c0	50 | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+stale	track_knob	0	7	16	55	50	60	9	0	0	DONE	0	0	0				0	0	0	1			True
+stale	apply_after_track_knob	0	7	16	55	50	60	9	0	0	DONE	0	0	0				0	0	0	1		5:42/30/d20/c0	Generate first
+recovery	after_shift_back	2	7	64	55	50	60	8	0	0	DONE							0	1	0	0			
+recovery	open recovery	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+recovery	configure	0	7	64	55	50	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+recovery	generate	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+recovery	fail_after_first_write	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+recovery	preview_for_lock	1	7	64	55	50	60	8	1	7	DONE	0	0	0				0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+recovery	fail_during_restore	2	7	64	55	50	60	8	0	0	DONE	0	0	0				0	1	0	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | LOCK
+recovery	apply_while_locked	2	7	64	55	50	60	8	0	0	DONE	0	0	0				0	1	0	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | LOCK
+recovery	generate_while_locked	2	7	64	55	50	60	8	0	0	DONE	0	0	0				0	1	0	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	Recovery required
+recovery	reload_while_locked	2	7	64	55	50	60	8	0	0	DONE	0	0	0				0	1	0	0		2:60/127/d30/c0 4:60/126/d30/c0 6:60/126/d30/c0 8:60/126/d30/c0 10:60/126/d30/c0 12:60/126/d30/c0 14:60/126/d30/c0	Recovery required
+recovery	shift_back	2	7	64	55	50	60	8	0	0	DONE	0	0	0				0	1	0	0			Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | LOCK
+alloc	heap_fits_oversized																							
+alloc	after_open_injection	1	7	64	55	50	60	8	1	7	CANCELLED							0	0	882377695	0			
+alloc	operator_new_huge																							
+alloc	open alloc	0	7	16	70	100	60	8	0	0		0	0	0				0	0	0	0			Audio | Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen
+alloc	configure	0	7	64	55	50	60	8	0	0		0	0	0				0	0	0	0			True | True | True | True
+alloc	malloc_null_session	2	7	64	55	50	60	8	0	0		0	0	0			84:0x6019a7d8	0	0	0	0			Turn: value  Shift+Turn: param | Click: Generate | Shift+Click: Regen | ERR
+alloc	generate_after_malloc_null	1	7	64	55	50	60	8	1	7	DONE	1	2	2	592	592		0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		C4 | hits | 7 | Bottom: Apply
+alloc	malloc_null_during_open	1	7	64	55	50	60	8	1	7	CANCELLED	1	0	1	592		592:0x600ad670	0	0	882377695	0	2:60/127/t960/d240 4:60/126/t1920/d240 6:60/126/t2880/d240 8:60/126/t3840/d240 10:60/126/t4800/d240 12:60/126/t5760/d240 14:60/126/t6720/d240		
