@@ -1,0 +1,23 @@
+event	ms	size	ptr	lr	note
+alloc	23000	64	0x20046658	0xffe0000	harness scratch
+alloc	23000	128	0x20048960	0xffe0000	harness scratch
+alloc	23000	1232	0x2004a818	0xffe0000	harness scratch
+alloc	23020	592		0x600aa8e6	FIL request
+alloc	23165	128	0x200489e8	0xffe0000	harness scratch
+alloc	23165	64	0x20048a70	0xffe0000	harness scratch
+alloc	23165	592		0x600aa8e6	FIL request
+alloc	23166	64	0x20048b28	0xffe0000	harness scratch
+alloc	23421	592		0x600aa8e6	FIL request
+alloc	23609	592		0x600aa8e6	FIL request
+alloc	23610	592		0x600aa8e6	FIL request
+alloc	23643	592		0x600aa8e6	FIL request
+alloc	23676	592		0x600aa8e6	FIL request
+alloc	23709	592		0x600aa8e6	FIL request
+free	23167	592	0x2004d128		wrapper sized delete
+free	23420	592	0x2004ced0		wrapper sized delete
+free	23608	592	0x2004ced0		wrapper sized delete
+free	23609	592	0x2004ced0		wrapper sized delete
+free	23642	592	0x2004ced0		wrapper sized delete
+free	23675	592	0x2004ced0		wrapper sized delete
+free	23708	592	0x2004ced0		wrapper sized delete
+free	23741	592	0x2004ced0		wrapper sized delete

@@ -1,0 +1,43 @@
+scenario	ms	returned	fil	word_10	word_38	guards	ipsr	read_live_ms	gap_ms	alloc_during	n_disk	disk_buffs	disk_sectors	late_after_control	sha	execution
+tick	23020										0					controlled native invocation; emulator disk_read
+open	23021	1	0x2004ced0	4140	0		0	1			0					controlled native invocation; emulator disk_read
+FR2_header12	23052	12	0x2004ced0	4140	12	True	0	1	31	0	1	0x2004cf20	8228	0	e8af3c1add669fcd	controlled native invocation; emulator disk_read
+FR4_after_tick_32	23088	32	0x2004ced0	4140	44	True	0	1	31	0	0			0	d91486733a927edf	controlled native invocation; emulator disk_read
+FR3_512	23124	512	0x2004ced0	4140	556	True	0	1	31	0	2	0x200062c0 0x2004cf20	32 8229	0	61e199f2489590ab	controlled native invocation; emulator disk_read
+FR5_512	23160	512	0x2004ced0	4140	1068	True	0	1	31	0	1	0x2004cf20	8230	0	e69cc2ddb2344ecd	controlled native invocation; emulator disk_read
+other_file	23168		0x2004ced0								0					controlled native invocation; emulator disk_read
+FR5_1024	23199	1024	0x2004ced0	4140	2092	True	0	1	31	0	3	0x200062c0 0x2004a9fc 0x2004cf20	32 8231 8232	0	792d7cbecab8ba45	controlled native invocation; emulator disk_read
+FR7_512_crossing	23235	512	0x2004ced0	4140	2604	True	0	1	31	0	1	0x2004cf20	8233	0	3fb229a7d537a33e	controlled native invocation; emulator disk_read
+FR3_512b	23271	512	0x2004ced0	4140	3116	True	0	1	31	0	1	0x2004cf20	8234	0	97412933a8dda709	controlled native invocation; emulator disk_read
+FR3_512c	23307	512	0x2004ced0	4140	3628	True	0	1	31	0	1	0x2004cf20	8235	0	0f1c18455164a509	controlled native invocation; emulator disk_read
+FR3_512d	23343	480	0x2004ced0	4140	4108	True	0	1	31	0	1	0x2004cf20	8236	0	757ea7cda2180ff6	controlled native invocation; emulator disk_read
+FR8_past_end	23379	32	0x2004ced0	4140	4140	True	0	1	31	0	0			0	338e78bae221c973	controlled native invocation; emulator disk_read
+FR9_eof	23415	0	0x2004ced0	4140	4140	True	0	1	31	0	0			0		controlled native invocation; emulator disk_read
+concat	23420										0				a647078cd2950196	controlled native invocation; emulator disk_read
+close	23421	1	0x2004ced0								0					controlled native invocation; emulator disk_read
+open	23422	1	0x2004ced0	4140	0		0	1			0					controlled native invocation; emulator disk_read
+FR12_1000	23453	1000	0x2004ced0	4140	1000	True	0	1	31	0	3	0x2004a828 0x200062c0 0x2004cf20	8228 32 8229	0	153cc31084b54f24	controlled native invocation; emulator disk_read
+FR12_1000	23484	1000	0x2004ced0	4140	2000	True	0	1	31	0	2	0x2004a840 0x2004cf20	8230 8231	0	0644be5721b2a763	controlled native invocation; emulator disk_read
+FR12_1000	23515	1000	0x2004ced0	4140	3000	True	0	1	31	0	2	0x2004a858 0x2004cf20	8232 8233	0	cedb9697bced4f59	controlled native invocation; emulator disk_read
+FR12_1000	23546	1000	0x2004ced0	4140	4000	True	0	1	31	0	2	0x2004a870 0x2004cf20	8234 8235	0	7e7cb6dcc7d184f3	controlled native invocation; emulator disk_read
+FR12_1000	23577	140	0x2004ced0	4140	4140	True	0	1	31	0	1	0x2004cf20	8236	0	c0c15f04847f73fc	controlled native invocation; emulator disk_read
+FR12_1000	23608	0	0x2004ced0	4140	4140	True	0	1	31	0	0			0		controlled native invocation; emulator disk_read
+FR12_eof	23608	0									0					controlled native invocation; emulator disk_read
+FR12_concat	23608										0					controlled native invocation; emulator disk_read
+close	23609	1	0x2004ced0								0					controlled native invocation; emulator disk_read
+open	23610	0	0x0				0	1			0					controlled native invocation; emulator disk_read
+FR10_missing	23610	0									0					controlled native invocation; emulator disk_read
+open	23611	1	0x2004ced0	4140	0		0	1			0					controlled native invocation; emulator disk_read
+FR13_0	23642	512	0x2004ced0	4140	512	True	0	1	31	0	1	0x2004a828	8228	0	63d1a096a39b15df	controlled native invocation; emulator disk_read
+close	23643	1	0x2004ced0								0					controlled native invocation; emulator disk_read
+open	23644	1	0x2004ced0	4140	0		0	1			0					controlled native invocation; emulator disk_read
+FR13_1	23675	512	0x2004ced0	4140	512	True	0	1	31	0	1	0x2004a828	8228	0	63d1a096a39b15df	controlled native invocation; emulator disk_read
+close	23676	1	0x2004ced0								0					controlled native invocation; emulator disk_read
+open	23677	1	0x2004ced0	4140	0		0	1			0					controlled native invocation; emulator disk_read
+FR13_2	23708	512	0x2004ced0	4140	512	True	0	1	31	0	1	0x2004a828	8228	0	63d1a096a39b15df	controlled native invocation; emulator disk_read
+close	23709	1	0x2004ced0								0					controlled native invocation; emulator disk_read
+FR13	23709										0					controlled native invocation; emulator disk_read
+open	23710	1	0x2004ced0	844	0		0	1			0					controlled native invocation; emulator disk_read
+FR14_injected	23741	-1	0x2004ced0	844	0	True	0	1	31	0	1	0x2004a828	21330	0		controlled native invocation; emulator disk_read
+close	23742	1	0x2004ced0								0					controlled native invocation; emulator disk_read
+FR14	23742	-1									0					controlled native invocation; emulator disk_read
