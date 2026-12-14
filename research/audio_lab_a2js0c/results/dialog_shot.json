@@ -1,0 +1,21 @@
+{
+ "name": "bb_long",
+ "frames": 1500,
+ "ptr": "0x804d900c",
+ "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e",
+ "hw": "0x804d9bc4",
+ "texts": [
+  "",
+  "Open",
+  "",
+  "",
+  "Project",
+  "Back",
+  "Play",
+  "",
+  "/..",
+  "/Beta",
+  "Do you want to save",
+  "the current project?"
+ ]
+}

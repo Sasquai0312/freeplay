@@ -1,0 +1,1376 @@
+{
+ "listing": [
+  "probe.wav",
+  "aa_short.wav",
+  "bb_long.wav",
+  "cc_new.wav"
+ ],
+ "payloads": {
+  "aa_short.wav": {
+   "frames": 800,
+   "sha256": "a0aa500fae18361e762b7ec42f670a9497c0be899b6e0742976f37535fda3f78",
+   "nbytes": 1600
+  },
+  "bb_long.wav": {
+   "frames": 1500,
+   "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e",
+   "nbytes": 3000
+  },
+  "cc_new.wav": {
+   "frames": 400,
+   "sha256": "5b5c82e1e448f04f1fa9692533a470a6e09dbb9c8d9a7a2922533298738d92a6",
+   "nbytes": 800
+  }
+ },
+ "scenarios": [
+  {
+   "id": "PL1",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804d9bc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    }
+   ],
+   "writes": {
+    "cpu": [
+     {
+      "pc": "0x60150a52",
+      "size": 1,
+      "n": 952,
+      "ctx": 0,
+      "lo": "0x804d900c",
+      "hi": "0x804d9bc4"
+     }
+    ],
+    "host": [
+     {
+      "addr": "0x804d91e0",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804d93e0",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804d95e0",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804d97e0",
+      "n": 512,
+      "count": 1
+     }
+    ],
+    "calls": [],
+    "host_span": [
+     "0x804d91e0",
+     "0x804d99e0"
+    ]
+   },
+   "extra": {
+    "index": 1,
+    "browser": [
+     "probe.wav",
+     "/..",
+     "aa_short.wav",
+     "bb_long.wav",
+     "cc_new.wav",
+     "probe.wav",
+     "/..",
+     "aa_short.wav",
+     "bb_long.wav",
+     "cc_new.wav",
+     "probe.wav",
+     "Memory 0%"
+    ],
+    "after": [
+     "Perform",
+     "120 BPM",
+     "Tempo",
+     "-",
+     "Track Swing",
+     "",
+     "Pattern 1",
+     "Live Rec"
+    ]
+   }
+  },
+  {
+   "id": "PL2",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804da204",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "cc_new",
+      "frames": 400,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "cc_new",
+      "frames": 400,
+      "chans": [
+       "0x804d9ee4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "cc_new",
+     "ptr": "0x804d9bc4",
+     "nbytes": 800,
+     "sha256": "5b5c82e1e448f04f1fa9692533a470a6e09dbb9c8d9a7a2922533298738d92a6"
+    },
+    {
+     "slot": 2,
+     "name": "cc_new",
+     "ptr": "0x804d9ee4",
+     "nbytes": 800,
+     "sha256": "5b5c82e1e448f04f1fa9692533a470a6e09dbb9c8d9a7a2922533298738d92a6"
+    }
+   ],
+   "writes": {
+    "cpu": [
+     {
+      "pc": "0x60150a52",
+      "size": 1,
+      "n": 1600,
+      "ctx": 0,
+      "lo": "0x804d9bc4",
+      "hi": "0x804da204"
+     }
+    ],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "index": 2,
+    "browser": [
+     "probe.wav",
+     "/..",
+     "aa_short.wav",
+     "bb_long.wav",
+     "cc_new.wav",
+     "probe.wav",
+     "/..",
+     "aa_short.wav",
+     "bb_long.wav",
+     "cc_new.wav",
+     "probe.wav",
+     "Memory 0%"
+    ],
+    "after": [
+     "Perform",
+     "120 BPM",
+     "Tempo",
+     "-",
+     "Track Swing",
+     "",
+     "Pattern 1",
+     "Live Rec"
+    ]
+   }
+  },
+  {
+   "id": "PL11",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804da204",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "cc_new",
+      "frames": 400,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "cc_new",
+      "frames": 400,
+      "chans": [
+       "0x804d9ee4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "cc_new",
+     "ptr": "0x804d9bc4",
+     "nbytes": 800,
+     "sha256": "5b5c82e1e448f04f1fa9692533a470a6e09dbb9c8d9a7a2922533298738d92a6"
+    },
+    {
+     "slot": 2,
+     "name": "cc_new",
+     "ptr": "0x804d9ee4",
+     "nbytes": 800,
+     "sha256": "5b5c82e1e448f04f1fa9692533a470a6e09dbb9c8d9a7a2922533298738d92a6"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "audio_blocks": 316,
+    "voice_copies": [
+     {
+      "addr": "0x200402cc",
+      "ptr": "0x804d900c"
+     },
+     {
+      "addr": "0x200403d8",
+      "ptr": "0x804d900c"
+     },
+     {
+      "addr": "0x20045420",
+      "ptr": "0x804d900c"
+     },
+     {
+      "addr": "0x200454e8",
+      "ptr": "0x804d9bc4"
+     },
+     {
+      "addr": "0x20045f08",
+      "ptr": "0x804d9ee4"
+     },
+     {
+      "addr": "0x200466c8",
+      "ptr": "0x804d9ee4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "PL3",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804d9bc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "before": [
+     [
+      0,
+      "bb_long",
+      1500,
+      [
+       "0x804d900c"
+      ]
+     ],
+     [
+      1,
+      "cc_new",
+      400,
+      [
+       "0x804d9bc4"
+      ]
+     ],
+     [
+      2,
+      "cc_new",
+      400,
+      [
+       "0x804d9ee4"
+      ]
+     ]
+    ],
+    "after": [
+     [
+      0,
+      "bb_long",
+      1500,
+      [
+       "0x804d900c"
+      ]
+     ]
+    ],
+    "texts": [
+     "Deleting samples",
+     "",
+     "Project",
+     "Live Rec",
+     "Play",
+     "Perform",
+     "120 BPM",
+     "Tempo",
+     "-",
+     "Track Swing",
+     "",
+     "Pattern 1"
+    ]
+   }
+  },
+  {
+   "id": "PL4",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804dabc4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "probe",
+     "ptr": "0x804d9bc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    },
+    {
+     "slot": 2,
+     "name": "probe",
+     "ptr": "0x804dabc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    }
+   ],
+   "writes": {
+    "cpu": [
+     {
+      "pc": "0x60150a52",
+      "size": 1,
+      "n": 1024,
+      "ctx": 0,
+      "lo": "0x804d9bc4",
+      "hi": "0x804dbbc4"
+     }
+    ],
+    "host": [
+     {
+      "addr": "0x804d9d98",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804d9f98",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804da198",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804da398",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804da598",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804da798",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804da998",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804dad98",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804daf98",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804db198",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804db398",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804db598",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804db798",
+      "n": 512,
+      "count": 1
+     },
+     {
+      "addr": "0x804db998",
+      "n": 512,
+      "count": 1
+     }
+    ],
+    "calls": [],
+    "host_span": [
+     "0x804d9d98",
+     "0x804dbb98"
+    ]
+   },
+   "extra": {
+    "index": 3,
+    "browser": [
+     "probe.wav",
+     "/..",
+     "aa_short.wav",
+     "bb_long.wav",
+     "cc_new.wav",
+     "probe.wav",
+     "/..",
+     "aa_short.wav",
+     "bb_long.wav",
+     "cc_new.wav",
+     "probe.wav",
+     "Memory 0%"
+    ],
+    "after": [
+     "Perform",
+     "120 BPM",
+     "Tempo",
+     "-",
+     "Track Swing",
+     "",
+     "Pattern 1",
+     "Live Rec"
+    ]
+   }
+  },
+  {
+   "id": "PL5",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804dabc4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "probe",
+     "ptr": "0x804d9bc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    },
+    {
+     "slot": 2,
+     "name": "probe",
+     "ptr": "0x804dabc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "note": "comparison row; no new UI",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ]
+   }
+  },
+  {
+   "id": "PL6",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804dabc4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "probe",
+     "ptr": "0x804d9bc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    },
+    {
+     "slot": 2,
+     "name": "probe",
+     "ptr": "0x804dabc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "tiles": [],
+    "texts": [
+     "",
+     "Open Project",
+     "",
+     "Save Project",
+     "",
+     "Save Project As",
+     "",
+     "Export",
+     "",
+     "Open",
+     "",
+     "",
+     "Project",
+     "Back",
+     "Play",
+     "",
+     "/..",
+     "/Beta",
+     "Do you want to save",
+     "the current project?"
+    ],
+    "choice": null,
+    "after_choice": [
+     "",
+     "Save Project As",
+     "",
+     "Export",
+     "",
+     "Open",
+     "",
+     "",
+     "Project",
+     "Back",
+     "Play",
+     "",
+     "/..",
+     "/Beta",
+     "Do you want to save",
+     "the current project?"
+    ],
+    "tiles_after": [],
+    "status": "dialog still up"
+   }
+  },
+  {
+   "id": "PL7",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804dabc4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "probe",
+     "ptr": "0x804d9bc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    },
+    {
+     "slot": 2,
+     "name": "probe",
+     "ptr": "0x804dabc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "project": "Project",
+    "last": "dialog still up"
+   }
+  },
+  {
+   "id": "PL8",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804dabc4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "probe",
+     "ptr": "0x804d9bc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    },
+    {
+     "slot": 2,
+     "name": "probe",
+     "ptr": "0x804dabc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "project": "Project",
+    "rows": [
+     [
+      0,
+      "bb_long",
+      1500,
+      [
+       "0x804d900c"
+      ]
+     ],
+     [
+      1,
+      "probe",
+      2048,
+      [
+       "0x804d9bc4"
+      ]
+     ],
+     [
+      2,
+      "probe",
+      2048,
+      [
+       "0x804dabc4"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "PL9",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804dabc4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "probe",
+     "ptr": "0x804d9bc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    },
+    {
+     "slot": 2,
+     "name": "probe",
+     "ptr": "0x804dabc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "meta": {
+     "cursor": "0x81ffee80",
+     "remaining": "0x1180",
+     "consistent": true
+    }
+   }
+  },
+  {
+   "id": "PL10",
+   "error": null,
+   "meta0": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "meta1": {
+    "cursor": "0x81ffee80",
+    "remaining": "0x1180",
+    "consistent": true
+   },
+   "pool": {
+    "project": "Project",
+    "pool": "0x2001b12c",
+    "words": [
+     "0x60078240",
+     "0x804d52b4",
+     "0x804d8ab4",
+     "0x804d900c",
+     "0xd92f3a",
+     "0x804dbbc4",
+     "0x804d02b4",
+     "0x5000",
+     "0x20004d1c",
+     "0x20004d1c",
+     "0x804c72b4",
+     "0x20004c64"
+    ],
+    "rows": [
+     {
+      "slot": 0,
+      "name": "bb_long",
+      "frames": 1500,
+      "chans": [
+       "0x804d900c"
+      ],
+      "entry": "0x804d52b4"
+     },
+     {
+      "slot": 1,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804d9bc4"
+      ],
+      "entry": "0x804d52ec"
+     },
+     {
+      "slot": 2,
+      "name": "probe",
+      "frames": 2048,
+      "chans": [
+       "0x804dabc4"
+      ],
+      "entry": "0x804d5324"
+     }
+    ]
+   },
+   "hashes": [
+    {
+     "slot": 0,
+     "name": "bb_long",
+     "ptr": "0x804d900c",
+     "nbytes": 3000,
+     "sha256": "2f6e1596bd5ded49dbadd6a3744f8f5be82eea660e2c09edeab51c06a369557e"
+    },
+    {
+     "slot": 1,
+     "name": "probe",
+     "ptr": "0x804d9bc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    },
+    {
+     "slot": 2,
+     "name": "probe",
+     "ptr": "0x804dabc4",
+     "nbytes": 4096,
+     "sha256": "23ab465ea251756cf54279da7002ad0f35e84cb8ff1531bb4211b48e20061445"
+    }
+   ],
+   "writes": {
+    "cpu": [],
+    "host": [],
+    "calls": [],
+    "host_span": null
+   },
+   "extra": {
+    "tiles": [],
+    "texts": [
+     "",
+     "Project",
+     "Back",
+     "Play",
+     "Save",
+     "/Firmware",
+     "/Patches",
+     "/Projects",
+     "/Sample Packs",
+     "/Samples",
+     "Do you want to save",
+     "the current project?"
+    ],
+    "project": "Project"
+   }
+  }
+ ],
+ "elapsed_s": null
+}
