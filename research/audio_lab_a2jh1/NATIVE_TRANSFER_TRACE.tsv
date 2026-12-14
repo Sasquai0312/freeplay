@@ -1,0 +1,27 @@
+scenario	execution_class	return_value	phase	phase_name	steps	sensitivity	bpm_x10	occupied_steps	operator_new_sizes	operator_delete_sizes	fclose_injections	result
+HJ1	controlled_native_invocation	2	2	GA_DONE	64	55	1200	2:127 4:126 6:126 8:126 10:126 12:126 14:126	592,592	592,592	0	snapshot published
+HJ2	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	missing file, no snapshot
+HJ3	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	truncated file, no snapshot
+HJ4	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	trailing byte, no snapshot
+HJ5	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	bad magic, no snapshot
+HJ6	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	version 2, no snapshot
+HJ7	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	phrase length 0, no snapshot
+HJ8	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	velocity 200, no snapshot
+HJ9	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	bad checksum, no snapshot
+HJ10	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	checksum recomputed over steps 0, no snapshot
+HJ11	controlled_injection	6	6	GA_CANCELLED	0	0	0		592	592	0	disk_read forced to result 4, no snapshot
+HJ12	controlled_injection	6	6	GA_CANCELLED	0	0	0		592	592	1	second f_close forced to 9, no snapshot
+HJ13	synthetic	0										heap_fits(0x10000000) returned 0; malloc-null path not forced
+HJ14	unsupported											operator new failure not injected; NOT_TESTED
+HJ15	controlled_native_invocation	2	2	GA_DONE	64	55	1200	2:127 4:126 6:126 8:126 10:126 12:126 14:126	592,140,204,920,592,1948,592	592,592,592	0	second valid load published
+HJ16	controlled_native_invocation	6	6	GA_CANCELLED	0	0	0		592	592	0	bad magic after a valid snapshot, prior grid cleared
+HJ17	controlled_native_invocation	2	2	GA_DONE	64	55	1200	2:127 4:126 6:126 8:126 10:126 12:126 14:126	592	592	0	reload after failures published the same grid
+HJ18	controlled_native_invocation							root 60 velocity 127, then root 67 velocity 100, same steps				event helper executed
+HJ19_steps	controlled_native_invocation	4	4	GA_ERR_CHANGED	0	0	0		592	592	0	file steps 64 against request 16, no snapshot
+HJ19_tempo	controlled_native_invocation	4	4	GA_ERR_CHANGED	0	0	0		592	592	0	file tempo 1200 against request 900, no snapshot
+HJ19_sens	controlled_native_invocation	4	4	GA_ERR_CHANGED	0	0	0		592	592	0	file sensitivity 55 against request 15, no snapshot
+HJ20	controlled_native_invocation		6	GA_CANCELLED	0	0	0	velocity sum 0				explicit retire cleared the snapshot
+HJ21	source_inspection											destination hash check remains in preflight; execution NOT_TESTED
+HJ22	source_inspection											recovery still returns GEN_MIDI_ERR_RESTORE; execution NOT_TESTED
+HJ23	unsupported											no project-transition run; NOT_TESTED
+HJ24	unsupported											native Apply not driven; NOT_TESTED
