@@ -1,0 +1,18 @@
+component	class	h0_section_bytes	h1_section_bytes	disposition	evidence
+genesis_audio_step PCM loop and inlined engine	analysis-only	808	14	Retired inside the measurement body. The 14-byte stub refuses GA_RUN. The rhythm translation unit was omitted from the link. alr_init and alr_process are absent from the H1 map.	section delta and missing symbols
+genesis_audio_begin pool bind and alr_init	analysis-only	440	8	Retired inside the measurement body. Begin stores GA_ERR_READ and does not call cfw_sample_get.	H0 reloc 0x6019a876 calls cfw_sample_get. That call site is absent on H1.
+same_source	acquisition identity	66	0	Section removed.	H1 map
+genesis_audio_cancel	cancellation of a running analysis	16	12	The phase store stays. There is no engine cancel because the engine is absent.	section
+genesis_audio_get and genesis_heap_fits	session allocation	156	152	Kept. The requested size changes from 0x4E8 (1256) to 0x54 (84) because the struct dropped the engine state and the 1024-byte buffer.	disassembly of get
+genesis_audio_source_matches	binding	24	24	Kept as a magic check. The pointer compare left with same_source.	section
+generate_audio	shared preview	396	308	Kept. It still calls cfw_sample_get (H1 reloc 0x6019c038) and gen_buf_push. The 88-byte drop is the inlined pointer-identity check leaving.	map relocs
+do_generate	shared generation for all labs	5392	5392	Kept. Size unchanged.	section
+hash_dest	destination safety	128	128	Kept.	section
+do_apply	native Apply	1092	1104	Kept. Twelve bytes of layout churn. The destination and recovery checks were not edited.	section
+audio_retire_done	snapshot lifecycle	32	28	Kept.	section
+cfw_sample_get thunk	pool lookup	10, below the cave	10	The thunk stays. Begin and same_source no longer call it. generate_audio and the sample-name display still do.	map
+al_rhythm.c	rhythm engine	inlined into begin and step	omitted from target.json	Not linked on H1, H2, or H3.	apply_candidate.py
+streaming buf[1024]	analysis workspace	inside the 1256-byte session	absent from the 84-byte session	Retired from the session struct.	malloc immediate
+ch0 and ch1	native PCM pointers	inside the session	absent	Not part of the measurement struct and not part of the record layout.	genesis_audio.h
+root, gate, vmin, vmax	shared musical controls	inside genesis_ui	unchanged source	Kept. The host preview applies them to a restored grid.	HOST_SNAPSHOT_FEASIBILITY.md
+other six labs	shared Genesis	inside do_generate	unchanged size	Kept. No lab branch was deleted.	do_generate 5392
