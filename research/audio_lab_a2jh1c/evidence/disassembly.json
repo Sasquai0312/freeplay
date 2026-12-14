@@ -1,0 +1,156 @@
+{
+  "disassembly": [
+    {
+      "title": "fw_file_open",
+      "lines": [
+        "600aa8d0 push {r4, r5, r6, lr}",
+        "600aa8d2 sub sp, #8",
+        "600aa8d4 mov r5, r1",
+        "600aa8d6 mov r4, r0",
+        "600aa8d8 str r2, [sp, #4]",
+        "600aa8da bl #0x600aa894",
+        "600aa8de mov.w r0, #0x250",
+        "600aa8e2 bl #0x600aab64",
+        "600aa8e6 ldr r2, [sp, #4]",
+        "600aa8e8 mov r1, r5",
+        "600aa8ea strd r0, r5, [r4, #0x68]",
+        "600aa8ee bl #0x600be558",
+        "600aa8f2 cbnz r0, #0x600aa8fa",
+        "600aa8f4 movs r0, #1",
+        "600aa8f6 add sp, #8",
+        "600aa8f8 pop {r4, r5, r6, pc}",
+        "600aa8fa mov r6, r0",
+        "600aa8fc mov r3, r5",
+        "600aa8fe ldr r2, [pc, #0x1c]",
+        "600aa900 movs r1, #0x65",
+        "600aa902 mov r0, r4",
+        "600aa904 bl #0x601517e0",
+        "600aa908 mov r0, r4",
+        "600aa90a uxth r1, r6",
+        "600aa90c bl #0x600aa68c",
+        "600aa910 mov r0, r4",
+        "600aa912 bl #0x600aa894",
+        "600aa916 movs r0, #0",
+        "600aa918 add sp, #8",
+        "600aa91a pop {r4, r5, r6, pc}",
+        "600aa91c lsls r4, r5, #0xf",
+        "600aa91e str r3, [r0]"
+      ]
+    },
+    {
+      "title": "fw_file_close",
+      "lines": [
+        "600aa894 push {r3, r4, r5, lr}",
+        "600aa896 mov r4, r0",
+        "600aa898 ldr r0, [r0, #0x68]",
+        "600aa89a bl #0x600bef04",
+        "600aa89e mov r5, r0",
+        "600aa8a0 ldr r3, [r4, #0x68]",
+        "600aa8a2 cbz r3, #0x600aa8b2",
+        "600aa8a4 mov r0, r3",
+        "600aa8a6 mov.w r1, #0x250",
+        "600aa8aa bl #0x601546d8",
+        "600aa8ae movs r3, #0",
+        "600aa8b0 str r3, [r4, #0x68]",
+        "600aa8b2 cmp r5, #9",
+        "600aa8b4 beq #0x600aa8bc",
+        "600aa8b6 cbnz r5, #0x600aa8c0",
+        "600aa8b8 movs r0, #1",
+        "600aa8ba pop {r3, r4, r5, pc}",
+        "600aa8bc movs r0, #0",
+        "600aa8be pop {r3, r4, r5, pc}",
+        "600aa8c0 uxth r1, r5",
+        "600aa8c2 ldr r0, [pc, #8]",
+        "600aa8c4 bl #0x600aa68c",
+        "600aa8c8 movs r0, #0",
+        "600aa8ca pop {r3, r4, r5, pc}",
+        "600aa8cc lsls r4, r3, #0xf",
+        "600aa8ce str r3, [r0]",
+        "600aa8d0 push {r4, r5, r6, lr}",
+        "600aa8d2 sub sp, #8"
+      ]
+    },
+    {
+      "title": "fw_file_read",
+      "lines": [
+        "600aa920 push {r4, r5, lr}",
+        "600aa922 sub sp, #0xc",
+        "600aa924 movs r5, #0",
+        "600aa926 mov r4, r0",
+        "600aa928 ldr r0, [r0, #0x68]",
+        "600aa92a add r3, sp, #4",
+        "600aa92c str r5, [sp, #4]",
+        "600aa92e bl #0x600be90c",
+        "600aa932 cbnz r0, #0x600aa93a",
+        "600aa934 ldr r0, [sp, #4]",
+        "600aa936 add sp, #0xc",
+        "600aa938 pop {r4, r5, pc}",
+        "600aa93a mov r5, r0",
+        "600aa93c ldr r3, [r4, #0x6c]",
+        "600aa93e ldr r2, [pc, #0x18]",
+        "600aa940 movs r1, #0x65",
+        "600aa942 mov r0, r4"
+      ]
+    },
+    {
+      "title": "operator_new",
+      "lines": [
+        "600ad664 push {r4, r5, r6, r7, lr}",
+        "600ad666 mov r1, r0",
+        "600ad668 sub sp, #0xc",
+        "600ad66a movs r0, #0",
+        "600ad66c bl #0x60150bf4",
+        "600ad670 cbz r0, #0x600ad676",
+        "600ad672 add sp, #0xc",
+        "600ad674 pop {r4, r5, r6, r7, pc}",
+        "600ad676 ldr r3, [pc, #0x2c]",
+        "600ad678 ldrb r3, [r3]",
+        "600ad67a cmp r3, #0",
+        "600ad67c beq #0x600ad672",
+        "600ad67e mov r4, r0",
+        "600ad680 ldr r5, [pc, #0x24]",
+        "600ad682 ldr r7, [pc, #0x28]",
+        "600ad684 mov r6, r0",
+        "600ad686 mov r1, r4",
+        "600ad688 adds r4, #1",
+        "600ad68a movs r3, #0",
+        "600ad68c mov r2, r7",
+        "600ad68e ldr r0, [r5]",
+        "600ad690 str r6, [sp]",
+        "600ad692 bl #0x600ac580",
+        "600ad696 cmp r4, #0xa0",
+        "600ad698 bne #0x600ad686",
+        "600ad69a ldr r0, [r5]",
+        "600ad69c bl #0x600ac544",
+        "600ad6a0 b #0x600ad6a0",
+        "600ad6a2 nop "
+      ]
+    },
+    {
+      "title": "flag_init",
+      "lines": [
+        "600ad7f0 lsls r4, r4, #3",
+        "600ad7f2 bl #0x600aaa4c",
+        "600ad7f6 mov.w r2, #1",
+        "600ad7fa ldr r3, [pc, #0xe0]",
+        "600ad7fc strb r2, [r3]",
+        "600ad7fe bl #0x600c83dc",
+        "600ad802 ldr r3, [r4]"
+      ]
+    },
+    {
+      "title": "after_160",
+      "lines": [
+        "600ac544 adds r0, #4",
+        "600ac546 b.w #0x600afdf0",
+        "600ac54a nop "
+      ]
+    },
+    {
+      "title": "sized_delete",
+      "lines": [
+        "601546d8 b.w #0x600aab6c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "class": "actual UI Generate, injected fw_malloc_r null for 592 bytes",
+  "generate_before": "generate_before_injection",
+  "matching_generate_opens": [],
+  "preview_before_tempo": {
+    "track": 8,
+    "step0": 0,
+    "length": 64,
+    "seed": 42,
+    "event_count": 7,
+    "generator": 8,
+    "valid": 1,
+    "policy": 0
+  },
+  "preview_after_tempo_before_click": {
+    "track": 8,
+    "step0": 0,
+    "length": 64,
+    "seed": 42,
+    "event_count": 7,
+    "generator": 8,
+    "valid": 1,
+    "policy": 0
+  },
+  "preview_after": {
+    "track": 8,
+    "step0": 0,
+    "length": 64,
+    "seed": 42,
+    "event_count": 7,
+    "generator": 8,
+    "valid": 1,
+    "policy": 0
+  },
+  "audio_after": {
+    "ptr": 537159240,
+    "phase": 6,
+    "phase_name": "CANCELLED",
+    "steps": 0,
+    "sens": 0,
+    "bpm_x10": 0,
+    "vel": []
+  },
+  "view_after": {
+    "wmode": 7,
+    "st": 1,
+    "lab": 7,
+    "len": 64,
+    "dens": 55,
+    "gate": 50,
+    "root": 60,
+    "vmin": 1,
+    "vmax": 127,
+    "asrc": 0,
+    "nev": 7,
+    "applied": 0,
+    "recovery": 0,
+    "prev_valid": 1,
+    "confirm": 0,
+    "prev_count": 0,
+    "track": 8,
+    "dest_hash": 882377695,
+    "pattern_id": 0,
+    "native_len": 64
+  },
+  "malloc_skipped": [
+    [
+      "0x250",
+      "0x600ad670"
+    ]
+  ],
+  "opens_this_click": [
+    "0x6019a90a"
+  ],
+  "closes_this_click": [
+    "0x600aa8de"
+  ],
+  "frees_this_click": [],
+  "open_continued": 0,
+  "spin": {
+    "n": 1,
+    "pc": "0x600ad6a0",
+    "ms": 65614
+  },
+  "pc": "0x600ad6a0",
+  "stopped": "observation stop at branch-to-self",
+  "run_error": "observation stop at branch-to-self",
+  "fil_free_592_this_click": false
+}
