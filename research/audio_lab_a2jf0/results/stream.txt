@@ -1,0 +1,32 @@
+alr_state_bytes 80
+alr_event_bytes 12
+PASS buffer
+PASS full pass emits the clicks
+full_events 4 first_onset 3969 vel 127
+PASS mono chunk 1 matches full
+PASS mono chunk 32 matches full
+PASS mono chunk 255 matches full
+PASS mono chunk 256 matches full
+PASS mono chunk 257 matches full
+PASS mono chunk 441 matches full
+PASS mono chunk 1024 matches full
+PASS mono chunk 4096 matches full
+PASS mono chunk 44100 matches full
+PASS stereo full pass
+PASS stereo chunk 1 matches full
+PASS stereo chunk 32 matches full
+PASS stereo chunk 255 matches full
+PASS stereo chunk 256 matches full
+PASS step velocities match at 256-frame chunks
+PASS repeat is deterministic
+PASS zero event capacity does not publish
+PASS cancel publishes nothing
+PASS plain pcm16 accepted
+PASS stereo with a leading chunk accepted
+PASS float rejected
+PASS 24-bit rejected
+PASS 8-bit rejected
+PASS truncated data rejected
+PASS odd data length rejected
+PASS six channels rejected
+failures 0
