@@ -1,0 +1,27 @@
+id	class	heap_inspection	request	opens	fil_alloc	fil_free	phase	preview_valid	nev	dest_hash	confirm	recovery	status	native_pattern
+HD1	actual UI, live heap	fits(592)=1, largest chunk 54108	592	1	1	1	DONE	1	7	882377695	0	0	Bottom: Apply	unchanged, 0 steps
+HD2	direct call, synthetic chunk	one 16-byte chunk, fits(592)=0	592	0	0	0	not a UI click	n/a	n/a	n/a	n/a	n/a	function returned 0	heap head restored
+HD3	actual UI, injected fits(592)=0	injected, not exhaustion	592	0	0	0	CANCELLED	0	0	0	0	0	No record	unchanged, 0 steps
+HD4	actual UI, injected refusal while confirm was 1	injected	592	0	0	0	CANCELLED	0	0	0	0	0	No record	occupied step 2 note 40 unchanged
+HD4_apply	actual UI Apply after HD4	none	592	0	0	0	CANCELLED	0	0	0	0	0	No record	same occupied step
+HD5	actual UI, recovery already 1, injection armed	592 check not reached	592	0	0	0	DONE	0	0	unchanged	0	1	Recovery required	7 steps unchanged
+HD6	direct call, odd free-list head	fits(592)=0, head restored	592	0	0	0	not a UI click	n/a	n/a	n/a	n/a	n/a	function returned 0	heap head restored
+HD7	actual UI after the injection was disarmed	fits(592)=1 live	592	1	1	1	DONE	1	7	882377695	0	0	Bottom: Apply	unchanged before Apply
+HD7_apply	actual UI Apply after HD7	none	592	0	0	0	DONE	0	0	882377695	0	0	Click: Generate	7 steps written
+HD8	actual UI, second injected refusal	injected	592	0	0	0	CANCELLED	0	0	0	0	0	No record	unchanged
+HD9	actual UI, matching snapshot	no new file inspection	592	0	0	0	DONE	1	7	882377695	0	0	Bottom: Apply	unchanged
+HD10	actual UI, missing file, live preflight	fits(592)=1	592	1	1	1	CANCELLED	0	0	0	0	0	No record	unchanged
+HD11	actual UI, injected read failure after live preflight	fits(592)=1	592	1	1	1	CANCELLED	0	0	0	0	0	No record	unchanged
+HD12	actual UI, injected close failure after live preflight	fits(592)=1	592	1	1	1	CANCELLED	0	0	0	0	0	No record	unchanged
+HD7b	actual UI reacquire after HD12, same emulator	fits(592)=1	592	1	1	1	DONE	1	7	942988375	0	0	Bottom: Apply	unchanged by the refusal
+regen	actual UI Shift+Click	snapshot reused	592	0	0	0	DONE	1	7	882377695	0	0	Bottom: Apply	unchanged
+root_67	actual UI	snapshot reused	592	0	0	0	DONE	1	7	882377695	0	0	Bottom: Apply	notes 67, destination unchanged
+gate_80	actual UI	snapshot reused	592	0	0	0	DONE	1	7	882377695	0	0	Bottom: Apply	duration 384
+vmax_100	actual UI	snapshot reused	592	0	0	0	DONE	1	7	882377695	0	0	Bottom: Apply	velocity 100
+mismatch	actual UI phrase knob 32 then Generate	fits(592)=1	592	1	1	1	ERR_CHANGED	0	0	0	0	0	Record mismatch	unchanged
+stale_apply	actual UI, step mutated after preview	none	592	0	0	0	DONE	0	0	0	0	0	preview cleared, no step writes	0 steps
+apply_16	actual UI Apply	none	592	0	0	0	DONE	0	0	n/a	0	0	Click: Generate	7 steps written
+apply_32	actual UI Apply	none	592	0	0	0	DONE	0	0	n/a	0	0	Click: Generate	7 steps written
+fail4	actual UI Apply, diagnostic poke 4	none	592	0	0	0	DONE	1	7	unchanged	0	0	Bottom: Apply	end state matches the pre-apply pattern
+fail7	actual UI Apply, diagnostic poke 7	none	592	0	0	0	DONE	0	0	0	0	1	recovery set	7 steps left written
+reenter_generate	actual UI after Back left Genesis	fits(592)=1	592	1	1	1	DONE	1	7	n/a	0	0	Bottom: Apply	prior 7 steps still present
