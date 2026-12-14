@@ -1,0 +1,13 @@
+id	what_ran	ipsr	primask	fil_new	fits_592	file_open	audio_blocks	gpt_holder	note
+HE1	300 ms idle after the snapshot	0	0	0	0	0	0	0	main loop called the USB task stub 3971 times
+HE2	Genesis enter, leave, enter	0	0	0	0	0	0	0	menu construction allocated; all thread mode
+HE3	first Generate, session plus file	0	0	1	1	1	0	0	order fits(84), malloc(84), fits(592), new(592), malloc(592), free(592)
+HE4	same click as HE3	0	0	1	1	1	0	0	the FIL allocation is the new(592) inside that click
+HE5	Generate again, snapshot still matched	0	0	0	0	0	0	0	no inspection and no file open
+HE6	injected fits(592)=0	0	0	0	1	0	0	0	one injected inspection, no new and no open
+HE7	live preflight, then injected read failure	0	0	1	1	1	0	0	FIL allocated and freed; preview path is the H1D failure path
+HE8	leave Genesis, press Play, 400 ms	0	0	0	0	0	419	0	transport allocated in thread mode; no allocator LR in the audio callback
+HE9	Generate while the host audio tick was running	0	0	1	1	1	1076	0	screen was the Stop transport; the file open was still IPSR 0
+HE10	USB task entries across the run	0	0	0	0	0	0	0	323828 stub returns; vectors 128 and 129 were not raised
+HE11	file open during HE3, HE7, HE9, HE12	0	0	0	0	5	0	0	disk_read is the emulator card fill, not the storage IRQ
+HE12	two further acquisitions and one reused snapshot	0	0	2	2	2	583	0	each new acquire allocated one FIL and freed it

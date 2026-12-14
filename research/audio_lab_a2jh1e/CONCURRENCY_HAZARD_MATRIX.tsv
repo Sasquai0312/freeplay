@@ -1,0 +1,5 @@
+case	competing_context	native_path	preemption_established	excluded_by_existing_sync	emulator_can_represent	status
+A_inspection_torn	an exception that writes the free list	genesis_heap_fits, leaf, no lock	not observed; PRIMASK is clear so an IRQ can land mid-walk	no	no; IRQs are injected between chunks, not mid-leaf	hypothetical until vectors 116, 128, or 129 are pinned
+B_chunk_taken_after_check	same, between fits return and _malloc_r commit	0x6019a90c through 0x600aa894 and operator new	the instruction gap is established; a competing allocator is not	no	the gap can be shown by injection, which is not a stock interleaving	hypothetical; if it happens, operator new does not return
+C_malloc_reentered	an exception inside _malloc_r after the empty lock	0x60150bf4 split and unlink	not observed	no; the lock is bx lr	no; the entry hook returns before the body	hypothetical; a torn list is corruption, not a null return
+D_free_reentered	an exception inside _free_r	0x60150ab4, lock at 0x60150aca, coalesce at 0x60150aee	not observed	no	no	hypothetical; same unlocked metadata
