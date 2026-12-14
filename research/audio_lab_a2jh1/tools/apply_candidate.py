@@ -75,8 +75,14 @@ GENERATE_NEW = '''    if (a && a->phase == GA_DONE && !audio_binding_ok(g, a, ct
                 say(ctx, ph == GA_ERR_CHANGED ? "Record mismatch" : "No record", "");
             }
         }
-        if (!a || a->phase != GA_DONE)
+        if (!a || a->phase != GA_DONE) {
+            /* The snapshot was retired above. invalidate drops the preview,
+             * its event count, and the destination binding. State is already
+             * ST_ERR, so this does not return the UI to configuration. */
+            invalidate(g);
+            g->st = ST_ERR;
             return GEN_AUDIO_STARTED;
+        }
     }'''
 
 LOOP_OLD = '''    e.note = g->root;

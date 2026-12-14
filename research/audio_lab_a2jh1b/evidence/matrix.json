@@ -1,0 +1,10256 @@
+[
+  {
+    "name": "HB1_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB1_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB2_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB2_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB3_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB3_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB4_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB4_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB5_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB5_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB6_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB6_after_knob",
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB6_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB7_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB7_after_knob",
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB7_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB6F_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB6F_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB7F_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB7F_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB8_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB8_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB9_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB9_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB10_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB10_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB11_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB11_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "HB12_before",
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [],
+    "seed_ready": true
+  },
+  {
+    "name": "HB12_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": []
+  },
+  {
+    "name": "confirm_entered",
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 40,
+        "velocity": 20,
+        "duration": 10,
+        "chord": 0
+      }
+    ]
+  },
+  {
+    "name": "confirm_after",
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 40,
+        "velocity": 20,
+        "duration": 10,
+        "chord": 0
+      }
+    ]
+  },
+  {
+    "name": "recover_after_apply",
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 1,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1438602363,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "events": [],
+    "event_bytes_hex": "c00300003c7f0000f0000000800700003c7e0000f0000000400b00003c7e0000f0000000000f00003c7e0000f0000000c01200003c7e0000f0000000801600003c7e0000f0000000401a00003c7e0000f0000000",
+    "dest": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ]
+  },
+  {
+    "name": "open matrix",
+    "texts": [
+      "16",
+      "pat",
+      "0",
+      "Lab",
+      "Audio",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 16,
+      "dens": 70,
+      "gate": 100,
+      "root": 60,
+      "vmin": 64,
+      "vmax": 110,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 0
+    },
+    "audio": {
+      "ptr": 0
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 0,
+      "step0": 0,
+      "length": 0,
+      "seed": 0,
+      "event_count": 0,
+      "generator": 0,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "track_length": 64,
+    "tempo_after": 120.0
+  },
+  {
+    "name": "configure",
+    "texts": [
+      "True",
+      "True",
+      "True",
+      "True",
+      "True",
+      "True"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 0
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 0,
+      "step0": 0,
+      "length": 0,
+      "seed": 0,
+      "event_count": 0,
+      "generator": 0,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB1_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 0,
+      "step0": 0,
+      "length": 0,
+      "seed": 0,
+      "event_count": 0,
+      "generator": 0,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB1_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa916"
+      }
+    ],
+    "opens": 1,
+    "reads": 0,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB1_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB1_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB2_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB2_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB2_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB2_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB3_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB3_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB3_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB3_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB4_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB4_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a9d0"
+      }
+    ],
+    "opens": 1,
+    "reads": 1,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB4_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB4_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB5_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB5_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB5_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB5_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB6_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB6_generate",
+    "texts": [
+      "Record mismatch",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "32",
+      "pat",
+      "64",
+      "Phrase",
+      "32",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB6_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB6_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "32",
+      "pat",
+      "64",
+      "Phrase",
+      "32",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB7_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB7_generate",
+    "texts": [
+      "Record mismatch",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "15",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB7_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB7_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "15",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB6F_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB6F_generate",
+    "texts": [
+      "Record mismatch",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "32",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB6F_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB6F_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "32",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 32,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB7F_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB7F_generate",
+    "texts": [
+      "Record mismatch",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Phrase",
+      "64",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB7F_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB7F_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Phrase",
+      "64",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 15,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB8_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB8_generate",
+    "texts": [
+      "Record mismatch",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB8_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB8_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 4,
+      "phase_name": "ERR_CHANGED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB9_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB9_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a9d0"
+      }
+    ],
+    "opens": 1,
+    "reads": 1,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB9_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB9_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB10_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB10_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 1,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB10_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB10_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB11_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB11_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB11_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB11_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "HB12_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "HB12_generate",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB12_apply",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": []
+  },
+  {
+    "name": "HB12_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "confirm_seed",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "confirm_enter",
+    "texts": [
+      "Stale preview",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 40,
+        "velocity": 20,
+        "duration": 10,
+        "chord": 0
+      }
+    ],
+    "dest_after": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 40,
+        "velocity": 20,
+        "duration": 10,
+        "chord": 0
+      }
+    ]
+  },
+  {
+    "name": "confirm_then_missing",
+    "texts": [
+      "No record",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa916"
+      }
+    ],
+    "opens": 1,
+    "reads": 0,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "confirm_apply_after_fail",
+    "texts": [],
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 40,
+        "velocity": 20,
+        "duration": 10,
+        "chord": 0
+      }
+    ],
+    "dest_after": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 40,
+        "velocity": 20,
+        "duration": 10,
+        "chord": 0
+      }
+    ]
+  },
+  {
+    "name": "confirm_back",
+    "texts": [
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "sens": 0,
+      "bpm_x10": 0,
+      "vel": []
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null
+  },
+  {
+    "name": "recover_generate",
+    "texts": [
+      "Preview Audio",
+      "Genesis",
+      "MIDI ok",
+      "Preview",
+      "Audio",
+      "7",
+      "seed",
+      "42",
+      "trk",
+      "9",
+      "pat",
+      "64",
+      "pg",
+      "1",
+      "/",
+      "4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1438602363,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [
+      {
+        "index": 0,
+        "tick": 960,
+        "step": 2,
+        "note": 60,
+        "velocity": 127,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 1,
+        "tick": 1920,
+        "step": 4,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 2,
+        "tick": 2880,
+        "step": 6,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 3,
+        "tick": 3840,
+        "step": 8,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 4,
+        "tick": 4800,
+        "step": 10,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 5,
+        "tick": 5760,
+        "step": 12,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      },
+      {
+        "index": 6,
+        "tick": 6720,
+        "step": 14,
+        "note": 60,
+        "velocity": 126,
+        "channel": 0,
+        "duration": 240
+      }
+    ],
+    "file_ops": [
+      {
+        "op": "open",
+        "lr": "0x6019a90a"
+      },
+      {
+        "op": "close",
+        "lr": "0x600aa8de"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a91c"
+      },
+      {
+        "op": "read",
+        "lr": "0x6019a930"
+      },
+      {
+        "op": "close",
+        "lr": "0x6019a938"
+      }
+    ],
+    "opens": 1,
+    "reads": 2,
+    "closes": 2,
+    "sample_gets": 0,
+    "allocs": [
+      592
+    ],
+    "frees": [
+      592
+    ],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 1,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [],
+    "preview_before": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    }
+  },
+  {
+    "name": "recover_apply",
+    "texts": [
+      "Applied 7 t09",
+      "Genesis",
+      "MIDI ok",
+      "Audio",
+      "trk",
+      "9",
+      "len",
+      "64",
+      "pat",
+      "64",
+      "Sens",
+      "55",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 1,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1438602363,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "sens": 55,
+      "bpm_x10": 1200,
+      "vel": [
+        [
+          2,
+          127
+        ],
+        [
+          4,
+          126
+        ],
+        [
+          6,
+          126
+        ],
+        [
+          8,
+          126
+        ],
+        [
+          10,
+          126
+        ],
+        [
+          12,
+          126
+        ],
+        [
+          14,
+          126
+        ]
+      ]
+    },
+    "events": [],
+    "file_ops": [],
+    "opens": 0,
+    "reads": 0,
+    "closes": 0,
+    "sample_gets": 0,
+    "allocs": [],
+    "frees": [],
+    "fclose_fired": 0,
+    "malloc_skipped": [],
+    "preview": {
+      "track": 8,
+      "step0": 0,
+      "length": 64,
+      "seed": 42,
+      "event_count": 7,
+      "generator": 8,
+      "valid": 0,
+      "policy": 0
+    },
+    "stopped": null,
+    "dest_before": [],
+    "dest_after": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ]
+  }
+]
