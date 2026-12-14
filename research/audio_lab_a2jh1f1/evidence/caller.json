@@ -1,0 +1,144 @@
+{
+  "hits": [
+    {
+      "kind": "save-menu",
+      "lr": "0x60105434",
+      "r0": "0x2005fee0",
+      "r1": 537175768,
+      "r2": 1611547797,
+      "project": "Project",
+      "wmode": 0,
+      "st": 0,
+      "valid": 0,
+      "nev": 0,
+      "hash": 0,
+      "confirm": 0,
+      "recovery": 0,
+      "lit": 0,
+      "phase": "CANCELLED",
+      "audio": "0x20046648",
+      "texts": [
+        "Save Project As",
+        "",
+        "Export",
+        "",
+        "Delete Project",
+        ""
+      ],
+      "fields": {
+        "project_ptr": "0x2001cc08",
+        "name": "Project",
+        "parent": "/",
+        "dirty": 1
+      }
+    },
+    {
+      "kind": "built-path",
+      "path": "//Project/settings"
+    },
+    {
+      "kind": "path-test-result",
+      "lr": "0x600bd4ba",
+      "r0": "0x0",
+      "r1": 32,
+      "r2": 2147483648,
+      "project": "Project",
+      "wmode": 0,
+      "st": 0,
+      "valid": 0,
+      "nev": 0,
+      "hash": 0,
+      "confirm": 0,
+      "recovery": 0,
+      "lit": 0,
+      "phase": "CANCELLED",
+      "audio": "0x20046648",
+      "texts": [
+        "Save Project As",
+        "",
+        "Export",
+        "",
+        "Delete Project",
+        ""
+      ]
+    },
+    {
+      "kind": "dirty-existing-branch",
+      "lr": "0x600bd4ba",
+      "r0": "0x0",
+      "r1": 32,
+      "r2": 2147483648,
+      "project": "Project",
+      "wmode": 0,
+      "st": 0,
+      "valid": 0,
+      "nev": 0,
+      "hash": 0,
+      "confirm": 0,
+      "recovery": 0,
+      "lit": 0,
+      "phase": "CANCELLED",
+      "audio": "0x20046648",
+      "texts": [
+        "Save Project As",
+        "",
+        "Export",
+        "",
+        "Delete Project",
+        ""
+      ]
+    },
+    {
+      "kind": "saving-fn",
+      "lr": "0x600e6b84",
+      "r0": "0x2003c0f0",
+      "r1": 32,
+      "r2": 2147483648,
+      "project": "Project",
+      "wmode": 0,
+      "st": 0,
+      "valid": 0,
+      "nev": 0,
+      "hash": 0,
+      "confirm": 0,
+      "recovery": 0,
+      "lit": 0,
+      "phase": "CANCELLED",
+      "audio": "0x20046648",
+      "texts": [
+        "Save Project As",
+        "",
+        "Export",
+        "",
+        "Delete Project",
+        ""
+      ]
+    },
+    {
+      "kind": "project-init",
+      "lr": "0x60102b36",
+      "r0": "0x2001cc08",
+      "r1": 0,
+      "r2": 537175824,
+      "project": "Project",
+      "wmode": 0,
+      "st": 0,
+      "valid": 0,
+      "nev": 0,
+      "hash": 0,
+      "confirm": 0,
+      "recovery": 0,
+      "lit": 0,
+      "phase": "CANCELLED",
+      "audio": "0x20046648",
+      "texts": [
+        "Export",
+        "",
+        "Delete Project",
+        "",
+        "Saving project",
+        "Saving project"
+      ]
+    }
+  ]
+}
