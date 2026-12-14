@@ -1,0 +1,1734 @@
+{
+  "file_sha256": "a647078cd29501962b775d6b5c2a039358d24ab81b51d6db09a53e5774a5ef9d",
+  "file_len": 4140,
+  "rows": [
+    {
+      "kind": "scratch_alloc",
+      "ms": 23000,
+      "icount": 2300000000,
+      "size": 64,
+      "ptr": "0x20046658",
+      "stopped": null
+    },
+    {
+      "kind": "scratch_alloc",
+      "ms": 23000,
+      "icount": 2300000000,
+      "size": 128,
+      "ptr": "0x20048960",
+      "stopped": null
+    },
+    {
+      "kind": "scratch_alloc",
+      "ms": 23000,
+      "icount": 2300000000,
+      "size": 1232,
+      "ptr": "0x2004a818",
+      "stopped": null
+    },
+    {
+      "kind": "tick",
+      "ms": 23020,
+      "icount": 2302000000,
+      "native_ms": 20
+    },
+    {
+      "kind": "open",
+      "ms": 23021,
+      "icount": 2302100000,
+      "path": "/Samples/probe.wav",
+      "ret": 1,
+      "fil": "0x2004ced0",
+      "wrapper": "0x20048960",
+      "hdr_before_fil": "58020000fcffffff",
+      "fptr": [
+        4140,
+        0,
+        0,
+        0
+      ],
+      "ipsr": 0,
+      "ms_before": 23020,
+      "live_ms": 1,
+      "live_insns": 100000,
+      "new_allocs": [
+        {
+          "ms": 23020,
+          "size": 592,
+          "lr": 1611311334
+        }
+      ],
+      "new_frees": [],
+      "disks": 2,
+      "stopped": null,
+      "pc": "0x6010b8c6"
+    },
+    {
+      "kind": "FR2_header12",
+      "ms": 23052,
+      "icount": 2305200000,
+      "requested": 12,
+      "returned": 12,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        12,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x20000173",
+      "ms_before": 23021,
+      "icount_before": 2302100000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23052,
+      "gap_insns": 3100000,
+      "sha256": "e8af3c1add669fcd26f674c76530a0ac153b82e4706690e861f686236019b784",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23021,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8228,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23022,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611338010
+        },
+        {
+          "ms": 23022,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611338010
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR4_after_tick_32",
+      "ms": 23088,
+      "icount": 2308800000,
+      "requested": 32,
+      "returned": 32,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        44,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x80000173",
+      "ms_before": 23057,
+      "icount_before": 2305700000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23088,
+      "gap_insns": 3100000,
+      "sha256": "d91486733a927edf82284313e684fc4393ae82a16f7a14ae2e649902542323c6",
+      "guards_ok": true,
+      "disk_reads": [],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23058,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611315186
+        },
+        {
+          "ms": 23058,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611315186
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR3_512",
+      "ms": 23124,
+      "icount": 2312400000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        556,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x173",
+      "ms_before": 23093,
+      "icount_before": 2309300000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23124,
+      "gap_insns": 3100000,
+      "sha256": "61e199f2489590abd5a1aa3c56081301d079a6506fe5070e3da45588fb989737",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23093,
+          "pdrv": 2,
+          "buff": 536896192,
+          "sector": 32,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23093,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8229,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23094,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319694
+        },
+        {
+          "ms": 23094,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319694
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR5_512",
+      "ms": 23160,
+      "icount": 2316000000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        1068,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x40000173",
+      "ms_before": 23129,
+      "icount_before": 2312900000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23160,
+      "gap_insns": 3100000,
+      "sha256": "e69cc2ddb2344ecd4304172f3734e843490c872f879042437cd1b3174f94b5a1",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23129,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8230,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23130,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611304406
+        },
+        {
+          "ms": 23130,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611304406
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "scratch_alloc",
+      "ms": 23165,
+      "icount": 2316500000,
+      "size": 128,
+      "ptr": "0x200489e8",
+      "stopped": null
+    },
+    {
+      "kind": "scratch_alloc",
+      "ms": 23165,
+      "icount": 2316500000,
+      "size": 64,
+      "ptr": "0x20048a70",
+      "stopped": null
+    },
+    {
+      "kind": "scratch_alloc",
+      "ms": 23166,
+      "icount": 2316600000,
+      "size": 64,
+      "ptr": "0x20048b28",
+      "stopped": null
+    },
+    {
+      "kind": "other_file",
+      "ms": 23168,
+      "icount": 2316800000,
+      "open": 1,
+      "read": 16,
+      "close": 1,
+      "sample": "524946466406000057415645666d7420",
+      "probe_fil_still": "0x2004ced0"
+    },
+    {
+      "kind": "FR5_1024",
+      "ms": 23199,
+      "icount": 2319900000,
+      "requested": 1024,
+      "returned": 1024,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        2092,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x60000173",
+      "ms_before": 23168,
+      "icount_before": 2316800000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23199,
+      "gap_insns": 3100000,
+      "sha256": "792d7cbecab8ba45c46513800106b563e10a1ca0bce30399e030ddd0bf5dc8b4",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23168,
+          "pdrv": 2,
+          "buff": 536896192,
+          "sector": 32,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23168,
+          "pdrv": 2,
+          "buff": 537176572,
+          "sector": 8231,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23168,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8232,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23169,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319684
+        },
+        {
+          "ms": 23169,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319684
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR7_512_crossing",
+      "ms": 23235,
+      "icount": 2323500000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        2604,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x40000173",
+      "ms_before": 23204,
+      "icount_before": 2320400000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23235,
+      "gap_insns": 3100000,
+      "sha256": "3fb229a7d537a33e6bdff6bd69e288c7487b81480c32ad1c7e0f6a21eb3e1fb7",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23204,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8233,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23205,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611710874
+        },
+        {
+          "ms": 23205,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611710874
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR3_512b",
+      "ms": 23271,
+      "icount": 2327100000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        3116,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x40000173",
+      "ms_before": 23240,
+      "icount_before": 2324000000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23271,
+      "gap_insns": 3100000,
+      "sha256": "97412933a8dda70901f4f4ae23939cc1593b135b9423cf3f396c5727df181127",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23240,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8234,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23241,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611694196
+        },
+        {
+          "ms": 23241,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611694196
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR3_512c",
+      "ms": 23307,
+      "icount": 2330700000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        3628,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x80000173",
+      "ms_before": 23276,
+      "icount_before": 2327600000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23307,
+      "gap_insns": 3100000,
+      "sha256": "0f1c18455164a5091e9158e3f21505ecaf5e1d1c58bdcba15b090f58570ae2eb",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23276,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8235,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23277,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611722096
+        },
+        {
+          "ms": 23277,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611722096
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR3_512d",
+      "ms": 23343,
+      "icount": 2334300000,
+      "requested": 480,
+      "returned": 480,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        4108,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0xa0000173",
+      "ms_before": 23312,
+      "icount_before": 2331200000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23343,
+      "gap_insns": 3100000,
+      "sha256": "757ea7cda2180ff6577188802ac2cfa10cf0d458d9073a6772206925bb20e244",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23312,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8236,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23313,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611708604
+        },
+        {
+          "ms": 23313,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611708604
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR8_past_end",
+      "ms": 23379,
+      "icount": 2337900000,
+      "requested": 512,
+      "returned": 32,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        4140,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x40000173",
+      "ms_before": 23348,
+      "icount_before": 2334800000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23379,
+      "gap_insns": 3100000,
+      "sha256": "338e78bae221c9730aba43a031755afcd4bf42c5c12fc02153a1844354f54fa3",
+      "guards_ok": true,
+      "disk_reads": [],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23349,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611582892
+        },
+        {
+          "ms": 23349,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611582892
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR9_eof",
+      "ms": 23415,
+      "icount": 2341500000,
+      "requested": 64,
+      "returned": 0,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        4140,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x60000173",
+      "ms_before": 23384,
+      "icount_before": 2338400000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23415,
+      "gap_insns": 3100000,
+      "sha256": null,
+      "guards_ok": true,
+      "disk_reads": [],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23385,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611532886
+        },
+        {
+          "ms": 23385,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611532886
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "concat",
+      "ms": 23420,
+      "icount": 2342000000,
+      "nbytes": 4140,
+      "file_nbytes": 4140,
+      "match": true,
+      "sha256": "a647078cd29501962b775d6b5c2a039358d24ab81b51d6db09a53e5774a5ef9d"
+    },
+    {
+      "kind": "close",
+      "ms": 23421,
+      "icount": 2342100000,
+      "ret": 1,
+      "fil_before": "0x2004ced0",
+      "fil_after": "0x0",
+      "frees": [
+        {
+          "ms": 23420,
+          "ptr": 537186000,
+          "size": 592
+        }
+      ],
+      "allocs": [],
+      "stopped": null
+    },
+    {
+      "kind": "open",
+      "ms": 23422,
+      "icount": 2342200000,
+      "path": "/Samples/probe.wav",
+      "ret": 1,
+      "fil": "0x2004ced0",
+      "wrapper": "0x20048960",
+      "hdr_before_fil": "58020000fcffffff",
+      "fptr": [
+        4140,
+        0,
+        0,
+        0
+      ],
+      "ipsr": 0,
+      "ms_before": 23421,
+      "live_ms": 1,
+      "live_insns": 100000,
+      "new_allocs": [
+        {
+          "ms": 23421,
+          "size": 592,
+          "lr": 1611311334
+        }
+      ],
+      "new_frees": [],
+      "disks": 2,
+      "stopped": null,
+      "pc": "0x600c8554"
+    },
+    {
+      "kind": "FR12_1000",
+      "ms": 23453,
+      "icount": 2345300000,
+      "requested": 1000,
+      "returned": 1000,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        1000,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x80000173",
+      "ms_before": 23422,
+      "icount_before": 2342200000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23453,
+      "gap_insns": 3100000,
+      "sha256": "153cc31084b54f24afacc01155c7dd2a6525bd0860e1398af8ed19bdaa8c9942",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23422,
+          "pdrv": 2,
+          "buff": 537176104,
+          "sector": 8228,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23422,
+          "pdrv": 2,
+          "buff": 536896192,
+          "sector": 32,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23422,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8229,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23423,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611582882
+        },
+        {
+          "ms": 23423,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611582882
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR12_1000",
+      "ms": 23484,
+      "icount": 2348400000,
+      "requested": 1000,
+      "returned": 1000,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        2000,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x173",
+      "ms_before": 23453,
+      "icount_before": 2345300000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23484,
+      "gap_insns": 3100000,
+      "sha256": "0644be5721b2a763e91e14684a298fe47ba4a9f93579333ee33e29bda4cbceb8",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23453,
+          "pdrv": 2,
+          "buff": 537176128,
+          "sector": 8230,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23453,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8231,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23454,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611710792
+        },
+        {
+          "ms": 23454,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611710792
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR12_1000",
+      "ms": 23515,
+      "icount": 2351500000,
+      "requested": 1000,
+      "returned": 1000,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        3000,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x20000173",
+      "ms_before": 23484,
+      "icount_before": 2348400000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23515,
+      "gap_insns": 3100000,
+      "sha256": "cedb9697bced4f59841cea7093fa4ada43843d439156f4dd4ce8a6a8776930b3",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23484,
+          "pdrv": 2,
+          "buff": 537176152,
+          "sector": 8232,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23484,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8233,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23485,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611708614
+        },
+        {
+          "ms": 23485,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611708614
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR12_1000",
+      "ms": 23546,
+      "icount": 2354600000,
+      "requested": 1000,
+      "returned": 1000,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        4000,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x20000173",
+      "ms_before": 23515,
+      "icount_before": 2351500000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23546,
+      "gap_insns": 3100000,
+      "sha256": "7e7cb6dcc7d184f3dfbf7dc4bb4b7afffcf254385dacda8f6eb8982dad6b40e0",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23515,
+          "pdrv": 2,
+          "buff": 537176176,
+          "sector": 8234,
+          "count": 1,
+          "ipsr": 0
+        },
+        {
+          "ms": 23515,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8235,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23516,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611304416
+        },
+        {
+          "ms": 23516,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611304416
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR12_1000",
+      "ms": 23577,
+      "icount": 2357700000,
+      "requested": 1000,
+      "returned": 140,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        4140,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x40000173",
+      "ms_before": 23546,
+      "icount_before": 2354600000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23577,
+      "gap_insns": 3100000,
+      "sha256": "c0c15f04847f73fcfa7969f4784223fdd61397a15270e87d2dfec20fd1ed0ea3",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23546,
+          "pdrv": 2,
+          "buff": 537186080,
+          "sector": 8236,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23547,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319670
+        },
+        {
+          "ms": 23547,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319670
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR12_1000",
+      "ms": 23608,
+      "icount": 2360800000,
+      "requested": 1000,
+      "returned": 0,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        4140,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x80000173",
+      "ms_before": 23577,
+      "icount_before": 2357700000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23608,
+      "gap_insns": 3100000,
+      "sha256": null,
+      "guards_ok": true,
+      "disk_reads": [],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23578,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611338052
+        },
+        {
+          "ms": 23578,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611338052
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "FR12_eof",
+      "ms": 23608,
+      "icount": 2360800000,
+      "returned": 0
+    },
+    {
+      "kind": "FR12_concat",
+      "ms": 23608,
+      "icount": 2360800000,
+      "match": true,
+      "nbytes": 4140
+    },
+    {
+      "kind": "close",
+      "ms": 23609,
+      "icount": 2360900000,
+      "ret": 1,
+      "fil_before": "0x2004ced0",
+      "fil_after": "0x0",
+      "frees": [
+        {
+          "ms": 23608,
+          "ptr": 537186000,
+          "size": 592
+        }
+      ],
+      "allocs": [],
+      "stopped": null
+    },
+    {
+      "kind": "open",
+      "ms": 23610,
+      "icount": 2361000000,
+      "path": "/Samples/no-such.wav",
+      "ret": 0,
+      "fil": "0x0",
+      "wrapper": "0x20048960",
+      "hdr_before_fil": null,
+      "fptr": null,
+      "ipsr": 0,
+      "ms_before": 23609,
+      "live_ms": 1,
+      "live_insns": 100000,
+      "new_allocs": [
+        {
+          "ms": 23609,
+          "size": 592,
+          "lr": 1611311334
+        }
+      ],
+      "new_frees": [
+        {
+          "ms": 23609,
+          "ptr": 537186000,
+          "size": 592
+        }
+      ],
+      "disks": 2,
+      "stopped": null,
+      "pc": "0x6010817a"
+    },
+    {
+      "kind": "FR10_missing",
+      "ms": 23610,
+      "icount": 2361000000,
+      "ret": 0,
+      "fil_after": "0x0"
+    },
+    {
+      "kind": "open",
+      "ms": 23611,
+      "icount": 2361100000,
+      "path": "/Samples/probe.wav",
+      "ret": 1,
+      "fil": "0x2004ced0",
+      "wrapper": "0x20048960",
+      "hdr_before_fil": "58020000fcffffff",
+      "fptr": [
+        4140,
+        0,
+        0,
+        0
+      ],
+      "ipsr": 0,
+      "ms_before": 23610,
+      "live_ms": 1,
+      "live_insns": 100000,
+      "new_allocs": [
+        {
+          "ms": 23610,
+          "size": 592,
+          "lr": 1611311334
+        }
+      ],
+      "new_frees": [],
+      "disks": 2,
+      "stopped": null,
+      "pc": "0x60109888"
+    },
+    {
+      "kind": "FR13_0",
+      "ms": 23642,
+      "icount": 2364200000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        512,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x20000173",
+      "ms_before": 23611,
+      "icount_before": 2361100000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23642,
+      "gap_insns": 3100000,
+      "sha256": "63d1a096a39b15df53ca2c2c0390d5f4002e9f03cc53606198bbc7fc1d18f5cf",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23611,
+          "pdrv": 2,
+          "buff": 537176104,
+          "sector": 8228,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23612,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611708596
+        },
+        {
+          "ms": 23612,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611708596
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "close",
+      "ms": 23643,
+      "icount": 2364300000,
+      "ret": 1,
+      "fil_before": "0x2004ced0",
+      "fil_after": "0x0",
+      "frees": [
+        {
+          "ms": 23642,
+          "ptr": 537186000,
+          "size": 592
+        }
+      ],
+      "allocs": [],
+      "stopped": null
+    },
+    {
+      "kind": "open",
+      "ms": 23644,
+      "icount": 2364400000,
+      "path": "/Samples/probe.wav",
+      "ret": 1,
+      "fil": "0x2004ced0",
+      "wrapper": "0x20048960",
+      "hdr_before_fil": "58020000fcffffff",
+      "fptr": [
+        4140,
+        0,
+        0,
+        0
+      ],
+      "ipsr": 0,
+      "ms_before": 23643,
+      "live_ms": 1,
+      "live_insns": 100000,
+      "new_allocs": [
+        {
+          "ms": 23643,
+          "size": 592,
+          "lr": 1611311334
+        }
+      ],
+      "new_frees": [],
+      "disks": 2,
+      "stopped": null,
+      "pc": "0x600b1146"
+    },
+    {
+      "kind": "FR13_1",
+      "ms": 23675,
+      "icount": 2367500000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        512,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x173",
+      "ms_before": 23644,
+      "icount_before": 2364400000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23675,
+      "gap_insns": 3100000,
+      "sha256": "63d1a096a39b15df53ca2c2c0390d5f4002e9f03cc53606198bbc7fc1d18f5cf",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23644,
+          "pdrv": 2,
+          "buff": 537176104,
+          "sector": 8228,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23645,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319662
+        },
+        {
+          "ms": 23645,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319662
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "close",
+      "ms": 23676,
+      "icount": 2367600000,
+      "ret": 1,
+      "fil_before": "0x2004ced0",
+      "fil_after": "0x0",
+      "frees": [
+        {
+          "ms": 23675,
+          "ptr": 537186000,
+          "size": 592
+        }
+      ],
+      "allocs": [],
+      "stopped": null
+    },
+    {
+      "kind": "open",
+      "ms": 23677,
+      "icount": 2367700000,
+      "path": "/Samples/probe.wav",
+      "ret": 1,
+      "fil": "0x2004ced0",
+      "wrapper": "0x20048960",
+      "hdr_before_fil": "58020000fcffffff",
+      "fptr": [
+        4140,
+        0,
+        0,
+        0
+      ],
+      "ipsr": 0,
+      "ms_before": 23676,
+      "live_ms": 1,
+      "live_insns": 100000,
+      "new_allocs": [
+        {
+          "ms": 23676,
+          "size": 592,
+          "lr": 1611311334
+        }
+      ],
+      "new_frees": [],
+      "disks": 2,
+      "stopped": null,
+      "pc": "0x6010c148"
+    },
+    {
+      "kind": "FR13_2",
+      "ms": 23708,
+      "icount": 2370800000,
+      "requested": 512,
+      "returned": 512,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        4140,
+        0,
+        512,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x173",
+      "ms_before": 23677,
+      "icount_before": 2367700000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23708,
+      "gap_insns": 3100000,
+      "sha256": "63d1a096a39b15df53ca2c2c0390d5f4002e9f03cc53606198bbc7fc1d18f5cf",
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23677,
+          "pdrv": 2,
+          "buff": 537176104,
+          "sector": 8228,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23678,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319632
+        },
+        {
+          "ms": 23678,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611319632
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "close",
+      "ms": 23709,
+      "icount": 2370900000,
+      "ret": 1,
+      "fil_before": "0x2004ced0",
+      "fil_after": "0x0",
+      "frees": [
+        {
+          "ms": 23708,
+          "ptr": 537186000,
+          "size": 592
+        }
+      ],
+      "allocs": [],
+      "stopped": null
+    },
+    {
+      "kind": "FR13",
+      "ms": 23709,
+      "icount": 2370900000,
+      "cycles": [
+        {
+          "open": 1,
+          "n": 512,
+          "close": 1,
+          "head": "52494646",
+          "alloc_delta": 1,
+          "free_delta": 1
+        },
+        {
+          "open": 1,
+          "n": 512,
+          "close": 1,
+          "head": "52494646",
+          "alloc_delta": 1,
+          "free_delta": 1
+        },
+        {
+          "open": 1,
+          "n": 512,
+          "close": 1,
+          "head": "52494646",
+          "alloc_delta": 1,
+          "free_delta": 1
+        }
+      ]
+    },
+    {
+      "kind": "open",
+      "ms": 23710,
+      "icount": 2371000000,
+      "path": "/Samples/cc_new.wav",
+      "ret": 1,
+      "fil": "0x2004ced0",
+      "wrapper": "0x20048960",
+      "hdr_before_fil": "58020000fcffffff",
+      "fptr": [
+        844,
+        0,
+        0,
+        0
+      ],
+      "ipsr": 0,
+      "ms_before": 23709,
+      "live_ms": 1,
+      "live_insns": 100000,
+      "new_allocs": [
+        {
+          "ms": 23709,
+          "size": 592,
+          "lr": 1611311334
+        }
+      ],
+      "new_frees": [],
+      "disks": 2,
+      "stopped": null,
+      "pc": "0x600ac96a"
+    },
+    {
+      "kind": "FR14_injected",
+      "ms": 23741,
+      "icount": 2374100000,
+      "requested": 800,
+      "returned": -1,
+      "stopped": null,
+      "fil": "0x2004ced0",
+      "fptr": [
+        844,
+        0,
+        0,
+        0
+      ],
+      "ipsr": 0,
+      "cpsr": "0x60000173",
+      "ms_before": 23710,
+      "icount_before": 2371000000,
+      "read_live_ms": 1,
+      "read_live_insns": 100000,
+      "ms_after_gap": 23741,
+      "gap_insns": 3100000,
+      "sha256": null,
+      "guards_ok": true,
+      "disk_reads": [
+        {
+          "ms": 23710,
+          "pdrv": 2,
+          "buff": 537176104,
+          "sector": 21330,
+          "count": 1,
+          "ipsr": 0
+        }
+      ],
+      "alloc_during": 0,
+      "free_during": 0,
+      "late_writes": [
+        {
+          "ms": 23711,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611304414
+        },
+        {
+          "ms": 23711,
+          "addr": 537176104,
+          "n": 4,
+          "pc": 1611304414
+        }
+      ],
+      "cpu_writes_after": [],
+      "control_saw_host_write": true
+    },
+    {
+      "kind": "close",
+      "ms": 23742,
+      "icount": 2374200000,
+      "ret": 1,
+      "fil_before": "0x2004ced0",
+      "fil_after": "0x0",
+      "frees": [
+        {
+          "ms": 23741,
+          "ptr": 537186000,
+          "size": 592
+        }
+      ],
+      "allocs": [],
+      "stopped": null
+    },
+    {
+      "kind": "FR14",
+      "ms": 23742,
+      "icount": 2374200000,
+      "open": 1,
+      "returned": -1,
+      "inject_ran": 1,
+      "close": 1,
+      "fil_after": "0x0"
+    },
+    {
+      "kind": "close_cleared_wrapper",
+      "ms": 23743,
+      "icount": 2374300000,
+      "ret": 0,
+      "frees_extra": 8
+    }
+  ],
+  "allocs": [
+    {
+      "ms": 23000,
+      "size": 64,
+      "lr": 268304384,
+      "ptr": 537159256,
+      "hdr": "0000000048000000"
+    },
+    {
+      "ms": 23000,
+      "size": 128,
+      "lr": 268304384,
+      "ptr": 537168224,
+      "hdr": "88000000fcffffff"
+    },
+    {
+      "ms": 23000,
+      "size": 1232,
+      "lr": 268304384,
+      "ptr": 537176088,
+      "hdr": "01000000d8040000"
+    },
+    {
+      "ms": 23020,
+      "size": 592,
+      "lr": 1611311334
+    },
+    {
+      "ms": 23165,
+      "size": 128,
+      "lr": 268304384,
+      "ptr": 537168360,
+      "hdr": "88000000fcffffff"
+    },
+    {
+      "ms": 23165,
+      "size": 64,
+      "lr": 268304384,
+      "ptr": 537168496,
+      "hdr": "48000000fcffffff"
+    },
+    {
+      "ms": 23165,
+      "size": 592,
+      "lr": 1611311334
+    },
+    {
+      "ms": 23166,
+      "size": 64,
+      "lr": 268304384,
+      "ptr": 537168680,
+      "hdr": "48000000fcffffff"
+    },
+    {
+      "ms": 23421,
+      "size": 592,
+      "lr": 1611311334
+    },
+    {
+      "ms": 23609,
+      "size": 592,
+      "lr": 1611311334
+    },
+    {
+      "ms": 23610,
+      "size": 592,
+      "lr": 1611311334
+    },
+    {
+      "ms": 23643,
+      "size": 592,
+      "lr": 1611311334
+    },
+    {
+      "ms": 23676,
+      "size": 592,
+      "lr": 1611311334
+    },
+    {
+      "ms": 23709,
+      "size": 592,
+      "lr": 1611311334
+    }
+  ],
+  "frees": [
+    {
+      "ms": 23167,
+      "ptr": 537186600,
+      "size": 592
+    },
+    {
+      "ms": 23420,
+      "ptr": 537186000,
+      "size": 592
+    },
+    {
+      "ms": 23608,
+      "ptr": 537186000,
+      "size": 592
+    },
+    {
+      "ms": 23609,
+      "ptr": 537186000,
+      "size": 592
+    },
+    {
+      "ms": 23642,
+      "ptr": 537186000,
+      "size": 592
+    },
+    {
+      "ms": 23675,
+      "ptr": 537186000,
+      "size": 592
+    },
+    {
+      "ms": 23708,
+      "ptr": 537186000,
+      "size": 592
+    },
+    {
+      "ms": 23741,
+      "ptr": 537186000,
+      "size": 592
+    }
+  ]
+}
