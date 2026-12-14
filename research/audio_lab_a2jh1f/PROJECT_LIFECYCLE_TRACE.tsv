@@ -1,0 +1,25 @@
+scenario	class	project	pattern	track	phase	st	valid	nev	dest_hash	confirm	recovery	lit	observation
+HF1 preview	actual UI	Project	0	8	DONE	1	1	7	882377695	0	0	1	Seven-event preview in the boot project
+pattern id +1	controlled id store, then UI Apply	Project	1	8	DONE	0	0	0	0	0	0	1	Preview stayed valid until Apply, which refused and cleared it. Project name did not change
+HF15 menu while Genesis is open	actual UI	Project	0	8	DONE	1	1	7	882377695	0	0	1	Menu button did not open File and did not change the project
+HF2 leave	actual UI	Project	0	8	CANCELLED	0	0	0	0	0	0	0	Back from config leaves. The tick retires the snapshot and clears preview and hash
+HF2 close leftover menu	actual UI	Project	0	8	CANCELLED	0	0	0	0	0	0	0	Back returns to the menu that opened Genesis. Closing it reaches the pattern screen
+HF3 File > Open Project	actual UI	Project	0	8	CANCELLED	0	0	0	0	0	0	0	Save question is up. Project name is still Project
+HF4 No, then Back	actual UI	Project	0	8	CANCELLED	0	0	0	0	0	0	0	No closes the question. Three Back presses return to the pattern screen. Name stays Project
+HF5 load Gamma	actual UI	Gamma01	0	8	CANCELLED	0	0	0	0	0	0	0	Open on /Gamma. Sample slot gamma, 800 frames. Preview stays ineligible
+HF6 reenter Gamma	actual UI	Gamma01	0	8	CANCELLED	0	0	0	0	0	0	1	Enter invalidates. Apply is not eligible
+HF8 Apply without preview	actual UI	Gamma01	0	8	CANCELLED	0	0	0	0	0	0	1	Toast Generate first. Destination notes unchanged
+HF9 fresh preview in Gamma	actual UI	Gamma01	0	8	DONE	1	1	7	1813530031	0	0	1	s16.gar matches the 16-step pattern. Hash differs from Project A
+HF10 Apply in Gamma	actual UI	Gamma01	0	8	DONE	0	0	0	1813530031	0	0	1	applied=1. Notes written in Gamma. Project A hash was already gone
+HF11 load Delta	actual UI	Delta01	0	8	CANCELLED	0	0	0	0	0	0	0	Same pattern id and track. Different name and sample hash. Preview stays cleared
+HF11 reenter Delta	actual UI	Delta01	0	8	CANCELLED	0	0	0	0	0	0	1	confirm 0, preview invalid
+HF12 confirmation armed	actual UI	Project	0	8	DONE	3	1	7	2594088703	1	0	1	Occupied steps, then Apply. Toast Apply=replace Back=cancel
+HF12 Back cancels confirmation	actual UI	Project	0	8	DONE	1	1	7	2594088703	0	0	1	Still inside Genesis. Preview remains. confirm cleared
+HF12 leave after cancel	actual UI	Project	0	8	CANCELLED	0	0	0	0	0	0	0	The leave retires the preview that confirmation had kept
+HF13 lock armed	controlled poke, then UI Apply	Project	0	8	DONE	2	0	0	0	0	1	1	diag_fail_at 7. Recovery becomes 1 and the preview is invalidated
+HF13 leave while locked	actual UI	Project	0	8	CANCELLED	0	0	0	0	0	1	0	Recovery stays 1. Snapshot phase becomes CANCELLED
+HF13 load Gamma while locked	actual UI	Gamma01	0	8	CANCELLED	0	0	0	0	0	1	0	Project replacement does not clear recovery
+HF13 reenter and Apply	actual UI	Gamma01	0	8	CANCELLED	2	0	0	0	0	1	1	Apply stays blocked. Recovery stays 1
+encoder in error	actual UI	Project	0	8	CANCELLED	2	0	0	0	0	0	1	A turn does not change tempo and does not leave the error state
+encoder then File menu	actual UI	Project	0	8	CANCELLED	0	0	0	0	0	0	0	After Back, File > Open Project is reached. Back is not a fix for the encoder
+HF14 open Nope	actual UI		0	8		0	0	0	0	0	0	0	Same Open path. Project name becomes empty. No separate failure dialog. No preview was live
