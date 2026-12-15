@@ -1,0 +1,163 @@
+{
+  "before": [
+    {
+      "step": 0,
+      "on": 0
+    },
+    {
+      "step": 1,
+      "on": 0
+    },
+    {
+      "step": 2,
+      "on": 0
+    },
+    {
+      "step": 3,
+      "on": 0
+    },
+    {
+      "step": 4,
+      "on": 0
+    },
+    {
+      "step": 5,
+      "on": 0
+    },
+    {
+      "step": 6,
+      "on": 0
+    },
+    {
+      "step": 7,
+      "on": 0
+    },
+    {
+      "step": 8,
+      "on": 0
+    },
+    {
+      "step": 9,
+      "on": 0
+    },
+    {
+      "step": 10,
+      "on": 0
+    },
+    {
+      "step": 11,
+      "on": 0
+    },
+    {
+      "step": 12,
+      "on": 0
+    },
+    {
+      "step": 13,
+      "on": 0
+    },
+    {
+      "step": 14,
+      "on": 0
+    },
+    {
+      "step": 15,
+      "on": 0
+    }
+  ],
+  "after": [
+    {
+      "step": 0,
+      "on": 0
+    },
+    {
+      "step": 1,
+      "on": 0
+    },
+    {
+      "step": 2,
+      "on": 1,
+      "note": 60,
+      "velocity": 127,
+      "duration": 30,
+      "chord": 0
+    },
+    {
+      "step": 3,
+      "on": 0
+    },
+    {
+      "step": 4,
+      "on": 1,
+      "note": 60,
+      "velocity": 126,
+      "duration": 30,
+      "chord": 0
+    },
+    {
+      "step": 5,
+      "on": 0
+    },
+    {
+      "step": 6,
+      "on": 1,
+      "note": 60,
+      "velocity": 126,
+      "duration": 30,
+      "chord": 0
+    },
+    {
+      "step": 7,
+      "on": 0
+    },
+    {
+      "step": 8,
+      "on": 1,
+      "note": 60,
+      "velocity": 126,
+      "duration": 30,
+      "chord": 0
+    },
+    {
+      "step": 9,
+      "on": 0
+    },
+    {
+      "step": 10,
+      "on": 1,
+      "note": 60,
+      "velocity": 126,
+      "duration": 30,
+      "chord": 0
+    },
+    {
+      "step": 11,
+      "on": 0
+    },
+    {
+      "step": 12,
+      "on": 1,
+      "note": 60,
+      "velocity": 126,
+      "duration": 30,
+      "chord": 0
+    },
+    {
+      "step": 13,
+      "on": 0
+    },
+    {
+      "step": 14,
+      "on": 1,
+      "note": 60,
+      "velocity": 126,
+      "duration": 30,
+      "chord": 0
+    },
+    {
+      "step": 15,
+      "on": 0
+    }
+  ],
+  "applied": 1
+}
