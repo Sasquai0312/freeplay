@@ -1,0 +1,596 @@
+{
+  "before": {
+    "digest": "e5c4efa27ed352e25cdeaeef662522ece092e09cba95fede386164af186ce572",
+    "steps": [
+      {
+        "step": 0,
+        "on": 0
+      },
+      {
+        "step": 1,
+        "on": 0
+      },
+      {
+        "step": 2,
+        "on": 0
+      },
+      {
+        "step": 3,
+        "on": 0
+      },
+      {
+        "step": 4,
+        "on": 0
+      },
+      {
+        "step": 5,
+        "on": 0
+      },
+      {
+        "step": 6,
+        "on": 0
+      },
+      {
+        "step": 7,
+        "on": 0
+      },
+      {
+        "step": 8,
+        "on": 0
+      },
+      {
+        "step": 9,
+        "on": 0
+      },
+      {
+        "step": 10,
+        "on": 0
+      },
+      {
+        "step": 11,
+        "on": 0
+      },
+      {
+        "step": 12,
+        "on": 0
+      },
+      {
+        "step": 13,
+        "on": 0
+      },
+      {
+        "step": 14,
+        "on": 0
+      },
+      {
+        "step": 15,
+        "on": 0
+      },
+      {
+        "step": 16,
+        "on": 0
+      },
+      {
+        "step": 17,
+        "on": 0
+      },
+      {
+        "step": 18,
+        "on": 0
+      },
+      {
+        "step": 19,
+        "on": 0
+      },
+      {
+        "step": 20,
+        "on": 0
+      },
+      {
+        "step": 21,
+        "on": 0
+      },
+      {
+        "step": 22,
+        "on": 0
+      },
+      {
+        "step": 23,
+        "on": 0
+      },
+      {
+        "step": 24,
+        "on": 0
+      },
+      {
+        "step": 25,
+        "on": 0
+      },
+      {
+        "step": 26,
+        "on": 0
+      },
+      {
+        "step": 27,
+        "on": 0
+      },
+      {
+        "step": 28,
+        "on": 0
+      },
+      {
+        "step": 29,
+        "on": 0
+      },
+      {
+        "step": 30,
+        "on": 0
+      },
+      {
+        "step": 31,
+        "on": 0
+      },
+      {
+        "step": 32,
+        "on": 0
+      },
+      {
+        "step": 33,
+        "on": 0
+      },
+      {
+        "step": 34,
+        "on": 0
+      },
+      {
+        "step": 35,
+        "on": 0
+      },
+      {
+        "step": 36,
+        "on": 0
+      },
+      {
+        "step": 37,
+        "on": 0
+      },
+      {
+        "step": 38,
+        "on": 0
+      },
+      {
+        "step": 39,
+        "on": 0
+      },
+      {
+        "step": 40,
+        "on": 1,
+        "note": 72,
+        "velocity": 90,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 41,
+        "on": 0
+      },
+      {
+        "step": 42,
+        "on": 0
+      },
+      {
+        "step": 43,
+        "on": 0
+      },
+      {
+        "step": 44,
+        "on": 0
+      },
+      {
+        "step": 45,
+        "on": 0
+      },
+      {
+        "step": 46,
+        "on": 0
+      },
+      {
+        "step": 47,
+        "on": 0
+      },
+      {
+        "step": 48,
+        "on": 0
+      },
+      {
+        "step": 49,
+        "on": 0
+      },
+      {
+        "step": 50,
+        "on": 0
+      },
+      {
+        "step": 51,
+        "on": 0
+      },
+      {
+        "step": 52,
+        "on": 0
+      },
+      {
+        "step": 53,
+        "on": 0
+      },
+      {
+        "step": 54,
+        "on": 0
+      },
+      {
+        "step": 55,
+        "on": 0
+      },
+      {
+        "step": 56,
+        "on": 0
+      },
+      {
+        "step": 57,
+        "on": 0
+      },
+      {
+        "step": 58,
+        "on": 0
+      },
+      {
+        "step": 59,
+        "on": 0
+      },
+      {
+        "step": 60,
+        "on": 0
+      },
+      {
+        "step": 61,
+        "on": 0
+      },
+      {
+        "step": 62,
+        "on": 0
+      },
+      {
+        "step": 63,
+        "on": 0
+      }
+    ],
+    "on_idx": [
+      40
+    ]
+  },
+  "after": {
+    "digest": "e5c4efa27ed352e25cdeaeef662522ece092e09cba95fede386164af186ce572",
+    "steps": [
+      {
+        "step": 0,
+        "on": 0
+      },
+      {
+        "step": 1,
+        "on": 0
+      },
+      {
+        "step": 2,
+        "on": 0
+      },
+      {
+        "step": 3,
+        "on": 0
+      },
+      {
+        "step": 4,
+        "on": 0
+      },
+      {
+        "step": 5,
+        "on": 0
+      },
+      {
+        "step": 6,
+        "on": 0
+      },
+      {
+        "step": 7,
+        "on": 0
+      },
+      {
+        "step": 8,
+        "on": 0
+      },
+      {
+        "step": 9,
+        "on": 0
+      },
+      {
+        "step": 10,
+        "on": 0
+      },
+      {
+        "step": 11,
+        "on": 0
+      },
+      {
+        "step": 12,
+        "on": 0
+      },
+      {
+        "step": 13,
+        "on": 0
+      },
+      {
+        "step": 14,
+        "on": 0
+      },
+      {
+        "step": 15,
+        "on": 0
+      },
+      {
+        "step": 16,
+        "on": 0
+      },
+      {
+        "step": 17,
+        "on": 0
+      },
+      {
+        "step": 18,
+        "on": 0
+      },
+      {
+        "step": 19,
+        "on": 0
+      },
+      {
+        "step": 20,
+        "on": 0
+      },
+      {
+        "step": 21,
+        "on": 0
+      },
+      {
+        "step": 22,
+        "on": 0
+      },
+      {
+        "step": 23,
+        "on": 0
+      },
+      {
+        "step": 24,
+        "on": 0
+      },
+      {
+        "step": 25,
+        "on": 0
+      },
+      {
+        "step": 26,
+        "on": 0
+      },
+      {
+        "step": 27,
+        "on": 0
+      },
+      {
+        "step": 28,
+        "on": 0
+      },
+      {
+        "step": 29,
+        "on": 0
+      },
+      {
+        "step": 30,
+        "on": 0
+      },
+      {
+        "step": 31,
+        "on": 0
+      },
+      {
+        "step": 32,
+        "on": 0
+      },
+      {
+        "step": 33,
+        "on": 0
+      },
+      {
+        "step": 34,
+        "on": 0
+      },
+      {
+        "step": 35,
+        "on": 0
+      },
+      {
+        "step": 36,
+        "on": 0
+      },
+      {
+        "step": 37,
+        "on": 0
+      },
+      {
+        "step": 38,
+        "on": 0
+      },
+      {
+        "step": 39,
+        "on": 0
+      },
+      {
+        "step": 40,
+        "on": 1,
+        "note": 72,
+        "velocity": 90,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 41,
+        "on": 0
+      },
+      {
+        "step": 42,
+        "on": 0
+      },
+      {
+        "step": 43,
+        "on": 0
+      },
+      {
+        "step": 44,
+        "on": 0
+      },
+      {
+        "step": 45,
+        "on": 0
+      },
+      {
+        "step": 46,
+        "on": 0
+      },
+      {
+        "step": 47,
+        "on": 0
+      },
+      {
+        "step": 48,
+        "on": 0
+      },
+      {
+        "step": 49,
+        "on": 0
+      },
+      {
+        "step": 50,
+        "on": 0
+      },
+      {
+        "step": 51,
+        "on": 0
+      },
+      {
+        "step": 52,
+        "on": 0
+      },
+      {
+        "step": 53,
+        "on": 0
+      },
+      {
+        "step": 54,
+        "on": 0
+      },
+      {
+        "step": 55,
+        "on": 0
+      },
+      {
+        "step": 56,
+        "on": 0
+      },
+      {
+        "step": 57,
+        "on": 0
+      },
+      {
+        "step": 58,
+        "on": 0
+      },
+      {
+        "step": 59,
+        "on": 0
+      },
+      {
+        "step": 60,
+        "on": 0
+      },
+      {
+        "step": 61,
+        "on": 0
+      },
+      {
+        "step": 62,
+        "on": 0
+      },
+      {
+        "step": 63,
+        "on": 0
+      }
+    ],
+    "on_idx": [
+      40
+    ]
+  },
+  "cap": {
+    "tag": "C13",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 2670668914,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "bpm_x10": 1200
+    },
+    "occupied": [],
+    "samples": []
+  },
+  "writer": {
+    "begin": 2,
+    "restore": 1,
+    "apply": 1,
+    "toggle": 2,
+    "opens": 0
+  }
+}

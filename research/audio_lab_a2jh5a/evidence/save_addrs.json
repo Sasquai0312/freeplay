@@ -1,0 +1,7 @@
+{
+  "save_handler": "0x600e6b80",
+  "save_routine": "0x60102b10",
+  "init_call_site": "0x60102b32",
+  "init_target": "0x600cd09c",
+  "verified_against": "stock Play+ virtual addresses; H1F1 historical + frozen H4 map unchanged"
+}

@@ -1,0 +1,120 @@
+{
+  "fresh": {
+    "tag": "E10:fresh",
+    "project": "Gamma01",
+    "screen": "menu",
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 16,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1813530031,
+      "pattern_id": 0,
+      "native_len": 16
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 16,
+      "bpm_x10": 1200
+    },
+    "occupied": [],
+    "samples": [
+      {
+        "slot": 0,
+        "name": "gamma",
+        "frames": 800,
+        "pcm_sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865",
+        "ptr": "0x804d900c"
+      }
+    ]
+  },
+  "fresh_d": {
+    "tag": "E09:fresh-delta",
+    "project": "Delta01",
+    "screen": "menu",
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 16,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 1813530031,
+      "pattern_id": 0,
+      "native_len": 16
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 16,
+      "bpm_x10": 1200
+    },
+    "occupied": [],
+    "samples": [
+      {
+        "slot": 0,
+        "name": "delta",
+        "frames": 800,
+        "pcm_sha256": "2df2978b0d2d8e93b91732d0f618c93a28a3912a1f237d4b2a7fc7444d79d6bf",
+        "ptr": "0x804d900c"
+      }
+    ]
+  }
+}

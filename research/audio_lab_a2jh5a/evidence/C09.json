@@ -1,0 +1,57 @@
+{
+  "live0": 0,
+  "live1": 1,
+  "after": {
+    "tag": "C09",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 1,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 1,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "bpm_x10": 1200
+    },
+    "occupied": [],
+    "samples": []
+  },
+  "before": "0e3cd2f6bc067bbfa2f70888440a39b5e1ec022929a9a6698621dbd5cc9daeb4",
+  "dest": "0e3cd2f6bc067bbfa2f70888440a39b5e1ec022929a9a6698621dbd5cc9daeb4"
+}

@@ -1,0 +1,12 @@
+id	artifact	sha256	notes
+firmware	PlayPlus_FreePlay_01.ppf	6042e06212d80a15fea20c40223542da7511d856307c3ed6e85b68cfb99c5524	frozen H4
+snapshot	proto.boot.snap	ad761d7ed6838833f428944a2bbb458a2bdf82287b0540bc2af9a30cb7d50670	from make_matched_snap; GAR+projects staged before snap
+sd_projects	sd_projects.img	995b81d8f4a682d9c24021008e64f3a9abae7f54d4625086dbc065aa9896df09	pre-snap project fixture
+sd_work	sd.img	04f81bdbbd33f080dc80567d126a6e9fb6a1f39d2d014a71b3d4a8ad49ba8952	post-snap work card
+gar_s64	s64.gar	6c69fcdf0e750c5f7ca6a7c6beeedc8096a2017163d46ff680d81e92b1e3d158	H1A reference
+gar_s16	s16.gar	3fd4e0063a60546431a9906bdfd3c6936c1b07a124ea1a573dee076527f1fe75	post-project fresh acquisition
+gar_sens15	sens15.gar	dec7df8ade586a0e238ef075a2a0f33070e5d05578039201721b2913fdb32f26	mismatch record sens=15
+symbol_map	link.map	(see work tree)	frozen H4 map next to PPF
+functions_tsv_stub	fixtures/functions.tsv	(regenerated)	boot.fnnames cosmetic only
+emu_config	VPLAY_DIR=/tmp/a2jh5a-work		boot from proto.boot.snap; no prepare_card
+gen_cmd	research/audio_lab_a2jh1g3a/tools/make_matched_snap.py		see FIXTURE_RECOVERY.md
