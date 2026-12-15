@@ -1,0 +1,26 @@
+scenario	layer	caller_lr	logical_n	dst	align4	region	fil	physical_path	sector	sector_count
+H3-01	disk_read_arg	0x600bd474	512	0x200062c0	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8101	1
+H3-01	logical_fw_file_read	0x6019a92c	80	0x2005f43c	True	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-01	logical_fw_file_read	0x6019a92c	80	0x2005f43c	True	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-01	disk_read_arg	0x600be9b8	512	0x2004e358	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8102	1
+H3-01	logical_fw_file_read	0x6019a940	1	0x2005f43b	False	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-01	logical_fw_file_read	0x6019a940	1	0x2005f43b	False	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-06	disk_read_arg	0x600bd474	512	0x200062c0	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8101	1
+H3-06	logical_fw_file_read	0x6019a92c	80	0x2005f43c	True	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-06	disk_read_arg	0x600be9b8	512	0x2004e358	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8102	1
+H3-07	disk_read_arg	0x600bd474	512	0x200062c0	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8101	1
+H3-07	logical_fw_file_read	0x6019a92c	80	0x2005f43c	True	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-07	disk_read_arg	0x600be9b8	512	0x2004e358	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8102	1
+H3-07	logical_fw_file_read	0x6019a940	1	0x2005f43b	False	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-08	disk_read_arg	0x600bd474	512	0x200062c0	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8101	1
+H3-08	logical_fw_file_read	0x6019a92c	80	0x2005f43c	True	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-08	disk_read_arg	0x600be9b8	512	0x2004e358	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8102	1
+H3-08	logical_fw_file_read	0x6019a940	1	0x2005f43b	False	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-09	disk_read_arg	0x600bd474	512	0x200062c0	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8101	1
+H3-09	logical_fw_file_read	0x6019a92c	80	0x2005f43c	True	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-09	disk_read_arg	0x600be9b8	512	0x2004e358	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8102	1
+H3-09	logical_fw_file_read	0x6019a940	1	0x2005f43b	False	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-13	disk_read_arg	0x600bd474	512	0x200062c0	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8101	1
+H3-13	logical_fw_file_read	0x6019a92c	80	0x2005f43c	True	DTCM_SRAM	0x2004e308	n/a_logical		
+H3-13	disk_read_arg	0x600be9b8	512	0x2004e358	True	DTCM_SRAM		emulator_disk_hook_not_DMA	8102	1
+H3-13	logical_fw_file_read	0x6019a940	1	0x2005f43b	False	DTCM_SRAM	0x2004e308	n/a_logical		

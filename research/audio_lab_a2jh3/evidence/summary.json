@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "id": "H3-01",
+      "result": "PASS",
+      "detail": "phase=DONE (from evidence)"
+    },
+    {
+      "id": "H3-02",
+      "result": "PASS",
+      "detail": "phase=DONE read_ns=[80, 80, 1, 1]"
+    },
+    {
+      "id": "H3-03",
+      "result": "PASS",
+      "detail": "phase=CANCELLED"
+    },
+    {
+      "id": "H3-04",
+      "result": "PASS",
+      "detail": "phase=CANCELLED"
+    },
+    {
+      "id": "H3-05",
+      "result": "PASS",
+      "detail": "phase=CANCELLED"
+    },
+    {
+      "id": "H3-06",
+      "result": "PASS",
+      "detail": "phase=CANCELLED valid=0"
+    },
+    {
+      "id": "H3-07",
+      "result": "PASS",
+      "detail": "phase=CANCELLED close_arm={'on': True, 'n': 2, 'fired': 1}"
+    },
+    {
+      "id": "H3-08",
+      "result": "PASS",
+      "detail": "phases=['DONE', 'DONE', 'DONE'] fil_news=1"
+    },
+    {
+      "id": "H3-09",
+      "result": "PASS",
+      "detail": "first=DONE regen=DONE opens=1"
+    },
+    {
+      "id": "H3-10",
+      "result": "NOT_TESTED",
+      "detail": "alternate cluster placement not implemented"
+    },
+    {
+      "id": "H3-11",
+      "result": "PARTIAL",
+      "detail": "H3-01_disk_rows=2; dsts=['0x200062c0', '0x2004e358']; static direct iff align4 && !card+0x25 else bounce; physical NOT executed"
+    },
+    {
+      "id": "H3-12",
+      "result": "BLOCKED",
+      "detail": "emulator disk_read hook bypasses 0x600c0f14 wait; timeout path not reachable offline"
+    },
+    {
+      "id": "H3-13",
+      "result": "PASS",
+      "detail": "after_fail=CANCELLED then=DONE"
+    }
+  ]
+}

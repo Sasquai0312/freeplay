@@ -108,6 +108,16 @@ Shared native dependencies that H3 must not forget:
 - 592-byte FIL allocation and close-time free
 - Emulator `disk_read` hook vs unproven physical completion-event producer and DMA quiescence (`HISTORICAL_STORAGE_EVIDENCE.md` findings 5–7)
 
+## H3 runtime verification (H2A image)
+
+| Site | Verified |
+|---|---|
+| Stock wrappers / FatFs / disk / wait / cache addresses | Present (Thumb prologues on PPF) |
+| `genesis_audio_load` | `0x6019a8a9`; BL open/read/read/close at `0x6019a916` / `928` / `93c` / `944` |
+| Logical 80 B / 1 B destinations | Stack DTCM (e.g. `0x2005f43c` / `0x2005f43b`) |
+| `disk_read` destinations during GAR1 | FS window `0x200062c0` + `FIL+0x50` (e.g. `0x2004e358`) — not the stack record |
+| Same-visit reuse | H3-08/H3-09: one open/FIL across repeated Generate while snapshot remains valid |
+
 ## Acceptance touchpoints (H1, storage-relevant)
 
 | Gate | Result | Note |

@@ -1,0 +1,14 @@
+id	result	detail
+H3-01	PASS	phase=DONE (from evidence)
+H3-02	PASS	phase=DONE read_ns=[80, 80, 1, 1]
+H3-03	PASS	phase=CANCELLED
+H3-04	PASS	phase=CANCELLED
+H3-05	PASS	phase=CANCELLED
+H3-06	PASS	phase=CANCELLED valid=0
+H3-07	PASS	phase=CANCELLED close_arm={'on': True, 'n': 2, 'fired': 1}
+H3-08	PASS	phases=['DONE', 'DONE', 'DONE'] fil_news=1
+H3-09	PASS	first=DONE regen=DONE opens=1
+H3-10	NOT_TESTED	alternate cluster placement not implemented
+H3-11	PARTIAL	H3-01_disk_rows=2; dsts=['0x200062c0', '0x2004e358']; static direct iff align4 && !card+0x25 else bounce; physical NOT executed
+H3-12	BLOCKED	emulator disk_read hook bypasses 0x600c0f14 wait; timeout path not reachable offline
+H3-13	PASS	after_fail=CANCELLED then=DONE

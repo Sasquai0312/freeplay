@@ -1,0 +1,103 @@
+{
+  "gen": {
+    "tag": "H3-05",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0
+    },
+    "occupied": [],
+    "samples": []
+  },
+  "events": [
+    {
+      "kind": "open",
+      "wrap": "0x2005f48c",
+      "path": "/AudioLab/source.gar",
+      "mode": 1,
+      "lr": "0x6019a91a"
+    },
+    {
+      "kind": "open",
+      "wrap": "0x2005f48c",
+      "path": "/AudioLab/source.gar",
+      "mode": 1,
+      "lr": "0x6019a91a"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0",
+      "lr": "0x600aa8de"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0",
+      "lr": "0x600aa8de"
+    },
+    {
+      "kind": "new_fil",
+      "size": 592,
+      "lr": "0x600aa8e6"
+    },
+    {
+      "kind": "new_fil",
+      "size": 592,
+      "lr": "0x600aa8e6"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0x2004e308",
+      "lr": "0x600aa916"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0x2004e308",
+      "lr": "0x600aa916"
+    }
+  ]
+}
