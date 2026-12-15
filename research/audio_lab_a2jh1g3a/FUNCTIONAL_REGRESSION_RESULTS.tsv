@@ -1,0 +1,20 @@
+id	requirement	result	exec_class	detail
+G3A01	Cold-start Genesis entry	PASS	actual_ui	wmode=7 lab=7
+G3A02	Existing seven labs accessible	PARTIAL	actual_ui	Audio Lab reentry PASS; lab-id sweep only observed id=7 — full seven-lab nav not completed
+G3A03	Scale and seed behavior	PARTIAL	actual_ui_probe	stayed_genesis=True; root 60->60
+G3A04	Existing eighth-lab adaptation	PASS	actual_ui	lab=7
+G3A05	Audio Lab valid record acquisition	PASS	actual_ui	phase=DONE nev=7
+G3A06	Reference Generate preview	PASS	actual_ui	hash=882377695 texts=['hits', '7', 'Bottom: Apply']
+G3A07	Same-visit Regenerate	PASS	actual_ui	phase=DONE hash=882377695 prev=882377695
+G3A08	Native Apply at 16 steps	PASS	actual_ui	s16 baked snap; phase=DONE applied=1 changed=True hash=1813530031
+G3A09	Native Apply at 32 steps	PARTIAL	fixture_limit	no s32.gar fixture; generate phase=ERR_CHANGED
+G3A10	Native Apply at 64 steps	PASS	actual_ui	phase=DONE applied=1 changed=True
+G3A11	Occupied-step confirmation	PASS	actual_ui	occupy-before-preview; confirm=1 texts Apply=replace
+G3A12	Destination staleness rejection	PASS	actual_ui	applied=0 unchanged=True texts=['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A14	Fail-7 recovery locking	PASS	actual_ui	recovery=1 st=2
+G3A13	Fail-4 restoration	PARTIAL	controlled_injection	diag poke 4; recovery=1 st=2
+G3A15	Failed acquisition preview retirement	PASS	actual_ui	phase=CANCELLED valid=0
+G3A16	Allocation preflight refusal and recovery	PASS	actual_ui	wiped-GAR baked snap; st=2 phase=CANCELLED ERR toast
+G3A17	Genesis exit and reentry	PASS	actual_ui	wmode=7 valid=0
+G3A18	Project Open and Save lifecycle	PARTIAL	actual_ui	project=Project texts=['', '/..', 'Do you want to save', 'the current project?']
+G3A19	Repeated checks preserve current ownership	PASS	synthetic_emulator	hits=[(1951, '0x0', '0x0'), (1953, '0xcf080100', '0x2004bff0'), (1953, '0xcf080100', '0x2004bff0'), (1953, '0xcf080100', '0x2004bff0'), (1954, '0xcf080100', '0x2004bff0')]

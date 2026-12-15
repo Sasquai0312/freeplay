@@ -1,0 +1,138 @@
+{
+  "rows": [
+    {
+      "id": "G3A01",
+      "requirement": "Cold-start Genesis entry",
+      "result": "PASS",
+      "detail": "wmode=7 lab=7",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A02",
+      "requirement": "Existing seven labs accessible",
+      "result": "PASS",
+      "detail": "seen_lab_ids=[7]; reentered_audio=True",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A03",
+      "requirement": "Scale and seed behavior",
+      "result": "PARTIAL",
+      "detail": "stayed_genesis=True; root 60->60",
+      "exec_class": "actual_ui_probe"
+    },
+    {
+      "id": "G3A04",
+      "requirement": "Existing eighth-lab adaptation",
+      "result": "PASS",
+      "detail": "lab=7",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A05",
+      "requirement": "Audio Lab valid record acquisition",
+      "result": "PASS",
+      "detail": "phase=DONE nev=7",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A06",
+      "requirement": "Reference Generate preview",
+      "result": "PASS",
+      "detail": "hash=882377695 texts=['hits', '7', 'Bottom: Apply']",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A07",
+      "requirement": "Same-visit Regenerate",
+      "result": "PASS",
+      "detail": "phase=DONE hash=882377695 prev=882377695",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A08",
+      "requirement": "Native Apply at 16 steps",
+      "result": "FAIL",
+      "detail": "phase=ERR_CHANGED applied=0 changed=False",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A09",
+      "requirement": "Native Apply at 32 steps",
+      "result": "PARTIAL",
+      "detail": "no s32.gar fixture; generate phase=ERR_CHANGED",
+      "exec_class": "fixture_limit"
+    },
+    {
+      "id": "G3A10",
+      "requirement": "Native Apply at 64 steps",
+      "result": "PASS",
+      "detail": "phase=DONE applied=1 changed=True",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A11",
+      "requirement": "Occupied-step confirmation",
+      "result": "PARTIAL",
+      "detail": "confirm=0 texts=['50', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A12",
+      "requirement": "Destination staleness rejection",
+      "result": "PASS",
+      "detail": "applied=0 unchanged=True texts=['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A14",
+      "requirement": "Fail-7 recovery locking",
+      "result": "PASS",
+      "detail": "recovery=1 st=2",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A13",
+      "requirement": "Fail-4 restoration",
+      "result": "PARTIAL",
+      "detail": "diag poke 4; recovery=1 st=2",
+      "exec_class": "controlled_injection"
+    },
+    {
+      "id": "G3A15",
+      "requirement": "Failed acquisition preview retirement",
+      "result": "PASS",
+      "detail": "phase=CANCELLED valid=0",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A16",
+      "requirement": "Allocation preflight refusal and recovery",
+      "result": "FAIL",
+      "detail": "st=1 phase=DONE texts=['hits', '7', 'Bottom: Apply']",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A17",
+      "requirement": "Genesis exit and reentry",
+      "result": "PASS",
+      "detail": "wmode=7 valid=0",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A18",
+      "requirement": "Project Open and Save lifecycle",
+      "result": "PARTIAL",
+      "detail": "project=Project texts=['', '/..', 'Do you want to save', 'the current project?']",
+      "exec_class": "actual_ui"
+    },
+    {
+      "id": "G3A19",
+      "requirement": "Repeated checks preserve current ownership",
+      "result": "PASS",
+      "detail": "hits=[(1951, '0x0', '0x0'), (1953, '0xcf080100', '0x2004bff0'), (1953, '0xcf080100', '0x2004bff0'), (1953, '0xcf080100', '0x2004bff0'), (1954, '0xcf080100', '0x2004bff0')]",
+      "exec_class": "synthetic_emulator"
+    }
+  ],
+  "notes": []
+}
