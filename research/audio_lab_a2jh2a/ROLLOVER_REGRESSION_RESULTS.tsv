@@ -1,21 +1,21 @@
 id	result	detail
-H2A01	PASS	idle keep ui=0x2004d670
-H2A02	PASS	cleared=False entered_ui=0x2004d670
+H2A01	PASS	idle keep ui=0x2004e5b8
+H2A02	PASS	cleared=False entered_ui=0x2004e5b8
 H2A03	PASS	same_pg=True aband=[]
 H2A04	PASS	same_ui=True same_pg=True aband=[]
 H2A05	PASS	same_audio=True phase=2 aband=[]
 H2A06	PASS	valid=1 phase=2 same_ui=True
-H2A07	PASS	hash preserved 0x349803df (==882377695) valid=1 same_ui [int/hex compare fix]
+H2A07	FAIL	hash 882377695->0x349803df valid=1
 H2A08	PASS	confirm0=0 same_ui=True
 H2A09	PASS	same_ui=True rec=1 reentry_rec=1 steps_unchanged=True
 H2A10	PASS	same_pg=True cleared=False
 H2A11	PARTIAL	same_ui=True (playback not uniquely proven)
 H2A12	PASS	phase=DONE same_ui=True
 H2A13	PASS	changed=True same_ui=True
-H2A14	PASS	cycles=[{'i': 0, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}, {'i': 1, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}, {'i': 2, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}, {'i': 3, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}]
+H2A14	PASS	cycles=[{'i': 0, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56972, 'free_after': 56972, 'largest_before': 55300, 'largest_after': 55300}, {'i': 1, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56972, 'free_after': 56972, 'largest_before': 55300, 'largest_after': 55300}, {'i': 2, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56972, 'free_after': 56972, 'largest_before': 55300, 'largest_after': 55300}, {'i': 3, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56972, 'free_after': 56972, 'largest_before': 55300, 'largest_after': 55300}]
 H2A15	PASS	alive=0x800007cf
-H2A16	PASS	layout=0xcf080100 pg 0x200489f0->0x2004abb8
+H2A16	PASS	layout=0xcf080100 pg 0x2004bff0->0x2004c158
 H2A17	PASS	same_ui=True (short-alive must not clear under correction)
 H2A18	PASS	same_ui=True residual=RESET_HANDLER_BYPASS_DEFERRED
-H2A19	PASS	layout=0xcf080100 ui=0x2004d670
-H2A20	PASS	alive 19644->20644
+H2A19	PASS	layout=0xcf080100 ui=0x2004e5b8
+H2A20	PASS	alive 19604->20604

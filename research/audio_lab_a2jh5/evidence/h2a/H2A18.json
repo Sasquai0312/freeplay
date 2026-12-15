@@ -1,0 +1,34 @@
+{
+  "c0": {
+    "pg": "0x2004bff0",
+    "ui": "0x2004e5b8",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x4c94",
+    "fw_millis": "0x4c95",
+    "pages_field": "0x2004bff0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  },
+  "c1": {
+    "pg": "0x2004bff0",
+    "ui": "0x2004e5b8",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x1063",
+    "fw_millis": "0x1064",
+    "pages_field": "0x2004bff0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  }
+}

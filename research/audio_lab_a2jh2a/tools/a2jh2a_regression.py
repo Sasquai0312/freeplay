@@ -204,9 +204,15 @@ def H2A07_preview():
     hash0 = chain(lab)['dest_hash']
     w = wrap_and_compare(lab, 'H2A07')
     dump_json('H2A07.json', {'gen': gen, **w})
-    ok = w['same_ui'] and w['c1'].get('prev_valid') == 1 and w['c1'].get('dest_hash') == hash0
+    def _as_int(x):
+        if x is None: return None
+        if isinstance(x, int): return x & 0xffffffff
+        if isinstance(x, str): return int(x, 0) & 0xffffffff
+        return int(x) & 0xffffffff
+    h0, h1 = _as_int(hash0), _as_int(w['c1'].get('dest_hash'))
+    ok = w['same_ui'] and w['c1'].get('prev_valid') == 1 and h0 == h1
     return row('H2A07', 'PASS' if ok else 'FAIL',
-               f"hash {hash0}->{w['c1'].get('dest_hash')} valid={w['c1'].get('prev_valid')}")
+               f"hash {h0:#x}->{h1:#x} valid={w['c1'].get('prev_valid')}")
 
 
 def H2A08():
