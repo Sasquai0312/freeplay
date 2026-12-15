@@ -118,6 +118,9 @@
 
 /* ---- screen brightness / dim (screen.c) ---------------------------------------------------- */
 #define CFW_SCREEN 1
+/* Play+ has cfw_reset_init at Reset_Handler: ownership init is startup+layout, not millis wrap.
+ * Targets without this define keep the historical now < alive_ms ownership fallback. */
+#define CFW_STARTUP_OWNERSHIP 1
 #define CFW_POINTS 1 /* Samples > Slice > Points (sliceview.c) */
 #define CFW_EXPORT 1 /* Samples > Slice > To Folder: slices as samples in a new pool folder (export.c) */
 #define CFW_STARTEND 1 /* Sample Start / End knob page as a waveform (startend.c) */

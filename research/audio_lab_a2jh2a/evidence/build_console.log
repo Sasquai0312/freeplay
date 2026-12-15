@@ -1,0 +1,6 @@
+injected nojump hooks into cfw/tools/build.py
+gc_keep genesis_audio_begin,genesis_audio_step,genesis_audio_cancel,genesis_audio_get,genesis_audio_source_matches,genesis_audio_load,genesis_audio_retire,genesis_audio_tempo_ok,genesis_audio_event_word,genesis_heap_fits
+prototype applied
+injected CFW_STARTUP_OWNERSHIP into worktree target.h
+appended fw_libc_init_array
+injected {'what': 'Reset_Handler: __libc_init_array after .bss clear (CFW scratch ownership init)', 'kind': 'bl', 'addr': '0x600303a0', 'expect': '0x6015091c', 'symbol': 'cfw_reset_init'}

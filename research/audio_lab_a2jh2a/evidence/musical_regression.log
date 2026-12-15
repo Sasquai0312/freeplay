@@ -1,0 +1,130 @@
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A01:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+arm
+set length
+length knob 64 wmode 7
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670'] texts ['Audio', 'trk', '9', 'len', '64', 'pat', '64', 'Lab', 'Audio', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A06 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A07 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A08:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+gar s16.gar 3fd4e0063a60546431a9906bdfd3c6936c1b07a124ea1a573dee076527f1fe75
+gar s16.gar 3fd4e0063a60546431a9906bdfd3c6936c1b07a124ea1a573dee076527f1fe75
+arm
+set length
+length knob 64 wmode 7
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670'] texts ['Audio', 'trk', '9', 'len', '16', 'pat', '64', 'Lab', 'Audio', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A08:gen project Project screen menu wmode 7 st 2 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase ERR_CHANGED pattern 0 lit 1 texts ['Click: Generate', 'Shift+Click: Regen', 'ERR']
+G3A08:apply project Project screen menu wmode 7 st 2 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase ERR_CHANGED pattern 0 lit 1 texts ['Click: Generate', 'Shift+Click: Regen', 'ERR']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A09:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+gar s64.gar 6c69fcdf0e750c5f7ca6a7c6beeedc8096a2017163d46ff680d81e92b1e3d158
+G3A09:gen project Project screen menu wmode 7 st 2 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase ERR_CHANGED pattern 0 lit 1 texts ['Click: Generate', 'Shift+Click: Regen', 'ERR']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A10:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A10:gen project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A10:apply project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A11:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+occ project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A11 project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A12:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+stale project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A12 project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A14:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+rec project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A14 project Project screen menu wmode 7 st 2 valid 0 nev 0 hash 0 confirm 0 recovery 1 phase DONE pattern 0 lit 1 texts ['Click: Generate', 'Shift+Click: Regen', 'LOCK']
+G3A13 project Project screen menu wmode 7 st 2 valid 0 nev 0 hash 0 confirm 0 recovery 1 phase DONE pattern 0 lit 1 texts ['Click: Generate', 'Shift+Click: Regen', 'LOCK']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A15:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+ret project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A15:leave project Project screen menu wmode 0 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 0 texts ['', 'Scales', '']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A16:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A16 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A17:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+ex project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A17:leave project Project screen menu wmode 0 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 0 texts ['', 'Scales', '']
+arm
+set length
+length knob 64 wmode 0
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670'] texts ['Audio', 'trk', '9', 'len', '64', 'pat', '64', 'Lab', 'Audio', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A17:re project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+G3A18:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+proj project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+G3A18:leave project Project screen menu wmode 0 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 0 texts ['', 'Scales', '']
+G3A18:browser project Project screen other wmode 0 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 0 texts ['Do you want to save', 'the current project?', '']
+G3A18:gamma:save-no project Project screen other wmode 0 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 0 texts ['/..', 'Do you want to save', 'the current project?']
+G3A18:gamma project Project screen other wmode 0 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 0 texts ['/..', 'Do you want to save', 'the current project?']
+{
+  "G3A01": "PASS",
+  "G3A02": "PASS",
+  "G3A03": "PARTIAL",
+  "G3A04": "PASS",
+  "G3A05": "PASS",
+  "G3A06": "PASS",
+  "G3A07": "PASS",
+  "G3A08": "FAIL",
+  "G3A09": "PARTIAL",
+  "G3A10": "PASS",
+  "G3A11": "PARTIAL",
+  "G3A12": "PASS",
+  "G3A14": "PASS",
+  "G3A13": "PARTIAL",
+  "G3A15": "PASS",
+  "G3A16": "FAIL",
+  "G3A17": "PASS",
+  "G3A18": "PARTIAL",
+  "G3A19": "PASS"
+}

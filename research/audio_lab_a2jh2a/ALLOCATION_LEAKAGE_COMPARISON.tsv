@@ -1,0 +1,7 @@
+scenario	impl	abandoned_chunk_B	free_delta	same_ui
+full_chain_wrap	baseline_H2	6560	-3248	0
+full_chain_wrap	corrected_H2A	0	0	1
+H2A14_cycle0	corrected	0	0	1
+H2A14_cycle1	corrected	0	0	1
+H2A14_cycle2	corrected	0	0	1
+H2A14_cycle3	corrected	0	0	1

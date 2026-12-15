@@ -1,0 +1,53 @@
+{
+  "ui0": "0x2004d670",
+  "cycles": [
+    {
+      "i": 0,
+      "same_ui": true,
+      "same_audio": true,
+      "recovery": 0,
+      "cleared": false,
+      "abandoned_core": [],
+      "free_before": 56984,
+      "free_after": 56984,
+      "largest_before": 54108,
+      "largest_after": 54108
+    },
+    {
+      "i": 1,
+      "same_ui": true,
+      "same_audio": true,
+      "recovery": 0,
+      "cleared": false,
+      "abandoned_core": [],
+      "free_before": 56984,
+      "free_after": 56984,
+      "largest_before": 54108,
+      "largest_after": 54108
+    },
+    {
+      "i": 2,
+      "same_ui": true,
+      "same_audio": true,
+      "recovery": 0,
+      "cleared": false,
+      "abandoned_core": [],
+      "free_before": 56984,
+      "free_after": 56984,
+      "largest_before": 54108,
+      "largest_after": 54108
+    },
+    {
+      "i": 3,
+      "same_ui": true,
+      "same_audio": true,
+      "recovery": 0,
+      "cleared": false,
+      "abandoned_core": [],
+      "free_before": 56984,
+      "free_after": 56984,
+      "largest_before": 54108,
+      "largest_after": 54108
+    }
+  ]
+}

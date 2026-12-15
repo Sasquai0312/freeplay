@@ -1,0 +1,15 @@
+{
+  "baseline_ppf": "23637235314dbb9afc3a85c0ed563961c8a69c64fd64abe23f6f7076981f6766",
+  "corrected_ppf": "3fe9405180ccee66ad6c38350112c0c4d6f07780322e00bb7ec221f833c2fef3",
+  "snap": "889cdcef20aad5c137b1bb8da30340fb6e924f52f85fd7453d0c5e2be096a7ef",
+  "gar": "6c69fcdf0e750c5f7ca6a7c6beeedc8096a2017163d46ff680d81e92b1e3d158",
+  "cave_bytes": 15930,
+  "cave_capacity": 16384,
+  "cave_remaining": 454,
+  "ext_span": 62856,
+  "cfw_ram_check": "0x6018f910 size 0x38",
+  "cfw_reset_init": "0x6018f948 size 0x1c",
+  "hook": "0x600303a0 -> 0x6018f948",
+  "unexpected_stock": 0,
+  "tbb_tbh": 0
+}
