@@ -1,0 +1,8 @@
+{
+  "work": "/tmp/a2jh2-work",
+  "ppf_sha256": "23637235314dbb9afc3a85c0ed563961c8a69c64fd64abe23f6f7076981f6766",
+  "snap_sha256": "47d56ca0df8f810a4bf1726fca70a07ae4add02fdff604ccb33d24c465d37832",
+  "sd_sha256": "a67b67d72d7dc7d7bdbbe770b879cfdab289ba64241fde5f3633d5910bd4cb43",
+  "expected_ppf": "23637235314dbb9afc3a85c0ed563961c8a69c64fd64abe23f6f7076981f6766",
+  "ppf_match": true
+}

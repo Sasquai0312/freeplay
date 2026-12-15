@@ -1,0 +1,15 @@
+{
+  "method": "synthetic backward poke of fw_millis while alive_ms large; then run_ms",
+  "classification": "controlled predicate observation; not authentic IRQ preemption",
+  "before": {
+    "mod_live": true
+  },
+  "immediate_after_poke_no_check": {
+    "mod_live": false,
+    "reason": "fw_millis < alive_ms"
+  },
+  "after_5ms_main_loop": {
+    "mod_live": true,
+    "note": "cfw_ram_check restamped; ownership invalidated"
+  }
+}

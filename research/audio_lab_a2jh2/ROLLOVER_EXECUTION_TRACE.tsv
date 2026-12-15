@@ -1,0 +1,16 @@
+id	result	detail
+H2-01	PASS	idle keep pg=0x200489f0 millis 19373->22373 owned=5
+H2-02	PASS	zeroed=True millis=2499 entered=True leak=3244
+H2-03	PASS	pre_pg=0x200489f0 leak=3244 objs=4
+H2-04	PASS	ui_abandoned=True leak=6468 after_ui=0x0
+H2-05	PASS	session_abandoned=True leak=6560 phase_before=2
+H2-06	PASS	pre_valid=1 after_ui=0x0 leak=6560 [corrected: after_ui 0x0 is success; prior FAIL was harness truthiness bug]
+H2-07	PASS	pre_valid=1 nev=7 leak=6560 [corrected: after_ui 0x0 is success; prior FAIL was harness truthiness bug]
+H2-08	PASS	confirm_before=0 zeroed=True leak=6560
+H2-09	PASS	old_rec=1 new_rec=1 new_ui=537198232 unlock_after_abandon=False leak=6560 | chain_new_recovery=0 (production pages->ui); view() magic-scan hit abandoned UI recovery=1; RECOVERY_UNLOCK_DEFECT: new UI unlocked in same allocator lifetime after abandon
+H2-10	PASS	pre_ui=0x2004d670 leak=6560
+H2-11	PARTIAL	zeroed=True leak=6560 (playback activity not uniquely proven)
+H2-12	PASS	phase=DONE nev=7 hash=882377695 leak=6560
+H2-13	PASS	applied=0 changed=True nev=7 texts=['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen'] leak=6560
+H2-14	PASS	cycles=4 leaks=[6560, 6472, 6468, 6468] mean=6492
+H2-15	PASS	reset_init=0x6018f951 forward_kept=True alive=0x800007cf

@@ -1,0 +1,171 @@
+MECH:entered project Project screen other wmode 0 st None valid None nev None hash None confirm None recovery None phase None pattern 0 lit None texts []
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+INV:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+INV project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+=== H2-01
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-01:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-01 PASS idle keep pg=0x200489f0 millis 19373->22373 owned=5
+=== H2-02
+H2-02:entered project Project screen other wmode 0 st None valid None nev None hash None confirm None recovery None phase None pattern 0 lit None texts []
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004f6f8'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-02 PASS zeroed=True millis=2499 entered=True leak=3244
+=== H2-03
+H2-03:entered project Project screen other wmode 0 st None valid None nev None hash None confirm None recovery None phase None pattern 0 lit None texts []
+H2-03 PASS pre_pg=0x200489f0 leak=3244 objs=4
+=== H2-04
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-04:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-04 PASS ui_abandoned=True leak=6468 after_ui=0x0
+=== H2-05
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-05:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-05 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+H2-05 PASS session_abandoned=True leak=6560 phase_before=2
+=== H2-06
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-06:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-06 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+H2-06 FAIL pre_valid=1 after_ui=0x0 leak=6560
+=== H2-07
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-07:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-07 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+H2-07 FAIL pre_valid=1 nev=7 leak=6560
+=== H2-08
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-08:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-08 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+H2-08 PASS confirm_before=0 zeroed=True leak=6560
+=== H2-09
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-09:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-09 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670', '0x2004fe98'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-09 PASS old_rec=1 new_rec=1 new_ui=537198232 unlock_after_abandon=False leak=6560
+=== H2-10
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-10:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-10 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+H2-10:leave project Project screen menu wmode 0 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase CANCELLED pattern 0 lit 0 texts ['', 'Scales', '']
+H2-10 PASS pre_ui=0x2004d670 leak=6560
+=== H2-11
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-11:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-11 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+H2-11 PARTIAL zeroed=True leak=6560 (playback activity not uniquely proven)
+=== H2-12
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-12:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-12:pre project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670', '0x2004fe98'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-12:post project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '14', 'Bottom: Apply']
+H2-12 PASS phase=DONE nev=7 hash=882377695 leak=6560
+=== H2-13
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-13:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-13:pre project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670', '0x2004fe98'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-13:post project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '14', 'Bottom: Apply']
+H2-13:apply project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-13 PASS applied=0 changed=True nev=7 texts=['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen'] leak=6560
+=== H2-14
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-14:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-14 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '7', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670', '0x2004fe98'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-14:c1 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '14', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670', '0x2004fe98', '0x20051740'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-14:c2 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '14', 'Bottom: Apply']
+arm
+set length
+length knob 64 wmode 0
+menu ['', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'Back']
+after enter wmode 7 hits ['0x2004d670', '0x2004fe98', '0x20051740', '0x200530a8'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-14:c3 project Project screen menu wmode 7 st 1 valid 1 nev 7 hash 882377695 confirm 0 recovery 0 phase DONE pattern 0 lit 1 texts ['hits', '14', 'Bottom: Apply']
+H2-14 PASS cycles=4 leaks=[6560, 6472, 6468, 6468] mean=6492
+=== H2-15
+arm
+set length
+length knob 64 wmode 0
+menu ['Samples', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '']
+after enter wmode 7 hits ['0x2004d670'] texts ['Melody', 'trk', '9', 'len', '16', 'pat', '0', 'Lab', 'Melody', 'Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-15:entered project Project screen menu wmode 7 st 0 valid 0 nev 0 hash 0 confirm 0 recovery 0 phase None pattern 0 lit 1 texts ['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen']
+H2-15 PASS reset_init=0x6018f951 forward_kept=True alive=0x800007cf
+DONE {"H2-01": "PASS", "H2-02": "PASS", "H2-03": "PASS", "H2-04": "PASS", "H2-05": "PASS", "H2-06": "FAIL", "H2-07": "FAIL", "H2-08": "PASS", "H2-09": "PASS", "H2-10": "PASS", "H2-11": "PARTIAL", "H2-12": "PASS", "H2-13": "PASS", "H2-14": "PASS", "H2-15": "PASS"}

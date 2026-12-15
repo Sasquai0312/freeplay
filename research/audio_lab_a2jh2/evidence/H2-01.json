@@ -1,0 +1,61 @@
+{
+  "before": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x4bac",
+    "fw_millis": "0x4bad",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  },
+  "after": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x5764",
+    "fw_millis": "0x5765",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  },
+  "owned": {
+    "0x20048960": [
+      "cfw_ram+0xa8",
+      "0x50545331",
+      148
+    ],
+    "0x200489f0": [
+      "cfw_ram+0xfc",
+      "0x50414731",
+      212
+    ],
+    "0x2004ced0": [
+      "cfw_ram+0xfc -> +0xa8",
+      "0x434f4c31",
+      1956
+    ],
+    "0x2004a818": [
+      "cfw_ram+0xfc -> +0xac",
+      "0x4d4f4431",
+      928
+    ],
+    "0x2004d670": [
+      "cfw_ram+0xfc -> +0xb8",
+      "0x47454e31",
+      3224
+    ]
+  }
+}

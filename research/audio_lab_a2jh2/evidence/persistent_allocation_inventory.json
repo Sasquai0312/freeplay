@@ -1,0 +1,105 @@
+{
+  "chain": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x20046648",
+    "audio_magic": "0x47414131",
+    "layout": "0xcf080100",
+    "alive_ms": "0x4f08",
+    "fw_millis": "0x4f09",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 1,
+    "confirm": 0,
+    "nev": 7,
+    "dest_hash": "0x349803df",
+    "phase": 2
+  },
+  "heap": {
+    "ok": true,
+    "sbrk_lo": 537113188,
+    "sbrk_hi": 537250380,
+    "break_pos": 537250380,
+    "n_chunks": 678,
+    "n_free": 17,
+    "total_free": 56984,
+    "largest_free": 54108,
+    "total_used": 80208,
+    "arena_bytes": 137192
+  },
+  "owned": [
+    {
+      "ptr": "0x20048960",
+      "path": "cfw_ram+0xa8",
+      "magic": "0x50545331",
+      "chunk_size": 148,
+      "payload_est": 140,
+      "in_use": true,
+      "caller": "see path",
+      "reachability": "cfw_ram root walk",
+      "release": "none (no CFW free on ownership invalidate)"
+    },
+    {
+      "ptr": "0x200489f0",
+      "path": "cfw_ram+0xfc",
+      "magic": "0x50414731",
+      "chunk_size": 212,
+      "payload_est": 208,
+      "in_use": true,
+      "caller": "see path",
+      "reachability": "cfw_ram root walk",
+      "release": "none (no CFW free on ownership invalidate)"
+    },
+    {
+      "ptr": "0x2004ced0",
+      "path": "cfw_ram+0xfc -> +0xa8",
+      "magic": "0x434f4c31",
+      "chunk_size": 1956,
+      "payload_est": 1948,
+      "in_use": true,
+      "caller": "see path",
+      "reachability": "cfw_ram root walk",
+      "release": "none (no CFW free on ownership invalidate)"
+    },
+    {
+      "ptr": "0x2004a818",
+      "path": "cfw_ram+0xfc -> +0xac",
+      "magic": "0x4d4f4431",
+      "chunk_size": 928,
+      "payload_est": 924,
+      "in_use": true,
+      "caller": "see path",
+      "reachability": "cfw_ram root walk",
+      "release": "none (no CFW free on ownership invalidate)"
+    },
+    {
+      "ptr": "0x2004d670",
+      "path": "cfw_ram+0xfc -> +0xb8",
+      "magic": "0x47454e31",
+      "chunk_size": 3224,
+      "payload_est": 3220,
+      "in_use": true,
+      "caller": "see path",
+      "reachability": "cfw_ram root walk",
+      "release": "none (no CFW free on ownership invalidate)"
+    },
+    {
+      "ptr": "0x20046648",
+      "path": "cfw_ram+0xfc -> +0xb8 -> +3208 (Audio Lab session)",
+      "magic": "0x47414131",
+      "chunk_size": 92,
+      "payload_est": 84,
+      "in_use": true,
+      "caller": "see path",
+      "reachability": "cfw_ram root walk",
+      "release": "none (no CFW free on ownership invalidate)"
+    }
+  ],
+  "stock": {
+    "0x20046608": [
+      "cfw_ram+0x98",
+      "0x60190430",
+      64
+    ]
+  }
+}

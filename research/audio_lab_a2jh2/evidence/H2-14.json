@@ -1,0 +1,249 @@
+{
+  "cycles": [
+    {
+      "i": 0,
+      "leak_bytes": 6560,
+      "leak_objects": 6,
+      "free_before": 56984,
+      "free_after": 53736,
+      "largest_before": 54108,
+      "largest_after": 52152,
+      "break_before": 537250380,
+      "break_after": 537250380,
+      "millis_after": 2499,
+      "abandoned": [
+        {
+          "ptr": "0x20048960",
+          "path": "cfw_ram+0xa8",
+          "magic": "0x50545331",
+          "chunk": 148,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x200489f0",
+          "path": "cfw_ram+0xfc",
+          "magic": "0x50414731",
+          "chunk": 212,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004ced0",
+          "path": "cfw_ram+0xfc -> +0xa8",
+          "magic": "0x434f4c31",
+          "chunk": 1956,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004a818",
+          "path": "cfw_ram+0xfc -> +0xac",
+          "magic": "0x4d4f4431",
+          "chunk": 928,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004d670",
+          "path": "cfw_ram+0xfc -> +0xb8",
+          "magic": "0x47454e31",
+          "chunk": 3224,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x20046648",
+          "path": "cfw_ram+0xfc -> +0xb8 -> +3208 (Audio Lab session)",
+          "magic": "0x47414131",
+          "chunk": 92,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "leak_bytes": 6472,
+      "leak_objects": 5,
+      "free_before": 50452,
+      "free_after": 47208,
+      "largest_before": 48928,
+      "largest_after": 46044,
+      "break_before": 537250380,
+      "break_after": 537250380,
+      "millis_after": 2499,
+      "abandoned": [
+        {
+          "ptr": "0x20049158",
+          "path": "cfw_ram+0xa8",
+          "magic": "0x50545331",
+          "chunk": 152,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004abb8",
+          "path": "cfw_ram+0xfc",
+          "magic": "0x50414731",
+          "chunk": 212,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004f6f8",
+          "path": "cfw_ram+0xfc -> +0xa8",
+          "magic": "0x434f4c31",
+          "chunk": 1956,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004e308",
+          "path": "cfw_ram+0xfc -> +0xac",
+          "magic": "0x4d4f4431",
+          "chunk": 928,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004fe98",
+          "path": "cfw_ram+0xfc -> +0xb8",
+          "magic": "0x47454e31",
+          "chunk": 3224,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "leak_bytes": 6468,
+      "leak_objects": 5,
+      "free_before": 43920,
+      "free_after": 40676,
+      "largest_before": 42620,
+      "largest_after": 39736,
+      "break_before": 537250380,
+      "break_after": 537250380,
+      "millis_after": 2499,
+      "abandoned": [
+        {
+          "ptr": "0x2004ac90",
+          "path": "cfw_ram+0xa8",
+          "magic": "0x50545331",
+          "chunk": 148,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004e6a8",
+          "path": "cfw_ram+0xfc",
+          "magic": "0x50414731",
+          "chunk": 212,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x20050ed0",
+          "path": "cfw_ram+0xfc -> +0xa8",
+          "magic": "0x434f4c31",
+          "chunk": 1956,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x20050b30",
+          "path": "cfw_ram+0xfc -> +0xac",
+          "magic": "0x4d4f4431",
+          "chunk": 928,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x20051740",
+          "path": "cfw_ram+0xfc -> +0xb8",
+          "magic": "0x47454e31",
+          "chunk": 3224,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "leak_bytes": 6468,
+      "leak_objects": 5,
+      "free_before": 37388,
+      "free_after": 34144,
+      "largest_before": 36112,
+      "largest_after": 33228,
+      "break_before": 537250380,
+      "break_after": 537250380,
+      "millis_after": 2499,
+      "abandoned": [
+        {
+          "ptr": "0x2004e780",
+          "path": "cfw_ram+0xa8",
+          "magic": "0x50545331",
+          "chunk": 148,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x2004e810",
+          "path": "cfw_ram+0xfc",
+          "magic": "0x50414731",
+          "chunk": 212,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x20052778",
+          "path": "cfw_ram+0xfc -> +0xa8",
+          "magic": "0x434f4c31",
+          "chunk": 1956,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x200523d8",
+          "path": "cfw_ram+0xfc -> +0xac",
+          "magic": "0x4d4f4431",
+          "chunk": 928,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        },
+        {
+          "ptr": "0x200530a8",
+          "path": "cfw_ram+0xfc -> +0xb8",
+          "magic": "0x47454e31",
+          "chunk": 3224,
+          "still_allocated": true,
+          "in_new_chain": false,
+          "abandoned": true
+        }
+      ]
+    }
+  ]
+}

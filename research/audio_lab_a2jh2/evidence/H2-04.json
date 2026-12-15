@@ -1,0 +1,564 @@
+{
+  "pre": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x4bac",
+    "fw_millis": "0x4bad",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  },
+  "wrap": {
+    "before": {
+      "tag": "H2-04:before",
+      "chain": {
+        "pg": "0x200489f0",
+        "ui": "0x2004d670",
+        "audio": "0x0",
+        "audio_magic": "0x0",
+        "layout": "0xcf080100",
+        "alive_ms": "0x4bac",
+        "fw_millis": "0x4bad",
+        "pages_field": "0x200489f0",
+        "recovery": 0,
+        "prev_valid": 0,
+        "confirm": 0,
+        "nev": 0,
+        "dest_hash": "0x0",
+        "phase": null
+      },
+      "view": {
+        "wmode": 7,
+        "st": 0,
+        "lab": 7,
+        "len": 64,
+        "dens": 55,
+        "gate": 50,
+        "root": 60,
+        "vmin": 1,
+        "vmax": 127,
+        "asrc": 0,
+        "nev": 0,
+        "applied": 0,
+        "recovery": 0,
+        "prev_valid": 0,
+        "confirm": 0,
+        "prev_count": 0,
+        "track": 8,
+        "dest_hash": 0,
+        "pattern_id": 0,
+        "native_len": 64
+      },
+      "audio": {
+        "ptr": 0,
+        "phase": null,
+        "phase_name": null,
+        "steps": null,
+        "bpm_x10": null
+      },
+      "heap": {
+        "ok": true,
+        "sbrk_lo": 537113188,
+        "sbrk_hi": 537250380,
+        "break_pos": 537250380,
+        "n_chunks": 677,
+        "n_free": 17,
+        "total_free": 57076,
+        "largest_free": 54108,
+        "total_used": 80116,
+        "arena_bytes": 137192
+      },
+      "owned_count": 5,
+      "owned_bytes": 6468,
+      "owned": {
+        "0x20048960": {
+          "path": "cfw_ram+0xa8",
+          "magic": "0x50545331",
+          "chunk": 148
+        },
+        "0x200489f0": {
+          "path": "cfw_ram+0xfc",
+          "magic": "0x50414731",
+          "chunk": 212
+        },
+        "0x2004ced0": {
+          "path": "cfw_ram+0xfc -> +0xa8",
+          "magic": "0x434f4c31",
+          "chunk": 1956
+        },
+        "0x2004a818": {
+          "path": "cfw_ram+0xfc -> +0xac",
+          "magic": "0x4d4f4431",
+          "chunk": 928
+        },
+        "0x2004d670": {
+          "path": "cfw_ram+0xfc -> +0xb8",
+          "magic": "0x47454e31",
+          "chunk": 3224
+        }
+      },
+      "stock_count": 1,
+      "chunks": {
+        "pg": {
+          "start": "0x200489ec",
+          "size": 212,
+          "in_use": true
+        },
+        "ui": {
+          "start": "0x2004d66c",
+          "size": 3224,
+          "in_use": true
+        },
+        "audio": null
+      },
+      "mod_live": {
+        "layout": 3473408256,
+        "alive_ms": 19372,
+        "fw_millis": 19373,
+        "ext": 1,
+        "layout_ok": true,
+        "time_ok": true,
+        "ext_ok": true,
+        "mod_live": true
+      },
+      "allocs": [
+        [
+          56,
+          1611313402
+        ],
+        [
+          92,
+          1611570814
+        ],
+        [
+          4,
+          1611559490
+        ],
+        [
+          4,
+          1611559958
+        ],
+        [
+          92,
+          1611570836
+        ],
+        [
+          8,
+          1611559490
+        ],
+        [
+          8,
+          1611559958
+        ],
+        [
+          92,
+          1611570858
+        ],
+        [
+          16,
+          1611559490
+        ],
+        [
+          16,
+          1611559958
+        ],
+        [
+          92,
+          1611570880
+        ],
+        [
+          92,
+          1611570902
+        ],
+        [
+          32,
+          1611559490
+        ],
+        [
+          32,
+          1611559958
+        ],
+        [
+          92,
+          1611570924
+        ],
+        [
+          92,
+          1612237660
+        ],
+        [
+          92,
+          1612237680
+        ],
+        [
+          92,
+          1612237694
+        ],
+        [
+          64,
+          1611559490
+        ],
+        [
+          64,
+          1611559958
+        ],
+        [
+          88,
+          1611313316
+        ],
+        [
+          80,
+          1611313274
+        ],
+        [
+          80,
+          1611313274
+        ],
+        [
+          64,
+          1611313430
+        ],
+        [
+          60,
+          1611313146
+        ],
+        [
+          56,
+          1611313402
+        ],
+        [
+          3216,
+          1612295206
+        ]
+      ],
+      "news": [],
+      "vp_ms": 19404
+    },
+    "after": {
+      "tag": "H2-04:after",
+      "chain": {
+        "pg": "0x2004abb8",
+        "ui": "0x0",
+        "audio": "0x0",
+        "audio_magic": "0x0",
+        "layout": "0xcf080100",
+        "alive_ms": "0x9c2",
+        "fw_millis": "0x9c3",
+        "pages_field": "0x2004abb8",
+        "recovery": null,
+        "prev_valid": null,
+        "confirm": null,
+        "nev": null,
+        "dest_hash": null,
+        "phase": null
+      },
+      "view": {
+        "wmode": 0,
+        "st": 0,
+        "lab": 7,
+        "len": 64,
+        "dens": 55,
+        "gate": 50,
+        "root": 60,
+        "vmin": 1,
+        "vmax": 127,
+        "asrc": 0,
+        "nev": 0,
+        "applied": 0,
+        "recovery": 0,
+        "prev_valid": 0,
+        "confirm": 0,
+        "prev_count": 0,
+        "track": 8,
+        "dest_hash": 0,
+        "pattern_id": 0,
+        "native_len": 64
+      },
+      "audio": {
+        "ptr": 0,
+        "phase": null,
+        "phase_name": null,
+        "steps": null,
+        "bpm_x10": null
+      },
+      "heap": {
+        "ok": true,
+        "sbrk_lo": 537113188,
+        "sbrk_hi": 537250380,
+        "break_pos": 537250380,
+        "n_chunks": 680,
+        "n_free": 16,
+        "total_free": 53828,
+        "largest_free": 52152,
+        "total_used": 83364,
+        "arena_bytes": 137192
+      },
+      "owned_count": 4,
+      "owned_bytes": 3248,
+      "owned": {
+        "0x20049158": {
+          "path": "cfw_ram+0xa8",
+          "magic": "0x50545331",
+          "chunk": 152
+        },
+        "0x2004abb8": {
+          "path": "cfw_ram+0xfc",
+          "magic": "0x50414731",
+          "chunk": 212
+        },
+        "0x2004f6f8": {
+          "path": "cfw_ram+0xfc -> +0xa8",
+          "magic": "0x434f4c31",
+          "chunk": 1956
+        },
+        "0x2004e308": {
+          "path": "cfw_ram+0xfc -> +0xac",
+          "magic": "0x4d4f4431",
+          "chunk": 928
+        }
+      },
+      "stock_count": 0,
+      "chunks": {
+        "pg": {
+          "start": "0x2004abb4",
+          "size": 212,
+          "in_use": true
+        },
+        "ui": null,
+        "audio": null
+      },
+      "mod_live": {
+        "layout": 3473408256,
+        "alive_ms": 2498,
+        "fw_millis": 2499,
+        "ext": 1,
+        "layout_ok": true,
+        "time_ok": true,
+        "ext_ok": true,
+        "mod_live": true
+      },
+      "allocs": [
+        [
+          56,
+          1611313402
+        ],
+        [
+          92,
+          1611570814
+        ],
+        [
+          4,
+          1611559490
+        ],
+        [
+          4,
+          1611559958
+        ],
+        [
+          92,
+          1611570836
+        ],
+        [
+          8,
+          1611559490
+        ],
+        [
+          8,
+          1611559958
+        ],
+        [
+          92,
+          1611570858
+        ],
+        [
+          16,
+          1611559490
+        ],
+        [
+          16,
+          1611559958
+        ],
+        [
+          92,
+          1611570880
+        ],
+        [
+          92,
+          1611570902
+        ],
+        [
+          32,
+          1611559490
+        ],
+        [
+          32,
+          1611559958
+        ],
+        [
+          92,
+          1611570924
+        ],
+        [
+          92,
+          1612237660
+        ],
+        [
+          92,
+          1612237680
+        ],
+        [
+          92,
+          1612237694
+        ],
+        [
+          64,
+          1611559490
+        ],
+        [
+          64,
+          1611559958
+        ],
+        [
+          88,
+          1611313316
+        ],
+        [
+          80,
+          1611313274
+        ],
+        [
+          80,
+          1611313274
+        ],
+        [
+          64,
+          1611313430
+        ],
+        [
+          60,
+          1611313146
+        ],
+        [
+          56,
+          1611313402
+        ],
+        [
+          3216,
+          1612295206
+        ],
+        [
+          592,
+          1611311334
+        ],
+        [
+          140,
+          1612242966
+        ],
+        [
+          204,
+          1612259990
+        ],
+        [
+          920,
+          1612271804
+        ],
+        [
+          592,
+          1611311334
+        ],
+        [
+          1948,
+          1612267584
+        ],
+        [
+          592,
+          1611311334
+        ]
+      ],
+      "news": [],
+      "vp_ms": 23404
+    },
+    "pre_poke_millis": 19373,
+    "alive_before": 19372,
+    "mod_live_before": {
+      "layout": 3473408256,
+      "alive_ms": 19372,
+      "fw_millis": 19373,
+      "ext": 1,
+      "layout_ok": true,
+      "time_ok": true,
+      "ext_ok": true,
+      "mod_live": true
+    },
+    "mod_live_after": {
+      "layout": 3473408256,
+      "alive_ms": 2498,
+      "fw_millis": 2499,
+      "ext": 1,
+      "layout_ok": true,
+      "time_ok": true,
+      "ext_ok": true,
+      "mod_live": true
+    },
+    "abandoned": [
+      {
+        "ptr": "0x20048960",
+        "path": "cfw_ram+0xa8",
+        "magic": "0x50545331",
+        "chunk": 148,
+        "still_allocated": true,
+        "in_new_chain": false,
+        "abandoned": true
+      },
+      {
+        "ptr": "0x200489f0",
+        "path": "cfw_ram+0xfc",
+        "magic": "0x50414731",
+        "chunk": 212,
+        "still_allocated": true,
+        "in_new_chain": false,
+        "abandoned": true
+      },
+      {
+        "ptr": "0x2004ced0",
+        "path": "cfw_ram+0xfc -> +0xa8",
+        "magic": "0x434f4c31",
+        "chunk": 1956,
+        "still_allocated": true,
+        "in_new_chain": false,
+        "abandoned": true
+      },
+      {
+        "ptr": "0x2004a818",
+        "path": "cfw_ram+0xfc -> +0xac",
+        "magic": "0x4d4f4431",
+        "chunk": 928,
+        "still_allocated": true,
+        "in_new_chain": false,
+        "abandoned": true
+      },
+      {
+        "ptr": "0x2004d670",
+        "path": "cfw_ram+0xfc -> +0xb8",
+        "magic": "0x47454e31",
+        "chunk": 3224,
+        "still_allocated": true,
+        "in_new_chain": false,
+        "abandoned": true
+      }
+    ],
+    "leak_bytes": 6468,
+    "leak_objects": 5,
+    "zeroed": true,
+    "layout_after": 3473408256,
+    "fw_millis_after": 2499,
+    "alive_after": 2498
+  }
+}
