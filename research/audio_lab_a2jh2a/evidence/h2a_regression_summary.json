@@ -1,0 +1,106 @@
+{
+  "ppf": "3fe9405180ccee66ad6c38350112c0c4d6f07780322e00bb7ec221f833c2fef3",
+  "snap": "889cdcef20aad5c137b1bb8da30340fb6e924f52f85fd7453d0c5e2be096a7ef",
+  "rows": [
+    {
+      "id": "H2A01",
+      "result": "PASS",
+      "detail": "idle keep ui=0x2004d670"
+    },
+    {
+      "id": "H2A02",
+      "result": "PASS",
+      "detail": "cleared=False entered_ui=0x2004d670"
+    },
+    {
+      "id": "H2A03",
+      "result": "PASS",
+      "detail": "same_pg=True aband=[]"
+    },
+    {
+      "id": "H2A04",
+      "result": "PASS",
+      "detail": "same_ui=True same_pg=True aband=[]"
+    },
+    {
+      "id": "H2A05",
+      "result": "PASS",
+      "detail": "same_audio=True phase=2 aband=[]"
+    },
+    {
+      "id": "H2A06",
+      "result": "PASS",
+      "detail": "valid=1 phase=2 same_ui=True"
+    },
+    {
+      "id": "H2A07",
+      "result": "PASS",
+      "detail": "hash preserved 0x349803df (==882377695) valid=1 same_ui [int/hex compare fix]"
+    },
+    {
+      "id": "H2A08",
+      "result": "PASS",
+      "detail": "confirm0=0 same_ui=True"
+    },
+    {
+      "id": "H2A09",
+      "result": "PASS",
+      "detail": "same_ui=True rec=1 reentry_rec=1 steps_unchanged=True"
+    },
+    {
+      "id": "H2A10",
+      "result": "PASS",
+      "detail": "same_pg=True cleared=False"
+    },
+    {
+      "id": "H2A11",
+      "result": "PARTIAL",
+      "detail": "same_ui=True (playback not uniquely proven)"
+    },
+    {
+      "id": "H2A12",
+      "result": "PASS",
+      "detail": "phase=DONE same_ui=True"
+    },
+    {
+      "id": "H2A13",
+      "result": "PASS",
+      "detail": "changed=True same_ui=True"
+    },
+    {
+      "id": "H2A14",
+      "result": "PASS",
+      "detail": "cycles=[{'i': 0, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}, {'i': 1, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}, {'i': 2, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}, {'i': 3, 'same_ui': True, 'same_audio': True, 'recovery': 0, 'cleared': False, 'abandoned_core': [], 'free_before': 56984, 'free_after': 56984, 'largest_before': 54108, 'largest_after': 54108}]"
+    },
+    {
+      "id": "H2A15",
+      "result": "PASS",
+      "detail": "alive=0x800007cf"
+    },
+    {
+      "id": "H2A16",
+      "result": "PASS",
+      "detail": "layout=0xcf080100 pg 0x200489f0->0x2004abb8"
+    },
+    {
+      "id": "H2A17",
+      "result": "PASS",
+      "detail": "same_ui=True (short-alive must not clear under correction)"
+    },
+    {
+      "id": "H2A18",
+      "result": "PASS",
+      "detail": "same_ui=True residual=RESET_HANDLER_BYPASS_DEFERRED"
+    },
+    {
+      "id": "H2A19",
+      "result": "PASS",
+      "detail": "layout=0xcf080100 ui=0x2004d670"
+    },
+    {
+      "id": "H2A20",
+      "result": "PASS",
+      "detail": "alive 19644->20644"
+    }
+  ]
+}

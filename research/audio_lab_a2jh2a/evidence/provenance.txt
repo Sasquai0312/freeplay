@@ -1,0 +1,26 @@
+config=A2JH2A_rollover_ownership_preservation codegen=irint
+repo_head=1d3e7318edf8f3e791b97981b74731bc656df810
+parent_a2jh1g2=b661e39dc9abe183f6e345483083d1343fbdfe09
+date_utc=2026-12-15T13:31:32Z
+policy=transient_ppf_shredded_unless_C2A_KEEP_PPF; A2J-H2A offline correction; not for flash
+Ubuntu clang version 18.1.3 (1ubuntu1)
+verify.py 30019d8dc69d343c5b07fc29c8ee5680b8e23a046cda2c3d351c291bbddadc3d
+stock 535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876
+screen.c bc33d62ffbec690e5414a6e7c01699f79aabb0fd5465f54323f60a8967078e6b
+symbols.ld abe88a01e1aa211e95e934179dd2f21e8519983e01d7cd138e3920f88556ab59
+target.json 1004f3a04bdb25782ba53d1f1039db44083fbb202bdd6345c69b7f5cf8be2236
+genesis_audio.c 12fa68e873615b2aea01baf8bc4b3405ecafda4f0fbe5adc20fdd680e87bdcbf
+build exit 0
+ext_span_bytes 62856
+report_sha256 bba86e486c8f2028dcb5ba5281f2ca930430c509afddbb792a7048846d343ff3
+unexpected_stock_bytes 0
+ppf_sha256 3fe9405180ccee66ad6c38350112c0c4d6f07780322e00bb7ec221f833c2fef3
+link_map_sha256 fc94bc558d92590da160ac02929a44b6ad9cc47f8861678b332b583ab403cc24
+merged_object_tbb_tbh 0
+report: cfw_reset_init` |
+report: cfw_reset_init` |
+report: cfw_reset_init): `bl #0x6018f948`
+report: 0x600303a0` | Reset_Handler: __libc_init_array after .bss clear (CFW scratch ownership init) | `0x6015091c` | `0x6018f949` = `cfw_reset_init` |
+report: 0x600303a0` | 1 | `20` | `5f` |
+report: 0x600303a0`: `bl` retargeted from `0x6015091c` to `0x6018f948` (cfw_reset_init): `bl #0x6018f948`
+no_ppf=1

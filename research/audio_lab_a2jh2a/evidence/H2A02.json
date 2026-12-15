@@ -1,0 +1,211 @@
+{
+  "label": "H2A02",
+  "before": {
+    "chain": {
+      "pg": "0x200489f0",
+      "ui": "0x0",
+      "audio": "0x0",
+      "audio_magic": "0x0",
+      "layout": "0xcf080100",
+      "alive_ms": "0x15da",
+      "fw_millis": "0x15db",
+      "pages_field": "0x200489f0",
+      "recovery": null,
+      "prev_valid": null,
+      "confirm": null,
+      "nev": null,
+      "dest_hash": null,
+      "phase": null
+    },
+    "heap": {
+      "ok": true,
+      "sbrk_lo": 537113188,
+      "sbrk_hi": 537250380,
+      "break_pos": 537250380,
+      "n_chunks": 674,
+      "n_free": 20,
+      "total_free": 60588,
+      "largest_free": 54108,
+      "total_used": 76604,
+      "arena_bytes": 137192
+    },
+    "owned": {
+      "0x20048960": {
+        "path": "cfw_ram+0xa8",
+        "magic": "0x50545331",
+        "chunk": 148
+      },
+      "0x200489f0": {
+        "path": "cfw_ram+0xfc",
+        "magic": "0x50414731",
+        "chunk": 212
+      },
+      "0x2004ced0": {
+        "path": "cfw_ram+0xfc -> +0xa8",
+        "magic": "0x434f4c31",
+        "chunk": 1956
+      },
+      "0x2004a818": {
+        "path": "cfw_ram+0xfc -> +0xac",
+        "magic": "0x4d4f4431",
+        "chunk": 928
+      }
+    },
+    "mod": {
+      "layout": 3473408256,
+      "alive_ms": 5594,
+      "fw_millis": 5595,
+      "ext": 1,
+      "layout_ok": true,
+      "time_ok": true,
+      "ext_ok": true,
+      "mod_live": true
+    }
+  },
+  "after": {
+    "chain": {
+      "pg": "0x200489f0",
+      "ui": "0x0",
+      "audio": "0x0",
+      "audio_magic": "0x0",
+      "layout": "0xcf080100",
+      "alive_ms": "0x9c2",
+      "fw_millis": "0x9c3",
+      "pages_field": "0x200489f0",
+      "recovery": null,
+      "prev_valid": null,
+      "confirm": null,
+      "nev": null,
+      "dest_hash": null,
+      "phase": null
+    },
+    "heap": {
+      "ok": true,
+      "sbrk_lo": 537113188,
+      "sbrk_hi": 537250380,
+      "break_pos": 537250380,
+      "n_chunks": 674,
+      "n_free": 20,
+      "total_free": 60588,
+      "largest_free": 54108,
+      "total_used": 76604,
+      "arena_bytes": 137192
+    },
+    "owned": {
+      "0x20048960": {
+        "path": "cfw_ram+0xa8",
+        "magic": "0x50545331",
+        "chunk": 148
+      },
+      "0x200489f0": {
+        "path": "cfw_ram+0xfc",
+        "magic": "0x50414731",
+        "chunk": 212
+      },
+      "0x2004ced0": {
+        "path": "cfw_ram+0xfc -> +0xa8",
+        "magic": "0x434f4c31",
+        "chunk": 1956
+      },
+      "0x2004a818": {
+        "path": "cfw_ram+0xfc -> +0xac",
+        "magic": "0x4d4f4431",
+        "chunk": 928
+      }
+    },
+    "mod": {
+      "layout": 3473408256,
+      "alive_ms": 2498,
+      "fw_millis": 2499,
+      "ext": 1,
+      "layout_ok": true,
+      "time_ok": true,
+      "ext_ok": true,
+      "mod_live": true
+    }
+  },
+  "same_pg": true,
+  "same_ui": true,
+  "same_audio": true,
+  "cleared": false,
+  "abandoned_core": [],
+  "new_allocs_after_wrap": [],
+  "mod_before": {
+    "layout": 3473408256,
+    "alive_ms": 5594,
+    "fw_millis": 5595,
+    "ext": 1,
+    "layout_ok": true,
+    "time_ok": true,
+    "ext_ok": true,
+    "mod_live": true
+  },
+  "mod_after_poke": {
+    "layout": 3473408256,
+    "alive_ms": 5594,
+    "fw_millis": 4294965795,
+    "ext": 1,
+    "layout_ok": true,
+    "time_ok": true,
+    "ext_ok": true,
+    "mod_live": true
+  },
+  "mod_after_run": {
+    "layout": 3473408256,
+    "alive_ms": 2498,
+    "fw_millis": 2499,
+    "ext": 1,
+    "layout_ok": true,
+    "time_ok": true,
+    "ext_ok": true,
+    "mod_live": true
+  },
+  "c0": {
+    "pg": "0x200489f0",
+    "ui": "0x0",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x15da",
+    "fw_millis": "0x15db",
+    "pages_field": "0x200489f0",
+    "recovery": null,
+    "prev_valid": null,
+    "confirm": null,
+    "nev": null,
+    "dest_hash": null,
+    "phase": null
+  },
+  "c1": {
+    "pg": "0x200489f0",
+    "ui": "0x0",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x9c2",
+    "fw_millis": "0x9c3",
+    "pages_field": "0x200489f0",
+    "recovery": null,
+    "prev_valid": null,
+    "confirm": null,
+    "nev": null,
+    "dest_hash": null,
+    "phase": null
+  },
+  "entered": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x40a4",
+    "fw_millis": "0x40a5",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  }
+}

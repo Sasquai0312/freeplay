@@ -167,11 +167,22 @@ static void screen_tick(void *app)
 
 /* Before any CFW state is used in this boot: zero cfw_ram if it is from another boot or another
  * CFW build (see slice.h). Called from the main-loop hook and every input hook: all CFW code
- * (menus, editors, playback) runs after one of them. */
+ * (menus, editors, playback) runs after one of them.
+ *
+ * CFW_STARTUP_OWNERSHIP (Play+ with cfw_reset_init): layout mismatch alone initializes ownership.
+ * Ordinary unsigned fw_millis rollover must not clear current-lifetime heap roots. Targets without
+ * the startup wrapper keep the historical now < alive_ms fallback. alive_ms is always stamped. */
+#ifndef CFW_STARTUP_OWNERSHIP
+#define CFW_STARTUP_OWNERSHIP 0
+#endif
 void cfw_ram_check(void)
 {
     u32 now = fw_millis;
+#if CFW_STARTUP_OWNERSHIP
+    if (cfw_ram.layout != CFW_RAM_LAYOUT) {
+#else
     if (cfw_ram.layout != CFW_RAM_LAYOUT || now < cfw_ram.alive_ms) {
+#endif
         for (u32 i = 0; i < sizeof cfw_ram; i++)
             ((volatile u8 *)&cfw_ram)[i] = 0;
         cfw_ram.layout = CFW_RAM_LAYOUT;
