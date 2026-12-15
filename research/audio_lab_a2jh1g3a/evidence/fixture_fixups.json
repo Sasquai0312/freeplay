@@ -1,0 +1,18 @@
+{
+  "s16": {
+    "phase": "DONE",
+    "nev": 7,
+    "applied": 1,
+    "changed": true
+  },
+  "nowav": {
+    "st": 2,
+    "phase": "CANCELLED",
+    "texts": [
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ]
+  }
+}

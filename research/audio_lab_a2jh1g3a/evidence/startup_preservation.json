@@ -1,0 +1,51 @@
+{
+  "ppf_sha256": "23637235314dbb9afc3a85c0ed563961c8a69c64fd64abe23f6f7076981f6766",
+  "base_ppf_sha256": "3840fb65d8532c4ae0740f0d2310cd7480b196f4bd584c5979b0e758e25e08cb",
+  "stub": [
+    "0x6018f950 movs r0, #0",
+    "0x6018f952 ldr r1, [pc, #0x14]",
+    "0x6018f954 movs r2, #0",
+    "0x6018f956 cmp.w r2, #0x100",
+    "0x6018f95a beq #0x6018f962",
+    "0x6018f95c strb r0, [r1, r2]",
+    "0x6018f95e adds r2, #1",
+    "0x6018f960 b #0x6018f956",
+    "0x6018f962 b.w #0x6015091c",
+    "0x6018f966 nop ",
+    "0x6018f968 movs r7, #0",
+    "0x6018f96a movs r0, #0"
+  ],
+  "stub_writes": 256,
+  "min": "0x20002700",
+  "max": "0x200027ff",
+  "libc_count": 1,
+  "hits": [
+    [
+      "0x600303a0",
+      "0xcf080100",
+      "0x200489f0"
+    ],
+    [
+      "0x6018f950",
+      "0xcf080100",
+      "0x200489f0"
+    ],
+    [
+      "0x6015091c",
+      "0x0",
+      "0x0"
+    ],
+    [
+      "0x600303a4",
+      "0x0",
+      "0x0"
+    ]
+  ],
+  "short_cleared_before_check": false,
+  "long_at_check": {
+    "layout": "0x0",
+    "pages": "0x0"
+  },
+  "millis_cond_present": true,
+  "impl_unchanged": true
+}

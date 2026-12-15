@@ -1,0 +1,26 @@
+{
+  "base": {
+    "phase": "DONE",
+    "st": 1,
+    "nev": 7,
+    "valid": 1,
+    "texts": [
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "samples": 0
+  },
+  "corr": {
+    "phase": "DONE",
+    "st": 1,
+    "nev": 7,
+    "valid": 1,
+    "texts": [
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "samples": 0
+  }
+}
