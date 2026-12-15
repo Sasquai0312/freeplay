@@ -1,0 +1,181 @@
+{
+  "gen": {
+    "tag": "H4-09",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0
+    },
+    "occupied": [],
+    "samples": []
+  },
+  "probe": {
+    "tag": "H4-09-err",
+    "before": {
+      "tempo": 120.0,
+      "pr": "0x2001cc08",
+      "wmode": 7,
+      "audio": {
+        "phase": 6,
+        "phase_name": "CANCELLED",
+        "steps": 0,
+        "bpm_x10": 0,
+        "sens": 0
+      },
+      "view": {
+        "st": 2,
+        "lab": 7,
+        "prev_valid": 0,
+        "n_ev": null,
+        "recovery": 0,
+        "confirm": 0,
+        "hash": null
+      },
+      "fields": {
+        "st": 2,
+        "lab": 7,
+        "param": 12,
+        "track": 8,
+        "len": 64,
+        "dens": 55,
+        "root": 60,
+        "seed_lo": 42,
+        "valid_trk": 1,
+        "dirty": 0,
+        "lit": 1,
+        "recovery": 0,
+        "n_ev": 0,
+        "applied": 0,
+        "confirm": 0,
+        "seed": 42
+      },
+      "texts": [
+        "pat",
+        "64",
+        "Gate%",
+        "50",
+        "Turn: value  Shift+Turn: param",
+        "Click: Generate",
+        "Shift+Click: Regen",
+        "ERR"
+      ]
+    },
+    "after": {
+      "tempo": 120.0,
+      "pr": "0x2001cc08",
+      "wmode": 7,
+      "audio": {
+        "phase": 6,
+        "phase_name": "CANCELLED",
+        "steps": 0,
+        "bpm_x10": 0,
+        "sens": 0
+      },
+      "view": {
+        "st": 2,
+        "lab": 7,
+        "prev_valid": 0,
+        "n_ev": null,
+        "recovery": 0,
+        "confirm": 0,
+        "hash": null
+      },
+      "fields": {
+        "st": 2,
+        "lab": 7,
+        "param": 12,
+        "track": 8,
+        "len": 64,
+        "dens": 55,
+        "root": 60,
+        "seed_lo": 42,
+        "valid_trk": 1,
+        "dirty": 0,
+        "lit": 1,
+        "recovery": 0,
+        "n_ev": 0,
+        "applied": 0,
+        "confirm": 0,
+        "seed": 42
+      },
+      "texts": [
+        "Genesis",
+        "",
+        "",
+        "Genesis",
+        "Project",
+        "Back",
+        "Play",
+        "Perform"
+      ]
+    },
+    "fw_in_encoder_delta": 5,
+    "tempo_changed": false,
+    "st_before": 2,
+    "st_after": 2,
+    "param_before": 12,
+    "param_after": 12,
+    "len_before": 64,
+    "len_after": 64,
+    "seed_before": 42,
+    "seed_after": 42,
+    "wmode_before": 7,
+    "wmode_after": 7,
+    "prev_valid_before": 0,
+    "prev_valid_after": 0,
+    "recovery_before": 0,
+    "recovery_after": 0,
+    "texts_after": [
+      "Genesis",
+      "",
+      "",
+      "Genesis",
+      "Project",
+      "Back",
+      "Play",
+      "Perform"
+    ]
+  },
+  "forwarded": true
+}

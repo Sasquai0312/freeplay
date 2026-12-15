@@ -1,0 +1,51 @@
+{
+  "after": {
+    "tempo": 120.0,
+    "pr": "0x2001cc08",
+    "wmode": 7,
+    "audio": {
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0,
+      "sens": 0
+    },
+    "view": {
+      "st": 2,
+      "lab": 7,
+      "prev_valid": 0,
+      "n_ev": null,
+      "recovery": 0,
+      "confirm": 0,
+      "hash": null
+    },
+    "fields": {
+      "st": 2,
+      "lab": 7,
+      "param": 12,
+      "track": 8,
+      "len": 64,
+      "dens": 55,
+      "root": 60,
+      "seed_lo": 42,
+      "valid_trk": 1,
+      "dirty": 0,
+      "lit": 1,
+      "recovery": 0,
+      "n_ev": 0,
+      "applied": 0,
+      "confirm": 0,
+      "seed": 42
+    },
+    "texts": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ]
+  }
+}

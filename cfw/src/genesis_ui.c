@@ -1655,6 +1655,8 @@ int cfw_genesis_input(u32 kind, u32 id, u32 val)
         g->dirty = 1;
         return 1;
     }
+    if (kind == 4 && g->st == ST_ERR)
+        return 1; /* consume; do not forward to stock while Genesis owns ERR */
     if (kind == 2 || kind == 3)
         return 1; /* swallow knobs */
     return 0;

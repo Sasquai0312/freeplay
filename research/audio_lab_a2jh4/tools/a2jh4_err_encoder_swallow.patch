@@ -1,0 +1,11 @@
+--- a/cfw/src/genesis_ui.c
++++ b/cfw/src/genesis_ui.c
+@@ -1806,6 +1806,8 @@
+         g->dirty = 1;
+         return 1;
+     }
++    if (kind == 4 && g->st == ST_ERR)
++        return 1; /* consume; do not forward to stock while Genesis owns ERR */
+     if (kind == 2 || kind == 3)
+         return 1; /* swallow knobs */
+     return 0;

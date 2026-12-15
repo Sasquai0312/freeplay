@@ -1,0 +1,105 @@
+{
+  "mid": {
+    "tempo": 120.0,
+    "pr": "0x2001cc08",
+    "wmode": 7,
+    "audio": {
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0,
+      "sens": 0
+    },
+    "view": {
+      "st": 0,
+      "lab": 7,
+      "prev_valid": 0,
+      "n_ev": null,
+      "recovery": 0,
+      "confirm": 0,
+      "hash": null
+    },
+    "fields": {
+      "st": 0,
+      "lab": 7,
+      "param": 12,
+      "track": 8,
+      "len": 64,
+      "dens": 55,
+      "root": 60,
+      "seed_lo": 42,
+      "valid_trk": 1,
+      "dirty": 0,
+      "lit": 1,
+      "recovery": 0,
+      "n_ev": 0,
+      "applied": 0,
+      "confirm": 0,
+      "seed": 42
+    },
+    "texts": [
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ]
+  },
+  "left": {
+    "tag": "H4-14-left",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "Matrix",
+      "",
+      "Genesis",
+      "",
+      "Synths",
+      "",
+      "Scales",
+      ""
+    ],
+    "wmode": 0,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 0,
+    "view": {
+      "wmode": 0,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0
+    },
+    "occupied": [],
+    "samples": [],
+    "backs_from_states": [
+      0
+    ]
+  }
+}
