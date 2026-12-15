@@ -1,0 +1,161 @@
+{
+  "gen": {
+    "tag": "H3-02",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537159240,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "bpm_x10": 1200
+    },
+    "occupied": [],
+    "samples": []
+  },
+  "events": [
+    {
+      "kind": "open",
+      "wrap": "0x2005f48c",
+      "path": "/AudioLab/source.gar",
+      "mode": 1,
+      "lr": "0x6019a91a"
+    },
+    {
+      "kind": "open",
+      "wrap": "0x2005f48c",
+      "path": "/AudioLab/source.gar",
+      "mode": 1,
+      "lr": "0x6019a91a"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0",
+      "lr": "0x600aa8de"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0",
+      "lr": "0x600aa8de"
+    },
+    {
+      "kind": "new_fil",
+      "size": 592,
+      "lr": "0x600aa8e6"
+    },
+    {
+      "kind": "new_fil",
+      "size": 592,
+      "lr": "0x600aa8e6"
+    },
+    {
+      "kind": "disk_read",
+      "buf": "0x200062c0",
+      "sector": 8101,
+      "count": 1,
+      "region": "DTCM_SRAM",
+      "align4": true,
+      "lr": "0x600bd474"
+    },
+    {
+      "kind": "read",
+      "wrap": "0x2005f48c",
+      "dst": "0x2005f43c",
+      "n": 80,
+      "fil": "0x2004e308",
+      "dst_align4": true,
+      "region": "DTCM_SRAM",
+      "lr": "0x6019a92c"
+    },
+    {
+      "kind": "read",
+      "wrap": "0x2005f48c",
+      "dst": "0x2005f43c",
+      "n": 80,
+      "fil": "0x2004e308",
+      "dst_align4": true,
+      "region": "DTCM_SRAM",
+      "lr": "0x6019a92c"
+    },
+    {
+      "kind": "disk_read",
+      "buf": "0x2004e358",
+      "sector": 8102,
+      "count": 1,
+      "region": "DTCM_SRAM",
+      "align4": true,
+      "lr": "0x600be9b8"
+    },
+    {
+      "kind": "read",
+      "wrap": "0x2005f48c",
+      "dst": "0x2005f43b",
+      "n": 1,
+      "fil": "0x2004e308",
+      "dst_align4": false,
+      "region": "DTCM_SRAM",
+      "lr": "0x6019a940"
+    },
+    {
+      "kind": "read",
+      "wrap": "0x2005f48c",
+      "dst": "0x2005f43b",
+      "n": 1,
+      "fil": "0x2004e308",
+      "dst_align4": false,
+      "region": "DTCM_SRAM",
+      "lr": "0x6019a940"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0x2004e308",
+      "lr": "0x6019a948"
+    },
+    {
+      "kind": "close",
+      "wrap": "0x2005f48c",
+      "fil": "0x2004e308",
+      "lr": "0x6019a948"
+    }
+  ]
+}

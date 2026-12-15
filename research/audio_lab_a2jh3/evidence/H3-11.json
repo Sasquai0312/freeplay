@@ -1,0 +1,30 @@
+{
+  "disk_rows": [
+    {
+      "scenario": "H3-01",
+      "layer": "disk_read_arg",
+      "caller_lr": "0x600bd474",
+      "logical_n": 512,
+      "dst": "0x200062c0",
+      "align4": true,
+      "region": "DTCM_SRAM",
+      "fil": "",
+      "physical_path": "emulator_disk_hook_not_DMA",
+      "sector": 8101,
+      "sector_count": 1
+    },
+    {
+      "scenario": "H3-01",
+      "layer": "disk_read_arg",
+      "caller_lr": "0x600be9b8",
+      "logical_n": 512,
+      "dst": "0x2004e358",
+      "align4": true,
+      "region": "DTCM_SRAM",
+      "fil": "",
+      "physical_path": "emulator_disk_hook_not_DMA",
+      "sector": 8102,
+      "sector_count": 1
+    }
+  ]
+}

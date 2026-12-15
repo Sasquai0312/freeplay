@@ -1,0 +1,11 @@
+object	owner	storage_class	creation	first_use	last_cpu_use	last_dma_use	release_or_reuse	evidence	uncertainty
+audio_session	genesis_audio_get / fw_malloc_r	heap 84 B	get after heap_fits	load/publish	session ops until free	none_expected	session free / project leave	H1 source; H3 UI DONE	—
+stack_GAR1_rec	a2jh1_read_rhythm frame	DTCM stack 80 B	entry	fw_file_read n=80	check_rhythm before return	NOT_observed_as_disk_read_dst	frame return	H3-01 dst 0x2005f43c	physical_DMA_to_stack_unobserved
+stack_trailing_extra	a2jh1_read_rhythm frame	DTCM stack 1 B	entry	fw_file_read n=1	EOF check	NOT_observed_as_disk_read_dst	frame return	H3-02 dst 0x2005f43b unaligned	same
+native_file_wrapper	stack fil[0x70]	DTCM stack	zeroed at entry	fw_file_open	fw_file_close	none	frame return	snapshot_load.c; H3 wrap 0x2005f48c	—
+native_FIL	operator new 0x250	DTCM heap 592 B	open	f_open/f_read	f_close	sector_window_may_be_disk_dst	sized delete on close	H3-01 FIL 0x2004e308; F0A free contract	async_DMA_after_free_not_modeled
+FIL_sector_window	inside FIL +0x50	DTCM heap ~512 B	with FIL	disk_read during f_read	CPU copy out to app	observed_disk_read_dst (emulator fill)	FIL free	H3-01 buf 0x2004e358	physical_DMA_quiescence
+FatFs_FS_window	native FS object	static 0x200062c0	FS mount/init	directory/metadata disk_read	FatFs metadata ops	observed_disk_read_dst	FS lifetime	H3-01 sector 8101	—
+native_card_object	stock card @ 0x20006d28	static/global	driver init	card_read path	locks/status	bounce_may_be_DMA_dst	driver lifetime	F0A static	not_entered_under_emulator
+bounce_buffer	card object interior	card+aligned+0x20	with card	bounce path only	memcpy to caller after wait	static_DMA_dst_when_bounce	card lifetime	F0A DISK_READ_COMPLETION_AUDIT	runtime_flag_+0x25_unmeasured
+DMA_descriptors	host/controller	unknown	transfer start	host_xfer	completion wait	unknown_after_event	unknown	producer_ISR_missing	BLOCKED_physical

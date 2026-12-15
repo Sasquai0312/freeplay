@@ -1,0 +1,31 @@
+{
+  "phase": "A2J-H3",
+  "ppf_sha256": "3fe9405180ccee66ad6c38350112c0c4d6f07780322e00bb7ec221f833c2fef3",
+  "gar_s64_sha256": "6c69fcdf0e750c5f7ca6a7c6beeedc8096a2017163d46ff680d81e92b1e3d158",
+  "helper": "research/audio_lab_a2jh1g3a/tools/make_matched_snap.py",
+  "sd_src": "/tmp/a2jh1f-vplay/sd.img",
+  "note": "Matched snaps prepared before stage; no post-restore prepare_card. disk_read emulator-hooked \u2014 not physical DMA.",
+  "addresses_verified_on_H2A_image": true,
+  "works": {
+    "valid": {
+      "work": "/tmp/a2jh3-work",
+      "snap": "588af11f15ebb420abd430aedb6894bbacde5f5597f92ea2e90a9ca486ccaaa9",
+      "sd": "7b9c401f87781ac33e34014bdb4c4b6279ec6eb8c5483a4438fbfd7e406b3666"
+    },
+    "miss": {
+      "work": "/tmp/a2jh3-work-miss",
+      "snap": "209c3cced7d0fb9a8e67b7d7da253f73a76532dd35ca1d9f4a09653bb4b176a2",
+      "sd": "faf779d51e0a13a6fb67dcd547ba23a8d55769596f5f591340718907ffe9e248"
+    },
+    "trail": {
+      "work": "/tmp/a2jh3-work-trail",
+      "snap": "6afe3b610cae3bc76b94784f4a677528a3b493e016386bd4d9bd35df1bcf41f9",
+      "sd": "47bf1eeebe69ed68895fb847354351ef59efcd88f9e9d4e22b26a02fae1ea726"
+    },
+    "trunc": {
+      "work": "/tmp/a2jh3-work-trunc",
+      "snap": "b5c59fd57f429c83e65ccd20c56b4571e94e9c590d26e75c9d32b0e558b3dbfe",
+      "sd": "f5c56188ec9e5c0a2bc906ddd7aa946a20de7d00364afeda0986ddde0e955802"
+    }
+  }
+}
