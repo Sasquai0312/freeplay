@@ -1,0 +1,54 @@
+[
+  {
+    "id": "POST-01",
+    "fw": 0,
+    "wmode": 7,
+    "ok": true
+  },
+  {
+    "id": "POST-09",
+    "fw": 0,
+    "st": 2,
+    "phase": "CANCELLED",
+    "native_menu": false,
+    "texts_after": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "ok": true
+  },
+  {
+    "id": "POST-10",
+    "fw": 0,
+    "st": 2,
+    "native_menu": false,
+    "texts_after": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "ERR"
+    ],
+    "ok": true
+  },
+  {
+    "id": "POST-18",
+    "fw": 3,
+    "wmode": 0,
+    "ok": true
+  },
+  {
+    "id": "POST-GEN",
+    "phase": "DONE",
+    "ok": true
+  }
+]

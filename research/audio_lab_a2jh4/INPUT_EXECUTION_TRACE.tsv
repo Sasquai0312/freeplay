@@ -1,0 +1,24 @@
+id	result	detail
+H4-01	PASS	st=0->0 fw_enc=0 param=12->12 len=64->64
+H4-02	PASS	phase=DONE st=1 fw_enc=0
+H4-03	PASS	phase=CANCELLED st=2 prev_valid=0 view_st=2
+H4-04	PASS	phase=CANCELLED st=2 prev_valid=0 view_st=2
+H4-05	PASS	phase=ERR_CHANGED st=2 prev_valid=0 view_st=2
+H4-06	PASS	phase=CANCELLED st=2
+H4-07	PASS	phase=CANCELLED st=2 close_arm={'on': True, 'n': 2, 'fired': 1}
+H4-08	PASS	phase=CANCELLED st=0 skipped=[(592, 1611322992)]
+H4-09	PASS	fw_enc=5 forwarded=True tempo_changed=False st=2->2 param=12->12 texts=['Genesis', '', '', 'Genesis', 'Project', 'Back', 'Play', 'Perform']
+H4-10	PASS	fw_enc_delta=3 st=2->2 wmode=7 texts=['Genesis', '', '', 'Genesis', 'Project', 'Back', 'Play', 'Perform']
+H4-11	PASS	st=2->2 phase=CANCELLED
+H4-12	PASS	st=2 phase=CANCELLED
+H4-13	PASS	st=2 applied=0 hash=None->None
+H4-14	PASS	after_back_st=0 prev_valid=0 left_wmode=0
+H4-15	PASS	recovery=1 fw_enc=3 st=2 after_click_st=2
+H4-16	PASS	encoder_while_recovery fw_enc=3 (forwarding expected pre-correction)
+H4-17	PASS	fail=CANCELLED ok=DONE
+H4-18	PASS	wmode=0 fw_enc=3 tempo=120.0->120.0
+POST-01	PASS	{"id": "POST-01", "fw": 0, "wmode": 7, "ok": true}
+POST-09	PASS	{"id": "POST-09", "fw": 0, "st": 2, "phase": "CANCELLED", "native_menu": false, "texts_after": ["pat", "64", "Gate%", "50", "Turn: value  Shift+Turn: param", "Click: Generate", "Shift+Click: Regen", "ERR"], "ok": true}
+POST-10	PASS	{"id": "POST-10", "fw": 0, "st": 2, "native_menu": false, "texts_after": ["pat", "64", "Gate%", "50", "Turn: value  Shift+Turn: param", "Click: Generate", "Shift+Click: Regen", "ERR"], "ok": true}
+POST-18	PASS	{"id": "POST-18", "fw": 3, "wmode": 0, "ok": true}
+POST-GEN	PASS	{"id": "POST-GEN", "phase": "DONE", "ok": true}

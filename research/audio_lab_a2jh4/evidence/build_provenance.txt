@@ -1,0 +1,7 @@
+config=A2JH4_error_input_isolation codegen=irint
+repo_head=f8d4813c65384bcd60dae00d6a41bca4a7dce289
+parent_h3=f8d4813c65384bcd60dae00d6a41bca4a7dce289
+date_utc=2026-12-15T17:07:34Z
+policy=transient_ppf_shredded_unless_C2A_KEEP_PPF; A2J-H4 offline correction; not for flash
+ppf_sha256 6042e06212d80a15fea20c40223542da7511d856307c3ed6e85b68cfb99c5524
+verify 43/43 PASS

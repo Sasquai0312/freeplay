@@ -1,0 +1,4 @@
+tag	fw_enc	tempo_changed	st_b	st_a	param_b	param_a	len_b	len_a	wmode_a	prev_valid_a
+H4-01-cfg	0	False	0	0	12	12	64	64	7	0
+H4-02-prev	0	False	1	1	12	12	64	64	7	1
+H4-09-err	5	False	2	2	12	12	64	64	7	0
