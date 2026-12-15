@@ -1,0 +1,18 @@
+{
+  "storage": "0x200064c8",
+  "width": "u32",
+  "increment": "stock SysTick ISR via emulator virtual clock",
+  "insns_per_ms": 100000,
+  "observe_delta_fw": 100,
+  "observe_delta_vp_ms": 100,
+  "near_wrap_seed": "0xfffffff5",
+  "after_50ms_run": "0x27",
+  "wrapped": true,
+  "methods": {
+    "near_wrap_plus_run_ms": "primary (A2H / H2)",
+    "direct_injection": "supported; not claimed as authentic 49-day uptime",
+    "synthetic_backward_jump": "triggers same now<alive_ms path",
+    "natural_2_32_advancement": "not practical in harness",
+    "emulator_process_restart": "new process; not same allocator lifetime"
+  }
+}

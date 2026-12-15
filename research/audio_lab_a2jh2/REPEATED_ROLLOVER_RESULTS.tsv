@@ -1,0 +1,5 @@
+cycle	leak_bytes	leak_objects	free_before	free_after	largest_before	largest_after	break_before	break_after	millis_after
+0	6560	6	56984	53736	54108	52152	0x2005ca4c	0x2005ca4c	0x9c3
+1	6472	5	50452	47208	48928	46044	0x2005ca4c	0x2005ca4c	0x9c3
+2	6468	5	43920	40676	42620	39736	0x2005ca4c	0x2005ca4c	0x9c3
+3	6468	5	37388	34144	36112	33228	0x2005ca4c	0x2005ca4c	0x9c3

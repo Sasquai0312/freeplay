@@ -1,0 +1,134 @@
+{
+  "provenance": {
+    "work": "/tmp/a2jh2-work",
+    "ppf_sha256": "23637235314dbb9afc3a85c0ed563961c8a69c64fd64abe23f6f7076981f6766",
+    "snap_sha256": "47d56ca0df8f810a4bf1726fca70a07ae4add02fdff604ccb33d24c465d37832",
+    "sd_sha256": "a67b67d72d7dc7d7bdbbe770b879cfdab289ba64241fde5f3633d5910bd4cb43",
+    "expected_ppf": "23637235314dbb9afc3a85c0ed563961c8a69c64fd64abe23f6f7076981f6766",
+    "ppf_match": true
+  },
+  "mechanism": {
+    "storage": "0x200064c8",
+    "width": "u32",
+    "increment": "stock SysTick ISR via emulator virtual clock",
+    "insns_per_ms": 100000,
+    "observe_delta_fw": 100,
+    "observe_delta_vp_ms": 100,
+    "near_wrap_seed": "0xfffffff5",
+    "after_50ms_run": "0x27",
+    "wrapped": true,
+    "methods": {
+      "near_wrap_plus_run_ms": "primary (A2H / H2)",
+      "direct_injection": "supported; not claimed as authentic 49-day uptime",
+      "synthetic_backward_jump": "triggers same now<alive_ms path",
+      "natural_2_32_advancement": "not practical in harness",
+      "emulator_process_restart": "new process; not same allocator lifetime"
+    }
+  },
+  "inventory_heap": {
+    "ok": true,
+    "sbrk_lo": 537113188,
+    "sbrk_hi": 537250380,
+    "break_pos": 537250380,
+    "n_chunks": 678,
+    "n_free": 17,
+    "total_free": 56984,
+    "largest_free": 54108,
+    "total_used": 80208,
+    "arena_bytes": 137192
+  },
+  "inventory_chain": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x20046648",
+    "audio_magic": "0x47414131",
+    "layout": "0xcf080100",
+    "alive_ms": "0x4f08",
+    "fw_millis": "0x4f09",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 1,
+    "confirm": 0,
+    "nev": 7,
+    "dest_hash": "0x349803df",
+    "phase": 2
+  },
+  "rows": [
+    {
+      "id": "H2-01",
+      "result": "PASS",
+      "detail": "idle keep pg=0x200489f0 millis 19373->22373 owned=5"
+    },
+    {
+      "id": "H2-02",
+      "result": "PASS",
+      "detail": "zeroed=True millis=2499 entered=True leak=3244"
+    },
+    {
+      "id": "H2-03",
+      "result": "PASS",
+      "detail": "pre_pg=0x200489f0 leak=3244 objs=4"
+    },
+    {
+      "id": "H2-04",
+      "result": "PASS",
+      "detail": "ui_abandoned=True leak=6468 after_ui=0x0"
+    },
+    {
+      "id": "H2-05",
+      "result": "PASS",
+      "detail": "session_abandoned=True leak=6560 phase_before=2"
+    },
+    {
+      "id": "H2-06",
+      "result": "PASS",
+      "detail": "pre_valid=1 after_ui=0x0 leak=6560 [corrected: after_ui 0x0 is success; prior FAIL was harness truthiness bug]"
+    },
+    {
+      "id": "H2-07",
+      "result": "PASS",
+      "detail": "pre_valid=1 nev=7 leak=6560 [corrected: after_ui 0x0 is success; prior FAIL was harness truthiness bug]"
+    },
+    {
+      "id": "H2-08",
+      "result": "PASS",
+      "detail": "confirm_before=0 zeroed=True leak=6560"
+    },
+    {
+      "id": "H2-09",
+      "result": "PASS",
+      "detail": "old_rec=1 new_rec=1 new_ui=537198232 unlock_after_abandon=False leak=6560 | chain_new_recovery=0 (production pages->ui); view() magic-scan hit abandoned UI recovery=1; RECOVERY_UNLOCK_DEFECT: new UI unlocked in same allocator lifetime after abandon",
+      "recovery_unlock_defect": true
+    },
+    {
+      "id": "H2-10",
+      "result": "PASS",
+      "detail": "pre_ui=0x2004d670 leak=6560"
+    },
+    {
+      "id": "H2-11",
+      "result": "PARTIAL",
+      "detail": "zeroed=True leak=6560 (playback activity not uniquely proven)"
+    },
+    {
+      "id": "H2-12",
+      "result": "PASS",
+      "detail": "phase=DONE nev=7 hash=882377695 leak=6560"
+    },
+    {
+      "id": "H2-13",
+      "result": "PASS",
+      "detail": "applied=0 changed=True nev=7 texts=['Turn: value  Shift+Turn: param', 'Click: Generate', 'Shift+Click: Regen'] leak=6560"
+    },
+    {
+      "id": "H2-14",
+      "result": "PASS",
+      "detail": "cycles=4 leaks=[6560, 6472, 6468, 6468] mean=6492"
+    },
+    {
+      "id": "H2-15",
+      "result": "PASS",
+      "detail": "reset_init=0x6018f951 forward_kept=True alive=0x800007cf"
+    }
+  ]
+}

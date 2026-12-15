@@ -1,0 +1,7 @@
+ptr	path	magic	chunk_size	payload_est	in_use	caller	reachability	release
+0x20048960	cfw_ram+0xa8	0x50545331	148	140	True	see path	cfw_ram root walk	none (no CFW free on ownership invalidate)
+0x200489f0	cfw_ram+0xfc	0x50414731	212	208	True	see path	cfw_ram root walk	none (no CFW free on ownership invalidate)
+0x2004ced0	cfw_ram+0xfc -> +0xa8	0x434f4c31	1956	1948	True	see path	cfw_ram root walk	none (no CFW free on ownership invalidate)
+0x2004a818	cfw_ram+0xfc -> +0xac	0x4d4f4431	928	924	True	see path	cfw_ram root walk	none (no CFW free on ownership invalidate)
+0x2004d670	cfw_ram+0xfc -> +0xb8	0x47454e31	3224	3220	True	see path	cfw_ram root walk	none (no CFW free on ownership invalidate)
+0x20046648	cfw_ram+0xfc -> +0xb8 -> +3208 (Audio Lab session)	0x47414131	92	84	True	see path	cfw_ram root walk	none (no CFW free on ownership invalidate)

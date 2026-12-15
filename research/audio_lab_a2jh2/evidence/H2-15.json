@@ -1,0 +1,36 @@
+{
+  "chain0": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x4bac",
+    "fw_millis": "0x4bad",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  },
+  "chain_forward": {
+    "pg": "0x200489f0",
+    "ui": "0x2004d670",
+    "audio": "0x0",
+    "audio_magic": "0x0",
+    "layout": "0xcf080100",
+    "alive_ms": "0x800007cf",
+    "fw_millis": "0x800007d0",
+    "pages_field": "0x200489f0",
+    "recovery": 0,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": "0x0",
+    "phase": null
+  },
+  "cfw_reset_init": "0x6018f951",
+  "forward_kept": true
+}
