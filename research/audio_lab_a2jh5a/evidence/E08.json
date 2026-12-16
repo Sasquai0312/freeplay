@@ -1,0 +1,145 @@
+{
+  "loaded": {
+    "tag": "E08:delta",
+    "project": "Delta01",
+    "screen": "other",
+    "texts": [
+      "Opening project",
+      "",
+      "Delta01",
+      "Live Rec",
+      "Play",
+      "Perform",
+      "~",
+      "Track Length",
+      "~",
+      "Play Mode",
+      "",
+      "Pattern 1"
+    ],
+    "wmode": 0,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 0,
+    "view": {
+      "wmode": 0,
+      "st": 0,
+      "lab": 7,
+      "len": 16,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 16
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0
+    },
+    "occupied": [],
+    "samples": [
+      {
+        "slot": 0,
+        "name": "delta",
+        "frames": 800,
+        "pcm_sha256": "2df2978b0d2d8e93b91732d0f618c93a28a3912a1f237d4b2a7fc7444d79d6bf",
+        "ptr": "0x804d900c"
+      }
+    ],
+    "listed_texts": [
+      "/Delta",
+      "/Gamma",
+      "/Nope",
+      "/Project",
+      "/..",
+      "/Delta",
+      "/Gamma",
+      "/Nope",
+      "/Project",
+      "/..",
+      "/Delta",
+      "/Gamma",
+      "/Nope",
+      "/Project",
+      "Do you want to save",
+      "the current project?"
+    ],
+    "name_before": "Gamma01",
+    "needle": "Delta"
+  },
+  "name_d": "Delta01",
+  "re": {
+    "tag": "E08:re",
+    "project": "Delta01",
+    "screen": "menu",
+    "texts": [
+      "16",
+      "pat",
+      "16",
+      "Lab",
+      "Audio",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 16,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 16
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0
+    },
+    "occupied": [],
+    "samples": [
+      {
+        "slot": 0,
+        "name": "delta",
+        "frames": 800,
+        "pcm_sha256": "2df2978b0d2d8e93b91732d0f618c93a28a3912a1f237d4b2a7fc7444d79d6bf",
+        "ptr": "0x804d900c"
+      }
+    ]
+  }
+}

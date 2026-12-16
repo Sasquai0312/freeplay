@@ -1,0 +1,260 @@
+{
+  "locked": {
+    "tag": "E12:locked",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "LOCK"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 1,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "bpm_x10": 1200
+    },
+    "occupied": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ],
+    "samples": []
+  },
+  "re": {
+    "tag": "E12:re",
+    "project": "Gamma01",
+    "screen": "menu",
+    "texts": [
+      "pat",
+      "64",
+      "Lab",
+      "Audio",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "LOCK"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 1,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0
+    },
+    "occupied": [],
+    "samples": [
+      {
+        "slot": 0,
+        "name": "gamma",
+        "frames": 800,
+        "pcm_sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865",
+        "ptr": "0x804d900c"
+      }
+    ]
+  },
+  "refused": {
+    "tag": "E12:apply",
+    "project": "Gamma01",
+    "screen": "menu",
+    "texts": [
+      "pat",
+      "64",
+      "Lab",
+      "Audio",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen",
+      "LOCK"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 2,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 0,
+      "recovery": 1,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 0,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 6,
+      "phase_name": "CANCELLED",
+      "steps": 0,
+      "bpm_x10": 0
+    },
+    "occupied": [],
+    "samples": [
+      {
+        "slot": 0,
+        "name": "gamma",
+        "frames": 800,
+        "pcm_sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865",
+        "ptr": "0x804d900c"
+      }
+    ]
+  },
+  "chain_before": {
+    "pg": 537182192,
+    "ui": 537191864,
+    "audio": 537182408,
+    "audio_magic": 1195458865,
+    "layout": 3473408256,
+    "alive_ms": 21120,
+    "fw_millis": 21121,
+    "pages_field": 537182192,
+    "recovery": 1,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": 0,
+    "phase": 2
+  },
+  "chain_after": {
+    "pg": 537182192,
+    "ui": 537191864,
+    "audio": 537182408,
+    "audio_magic": 1195458865,
+    "layout": 3473408256,
+    "alive_ms": 35890,
+    "fw_millis": 35891,
+    "pages_field": 537182192,
+    "recovery": 1,
+    "prev_valid": 0,
+    "confirm": 0,
+    "nev": 0,
+    "dest_hash": 0,
+    "phase": 6
+  }
+}

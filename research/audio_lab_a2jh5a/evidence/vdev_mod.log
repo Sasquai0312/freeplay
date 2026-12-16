@@ -1,0 +1,14 @@
+booting with WAVs on the card (one-off) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 80/78
+saved /tmp/a2jh5a-mod/mod/PlayPlus_FreePlay_01.ppf.wav.boot.snap
+
+Traceback (most recent call last):
+  File "/agent/repos/freeplay/cfw/tests/vdev_mod.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/agent/repos/freeplay/cfw/tests/vdev_mod.py", line 102, in main
+    sym_out = link_symbol(a.ppf, 'cfw_lfo_out')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/agent/repos/freeplay/cfw/tests/vdev_sliceview.py", line 91, in link_symbol
+    raise KeyError(name)
+KeyError: 'cfw_lfo_out'

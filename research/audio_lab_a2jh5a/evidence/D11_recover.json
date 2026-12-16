@@ -1,0 +1,51 @@
+{
+  "tag": "D11:recover",
+  "project": "Project",
+  "screen": "menu",
+  "texts": [
+    "C4",
+    "C4",
+    "C4",
+    "C4",
+    "C4",
+    "hits",
+    "7",
+    "Bottom: Apply"
+  ],
+  "wmode": 7,
+  "stopped": false,
+  "live_pattern": 0,
+  "stored_pattern": 0,
+  "lit": 1,
+  "view": {
+    "wmode": 7,
+    "st": 1,
+    "lab": 7,
+    "len": 64,
+    "dens": 55,
+    "gate": 50,
+    "root": 60,
+    "vmin": 1,
+    "vmax": 127,
+    "asrc": 0,
+    "nev": 7,
+    "applied": 0,
+    "recovery": 0,
+    "prev_valid": 1,
+    "confirm": 0,
+    "prev_count": 0,
+    "track": 8,
+    "dest_hash": 882377695,
+    "pattern_id": 0,
+    "native_len": 64
+  },
+  "audio": {
+    "ptr": 537182408,
+    "phase": 2,
+    "phase_name": "DONE",
+    "steps": 64,
+    "bpm_x10": 1200
+  },
+  "occupied": [],
+  "samples": []
+}

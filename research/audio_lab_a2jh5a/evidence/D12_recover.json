@@ -1,0 +1,162 @@
+{
+  "gen": {
+    "tag": "D12:recover",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "C4",
+      "hits",
+      "7",
+      "Bottom: Apply"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 1,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 7,
+      "applied": 0,
+      "recovery": 0,
+      "prev_valid": 1,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "bpm_x10": 1200
+    },
+    "occupied": [],
+    "samples": []
+  },
+  "apply": {
+    "tag": "D12:apply",
+    "project": "Project",
+    "screen": "menu",
+    "texts": [
+      "64",
+      "pat",
+      "64",
+      "Gate%",
+      "50",
+      "Turn: value  Shift+Turn: param",
+      "Click: Generate",
+      "Shift+Click: Regen"
+    ],
+    "wmode": 7,
+    "stopped": false,
+    "live_pattern": 0,
+    "stored_pattern": 0,
+    "lit": 1,
+    "view": {
+      "wmode": 7,
+      "st": 0,
+      "lab": 7,
+      "len": 64,
+      "dens": 55,
+      "gate": 50,
+      "root": 60,
+      "vmin": 1,
+      "vmax": 127,
+      "asrc": 0,
+      "nev": 0,
+      "applied": 1,
+      "recovery": 0,
+      "prev_valid": 0,
+      "confirm": 0,
+      "prev_count": 0,
+      "track": 8,
+      "dest_hash": 882377695,
+      "pattern_id": 0,
+      "native_len": 64
+    },
+    "audio": {
+      "ptr": 537182408,
+      "phase": 2,
+      "phase_name": "DONE",
+      "steps": 64,
+      "bpm_x10": 1200
+    },
+    "occupied": [
+      {
+        "step": 2,
+        "on": 1,
+        "note": 60,
+        "velocity": 127,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 4,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 6,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 8,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 10,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 12,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      },
+      {
+        "step": 14,
+        "on": 1,
+        "note": 60,
+        "velocity": 126,
+        "duration": 30,
+        "chord": 0
+      }
+    ],
+    "samples": []
+  },
+  "before_apply": "0e3cd2f6bc067bbfa2f70888440a39b5e1ec022929a9a6698621dbd5cc9daeb4"
+}
