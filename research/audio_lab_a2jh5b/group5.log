@@ -1,0 +1,44 @@
+PASS Menu > LFO: panel with the tiles LFO 1 / Map: ['LFO 1', 'Map']
+PASS taken: the encoder changes Depth: 70 100
+PASS Shift + encoder changes the highlighted cell: 2
+PASS top key: LFO 2: ['LFO 2', 'Map']
+ROOT 0x2004a818 idle 36080 4036
+IDLE 36480 4294947320 native writes [(36090, 6553, 1612271089), (36111, 8755, 1612271089), (36132, 10957, 1612271089), (36156, 13473, 1612271089), (36177, 15675, 1612271089), (36198, 17877, 1612271089), (36222, 20394, 1612271089), (36243, 22596, 1612271089), (36264, 24798, 1612271089), (36288, 27315, 1612271089), (36309, 29517, 1612271089), (36330, 31719, 1612271089), (36354, 4294935995, 1612271089), (36375, 4294938197, 1612271089), (36396, 4294940399, 1612271089), (36420, 4294942916, 1612271089), (36441, 4294945118, 1612271089), (36462, 4294947320, 1612271089)]
+IDLE paths {'0x60195276': 18}
+PASS the LFO moves with nothing playing (for the scope): 4036 4294947320
+PASS the select pad of track 3 blinks blue: [(2, b'\n\x19\t'), (2, b'\x00(\xc0'), (2, b'\n\x19\t'), (2, b'\x00(\xc0')]
+PASS another track: its pad blinks instead: [(2, b'\n\x19\t'), (5, b'\x00(\xc0'), (5, b'\n\x19\t'), (5, b'\x00(\xc0'), (5, b'\n\x19\t'), (2, b'\n\x19\t'), (5, b'\n\x19\t'), (2, b'\x00(\xc0')]
+PASS a track selected before the panel is the one edited (track 3): 50 0
+PASS Map held, touch a mapped knob and let go: freed: 0
+PASS Map held + touch the Filter knob: track 1 Filter, amount 50: 50
+PASS it says so: ['Filter: LFO 1', 'LFO 1', 'Filter  50', 'Rate', '1.60 Hz', 'Shape']
+PASS the knob goes on setting the amount: 70
+PASS Map + Shift + turn: Resonance, the knob's second parameter: 50 70
+PASS a knob with no target maps nothing
+PASS Map used as a shortcut: the view stays: ['LFO 1', 'Map']
+PASS a tap on Map opens the Matrix: tiles LFO 1 / Scope: ['LFO 1', 'Scope']
+PASS Matrix: turning only moves between the cells
+PASS Matrix: click, turn, click sets the cell with the encoder: 7 0
+PASS Matrix: Shift + click clears the cell: 0
+PASS LFO 1: track 1 Filter and track 3 Pan at once, each only there: 70 -30 0 0
+PASS LFO 2 can have track 3 Filter as well: 40 70
+PASS hold a select pad, tap another: the knob sets both: 12 12 0
+PASS Shift + select pad: all tracks: [9, 9, 9, 9, 9, 9, 9, 9]
+PASS Matrix: click clears the cell touched last: [0, 0, 0, 0, 0, 0, 0, 0]
+PASS every knob sets its own cell: 10 44 40
+PASS the knobs' regular functions stay out of it (Tempo unchanged)
+PASS the panel stays up: ['LFO 1', 'Scope']
+PASS bottom key: back to the LFO view: ['LFO 1', 'Map']
+MATRIX native loads 128 [(0, 31194, 31194), (0, 4294935156, 4294935156), (0, 4294939875, 4294939875), (0, 4294942077, 4294942077)] {0, 1}
+filter values [8367, 6436, 3953, 844, -2037, -4774, -7315, -8967, -9860, -9883, -9032, -7416]
+PASS track 1 Filter swings both ways: -9932 9997
+PASS track 3 Pan swings both ways: -9932 9997
+PASS track 3 Filter and track 1 Pan stay: {0} {0}
+PASS unmapped: the base value is back: 0
+PASS Sample Start mapped: notes start at different places: {0, 43985, 31439}
+PASS Back leaves the LFO panel: no key tiles over the menu list: []
+PASS Menu > Matrix: opens the Matrix: ['LFO 1', 'Scope']
+PASS Back leaves the Matrix for the menu: []
+PASS out of the panel the select pads stop blinking: []
+TOTAL paths {'0x60195276': 530, '0x6018f9ca': 72, '0x6018f97a': 11814, '0x60194b12': 4219}
+37/37 passed; screenshots in /var/tmp/h5benv/shots5

@@ -1,0 +1,16 @@
+## codex/audio-lab-a2jh5b-mod-symbol-recovery
+?? ./
+0091111299f2f88efc744ed0d4ae8fe5ed4cf343
+6042e06212d80a15fea20c40223542da7511d856307c3ed6e85b68cfb99c5524  /var/tmp/h5benv/build2/PlayPlus_FreePlay_01.ppf
+be38f47876698d50fe6a4bf06d80b8c0323268d10fa58a7c5ccc5921cee2fb9e  /var/tmp/h5benv/build2/link.map
+3ec28006bdfa9813d831d3bca148bbbaa8e842a296b1dfa7bae201f54383b336  /var/tmp/h5benv/build2/rt1062.bin
+535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876  /var/tmp/h5benv/wt2/PlayPlus_v1.3.0.ppf
+15930 /var/tmp/h5benv/build2/rt1062.bin
+/var/tmp/h5benv/vplay/mod/PlayPlus_FreePlay_01.ppf.wav.boot.snap: OK
+/var/tmp/h5benv/vplay/mod/sd.img: OK
+/var/tmp/h5benv/vplay/mod/wavs/break120.wav: OK
+/var/tmp/h5benv/vplay/mod/wavs/break_st.wav: OK
+/var/tmp/h5benv/vplay/mod/wavs/longpad.wav: OK
+43
+0 /var/tmp/h5benv/build2/verify.log
+build exit 0

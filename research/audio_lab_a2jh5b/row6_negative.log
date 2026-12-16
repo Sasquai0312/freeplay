@@ -1,0 +1,8 @@
+FAIL the stock row edits project + 0x201: first of the 8: [74, 71, 22, 75, 17, 19, 12, 13] [74, 71, 22, 75, 17, 19, 12, 13]
+FAIL Load Preset lists the synths: ['Perform', 'C', 'C#', 'D', 'D#', 'E', 'F', 'F#']
+FAIL Prophet-6 loaded: [74, 71, 22, 75, 17, 19, 12, 13]
+FAIL toast: ['Scales', '', '', 'Scales', 'Project', 'Back']
+FAIL Save Preset: User 3 in /Projects/cfwCC: None
+FAIL TB-03 leaves the slots it has no control for: [74, 71, 22, 75, 17, 19, 12, 13]
+FAIL Load Preset: the saved one comes first and loads: [74, 71, 22, 75, 17, 19, 12, 13]
+0/7 passed; screenshots in /var/tmp/h5benv/shots7

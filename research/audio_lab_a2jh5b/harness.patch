@@ -1,0 +1,71 @@
+--- a/cfw/tests/vdev_mod.py
++++ b/cfw/tests/vdev_mod.py
+@@ -93,15 +93,21 @@
+ 
+     def check(name, ok, detail=''):
+         results.append(bool(ok))
+-        print(f"{'PASS' if ok else 'FAIL'} {name}" + (f': {detail}' if detail and not ok else ''))
++        print(f"{'PASS' if ok else 'FAIL'} {name}" + (f': {detail}' if detail else ''))
+ 
+     import flows
+     import hle
+     import sdcard
+     sym_save = link_symbol(a.ppf, 'cfw_mod_save_data')
+-    sym_out = link_symbol(a.ppf, 'cfw_lfo_out')
++    import hashlib, unicorn
++    assert hashlib.sha256(open(a.ppf,'rb').read()).hexdigest() == '6042e06212d80a15fea20c40223542da7511d856307c3ed6e85b68cfb99c5524'
++    assert hashlib.sha256(open(os.path.join(os.path.dirname(a.ppf),'link.map'),'rb').read()).hexdigest() == 'be38f47876698d50fe6a4bf06d80b8c0323268d10fa58a7c5ccc5921cee2fb9e'
+ 
+     def boot():
++        import tempfile, shutil
++        isolated = tempfile.mkdtemp(dir=work)
++        shutil.copyfile(os.path.join(work,'sd.img'),os.path.join(isolated,'sd.img'))
++        os.environ['VPLAY_DIR'] = isolated
+         d = Device(a.ppf, snap)
+         d.s.run_ms(200)
+         flows.load_samples(d.s, [0])                 # break120.wav, 2.00 s
+@@ -280,9 +286,33 @@
+     check('top key: LFO 2', d.tiles() == ['LFO 2', 'Map'], str(d.tiles()))
+     s.shot(os.path.join(out, 'mod_5_lfo2.png'))
+     s.tap(BTN_TOP, after_ms=200)
+-    a0 = vp.call_fn(sym_out, 0)
++    # The same peek() result is returned as &m->s by cfw_mod_save_data.
++    m = p - 4
++    def observe():
++        slot = vp.call_fn(link_symbol(a.ppf,'cfw_pages_mod'), 0)
++        assert slot and vp.r32(slot) == m and vp.r32(m) == 0x4d4f4431
++        assert vp.call_fn(sym_save) == m + 4
++        assert vp.mu.mem_read(m + 0x151, 1)[0] == 0  # playing
++        return vp.r32(m + 0x190)
++    writes, reads = [], []
++    def store(mu, pc, size, data):
++        if mu.reg_read(A.UC_ARM_REG_R4) == m:
++            writes.append((vp.ms,mu.reg_read(A.UC_ARM_REG_R0),mu.reg_read(A.UC_ARM_REG_LR)))
++    def render(mu, pc, size, data):
++        i = mu.reg_read(A.UC_ARM_REG_R4)
++        v = mu.reg_read(A.UC_ARM_REG_R0)
++        reads.append((i,v,vp.r32(m + 0x190 + 4*i)))
++    for pc,fn,code in [(0x60194df0,store,'c4f89001'), (0x60196d5e,render,'0112')]:
++        assert bytes(vp.mu.mem_read(pc,len(bytes.fromhex(code)))).hex() == code
++        vp.mu.hook_add(unicorn.UC_HOOK_CODE,fn,begin=pc,end=pc)
++    a0 = observe()
++    assert observe() == a0
++    print('ROOT',hex(m),'idle',vp.ms,a0)
+     s.run_ms(400)
+-    a1 = vp.call_fn(sym_out, 0)
++    a1 = observe()
++    print('IDLE',vp.ms,a1,'native writes',writes)
++    assert writes and writes[-1][1] == a1
++    assert any(x[1] != a0 for x in writes)
+     check('the LFO moves with nothing playing (for the scope)', a0 != a1, f'{a0} {a1}')
+ 
+     # the select pad of the track being edited blinks blue; the others don't
+@@ -417,6 +447,8 @@
+     s.tap(BTN_BOT, after_ms=200)                     # the LFO view again
+     check('bottom key: back to the LFO view', d.tiles() == ['LFO 1', 'Map'], str(d.tiles()))
+     s.shot(os.path.join(out, 'mod_6_lfo_after.png'))
++    print('MATRIX native loads',len(reads),reads[:4],set(i for i,v,w in reads))
++    assert {i for i,v,w in reads} == {0,1} and all(v == w for i,v,w in reads)
+     # what it does: a sine, track 1's Filter and track 3's Pan
+     vp.mu.mem_write(p + O_LFO, bytes([0, 0, 40, 5, 100, 0, 0, 0]))  # Sine, free, 1.6 Hz
+     vp.mu.mem_write(p + O_AMT + 0 * 14 + F, bytes([100]))

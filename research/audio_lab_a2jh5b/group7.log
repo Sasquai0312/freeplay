@@ -1,0 +1,10 @@
+ROOT menu ['Settings', '', 'LFO', '', 'Matrix', '', 'Genesis', '', 'Synths', '', 'Scales', '', 'MIDI', '', 'Settings', '']
+MIDI menu ['Play', 'Perform', 'CC Mapping', '', 'Clock In', 'Internal', 'Transport In', 'Off', 'Clock Out', 'Off', 'Transport Out', 'Off', 'Notes In', 'Off', 'Notes In Channel', 'Omni']
+PASS the stock row edits project + 0x201: first of the 8: [74, 71, 22, 75, 17, 19, 12, 13] [77, 71, 22, 75, 17, 19, 12, 13]
+PASS Load Preset lists the synths: ['Korg prologue', '', 'Korg microKORG 2', '', 'Novation Bass Station II', '', 'Novation Peak / Summit', '']
+PASS Prophet-6 loaded: [102, 103, 43, 44, 51, 47, 9, 106]
+PASS toast: ['Loaded Sequential Prophet-6', '...Mapping > Jack Channel 1', '', '', '...Mapping > Jack Channel 1', 'Project']
+PASS Save Preset: User 3 in /Projects/cfwCC: b'1FCC\x04\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00fg+,3/\tj'
+PASS TB-03 leaves the slots it has no control for: [74, 71, 43, 75, 51, 19, 17, 18]
+PASS Load Preset: the saved one comes first and loads: [102, 103, 43, 44, 51, 47, 9, 106]
+7/7 passed; screenshots in /var/tmp/h5benv/cc

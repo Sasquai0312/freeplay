@@ -1,0 +1,10 @@
+PASS envelope: a curve is drawn: 71
+PASS Shift: the rows read Sustain / Release: ['Sustain, track 1', 'Off', 'Release, track 1', '0 %', 'Sustain, track 1', 'Off', 'Release, track 1', '0 %']
+PASS Shift: the envelope itself does not change
+PASS Shift + encoder sets Sustain (40 %): 40
+PASS Shift + bottom key, knob 12 sets Release (25 %): 25 40
+PASS the rows show the values: ['Release, track 1', '25 %', 'Sustain, track 1', '40 %', 'Release, track 1', '25 %']
+PASS the curve follows the values
+PASS envelope: the playhead shows while it plays: [155]
+PASS envelope: the playhead moves: [155] [194]
+9/9 passed; screenshots in /var/tmp/h5benv/shots2

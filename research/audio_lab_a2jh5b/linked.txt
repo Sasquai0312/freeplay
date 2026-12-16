@@ -1,0 +1,116 @@
+mod.bc ['-------- T cfw_lfo_out']
+lfoui.bc ['         U cfw_lfo_out']
+merged.bc ['-------- T cfw_lfo_out']
+internal.bc ['-------- t cfw_lfo_out']
+merged.o []
+-r out references 0
+-s out references 0
+-S out references 0
+0x601924fd cfw_pages_mod
+0x60194749 cfw_mod_save_data
+0x60194759 peek
+0x601947c5 cfw_lfo_eval
+0x60194add cfw_mod_block
+0x60194db5 lfo_advance
+0x60194e01 cfw_mod_note
+0x60195081 cfw_mod_tick
+0x60196c09 cfw_lfo_render
+reloc 0x6018d1f2 THM_JUMP24 cfw_lfo_render 0x60196c09 0x9a12
+reloc 0x6018f97a THM_JUMP24 cfw_mod_block 0x60194add 0x515e
+reloc 0x6018f9ca THM_JUMP24 cfw_mod_note 0x60194e01 0x5432
+reloc 0x6018faac THM_CALL cfw_mod_tick 0x60195081 0x55d0
+reloc 0x60194b12 THM_CALL lfo_advance 0x60194db5 0x29e
+reloc 0x60195276 THM_CALL lfo_advance 0x60194db5 -0x4c6
+H2A merged object table branch scan 0
+0x60192458 1148 ldr r0, [pc, #0x44]
+0x6019245a d0f8fc10 ldr.w r1, [r0, #0xfc]
+0x601924fc 80b5 push {r7, lr}
+0x601924fe 6f46 mov r7, sp
+0x60192500 10b1 cbz r0, #0x60192508
+0x60192502 fff7bffe bl #0x60192284
+0x60192506 01e0 b #0x6019250c
+0x60192508 fff7a6ff bl #0x60192458
+0x6019250c 0028 cmp r0, #0
+0x6019250e 18bf it ne
+0x60192510 ac30 addne r0, #0xac
+0x60192512 80bd pop {r7, pc}
+0x60194748 80b5 push {r7, lr}
+0x6019474a 6f46 mov r7, sp
+0x6019474c 00f004f8 bl #0x60194758
+0x60194750 0028 cmp r0, #0
+0x60194752 18bf it ne
+0x60194754 0430 addne r0, #4
+0x60194756 80bd pop {r7, pc}
+0x60194758 d0b5 push {r4, r6, r7, lr}
+0x6019475a 02af add r7, sp, #8
+0x6019475c 0020 movs r0, #0
+0x6019475e 0024 movs r4, #0
+0x60194760 fdf7ccfe bl #0x601924fc
+0x60194764 30b1 cbz r0, #0x60194774
+0x60194766 0068 ldr r0, [r0]
+0x60194768 20b1 cbz r0, #0x60194774
+0x6019476a 0168 ldr r1, [r0]
+0x6019476c 024a ldr r2, [pc, #8]
+0x6019476e 9142 cmp r1, r2
+0x60194770 08bf it eq
+0x60194772 0446 moveq r4, r0
+0x60194774 2046 mov r0, r4
+0x60194776 d0bd pop {r4, r6, r7, pc}
+0x60194db4 f0b5 push {r4, r5, r6, r7, lr}
+0x60194db6 03af add r7, sp, #0xc
+0x60194db8 4df8048d str r8, [sp, #-0x4]!
+0x60194dbc 8846 mov r8, r1
+0x60194dbe 0546 mov r5, r0
+0x60194dc0 0026 movs r6, #0
+0x60194dc2 082e cmp r6, #8
+0x60194dc4 18d0 beq #0x60194df8
+0x60194dc6 ac19 adds r4, r5, r6
+0x60194dc8 d4f88011 ldr.w r1, [r4, #0x180]
+0x60194dcc d4f87801 ldr.w r0, [r4, #0x178]
+0x60194dd0 d4f88821 ldr.w r2, [r4, #0x188]
+0x60194dd4 01fb08f1 mul r1, r1, r8
+0x60194dd8 0918 adds r1, r1, r0
+0x60194dda c4f87811 str.w r1, [r4, #0x178]
+0x60194dde 02d3 blo #0x60194de6
+0x60194de0 0132 adds r2, #1
+0x60194de2 c4f88821 str.w r2, [r4, #0x188]
+0x60194de6 05eb4600 add.w r0, r5, r6, lsl #1
+0x60194dea 007e ldrb r0, [r0, #0x18]
+0x60194dec fff7eafc bl #0x601947c4
+0x60194df0 c4f89001 str.w r0, [r4, #0x190]
+0x60194df4 0436 adds r6, #4
+0x60194df6 e4e7 b #0x60194dc2
+0x60194df8 5df8048b ldr r8, [sp], #4
+0x60194dfc f0bd pop {r4, r5, r6, r7, pc}
+0x601950b4 4ff46670 mov.w r0, #0x398
+0x601950b8 15f754fd bl #0x600aab64
+0x601950bc 0028 cmp r0, #0
+0x601950be 00f0db82 beq.w #0x60195678
+0x601950c2 8246 mov sl, r0
+0x601950c4 0020 movs r0, #0
+0x601950c6 0021 movs r1, #0
+0x601950c8 b1f5667f cmp.w r1, #0x398
+0x601950cc 03d0 beq #0x601950d6
+0x601950ce 0af80100 strb.w r0, [sl, r1]
+0x601950d2 0131 adds r1, #1
+0x601950d4 f8e7 b #0x601950c8
+0x601950d6 0af10400 add.w r0, sl, #4
+0x601950da 00f0c5fb bl #0x60195868
+0x601950de dff85c07 ldr.w r0, [pc, #0x75c]
+0x601950e2 c6f800a0 str.w sl, [r6]
+0x601950e6 0068 ldr r0, [r0]
+0x601950e8 caf89801 str.w r0, [sl, #0x198]
+0x601950ec caf80040 str.w r4, [sl]
+0x60195276 fff79dfd bl #0x60194db4
+0x60196d44 fdf708fd bl #0x60194758
+0x60196d48 012c cmp r4, #1
+0x60196d4a 44d8 bhi #0x60196dd6
+0x60196d4c 0028 cmp r0, #0
+0x60196d4e 4ff00001 mov.w r1, #0
+0x60196d52 0d9a ldr r2, [sp, #0x34]
+0x60196d54 41d0 beq #0x60196dda
+0x60196d56 00eb8400 add.w r0, r0, r4, lsl #2
+0x60196d5a d0f89001 ldr.w r0, [r0, #0x190]
+0x60196d5e 0112 asrs r1, r0, #8
+0x6018f97a 05f0afb8 b.w #0x60194adc
+0x6018f9ca 05f019ba b.w #0x60194e00

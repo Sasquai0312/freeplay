@@ -1,0 +1,5 @@
+PASS Filter page, no LFO: the curve is still
+PASS with an LFO on track 1 Filter the curve moves: 6
+PASS the row says LFO: ['Filter Resonance', '0%', '100', '1k', '10k', 'Stop']
+PASS Reverb page with an LFO: its bar moves: 6
+4/4 passed; screenshots in /var/tmp/h5benv/shots6
