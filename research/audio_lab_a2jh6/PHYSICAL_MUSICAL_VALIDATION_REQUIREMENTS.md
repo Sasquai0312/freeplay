@@ -1,0 +1,15 @@
+# Musical output and user-data boundaries
+
+**No physical Audio Lab compatibility or regression conclusion is available.** The historical physical record applies to the restored 0.2g baseline only [O32]. It includes the later owner clarification of Melody and seven of seven retained labs, sample playback, synthesis and external MIDI. The original Melody entry was unconfirmed. The clarification did not add a rollback-card digest.
+
+| Question | Accepted offline evidence | Physical evidence still needed |
+|---|---|---|
+| Musical content | Seven retained labs generated events. The reference GAR produced seven events and hash 882377695. Lengths 16, 32 and 64 were applied to native pattern data [N05]. | Independent correspondence of intended rhythm, pitch, velocity, duration and channel to actual playback, including rests and phrase boundaries. |
+| MIDI and release | Native destination reads and CC mapping demonstrate internal state. The corrected Mod suite exercised CC editing and preset persistence [N05, C03]. | Actual transmitted event ordering, matched note-offs, absence of stuck notes, unintended repeats or unexplained output after transport changes [U30]. |
+| Timing and transport | Main-loop file waits, emulated clock and scheduled audio establish software paths [S15, C13]. | Reference-relative onset spacing, transport start/stop behavior, tempo continuity and responsiveness during relevant UI work. No numeric tolerance was established in H6. |
+| Samples, synth and control | Sample-slot change preserved GAR acquisition. Corrected encoder ownership isolates error input. Existing labs and virtual voice playback passed [C06, N30, C03]. | Audible sample and internal synth compatibility, correct device controls and continued native playback under a defined representative load. |
+| Mod | Native output moved from 4,036 to −19,976 in 400 virtual ms. Both mapped targets ranged from −9,932 to 9,997 while the opposite tracks stayed at zero. The renderer's 128 loads matched [C03]. | Real audio-block continuity, correct target selectivity, actual routing and behavior across transport or interrupt timing. The host callback cannot substitute for an IRQ [C13]. |
+| Project data | Preview retirement, controlled pattern/track refusal, occupied confirmation, bounded region edits and Fail-4 sentinel restoration are supported. Gamma and Delta replacement and dirty Save were exercised [C06, N07, C07, N22]. | Independent durable round-trip and unaffected-data evidence on isolated disposable material. No guarantee for unique data or interrupted saves. |
+| Interrupted acquisition | Returning failure leaves no eligible old preview. Fail-7 demonstrates an uncertain edit can persist behind a lock [N09, C08, C14]. | Independent evidence of storage termination, new owner validity, disposition of prior edits and clean recovery. Failure to publish a new snapshot does not restore a previous project. |
+
+For M01–M04 and P02–P04, missing physical evidence is a release constraint. A clean musical capture could support that observation only. It would not exclude a latent allocator or DMA hazard [I13, I19].
