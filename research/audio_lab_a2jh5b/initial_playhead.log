@@ -1,0 +1,3 @@
+PASS Start / End: one amber playhead in each frame: [[104], [146], [186], [226]]
+PASS Start / End: it moves to the right: [104, 146, 186, 226]
+PASS Start / End: gone when the voice has ended: []

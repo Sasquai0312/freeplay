@@ -1,0 +1,12 @@
+audio_lab_a2jh5a Counter({'PASS': 118, 'BLOCKED': 1})
+audio_lab_a2jh5b Counter({'PASS': 119})
+groups.patch 74de23fcfa05e4f8d70e2876ea5e8e4812cff82ed760e535dbf92f1c8d65e115
+cc.patch 3bfd90153730988cc00c38a0920fb13b0e65d2765eb84899dfd9f615e801e6cb
+group 1 3
+group 2 9
+group 3 3
+group 4 1
+group 5 37
+group 6 4
+group 7 7
+64/64 original checks in order. All 118 inherited rows byte-identical.

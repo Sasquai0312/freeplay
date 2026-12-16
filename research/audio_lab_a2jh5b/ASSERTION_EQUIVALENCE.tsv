@@ -1,0 +1,65 @@
+line	check	old predicate	H5B observation
+148	'Start / End: one amber playhead in each frame'	len(flat) == 4	Unchanged
+149	'Start / End: it moves to the right'	all((b > a for (a, b) in zip(flat, flat[1:])))	Unchanged
+151	'Start / End: gone when the voice has ended'	amber_x(vp.eve.last_dl or b'') == []	Unchanged
+162	'envelope: a curve is drawn'	len(curve0) > 40	Unchanged
+170	'Shift: the rows read Sustain / Release'	'Sustain, track 1' in t and 'Release, track 1' in t and ('Off' in t)	Unchanged
+171	'Shift: the envelope itself does not change'	strip_vertices(vp.eve.last_dl or b'') == curve0	Unchanged
+175	'Shift + encoder sets Sustain (40 %)'	sv[O_SUS] == 40	Unchanged
+179	'Shift + bottom key, knob 12 sets Release (25 %)'	sv[O_REL] == 25 and sv[O_SUS] == 40	Unchanged
+182	'the rows show the values'	'40 %' in d.texts() and '25 %' in d.texts()	Unchanged
+184	'the curve follows the values'	curve1 != curve0	Unchanged
+192	'envelope: the playhead shows while it plays'	len(ax) == 1	Unchanged
+196	'envelope: the playhead moves'	ax2 and ax and (ax2[0] > ax[0])	Unchanged
+211	'control: the sample sounds to its end'	min(ctl) > 200	Unchanged
+213	'Sustain 30 % holds a steady lower level'	all((0.02 * c < x < 0.12 * c for (c, x) in zip(ctl[2:], sus[2:])))	Unchanged
+214	'Release 50 %: first half as stock, last part fading'	rel[1] > 0.8 * ctl[1] and rel[8] < 0.35 * ctl[8]	Unchanged
+230	'settings file written'	data is not None and len(data) == SAVE_SIZE and (data[O_SUS] == 7)	Unchanged
+261	'Menu > LFO: panel with the tiles LFO 1 / Map'	d.tiles() == ['LFO 1', 'Map'] and d.menu_is_open()	Unchanged
+271	'taken: the encoder changes Depth'	sv[O_LFO + 4] == d0 - 30	Unchanged
+278	'Shift + encoder changes the highlighted cell'	sv[O_LFO] == 2	Unchanged
+280	'top key: LFO 2'	d.tiles() == ['LFO 2', 'Map']	Unchanged
+286	'the LFO moves with nothing playing (for the scope)'	a0 != a1	Two native out[0] observations via validated Mod owner, same 400 ms, plus writer and renderer controls
+299	'the select pad of track 3 blinks blue'	len(on) >= 2 and {x[0] for x in on} == {2} and any((x[0] == 2 and x[1] != blue for x in leds))	Unchanged
+303	'another track: its pad blinks instead'	any((x == (5, blue) for x in leds))	Unchanged
+308	'a track selected before the panel is the one edited (track 3)'	amt(sv, 0, 2, F) == 50 and amt(sv, 0, 0, F) == 0	Unchanged
+312	'Map held, touch a mapped knob and let go: freed'	amt(sv, 0, 2, F) == 0	Unchanged
+322	'Map held + touch the Filter knob: track 1 Filter, amount 50'	amt(sv, 0, 0, F) == 50	Unchanged
+323	'it says so'	'Filter: LFO 1' in d.texts()	Unchanged
+326	'the knob goes on setting the amount'	amt(sv, 0, 0, F) == 70	Unchanged
+334	"Map + Shift + turn: Resonance, the knob's second parameter"	amt(sv, 0, 0, 5) == 50 and amt(sv, 0, 0, F) == 70	Unchanged
+338	'a knob with no target maps nothing'	sv2[O_AMT:] == sv[O_AMT:]	Unchanged
+341	'Map used as a shortcut: the view stays'	d.tiles() == ['LFO 1', 'Map']	Unchanged
+346	'a tap on Map opens the Matrix: tiles LFO 1 / Scope'	d.tiles() == ['LFO 1', 'Scope']	Unchanged
+349	'Matrix: turning only moves between the cells'	save_bytes(d)[0] == before	Unchanged
+355	'Matrix: click, turn, click sets the cell with the encoder'	amt(sv, 0, 0, P) == 7 and amt(sv, 0, 0, 0) == 0	Unchanged
+363	'Matrix: Shift + click clears the cell'	amt(sv, 0, 0, P) == 0	Unchanged
+369	'LFO 1: track 1 Filter and track 3 Pan at once, each only there'	amt(sv, 0, 0, F) == 70 and amt(sv, 0, 2, P) == -30 and (amt(sv, 0, 2, F) == 0) and (amt(sv, 0, 0, P) == 0)	Unchanged
+378	'LFO 2 can have track 3 Filter as well'	amt(sv, 1, 2, F) == 40 and amt(sv, 0, 0, F) == 70	Unchanged
+387	'hold a select pad, tap another: the knob sets both'	amt(sv, 0, 3, 2) == 12 and amt(sv, 0, 4, 2) == 12 and (amt(sv, 0, 2, 2) == 0)	Unchanged
+396	'Shift + select pad: all tracks'	all((amt(sv, 0, t, 0) == 9 for t in range(8)))	Unchanged
+403	'Matrix: click clears the cell touched last'	all((amt(sv, 0, t, 0) == 0 for t in range(8))) and amt(sv, 0, 3, 2) == 12	Unchanged
+411	'every knob sets its own cell'	amt(sv, 0, 0, 3) == 10 and sv[O_LFO + 2] == r0 + 4	Unchanged
+413	"the knobs' regular functions stay out of it (Tempo unchanged)"	tempo0 == tempo1	Unchanged
+414	'the panel stays up'	d.tiles() == ['LFO 1', 'Scope'] and d.menu_is_open()	Unchanged
+418	'bottom key: back to the LFO view'	d.tiles() == ['LFO 1', 'Map']	Unchanged
+443	'track 1 Filter swings both ways'	max(vals) > 2500 and min(vals) < -2500	Unchanged
+444	'track 3 Pan swings both ways'	max(p3) > 2500 and min(p3) < -2500	Unchanged
+445	'track 3 Filter and track 1 Pan stay'	set(f3) == {0} and set(p1) == {0}	Unchanged
+449	'unmapped: the base value is back'	s16(tg) == 0	Unchanged
+459	'Sample Start mapped: notes start at different places'	len(starts) >= 3	Unchanged
+465	'Back leaves the LFO panel: no key tiles over the menu list'	d.tiles() == [] and d.menu_is_open()	Unchanged
+469	'Menu > Matrix: opens the Matrix'	d.tiles() == ['LFO 1', 'Scope']	Unchanged
+471	'Back leaves the Matrix for the menu'	d.tiles() == [] and d.menu_is_open()	Unchanged
+474	'out of the panel the select pads stop blinking'	not any((x[1] == blue for x in leds))	Unchanged
+485	'Filter page, no LFO: the curve is still'	strip_vertices(vp.eve.last_dl or b'') == c0	Unchanged
+491	'with an LFO on track 1 Filter the curve moves'	len({tuple(f) for f in frames}) >= 4	Unchanged
+494	'the row says LFO'	'LFO' in d.texts()	Unchanged
+503	'Reverb page with an LFO: its bar moves'	len(set(bars)) >= 3	Unchanged
+535	'the stock row edits project + 0x201: first of the 8'	changed[0] != before[0] and changed[1:] == before[1:]	Same predicate after verified MIDI row 7 and CC Mapping entry. Row 6 negative control reached Scales.
+541	'Load Preset lists the synths'	'Korg minilogue xd' in d.texts()	Same predicate after verified MIDI row 7 and CC Mapping entry. Row 6 negative control reached Scales.
+546	'Prophet-6 loaded'	cc() == [102, 103, 43, 44, 51, 47, 9, 106]	Same predicate after verified MIDI row 7 and CC Mapping entry. Row 6 negative control reached Scales.
+547	'toast'	'Loaded Sequential Prophet-6' in d.texts()	Same predicate after verified MIDI row 7 and CC Mapping entry. Row 6 negative control reached Scales.
+555	'Save Preset: User 3 in /Projects/cfwCC'	data is not None and data[4] == 4 and (list(data[8 + 16:8 + 24]) == [102, 103, 43, 44, 51, 47, 9, 106])	Same predicate after verified MIDI row 7 and CC Mapping entry. Row 6 negative control reached Scales.
+565	'TB-03 leaves the slots it has no control for'	cc() == [74, 71, 43, 75, 51, 19, 17, 18]	Same predicate after verified MIDI row 7 and CC Mapping entry. Row 6 negative control reached Scales.
+571	'Load Preset: the saved one comes first and loads'	cc() == [102, 103, 43, 44, 51, 47, 9, 106]	Same predicate after verified MIDI row 7 and CC Mapping entry. Row 6 negative control reached Scales.

@@ -1,0 +1,23 @@
+--- a/cfw/tests/vdev_mod.py
++++ b/cfw/tests/vdev_mod.py
+@@ -36,7 +36,7 @@
+ RD_POS = {'playplus-1.3.0': 0x48, 'play-1.6.0-rt': 0x44}
+ RD_START = {'playplus-1.3.0': 0x2c, 'play-1.6.0-rt': 0x28}
+ PATMGR = {'playplus-1.3.0': 0x4430, 'play-1.6.0-rt': 0x2e60}
+-MIDI_ROW = {'playplus-1.3.0': 6, 'play-1.6.0-rt': 5}
++MIDI_ROW = {'playplus-1.3.0': 7, 'play-1.6.0-rt': 5}
+ LED_SET = {'playplus-1.3.0': 0x600ac580, 'play-1.6.0-rt': 0x60023811 - 1}
+ # struct mod_save
+ O_SUS, O_REL, O_LFO, O_AMT = 4, 12, 20, 36
+@@ -566,7 +566,11 @@
+             s.tap(BTN_CLICK, after_ms=500)                 # Menu
+             s.turn(-64, after_ms=200)
+             s.turn(MIDI_ROW[vp.profile['name']], after_ms=200)
++            print('ROOT menu',d.texts()[-16:])
++            vp.eve.cmd_log.clear()
+             s.tap(BTN_CLICK, after_ms=400)                 # MIDI
++            print('MIDI menu',d.texts()[-16:])
++            assert 'CC Mapping' in d.texts()
+             s.turn(-64, after_ms=200)
+             s.tap(BTN_CLICK, after_ms=400)                 # CC Mapping
+             s.turn(-64, after_ms=200)
