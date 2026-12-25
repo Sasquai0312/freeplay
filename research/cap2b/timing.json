@@ -1,0 +1,57 @@
+{
+  "sample_rate": 44100,
+  "audio_block_frames": 128,
+  "audio_block_seconds": 0.0029024943310657597,
+  "audio_block_ms": 2.9024943310657596,
+  "max_block_alignment_error_frames": 127,
+  "max_block_alignment_error_ms": 2.8798185941043086,
+  "sample_accurate_bar_offset": false,
+  "observable_native_markers": [
+    "audio callback renders 128 frames",
+    "BUF_PLAYHEAD is a step index, not a frame offset",
+    "PROJ_TEMPO is a float BPM"
+  ],
+  "fractional_bpm": [
+    {
+      "bpm": 120.0,
+      "bars": 64,
+      "rational_frames": 5644800,
+      "rational_phase_remainder": 0,
+      "float32_frames": 5644800,
+      "float32_phase_remainder": 0.0,
+      "float32_frames_per_beat": 22050.0,
+      "frame_delta": 0
+    },
+    {
+      "bpm": 137.0,
+      "bars": 64,
+      "rational_frames": 4944351,
+      "rational_phase_remainder": 87000,
+      "float32_frames": 4944351,
+      "float32_phase_remainder": 0.5,
+      "float32_frames_per_beat": 19313.869140625,
+      "frame_delta": 0
+    },
+    {
+      "bpm": 90.5,
+      "bars": 64,
+      "rational_frames": 7484818,
+      "rational_phase_remainder": 29000,
+      "float32_frames": 7484818,
+      "float32_phase_remainder": 0.5,
+      "float32_frames_per_beat": 29237.568359375,
+      "frame_delta": 0
+    },
+    {
+      "bpm": 128.25,
+      "bars": 64,
+      "rational_frames": 5281685,
+      "rational_phase_remainder": 101250,
+      "float32_frames": 5281684,
+      "float32_phase_remainder": 0.0,
+      "float32_frames_per_beat": 20631.578125,
+      "frame_delta": -1
+    }
+  ],
+  "note": "A boundary observed only at audio-block granularity can be up to 127 frames away from the true sample. That is block-level synchronization, not sample-accurate synchronization."
+}
