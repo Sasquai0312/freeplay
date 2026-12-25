@@ -1,0 +1,57 @@
+[
+  {
+    "file": "fill.c",
+    "bytes": 7547,
+    "lines": 159
+  },
+  {
+    "file": "rnd.c",
+    "bytes": 9900,
+    "lines": 216
+  },
+  {
+    "file": "hooks.c",
+    "bytes": 36751,
+    "lines": 777
+  },
+  {
+    "file": "scale.c",
+    "bytes": 3686,
+    "lines": 84
+  },
+  {
+    "file": "chance.c",
+    "bytes": 15981,
+    "lines": 321
+  },
+  {
+    "file": "pages.c",
+    "bytes": 146193,
+    "lines": 2921
+  },
+  {
+    "file": "midifx.c",
+    "bytes": 19109,
+    "lines": 465
+  },
+  {
+    "file": "usbaudio.c",
+    "bytes": 28132,
+    "lines": 711
+  },
+  {
+    "file": "stream.c",
+    "bytes": 49808,
+    "lines": 1059
+  },
+  {
+    "file": "pool.c",
+    "bytes": 11494,
+    "lines": 239
+  },
+  {
+    "file": "slicer.c",
+    "bytes": 33115,
+    "lines": 784
+  }
+]

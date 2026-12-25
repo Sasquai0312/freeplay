@@ -1,0 +1,109 @@
+{
+  "hook_count": 107,
+  "cave": [
+    "0x6018ca40",
+    "0x60190a40"
+  ],
+  "ram": [
+    "0x20002700",
+    "0x20002800"
+  ],
+  "image_end": "0x60190a64",
+  "fill_rnd_scale": [
+    {
+      "addr": "0x600d943e",
+      "symbol": "cfw_key_fill",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x60080e5c",
+      "symbol": "cfw_rnd_mod",
+      "kind": "vtable/bytes"
+    },
+    {
+      "addr": "0x60080e60",
+      "symbol": "cfw_rnd_aff",
+      "kind": "vtable/bytes"
+    },
+    {
+      "addr": "0x600cf6aa",
+      "symbol": "cfw_fill_apply",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600d20c8",
+      "symbol": "cfw_sc_in_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600da772",
+      "symbol": "cfw_sc_in_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600da7c6",
+      "symbol": "cfw_sc_in_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600eddba",
+      "symbol": "cfw_sc_in_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x60080f00",
+      "symbol": "cfw_note_filter",
+      "kind": "vtable/bytes"
+    },
+    {
+      "addr": "0x600f0fc2",
+      "symbol": "cfw_sc_in_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600f11fa",
+      "symbol": "cfw_sc_in_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600f121e",
+      "symbol": "cfw_sc_in_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600da77c",
+      "symbol": "cfw_sc_top_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600da786",
+      "symbol": "cfw_sc_top_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600da8e4",
+      "symbol": "cfw_sc_chk_e",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600ce4c2",
+      "symbol": "cfw_rnd_step",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600ce45a",
+      "symbol": "cfw_rnd_text",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600d0dc0",
+      "symbol": "cfw_rnd_text",
+      "kind": "bl"
+    },
+    {
+      "addr": "0x600d0da8",
+      "symbol": "cfw_rnd_apply",
+      "kind": "bl"
+    }
+  ]
+}
