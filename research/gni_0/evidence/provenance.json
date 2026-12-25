@@ -1,0 +1,27 @@
+{
+  "collected_utc": "2026-12-25T19:49:56.482068Z",
+  "upstream_commit": "217be18dfb44949393e92af7273e9fbc5234ea43",
+  "upstream_tag": "v1.0.2",
+  "stock_path": "/tmp/PlayPlus_v1.3.0.ppf",
+  "stock_size": 4098017,
+  "stock_sha256": "535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876",
+  "stock_matches_patch_input": true,
+  "reproduced_path": "/tmp/gni0/repro/PlayPlus_FreePlay.ppf",
+  "reproduced_size": 4501710,
+  "reproduced_sha256": "50003bdbc3dfaf15a76bab56121beee5f7c0ae2fa2fac092a333d2c96d40b842",
+  "published_output_sha256": "50003bdbc3dfaf15a76bab56121beee5f7c0ae2fa2fac092a333d2c96d40b842",
+  "reproduced_matches_published": true,
+  "version_string_decoded_offset": 1440412,
+  "decoded_span": [
+    "0x60030000",
+    "0x601b3aff"
+  ],
+  "owner_supplied_PlayPlus_FreePlay.ppf": "NOT_FOUND",
+  "patch_sites": 123,
+  "patch_bytes": 261862,
+  "append_after": "0x60190a64",
+  "append_bytes": {
+    "0x60190a64": 143516
+  },
+  "format": "Intel HEX text PPF (records begin :02000004)"
+}

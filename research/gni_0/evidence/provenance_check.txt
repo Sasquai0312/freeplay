@@ -1,0 +1,7 @@
+stock_size 4098017
+stock_sha256 535a903dffea93b9e624c7d0f613823812f7f7b1df74c91e93e3e93e8de94876
+stock_matches_input True
+repro_size 4501710
+repro_sha256 50003bdbc3dfaf15a76bab56121beee5f7c0ae2fa2fac092a333d2c96d40b842
+repro_matches_published True
+version_string_1.3.0-FreePlay1.0.2 True
