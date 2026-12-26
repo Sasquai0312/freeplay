@@ -542,7 +542,7 @@
           "../../src/pool.c",
           "../../src/home.c",
           "../../src/usbaudio.c",
-          "../../src/midifx.c", "../../src/scale.c", "../../src/fill.c", "../../src/chance.c", "../../src/iso.c",
+          "../../src/midifx.c", "../../src/scale.c", "../../src/fill.c", "../../src/euclid.c", "../../src/chance.c", "../../src/iso.c",
           "../../src/patchedit.c",
           "../../src/synthed.c",
           "../../src/stream.c",

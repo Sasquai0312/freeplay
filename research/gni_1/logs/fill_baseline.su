@@ -1,0 +1,7 @@
+/tmp/fill_base.c:35:cfw_fillx_text	32	static
+/tmp/fill_base.c:152:cfw_fillx_run	64	static
+/tmp/fill_base.c:101:fill_step	56	static
+/tmp/fill_base.c:79:chord	40	static
+/tmp/fill_base.c:65:deg7	32	static
+/tmp/fill_base.c:55:deg	32	static
+/tmp/fill_base.c:52:in_sc	0	static

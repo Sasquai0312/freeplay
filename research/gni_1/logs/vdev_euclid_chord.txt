@@ -1,0 +1,13 @@
+track9 length 16
+PASS track 9 length in 1..64 
+PASS type Euclidean pulses 0 
+PASS type Euclidean pulses 5 
+PASS track 9 pattern 
+PASS synth stay locks written 
+PASS synth off locks written 
+PASS type Euclidean pulses 5 
+PASS synth stay keeps note and chord 
+PASS synth turned off keeps note and chord 
+PASS type Euclidean pulses 16 
+PASS synth re-enabled step takes defaults 
+11/11 passed

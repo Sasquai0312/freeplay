@@ -8,6 +8,9 @@
  *                         a scale with no triad there (Chromatic, pentatonics): the root's Major decides
  *   Bassline      PATTERN 8 patterns of root, fifth and octave (and a walk) an octave lower
  *   Melodic Walk  DENSITY a random line moving 1-2 scale steps at a time, 10 .. 100 % of the steps
+ *   Euclidean     PULSES  hits spread across the target steps (euclid.c); rotation stays 0 in GNI-1.
+ *                         Newly enabled steps take stock Fill defaults. Steps that stay on keep their
+ *                         parameters. Steps turned off keep their stored parameters. No pitch or chord write.
  * The steps: the selection's (held / copied steps); none selected: every step of the selected tracks; none of those
  * (stock clears the selection when trigs are tapped in): the knob pages' track. */
 #include "slice.h"
@@ -16,10 +19,10 @@
 extern int fw_sc_in(const u32 *sc, u32 note); /* stock: ((note - root) & 0xff) % 12 in the scale */
 extern u32 fw_fill_default(void *sel); /* stock: what a new trig gets (Random fill's vt+0x38 argument) */
 
-static const char names[] = "Scale Run\0Harmonize\0Bassline\0Melodic Walk";
-static const char labs[] = "MODE\0CHORDS\0PATTERN\0DENSITY";
+static const char names[] = "Scale Run\0Harmonize\0Bassline\0Melodic Walk\0Euclidean";
+static const char labs[] = "MODE\0CHORDS\0PATTERN\0DENSITY\0PULSES";
 static const char runs[] = "Up\0Down\0Up-Down\0Up 1/8\0Down 1/8\0Up-Down 1/8";
-static const u8 count[FILLX_N] = {6, 2, 8, 10};
+static const u8 count[FILLX_N] = {6, 2, 8, 10, 65}; /* Euclidean: pulses 0..64, clamped again at apply */
 /* Bassline: 16 steps a pattern, a nibble each: 15 rest, else the scale degree (0 root, 4 fifth, 7 octave) */
 static const u32 bass[8][2] = { /* step 1 the first digit: beats, root-fifth, octaves, tresillo, walk, drive, sparse, arp */
     {0x0fff0fff, 0x0fff0fff},
@@ -38,7 +41,10 @@ const char *cfw_fillx_text(u32 e, s32 *vp, const char **lab, const char **val, c
     u32 v = (u32)(*vp < 0 ? 0 : *vp >= count[e] ? count[e] - 1 : *vp);
     *vp = (s32)v;
     *lab = cfw_nth(labs, e);
-    if (e >= 2) { /* PATTERN 1 .. 8, DENSITY 10 .. 100 % (two tests, not a 4-way switch: no jump table) */
+    if (e == 4) { /* Euclidean PULSES 0 .. 64 */
+        *cfw_put_uint(b, v) = 0;
+        *val = b;
+    } else if (e >= 2) { /* PATTERN 1 .. 8, DENSITY 10 .. 100 % (two tests, not a 4-way switch: no jump table) */
         u32 pat = e == 2;
         *cfw_put_str(cfw_put_uint(b, pat ? v + 1 : (v + 1) * 10), pat ? "" : "%") = 0;
         *val = b;
@@ -148,12 +154,90 @@ static void fill_step(void *trk, void *st, u32 t, u32 k, void *arg)
         VFN(st, STEP_VT_SET_PARAM, void, u32, s32)(st, SP_NOTE, note > 127 ? 127 : note);
 }
 
+/* Euclidean writes only the on/off state of the target steps. A step that stays on keeps its parameters.
+ * A newly enabled step gets stock Fill defaults. A step turned off keeps the parameters it already held. */
+static void euclid_set(void *st, void *sel, int on)
+{
+    int was = cfw_step_on(st);
+    if (was == on)
+        return;
+    VFN(st, STEP_VT_SET_ON, void, u32)(st, (u32)on);
+    if (on && !was)
+        VFN(st, STEP_VT_DEFAULTS, void, u32)(st, fw_fill_default(sel));
+}
+
+/* one track. selmask 0: every step of the track length. otherwise only those step bits,
+ * in step order, pattern length = the selected count. pulses clamp to that length. */
+static void euclid_track(void *pv, void *sel, u32 t, u32 *selmask, u32 pulses)
+{
+    void *trk = VFN(pv, PV_VT_TRACK, void *, int)(pv, (int)t);
+    u32 len, n = 0, k, pos = 0;
+    if (!cfw_ptr_ok(trk))
+        return;
+    len = VFN(trk, TRACK_VT_LEN, u32)(trk);
+    if (!len || len > 64)
+        return;
+    if (selmask) {
+        for (k = 0; k < len; k++)
+            n += selmask[k >> 5] >> (k & 31) & 1;
+    } else
+        n = len;
+    if (!n)
+        return;
+    if (pulses > n)
+        pulses = n;
+    for (k = 0; k < len; k++) {
+        void *st;
+        if (selmask && !(selmask[k >> 5] >> (k & 31) & 1))
+            continue;
+        st = VFN(trk, TRACK_VT_STEP, void *, int)(trk, (int)k);
+        if (cfw_ptr_ok(st))
+            euclid_set(st, sel, cfw_euclid_hit(n, pulses, pos));
+        pos++;
+    }
+}
+
+static void euclid_run(void *fill, u32 pulses)
+{
+    void *sel = PTR(fill, 0), *pv;
+    const s8 *pairs;
+    u32 np, mask, t, i, bits[2];
+    if (!cfw_ptr_ok(sel))
+        return;
+    pv = PTR(sel, SEL_PVIEW);
+    pairs = PTR(sel, SEL_PAIRS);
+    np = cfw_ptr_ok(pairs) ? U32(pairs, PAIRS_COUNT) : 0;
+    mask = U32(sel, SEL_TRACKS) & 0xffffu;
+    if (!cfw_ptr_ok(pv))
+        return;
+    if (!np && !mask && cfw_pages_track() < NUM_TRACKS)
+        mask = 1u << cfw_pages_track();
+    if (np) {
+        for (t = 0; t < NUM_TRACKS; t++) {
+            bits[0] = bits[1] = 0;
+            for (i = 0; i < np && i < PAIRS_MAX; i++)
+                if ((u32)pairs[2 * i] == t && (u32)pairs[2 * i + 1] < NUM_STEPS)
+                    bits[pairs[2 * i + 1] >> 5] |= 1u << (pairs[2 * i + 1] & 31);
+            if (bits[0] | bits[1])
+                euclid_track(pv, sel, t, bits, pulses);
+        }
+        return;
+    }
+    for (t = 0; t < NUM_TRACKS; t++)
+        if (mask >> t & 1)
+            euclid_track(pv, sel, t, 0, pulses);
+}
+
 /* stock's Fill object holds the selection (ctrl + CTRL_SEL) and runs on the pattern view: cfw_sel_each's (chance.c) */
 int cfw_fillx_run(void *fill, u32 e, u32 v)
 {
     void *sel = PTR(fill, 0);
     const s8 *pairs = cfw_ptr_ok(sel) ? PTR(sel, SEL_PAIRS) : 0;
     struct fx x = {e, v, fw_millis * 2654435761u, pairs ? U32(pairs, PAIRS_COUNT) : 0, 0, 7, 0, -1, 0, sel};
+    if (e == 5) { /* Euclidean: selection rules match cfw_sel_each, applied per track */
+        euclid_run(fill, v);
+        return 1;
+    }
     cfw_sel_each(fill_step, &x);
     return e == 2 && !x.hz ? 2 : 1; /* 2: Harmonize found no synth / MIDI trig (hooks.c says so) */
 }

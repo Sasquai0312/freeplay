@@ -7,7 +7,7 @@ Random+ and each scale fill applied with the second Fill press; the trigs are re
     tapped in on another track with the default (Chromatic) scale: the knob pages' track, the root's Major
   * Bassline (pattern 1): C an octave down on steps 1 5 9 13, the rest off
   * Melodic Walk (100 %): every step on, every note in C Major, at most 2 scale steps apart
-  * past the last one TYPE stays on Melodic Walk; back down past Scale Run = stock's Random+ (stock fills again)
+  * past the last one TYPE stays on Euclidean; back down past Scale Run = stock's Random+ (stock fills again)
 usage: vdev_fill.py <patched.ppf> [--out DIR]   (exit status 0 = all pass)
 """
 import argparse
@@ -144,8 +144,8 @@ def main():
           all(abs(deg.index(b) - deg.index(c)) <= 2 for b, c in zip(notes, notes[1:]) if b in deg and c in deg), str(notes))
 
     s.tap(BTN_FILL, hold_ms=60, after_ms=600)
-    turn(3)                                          # past the last: stays
-    turn(-5)                                         # down past Scale Run: stock's Random+
+    turn(4)                                          # past the last (Euclidean): stays
+    turn(-6)                                         # down past Scale Run: stock's Random+
     s.shot(os.path.join(out, 'fill_back.png'))
     v = sym.get('cfw_pages_fillx')
     if v:

@@ -418,7 +418,7 @@
           "../../src/ui.c",
           "../../src/bootanim.c",
           "../../src/icon.c",
-          "../../src/midifx.c", "../../src/scale.c", "../../src/fill.c", "../../src/chance.c", "../../src/iso.c", "../../src/usbaudio.c", "../../src/usbdev.c",
+          "../../src/midifx.c", "../../src/scale.c", "../../src/fill.c", "../../src/euclid.c", "../../src/chance.c", "../../src/iso.c", "../../src/usbaudio.c", "../../src/usbdev.c",
           "../../src/stream.c", "../../src/measure.c",
           "../../src/lfoui.c", "../../src/colors.c", "../../src/ccpreset.c", "../../src/startend.c", "../../src/tcol.c",
           "../../src/slicer.c"

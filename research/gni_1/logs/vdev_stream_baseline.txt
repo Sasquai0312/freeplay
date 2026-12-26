@@ -1,0 +1,36 @@
+stopped: None at 2300M insns, 23000 ms; sd r/w 83/78
+saved /tmp/gni1-base-suites/playplus-1.3.0/stream/stream/PlayPlus_FreePlay.ppf.b312b5a8dd.stream.boot.snap
+PASS a_st16.wav: the pool was used
+PASS a_st16.wav: streaming state above the arena
+PASS a_st16.wav: in pool slot 0
+PASS a_st16.wav: pool entry says the full length (882000 frames), 2 channel(s)
+PASS a_st16.wav: the pool holds 32768 frames a channel of each sample (196608 bytes in all)
+PASS a_st16.wav: stream entry 882000 / 32768, bound, runs
+PASS a_st16.wav: workspace copy 'workspace/samples/000 a_st16.wav': 16-bit PCM, every frame
+PASS a_st16.wav: workspace data = the source
+PASS a_st16.wav: the pool start = the workspace copy start (stock conversion both ways)
+PASS a_st16.wav: the cluster runs read the workspace data from the card
+PASS b_m24.wav: the pool was used
+PASS b_m24.wav: streaming state above the arena
+PASS b_m24.wav: in pool slot 1
+PASS b_m24.wav: pool entry says the full length (529200 frames), 1 channel(s)
+PASS b_m24.wav: the pool holds 32768 frames a channel of each sample (196608 bytes in all)
+PASS b_m24.wav: stream entry 529200 / 32768, bound, runs
+PASS b_m24.wav: workspace copy 'workspace/samples/001 b_m24.wav': 16-bit PCM, every frame
+PASS b_m24.wav: the pool start = the workspace copy start (stock conversion both ways)
+PASS b_m24.wav: the cluster runs read the workspace data from the card
+FAIL Save Project: the project copy = the workspace copy: None None
+FAIL Open Project: the saved project opens: ['/..', '/Project'] None
+PASS Open Project: the pool holds the project's samples, each once (frames, channels)
+FAIL Open Project: the workspace copy is still the whole sample (= the project copy): workspace/samples/000 a_st16.wav 3528044 vs None
+PASS Open Project: the cluster runs read the workspace copy
+Traceback (most recent call last):
+  File "/agent/repos/freeplay/cfw/tests/vdev_stream.py", line 530, in <module>
+    main()
+  File "/agent/repos/freeplay/cfw/tests/vdev_stream.py", line 455, in main
+    want = {int(k.rpartition('/')[2][:3]): wav_data(ws_files[k]) for k in numbered}
+                                           ^^^^^^^^^^^^^^^^^^^^^
+  File "/agent/repos/freeplay/cfw/tests/vdev_stream.py", line 61, in wav_data
+    while o + 8 <= len(b):
+                   ^^^^^^
+TypeError: object of type 'NoneType' has no len()

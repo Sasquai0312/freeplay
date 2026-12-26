@@ -441,10 +441,11 @@ int cfw_iso_on(void);     /* iso.c: the isometric keyboard is up (selftest.c) */
 #endif
 u32 cfw_pages_track_now(void);     /* ... now: a held trig's at once (home.c cfw_home_track_now) */
 /* fill.c: the scale fills past stock's Random+ */
-#define FILLX_N 4 /* the scale fills: 1..FILLX_N (0: a stock fill) */
+#define FILLX_N 5 /* FreePlay fills after Random+: 1..FILLX_N (0: a stock fill). 5 is Euclidean (GNI-1). */
 const char *cfw_fillx_text(u32 e, s32 *v, const char **lab, const char **val, char *b);
 int cfw_fillx_run(void *fill, u32 e, u32 v); /* 1 done, 2 Harmonize found no synth / MIDI trig, 0 none (the K66 without
                                              * its module) */
+int cfw_euclid_hit(u32 steps, u32 pulses, u32 i); /* euclid.c: 1 if that step is a pulse; rotation fixed at 0 */
 u32 cfw_pages_fillx(u32 *v);       /* pages.c: the scale fill shown on the Fill screen (1..FILLX_N), 0 a stock one */
 struct mod_ui {
     u8 view, lfo, cell, grab;           /* the LFO panel */

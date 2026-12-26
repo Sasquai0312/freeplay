@@ -1,0 +1,27 @@
+stopped: None at 2300M insns, 23000 ms; sd r/w 83/78
+saved /tmp/gni1-cand-rnd/boot.snap
+PASS knob 9 on the bottom row turns Randomize Type
+PASS Type runs past stock (stock index stays 9)
+PASS our last type named on the page
+PASS back to stock types
+PASS Melodic Walk: the live preview plays what Apply sets, nothing else
+PASS Melodic Walk: 5/8 trigs changed, amount reset
+PASS Octave Jump: the live preview plays what Apply sets, nothing else
+PASS Octave Jump: 8/8 trigs changed, amount reset
+PASS Mirror: the live preview plays what Apply sets, nothing else
+PASS Mirror: 8/8 trigs changed, amount reset
+PASS Humanize: the live preview plays what Apply sets, nothing else
+PASS Humanize: 8/8 trigs changed, amount reset
+PASS Accent: the live preview plays what Apply sets, nothing else
+PASS Accent: 8/8 trigs changed, amount reset
+PASS Ratchet: the live preview plays what Apply sets, nothing else
+PASS Ratchet: 8/8 trigs changed, amount reset
+PASS Chance Dice: the live preview plays what Apply sets, nothing else
+PASS Chance Dice: 8/8 trigs changed, amount reset
+PASS Action Dice: the live preview plays what Apply sets, nothing else
+PASS Action Dice: 8/8 trigs changed, amount reset
+PASS Start Scatter: the live preview plays what Apply sets, nothing else
+PASS Start Scatter: 8/8 trigs changed, amount reset
+PASS page key 4 (stock's key, its undo around ours): Octave Jump applied, "Randomization applied"
+PASS Shift + Back undoes it
+24/24 passed

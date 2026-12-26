@@ -1,0 +1,8 @@
+./tests/test_genesis
+All Genesis tests passed
+./tests/test_evolution
+All evolution tests passed
+sizeof turing_cfg=28 turing=100 markov_cfg=32 markov_model=292 mutate_req=56 event=12
+./tests/test_evo_session
+All evolution session tests passed
+sizeof gen_evo=1096

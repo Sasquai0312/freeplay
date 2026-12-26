@@ -1,0 +1,7 @@
+Single Euclidean apply of 5 pulses, then Shift+Back: restored the previous pattern, including a step note.
+Euclidean 5, Euclidean 4, Euclidean 1, then three Shift+Back presses: restored 4 pulses, then 5 pulses, then the empty start.
+Euclidean 5, Euclidean 0, Euclidean 5, then Shift+Back: restored the empty start, not the zero-pulse pattern. A second Shift+Back restored the first 5-pulse pattern.
+Euclidean 5, Euclidean 0, Euclidean 4: same result. The zero-pulse pattern did not return.
+Scale Run, Bassline, Shift+Back: restored Scale Run. A second Shift+Back restored the empty start.
+Scale Run, Euclidean 0, Bassline, Shift+Back: restored the empty start, not the zero-pulse pattern. The next Shift+Back restored Scale Run.
+Scale Run, every step turned off by pad taps, Bassline, Shift+Back: restored the empty start, not the pad-cleared pattern.

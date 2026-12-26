@@ -1,0 +1,15 @@
+booting PlayPlus_FreePlay.ppf to 23000 ms (one-off, a few minutes) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 86/84
+saved /tmp/gni1-cand-fill/PlayPlus_FreePlay.ppf.959ad3af41.boot.snap
+PASS Scale Run Up: every step on
+PASS Scale Run Up: C D E F G A B C ...
+PASS Harmonize Triads: I ii iii IV V vi vii° I = Major Minor Minor Major Major Minor Dim Major
+PASS Harmonize: the notes stay
+PASS Bassline 1: C an octave down on steps 1 5 9 13, the rest off
+PASS Melodic Walk 100 %: every step on
+PASS Melodic Walk: every note in C Major
+PASS Melodic Walk: at most 2 scale steps apart
+PASS turned back below Scale Run: stock's type again
+PASS Harmonize on tapped trigs, Chromatic: a chord on each (the root's Major: C Major)
+PASS a scale fill kept: Track Length still draws its picture
+11/11 passed

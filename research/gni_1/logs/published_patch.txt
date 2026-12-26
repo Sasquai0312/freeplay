@@ -1,0 +1,2 @@
+Wrote /tmp/gni1-published/PlayPlus_FreePlay.ppf
+  Polyend Play+, SHA-256 50003bdbc3dfaf15a76bab56121beee5f7c0ae2fa2fac092a333d2c96d40b842 (identical to the tested build)
