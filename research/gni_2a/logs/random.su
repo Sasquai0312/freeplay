@@ -1,0 +1,4 @@
+engine/random.c:3:gen_rng_seed	0	static
+engine/random.c:8:gen_rng_u32	0	static
+engine/random.c:18:gen_rng_bound	24	static
+engine/random.c:31:gen_rng_range	16	static

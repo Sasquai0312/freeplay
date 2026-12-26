@@ -1,0 +1,11 @@
+boot: [(), (None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)]
+after first stock Random+: [(0, 4, 8, 12), (60, None, None, None, 72, None, None, None, 65, None, None, None, 67, None, None, None)]
+after stock Bass: [(0,), (60, None, None, None, 72, None, None, None, 65, None, None, None, 67, None, None, None)]
+after undo of second stock Random+: [(0, 4, 8, 12), (60, None, None, None, 72, None, None, None, 65, None, None, None, 67, None, None, None)]
+STOCK_NORMAL_UNDO True first [(0, 4, 8, 12), (60, None, None, None, 72, None, None, None, 65, None, None, None, 67, None, None, None)] second [(0,), (60, None, None, None, 72, None, None, None, 65, None, None, None, 67, None, None, None)]
+pattern before pad clear: [(0, 4, 8, 12), (60, None, None, None, 62, None, None, None, 72, None, None, None, 67, None, None, None)]
+after pad clear: [(), (60, None, None, None, 62, None, None, None, 72, None, None, None, 67, None, None, None)]
+after stock Euclidean following pad clear: [(), (60, None, None, None, 62, None, None, None, 72, None, None, None, 67, None, None, None)]
+after undo of Random+ that followed pad clear: [(), (None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)]
+STOCK_ALLOFF_UNDO restored_alloff False restored_boot True restored_before_clear False
+EXIT:0

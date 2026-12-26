@@ -1,0 +1,9 @@
+engine/melody.c:91:gen_melody_uniform	16	static
+engine/melody.c:39:emit_from_pitches	584	static
+engine/melody.c:83:choose_uniform	0	static
+engine/melody.c:128:gen_melody_weighted	64	static
+engine/melody.c:3:check_melody_cfg	0	static
+engine/melody.c:102:choose_weighted	24	static
+engine/melody.c:187:gen_melody_walk	40	static
+engine/melody.c:159:choose_walk	536	static
+engine/melody.c:0:OUTLINED_FUNCTION_0	0	static

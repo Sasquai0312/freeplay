@@ -1,0 +1,11 @@
+engine/chords.c:30:gen_chord_build	44	static
+engine/chords.c:55:gen_chord_diatonic	56	static
+engine/chords.c:97:gen_chord_voice_lead	56	static
+engine/chords.c:139:gen_prog_I_V_vi_IV	0	static
+engine/chords.c:147:gen_prog_ii_V_I	0	static
+engine/chords.c:155:gen_prog_i_VI_III_VII	0	static
+engine/chords.c:163:gen_prog_I_vi_ii_V	0	static
+engine/chords.c:171:gen_prog_i_iv_V_i	0	static
+engine/chords.c:200:gen_harmony_progression	88	static
+engine/chords.c:231:gen_harmony_seeded	56	static
+engine/chords.c:0:OUTLINED_FUNCTION_0	0	static

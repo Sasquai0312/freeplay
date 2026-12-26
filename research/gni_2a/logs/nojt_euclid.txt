@@ -1,0 +1,75 @@
+booting PlayPlus_FreePlay.ppf to 23000 ms (one-off, a few minutes) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 86/84
+saved /tmp/gni2a-nojt-euclid/PlayPlus_FreePlay.ppf.76f592cc80.boot.snap
+PASS default track 1 length is 16
+PASS track length reaches 64
+PASS Fill type is Euclidean
+PASS PULSES set to 7
+PASS 7 pulses on 64 steps
+PASS steps past 16 are included
+PASS track length set to 32
+PASS Fill type is Euclidean
+PASS PULSES set to 5
+PASS 5 pulses on 32 steps
+PASS steps past the shortened length keep their stored triggers
+PASS reloaded track 1 length is 16
+PASS Fill type is Euclidean
+PASS PULSES set to 5
+undo step 1 [(False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0), (False, None, None, None, 0)]
+PASS Shift+Back restores the pattern from before one Euclidean apply
+PASS Fill type is Euclidean
+PASS PULSES set to 0
+PASS zero pulses: track 1 all off
+PASS zero pulses: track 2 unchanged
+PASS Euclidean apply sets the project dirty flags
+PASS Fill type is Euclidean
+PASS PULSES set to 5
+PASS 5 pulses on 16 steps
+PASS pad LEDs follow the filled steps
+PASS Fill type is Euclidean
+PASS PULSES set to 5
+PASS second apply is deterministic
+PASS stay-on locks were written
+PASS Fill type is Euclidean
+PASS PULSES set to 5
+PASS step that stays on keeps note, sample start and filter lock
+PASS turned-off locks were written
+PASS Fill type is Euclidean
+PASS PULSES set to 5
+PASS step turned off keeps its stored note and filter lock
+PASS Fill type is Euclidean
+PASS PULSES set to 16
+PASS 16 pulses: every step on
+PASS re-enabled step takes stock Fill defaults
+PASS Fill type is Euclidean
+PASS PULSES set to 40
+PASS pulses above the length clamp to full
+PASS Fill type is Euclidean
+PASS PULSES set to 1
+PASS one pulse lands on the last step
+PASS Fill type is Euclidean
+PASS PULSES set to 0
+PASS Fill type is Euclidean
+PASS PULSES set to 4
+PASS multi-track: track 1
+PASS multi-track: track 2
+PASS multi-track: track 3 untouched
+PASS Fill type is Euclidean
+PASS PULSES set to 0
+PASS Fill type is Euclidean
+PASS PULSES set to 2
+PASS noncontiguous selection uses sorted step order
+PASS unselected step keeps its on state and note
+PASS Fill type is Euclidean
+PASS PULSES set to 0
+PASS Fill type is Euclidean
+PASS PULSES set to 3
+PASS no selection falls back to the current track
+PASS Fill type is Euclidean
+PASS PULSES set to 0
+PASS Fill type is Euclidean
+PASS PULSES set to 5
+PASS synth/MIDI track 9 uses its own length
+PASS a later pad tap still edits a filled step
+69/69 passed
+EXIT:0

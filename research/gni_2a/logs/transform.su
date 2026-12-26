@@ -1,0 +1,7 @@
+engine/transform.c:3:gen_xform_transpose	16	static
+engine/transform.c:17:gen_xform_reverse	24	static
+engine/transform.c:37:gen_xform_rotate	24	static
+engine/transform.c:66:gen_xform_quantize	40	static
+engine/transform.c:76:gen_xform_velocity	40	static
+engine/transform.c:92:gen_xform_mutate_pitch	552	static
+engine/transform.c:112:gen_xform_remove	40	static

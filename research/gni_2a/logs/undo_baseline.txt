@@ -1,0 +1,11 @@
+boot: [(), (None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)]
+after Scale Run: [(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15), (60, 62, 64, 65, 67, 69, 71, 72, 60, 62, 64, 65, 67, 69, 71, 72)]
+after Bassline: [(0, 4, 8, 12), (48, 62, 64, 65, 48, 69, 71, 72, 48, 62, 64, 65, 48, 69, 71, 72)]
+after undo of Bassline: [(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15), (60, 62, 64, 65, 67, 69, 71, 72, 60, 62, 64, 65, 67, 69, 71, 72)]
+FP_NORMAL_UNDO True run ((0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15), (60, 62, 64, 65, 67, 69, 71, 72, 60, 62, 64, 65, 67, 69, 71, 72)) bass ((0, 4, 8, 12), (48, 62, 64, 65, 48, 69, 71, 72, 48, 62, 64, 65, 48, 69, 71, 72))
+Scale Run before pad clear: [(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15), (60, 62, 64, 65, 67, 69, 71, 72, 60, 62, 64, 65, 67, 69, 71, 72)]
+after pad clear: [(), (60, 62, 64, 65, 67, 69, 71, 72, 60, 62, 64, 65, 67, 69, 71, 72)]
+Bassline after pad clear: [(0, 4, 8, 12), (48, 62, 64, 65, 48, 69, 71, 72, 48, 62, 64, 65, 48, 69, 71, 72)]
+after undo of Bassline that followed pad clear: [(), (None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)]
+FP_ALLOFF_UNDO restored_alloff False restored_boot_ons True
+EXIT:0

@@ -1,0 +1,2 @@
+engine/arpeggiator.c:141:gen_arp	248	static
+engine/arpeggiator.c:186:gen_arp_chord	0	static

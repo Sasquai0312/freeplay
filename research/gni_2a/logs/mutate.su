@@ -1,0 +1,10 @@
+engine/mutate.c:26:gen_mutate_protect_step	16	static
+engine/mutate.c:38:gen_mutate_step_protected	0	static
+engine/mutate.c:242:gen_mutate	120	static
+engine/mutate.c:184:rhythm_blocked	0	static
+engine/mutate.c:71:nonzero_delta	16	static
+include/genesis.h:296:gen_native_duration_ok	0	static
+engine/mutate.c:237:attr_blocked	16	static
+engine/mutate.c:0:OUTLINED_FUNCTION_0	0	static
+engine/mutate.c:0:OUTLINED_FUNCTION_1	0	static
+engine/mutate.c:0:OUTLINED_FUNCTION_2	0	static

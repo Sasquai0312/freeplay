@@ -1,0 +1,128 @@
+[                    ] 0/7 starting
+[                    ] 0/7 PASS  root ctor stores CFW root builder
+[##                  ] 1/7 PASS  root builder adj == 0 (non-virtual)  ~0 min left
+[#####               ] 2/7 PASS  version getter returns CFW string  ~0 min left
+[########            ] 3/7 PASS  root menu items  ~0 min left
+[###########         ] 4/7 PASS  Samples builder is stock's  ~0 min left
+[##############      ] 5/7 PASS  Samples items: stock only (Slice left it, 2026-11-21)  ~0 min left
+[####################] 7/7 PASS
+
+## Verification (offline)
+
+- `.ppf` parses, all 101974 record checksums valid; 16467 stock records changed (data+checksum only), 8970 data records inserted, every other stock line byte-identical and in order
+External references from CFW code: `fw_rnd_synths` 0x20000724, `fw_rnd_samples` 0x20000e90, `fw_impure` 0x200015e8, `cfw_ui_ram` 0x20002300, `cfw_ram` 0x20002700, `fw_eve_spi` 0x20002804, `fw_eve_wp` 0x20002816, `fw_audio_out` 0x2000281c, `fw_usb_stems` 0x20003064, `fw_audio_obj` 0x20005a18, `fw_fatfs` 0x20006274, `fw_millis` 0x200064c8, `fw_usb_in_sync` 0x2000b47d, `fw_usb_in_balance` 0x200160b0, `fw_usb_in_on` 0x20016248, `fw_app_obj` 0x20018c18, `fw_edit_lock_depth` 0x2001daf4, `fw_audio_zero` 0x20037d9c, `fw_heap_free` 0x20039b54, `cfw_ocram` 0x20200000, `cfw_ocram_end` 0x20208000, `fw_logo_bmp` 0x6003b218, `changed` 0x6003b569, `controls_changed` 0x6003b58d, `ctl_item` 0x6003d49c, `cfg_default` 0x6003d4a4, `cfg_load.conv` 0x6003d4b8, `dim_ms` 0x6003d520, `activity.tr_of` 0x6003d530, `cfw_logo_rle` 0x6003fb98, `cfw_inter` 0x60040350, `bits` 0x6004076f, `cfw_font_zoff` 0x60040800, `put` 0x60040819, `cfw_font_src` 0x60040830, `cfw_font_len` 0x60040844, `dynamic.order` 0x60040858, `cfw_inter_zlen` 0x60040878, `cfw_inter_size` 0x6004087c, `cfw_font_z` 0x60043d7c, `cfw_inter_z` 0x6004c4c8, `fw_topt_none` 0x60078204, `fw_delay_presets` 0x6007868c, `fw_reverb_presets` 0x6007872c, `fw_led_trig_color` 0x60078dac, `fw_led_sel_trig` 0x60078db2, `fw_led_side_sel` 0x60078e43, `fw_led_side_dim` 0x60078e4f, `fw_action_names` 0x6007a8c4, `fw_chance_names` 0x6007aa24, `fw_action_names2` 0x6007aad8, `fw_sat_names` 0x6007ac70, `fw_patch_cb_vt` 0x6007b63c, `cfw_menu_build_delproj` 0x6007c3d9, `row_pressed` 0x6007c4bd, `cfw_menu_build_rand` 0x6007cb6d, `inv_subtle` 0x6007cbcd, `inv_medium` 0x6007cbd5, `inv_wild` 0x6007cbdd, `inv_undo` 0x6007cbe5, `cfw_put_hex` 0x6007ccf5, `tube` 0x6007de29, `write_crash.rn` 0x6007ebe0, `tr_name` 0x6007ec00, `hsl.hn` 0x6007ec5a, `dim3` 0x6007ec5d, `ids` 0x6007ecbe, `fw_step_mode_vt` 0x60080eb8, `fw_scale_masks` 0x6008890c, `fw_inst_vt_sample` 0x600892e4, `fw_eve_begin` 0x600a95f9, `fw_eve_end` 0x600a9619, `fw_eve_idle` 0x600a9639, `fw_bmp_upload` 0x600a9659, `fw_eve_text` 0x600a9a1d, `fw_eve_dlstart` 0x600a9bc5, `fw_eve_word` 0x600a9c91, `fw_eve_rd32` 0x600a9d9d, `fw_rmtree` 0x600aa6cd, `fw_file_close` 0x600aa895, `fw_file_open` 0x600aa8d1, `fw_file_read` 0x600aa921, `fw_file_write` 0x600aa95d, `fw_operator_new` 0x600aab65, `fw_display_start` 0x600ab511, `fw_midi_jack` 0x600ab67d, `fw_audio_enter` 0x600ac13d, `fw_led_set` 0x600ac581, `fw_scan_resume` 0x600ac97b, `fw_usb_in_mix` 0x600ad401, `fw_usb_push` 0x600ad409, `fw_midi_usb` 0x600ad8f1, `fw_led_send` 0x600afc8d, `fw_spi_xfer` 0x600afe5d, `fw_audio_irq_on` 0x600b1115, `fw_audio_irq_off` 0x600b1121, `fw_disk_read` 0x600bbcd1, `fw_f_lseek` 0x600bef85, `fw_f_opendir` 0x600bf1f9, `fw_f_closedir` 0x600bf2ad, `fw_f_readdir` 0x600bf319, `fw_f_unlink` 0x600bf3b9, `fw_f_mkdir` 0x600bf491, `fw_app_update` 0x600c84f5, `fw_patch_key` 0x600c8929, `fw_pool_delete` 0x600c9f51, `fw_pool_add_folder` 0x600ca259, `fw_pool_find_folder` 0x600ca3b5, `fw_pool_insert` 0x600ca5fd, `fw_wav_convert` 0x600cadc1, `fw_wav_ok` 0x600cb21d, `fw_wav_write` 0x600cb27d, `fw_wav_info` 0x600cb4bd, `fw_wav_hdr` 0x600cb571, `fw_wav_load` 0x600cb5ed, `fw_import_files` 0x600ccea1, `fw_kb_note` 0x600d2395, `fw_key_fill` 0x600d928d, `fw_keys_update` 0x600d93ad, `fw_toast_show` 0x600d99c1, `fw_in_pad` 0x600d9cd5, `fw_in_knob` 0x600d9d3d, `fw_in_track` 0x600d9d6d, `fw_in_button` 0x600d9d95, `fw_in_encoder` 0x600d9e5d, `fw_patch_list` 0x600db8e5, `fw_synth_title` 0x600dc7a9, `fw_synth_in` 0x600ddf45, `fw_step_toggle` 0x600de6f1, `fw_fill_default` 0x600de895, `fw_clip_store` 0x600dfca1, `fw_clip_load` 0x600dfd59, `fw_usb_update` 0x600e11f1, `fw_usb_hide` 0x600e126d, `fw_kb_hide` 0x600e2049, `fw_kb_update` 0x600e21cd, `fw_fn_manager_word` 0x600e44cd, `fw_init_patch` 0x600e5c21, `fw_menu_action_init` 0x600e7861, `fw_menu_build_fw` 0x600e7a79, `fw_menu_build_cc` 0x600e7cf9, `fw_menu_option_init` 0x600e84a1, `fw_menu_submenu_init` 0x600e9d75, `fw_menu_build_root` 0x600e9e59, `fw_menu_build_file` 0x600e9fd9, `fw_menu_build_synth` 0x600ea4c9, `fw_menu_build_settings` 0x600eac41, `fw_fx_preset` 0x600ec9a9, `fw_preview_pool` 0x600ecb79, `fw_preview_file` 0x600ecb81, `fw_undo_push` 0x600ecfb9, `fw_rnd_aff` 0x600eddcd, `fw_rnd_reroll` 0x600edea9, `fw_rnd_step` 0x600edf51, `fw_rnd_apply` 0x600ee10d, `fw_rnd_mod` 0x600ee21d, `fw_rnd_text` 0x600ee385, `fw_mode_param` 0x600f0199, `fw_note_filter` 0x600f0de9, `fw_fill_apply` 0x600f4281, `fw_browser_hide` 0x60103201, `fw_browser_mem` 0x6010331d, `fw_browser_update` 0x60103a35, `fw_menu_screen_hide` 0x60104e31, `fw_menu_back` 0x60105085, `fw_menu_change` 0x60105529, `fw_menu_screen_update` 0x601057c1, `fw_patch_update` 0x60106089, `fw_patch_hide` 0x601060f1, `fw_patch_page` 0x601073d9, `fw_param_get` 0x6010ae11, `fw_chance` 0x6010b22d, `fw_sc_in` 0x6010d021, `fw_sc_chk` 0x6010d07d, `fw_sc_top` 0x6010d15d, `fw_tgt_set` 0x6010dd81, `fw_tgt_get` 0x6010ddd9, `fw_audio_alloc` 0x60110c81, `fw_audio_release` 0x60110d31, `fw_audio_transmit` 0x60110d81, `fw_audio_receive` 0x60110dc9, `fw_filter_drive` 0x60110f5d, `fw_fx_reverb_entry` 0x6011200d, `fw_reader_update` 0x60112925, `fw_reader_gain` 0x60112b75, `fw_sized_delete` 0x601509ed, `fw_free_r` 0x60150ab5, `fw_sinf` 0x6016e165, `cfw_put_str` 0x6018cc37, `cfw_put_mb` 0x6018cc55, `cfw_put_uint` 0x6018cc91, `cfw_menu_build_root` 0x6018ccd5, `cfw_add_action` 0x6018cdc9, `cfw_dl` 0x6018ced5, `cfw_menu_build_about` 0x6018de45, `sinf_` 0x6018f9f1, `cfw_version` 0x6018fd2c, `cfw_wave_vt` 0x6018fdcc, `cfw_wave_render.rend` 0x6018fdf4, `cfw_sat_y.lv` 0x6018fe3c, `demo_n4` 0x6018fe50, `demo_on` 0x6018fe70, `shape` 0x6018fe80, `shape_at` 0x6018fe90, `cfw_ext_header` 0x60190b00, `hash_str` 0x6019286d, `span_of` 0x601978d9, `cfw_menu_build_lfo` 0x6019bfb1, `cfw_menu_build_matrix` 0x6019bfb3, `cfw_menu_build_tcol` 0x6019d971, `build_load` 0x6019dd61, `build_save` 0x6019ddd1, `inv_load` 0x6019de95, `inv_save` 0x6019df59, `ui_fnv` 0x6019f951, `ui_put_s` 0x6019f97b, `ui_shade` 0x6019f9f7, `ui_rect` 0x6019fd21, `ui_line` 0x6019ff4d, `ui_text` 0x601a0009, `font_put` 0x601a078d, `cfw_slot_w` 0x601a080f, `own_render` 0x601a11d9, `own_cache` 0x601a1b81, `skip_render` 0x601a1bd5, `silent_render` 0x601a2685, `silent_append` 0x601a2689, `silent_cache` 0x601a268d, `saver_render` 0x601a2695, `sync_refresh` 0x601a26b5, `sync_destroy` 0x601a2789, `sync_show` 0x601a27cf, `opt` 0x601a2b15, `cfw_menu_build_usb` 0x601a666d, `fld` 0x601a7a25, `fill_step` 0x601a8895, `deg` 0x601a8d05, `trig_of` 0x601a952d, `set_pair` 0x601a9559, `frac1k` 0x601aa17d, `ext_st_insert` 0x601ab815, `ext_st_delete` 0x601abb79, `ext_st_hdr` 0x601abbe9, `ext_st_load` 0x601abc2d, `ext_st_wswrite` 0x601abee7, `ext_st_update` 0x601acd2d, `ext_st_preview` 0x601ad469, `boot_seq` 0x601ae54c, `boot_runs` 0x601ae555, `boot_at` 0x601b0406, `cfw_pages_tick.mt` 0x601b042c, `cfw_pages_tick.b2map` 0x601b0448, `cfw_pages_tick.ct` 0x601b0464, `cfw_pages_tick.at` 0x601b0470, `cfw_v3_boxes.vh` 0x601b047c, `cfw_v3_boxes.uy` 0x601b0480, `pk_from_title.kind` 0x601b0484, `fx_rev_ord` 0x601b0488, `mixed_rows.rows` 0x601b048c, `db10.l2` 0x601b04a6, `pk_n` 0x601b04b6, `pk_off` 0x601b04bc, `pk_from_title.pre` 0x601b04c8, `pk_names` 0x601b04d8, `pk_stride` 0x601b04f0, `ft_order` 0x601b04f6, `fx_draw.row` 0x601b04fb, `fx_lab` 0x601b0504, `fx_div` 0x601b052c, `pitch_v3.white_of` 0x601b0598, `pitch_v3.black_after` 0x601b05a4, `pitch_v3.black_pc` 0x601b05a9, `filter_v3.fl` 0x601b05b0, `filter_v3.foct10` 0x601b05bc, `ft_name` 0x601b05d0, `fx_v3.sat_short` 0x601b05f4, `perf_v3.gn` 0x601b0608, `perf_v3.gc` 0x601b0654, `b2_row.rs` 0x601b067c, `b2_row.role` 0x601b06b3, `picture.wob` 0x601b06c2, `kb_pads` 0x601b06c9, `kb_chars` 0x601b0705, `star.st` 0x601b073b, `pal_led` 0x601b0745, `pal_dim` 0x601b0769, `sel_lock` 0x601b078d, `pal_lock` 0x601b0790, `led_rgb` 0x601b07b4, `scr_rgb` 0x601b07d0, `col_name` 0x601b07f8, `tg_of` 0x601b0820, `cfw_mod_lock.pp` 0x601b082d, `tgt` 0x601b0835, `frac8` 0x601b0854, `div_beats` 0x601b0874, `lfo_defaults.shape` 0x601b088c, `lfo_defaults.rate` 0x601b0890, `widen.size` 0x601b0894, `matrix_cell` 0x601b08a6, `led_blue` 0x601b08b5, `tgt_name` 0x601b08b8, `edit_cell.off` 0x601b08f0, `edit_cell.top` 0x601b08f6, `mx_fader` 0x601b08fc, `mx_off` 0x601b0904, `mx_bright` 0x601b0907, `mx_dim` 0x601b0913, `mx_group` 0x601b091f, `lfo_rgb` 0x601b0934, `lfo_dark` 0x601b0944, `grp_rgb` 0x601b0954, `div_name` 0x601b0970, `matrix_name` 0x601b09a0, `draw_lfo.lab` 0x601b09dc, `draw_lfo.shape_short` 0x601b09f0, `lfo_label` 0x601b0a20, `cc_factory` 0x601b0a30, `way_name` 0x601b0e68, `counts` 0x601b0e74, `ui_pal_rgb` 0x601b0e80, `ui_pal_name` 0x601b0eb0, `stock_handle` 0x601b0ee0, `stock_height` 0x601b0ee4, `stock_w` 0x601b0ee8, `cfw_chrome_tick.tk` 0x601b0eec, `saver_wait_k` 0x601b0f28, `cover_all.scr_off` 0x601b0f32, `scales.lab` 0x601b0f55, `scales_draw.wn` 0x601b0f85, `scales_draw.lab` 0x601b0f8c, `cc_grid.dflt` 0x601b0f98, `cc_grid.pn` 0x601b0fa0, `note_no.st` 0x601b0ff0, `model_card.m` 0x601b0ff7, `cfw_home_update.dflt` 0x601b1072, `cfw_home_update.tg` 0x601b1090, `cfw_note_names` 0x601b10a0, `lfo_shift.rlo` 0x601b10d0, `lfo_shift.rhi` 0x601b10ee, `draw.fxn` 0x601b110c, `cfw_menu_build_usb.lab` 0x601b111c, `page_fn` 0x601b1128, `wav_header.tpl` 0x601b1134, `draw_out.nm` 0x601b1160, `draw_in.nm` 0x601b1198, `draw_rec.opt` 0x601b11a4, `rate_t` 0x601b11b0, `f_n` 0x601b11b6, `f_sh` 0x601b11be, `mode` 0x601b11c8, `rate` 0x601b11d8, `lab` 0x601b11f0, `roll.demo` 0x601b1210, `count` 0x601b1213, `labs` 0x601b1218, `runs` 0x601b123b, `names` 0x601b1267, `bass` 0x601b129c, `deg7.maj` 0x601b12dc, `act_s` 0x601b12e3, `shorten.lw` 0x601b12ec, `src_name` 0x601b12fc, `src_col` 0x601b1324, `kind_col` 0x601b1338, `knob_kind` 0x601b134c, `etabs` 0x601b135c, `label.wl` 0x601b14fe, `mxts` 0x601b18ab, `mx_com` 0x601b1903, `icon_data` 0x601b196c, `icon_hash` 0x601b3824
+- Safe start: no hook enters the appended block directly (each through resident code)
+- Image rt1062: 857 functions decoded, every branch / address resolved
+- Hook `0x6010b39c`: `bl` retargeted from `0x6010ae10` to `0x6003b986` (cfw_seq_param): `bl #0x6003b986`
+- Hook `0x600d943e`: `bl` retargeted from `0x600d928c` to `0x6003c5c8` (cfw_key_fill): `bl #0x6003c5c8`
+- Hook `0x600e34b8`: `bl` retargeted from `0x600d93ac` to `0x6003c5a8` (cfw_keys_update): `bl #0x6003c5a8`
+- Hook `0x600afdcc`: `bl` retargeted from `0x600afc8c` to `0x6003c5a0` (cfw_led_send): `bl #0x6003c5a0`
+- Hook `0x6010b3aa`: `bl` retargeted from `0x6010b22c` to `0x6003b9f0` (cfw_chance_dec): `bl #0x6003b9f0`
+- Hook `0x6010b408`: `bl` retargeted from `0x6010ae10` to `0x6003b986` (cfw_seq_param): `bl #0x6003b986`
+- Hook `0x60080e5c` = `0x6003ba2f` (cfw_rnd_mod): slot +0x0 of vtable `0x60080e5c`, which is stored by `0x600ce730: ldr r1, [pc, #0x1ac]`
+- Hook `0x60080e60` = `0x6003bb21` (cfw_rnd_aff): slot +0x4 of vtable `0x60080e5c`, which is stored by `0x600ce730: ldr r1, [pc, #0x1ac]`
+- Hook `0x6018c45c`: `0000` -> `80ff`: param 21's range row, sample tracks: lo 0 -> -128, so the pattern load keeps its byte's bit 7 (chance pairs 2 / 3: 18 bits; the saver writes it sign-extended)
+- Hook `0x6018c2fc`: `0000` -> `80ff`: the same row of bank 2's (MIDI / synth) table
+- Hook `0x60080ed4` = `0x6003bb7d` (cfw_mode_param): slot +0x1c of vtable `0x60080eb8`, which is stored by `0x600ce7ee: ldr r3, [pc, #0xf8]`
+- Hook `0x60080ed4` = `0x6003bb7d` (cfw_mode_param): slot +0x1c of vtable `0x60080eb8`, which is stored by `0x6018d292: ldr r1, [pc, #0x10]`
+- Hook `0x600dfd3c`: `bl` retargeted from `0x600dfca0` to `0x6003bba4` (cfw_clip_store): `bl #0x6003bba4`
+- Hook `0x600dfffe`: `bl` retargeted from `0x600dfca0` to `0x6003bba4` (cfw_clip_store): `bl #0x6003bba4`
+- Hook `0x600e0098`: `bl` retargeted from `0x600dfca0` to `0x6003bba4` (cfw_clip_store): `bl #0x6003bba4`
+- Hook `0x600e0740`: `bl` retargeted from `0x600dfca0` to `0x6003bba4` (cfw_clip_store): `bl #0x6003bba4`
+- Hook `0x600e0056`: `bl` retargeted from `0x600dfd58` to `0x6003bbf8` (cfw_clip_load): `bl #0x6003bbf8`
+- Hook `0x600e056e`: `bl` retargeted from `0x600dfd58` to `0x6003bbf8` (cfw_clip_load): `bl #0x6003bbf8`
+- Hook `0x600e0644`: `bl` retargeted from `0x600dfd58` to `0x6003bbf8` (cfw_clip_load): `bl #0x6003bbf8`
+- Hook `0x600e0948`: `bl` retargeted from `0x600dfd58` to `0x6003bbf8` (cfw_clip_load): `bl #0x6003bbf8`
+- Hook `0x6018ca1c` = `0x6003b951` (cfw_synth_in): .data init word of RAM `0x200022d0` (copied from `0x6018a74c` at boot)
+- Hook `0x6018ca2c` = `0x6003b981` (cfw_synth_in8): .data init word of RAM `0x200022e0` (copied from `0x6018a74c` at boot)
+- Hook `0x600e0bd0`: `bl` retargeted from `0x600c8928` to `0x6003c85e` (cfw_patch_key): `bl #0x6003c85e`
+- Hook `0x600cf6aa`: `bl` retargeted from `0x600f4280` to `0x6003bc68` (cfw_fill_apply): `bl #0x6003bc68`
+- Hook `0x6010afb4`: `bl` retargeted from `0x6010ae10` to `0x6003b986` (cfw_seq_param): `bl #0x6003b986`
+- Hook `0x6010b120`: `bl` retargeted from `0x6010ae10` to `0x6003b986` (cfw_seq_param): `bl #0x6003b986`
+- Hook `0x600d20c8`: `bl` retargeted from `0x6010d020` to `0x6003bcda` (cfw_sc_in_e): `bl #0x6003bcda`
+- Hook `0x600da772`: `bl` retargeted from `0x6010d020` to `0x6003bcda` (cfw_sc_in_e): `bl #0x6003bcda`
+- Hook `0x600da7c6`: `bl` retargeted from `0x6010d020` to `0x6003bcda` (cfw_sc_in_e): `bl #0x6003bcda`
+- Hook `0x600eddba`: `bl` retargeted from `0x6010d020` to `0x6003bcda` (cfw_sc_in_e): `bl #0x6003bcda`
+- Hook `0x60080f00` = `0x6003bca1` (cfw_note_filter): slot +0x0 of vtable `0x60080f00`, which is stored by `0x600ce73c: ldr r3, [pc, #0x1a4]`
+- Hook `0x600f0fc2`: `bl` retargeted from `0x6010d020` to `0x6003bcda` (cfw_sc_in_e): `bl #0x6003bcda`
+- Hook `0x600f11fa`: `bl` retargeted from `0x6010d020` to `0x6003bcda` (cfw_sc_in_e): `bl #0x6003bcda`
+- Hook `0x600f121e`: `bl` retargeted from `0x6010d020` to `0x6003bcda` (cfw_sc_in_e): `bl #0x6003bcda`
+- Hook `0x600da77c`: `bl` retargeted from `0x6010d15c` to `0x6003bcf6` (cfw_sc_top_e): `bl #0x6003bcf6`
+- Hook `0x600da786`: `bl` retargeted from `0x6010d15c` to `0x6003bcf6` (cfw_sc_top_e): `bl #0x6003bcf6`
+- Hook `0x600da8e4`: `bl` retargeted from `0x6010d07c` to `0x6003bd12` (cfw_sc_chk_e): `bl #0x6003bd12`
+- Hook `0x60076bf8` = `0x6003b8f9` (cfw_midi_jack): slot +0x0 of vtable `0x60076bf8`, which is stored by `0x600ad5b4: ldr r5, [pc, #0x90]`
+- Hook `0x60076f18` = `0x6003b925` (cfw_midi_usb): slot +0x0 of vtable `0x60076f18`, which is stored by `0x600ad58e: ldr r5, [pc, #0xa8]`
+- Hook `0x600ad380`: `bl` retargeted from `0x600ac13c` to `0x6003bd3c` (cfw_audio_pre): `bl #0x6003bd3c`
+- Hook `0x600ad3c8`: `bl` retargeted from `0x600ad400` to `0x6003bd90` (cfw_usb_post): `bl #0x6003bd90`
+- Hook `0x600ad3be`: `00f023f8` -> `00bf00bf` (`nop; nop`): audio callback: stock's `bl` queueing the 28 channels for the computer after the render (veneer 0x600ad408 -> ITCM 0x132dc) -> two `nop`s: queued at the callback's start instead (hooks.c cfw_audio_pre)
+- Hook `0x6010f7b2`: `0093` -> `2346` (`mov r3, r4`): mixer node (FUN_6010f338): the FX node call's `str r3, [sp]` (n = 128) -> `mov r3, r4`, moved up ([sp] is only an outgoing argument in this function)
+- Hook `0x6010f7b4`: `2346b847` -> `bl 0x6003bdc4` (cfw_fx_send)
+- Hook `0x600ab3de`: `42f21071` -> `40f20001` (`movw r1, #0`): display start-up (FUN_600ab510): the boot logo's own upload is 0 bytes (movw r1, #0x2710 -> #0): its flash holds FreePlay code (freed); cfw_bmp_upload sends it from a compressed copy (bmp.c)
+- Hook `0x600ab3f4`: `bl` retargeted from `0x600a9658` to `0x600404f0` (cfw_bmp_upload): `bl #0x600404f0`
+- Hook `0x600ab3c4`: `bl` retargeted from `0x600a9658` to `0x600404f0` (cfw_bmp_upload): `bl #0x600404f0`
+- Hook `0x600ab3d4`: `bl` retargeted from `0x600a9658` to `0x600404f0` (cfw_bmp_upload): `bl #0x600404f0`
+- Hook `0x600c9820` = `0x6018ccd5` (cfw_menu_build_root) loaded by `0x600c97da: ldr r3, [pc, #0x44]`
+- Hook `0x600c83f0` = `0x6018fd2c` (cfw_version) loaded by `0x600c83ec: ldr r0, [pc, #0]`
+- Hook `0x600860dc` = `0x6018d8c5` (cfw_menu_screen_hide): slot +0x8 of vtable `0x600860d4`, which is stored by `0x600e308c: ldr r3, [pc, #0x298]`
+- Hook `0x600860e0` = `0x6018d6b9` (cfw_menu_screen_update): slot +0xc of vtable `0x600860d4`, which is stored by `0x600e308c: ldr r3, [pc, #0x298]`
+- Hook `0x60086254` = `0x6018daf5` (cfw_patch_screen_hide): slot +0x8 of vtable `0x6008624c`, which is stored by `0x600e31fa: ldr r3, [pc, #0x160]`
+- Hook `0x60086258` = `0x6018da79` (cfw_patch_screen_update): slot +0xc of vtable `0x6008624c`, which is stored by `0x600e31fa: ldr r3, [pc, #0x160]`
+- Hook `0x600e825c` = `0x6007cbed` (cfw_menu_build_synth) loaded by `0x600e8170: ldr r3, [pc, #0xe8]`
+- Hook `0x60078228` = `0x6003be6d` (cfw_app_update): slot +0x4 of vtable `0x60078224`, which is stored by `0x600c82b4: ldr r3, [pc, #0x120]`
+- Hook `0x60078228` = `0x6003be6d` (cfw_app_update): slot +0x4 of vtable `0x60078224`, which is stored by `0x600c948e: ldr r2, [pc, #0xc4]`
+- Hook `0x600e9f50` = `0x6003b455` (cfw_menu_build_settings) loaded by `0x600e9eec: ldr r3, [pc, #0x60]`
+- Hook `0x600eb0b8` = `0x6018de49` (cfw_menu_build_fw) loaded by `0x600eb008: ldr r3, [pc, #0xac]`
+- Hook `0x600eb0b8` = `0x6018de49` (cfw_menu_build_fw) loaded by `0x600eb090: ldr r3, [pc, #0x24]`
+- Hook `0x6007b27c` = `0x6003c0a9` (cfw_in_pad): slot +0x0 of vtable `0x6007b27c`, which is stored by `0x600c9490: ldr r3, [pc, #0xc4]`
+- Hook `0x6007b280` = `0x6003c2c5` (cfw_in_button): slot +0x4 of vtable `0x6007b27c`, which is stored by `0x600c9490: ldr r3, [pc, #0xc4]`
+- Hook `0x6007b284` = `0x6003c3c1` (cfw_in_knob): slot +0x8 of vtable `0x6007b27c`, which is stored by `0x600c9490: ldr r3, [pc, #0xc4]`
+- Hook `0x6007b288` = `0x6003c411` (cfw_in_track): slot +0xc of vtable `0x6007b27c`, which is stored by `0x600c9490: ldr r3, [pc, #0xc4]`
+- Hook `0x6007b28c` = `0x6003c4b1` (cfw_in_encoder): slot +0x10 of vtable `0x6007b27c`, which is stored by `0x600c9490: ldr r3, [pc, #0xc4]`
+- Hook `0x600e9f28` = `0x6007c581` (cfw_menu_build_file) loaded by `0x600e9e7e: ldr r3, [pc, #0xa8]`
+- Hook `0x60076ebc` = `0x6003c52d` (cfw_led_set): slot +0x4 of vtable `0x60076eb8`, which is stored by `0x600ad440: ldr r2, [pc, #0x40]`
+- Hook `0x60076ebc` = `0x6003c52d` (cfw_led_set): slot +0x4 of vtable `0x60076eb8`, which is stored by `0x600ad506: ldr r3, [pc, #0x124]`
+- Hook `0x600caa16`: `bl` retargeted from `0x600ca5fc` to `0x6003b7a0` (cfw_st_insert): `bl #0x6003b7a0`
+- Hook `0x600ccc0a`: `bl` retargeted from `0x600ca5fc` to `0x6003b7a0` (cfw_st_insert): `bl #0x6003b7a0`
+- Hook `0x600ccd50`: `bl` retargeted from `0x600c9f50` to `0x6003b7d8` (cfw_st_delete): `bl #0x6003b7d8`
+- Hook `0x60103fce`: `bl` retargeted from `0x600c9f50` to `0x6003b7d8` (cfw_st_delete): `bl #0x6003b7d8`
+- Hook `0x600ca6aa`: `bl` retargeted from `0x600cb570` to `0x6003b7fc` (cfw_st_hdr): `bl #0x6003b7fc`
+- Hook `0x600ca724`: `bl` retargeted from `0x600cb5ec` to `0x6003b838` (cfw_st_load): `bl #0x6003b838`
+- Hook `0x600cac0e`: `bl` retargeted from `0x600cb27c` to `0x6003b878` (cfw_st_wswrite): `bl #0x6003b878`
+- Hook `0x60105f5e`: `b.w` retargeted from `0x60107d60` to `0x6003be1e` (cfw_proj_dir)
+- Hook `0x60103242`: `b.w` retargeted from `0x600c9f50` to `0x6003b7d8` (cfw_st_delete)
+- Hook `0x60104be8`: `bl` retargeted from `0x600ecb78` to `0x6003b8b0` (cfw_st_preview): `bl #0x6003b8b0`
+- Hook `0x60089c18` = `0x6003b8d5` (cfw_st_update): slot +0x0 of vtable `0x60089c18`, which is stored by `0x6010e6d2: ldr r3, [pc, #0x130]`
+- Hook `0x60112e3e`: `bl` retargeted from `0x60112b74` to `0x6003b744` (cfw_reader_gain): `bl #0x6003b744`
+- Hook `0x60113126`: `bl` retargeted from `0x60112b74` to `0x6003b744` (cfw_reader_gain): `bl #0x6003b744`
+- Hook `0x60110270`: `bl` retargeted from `0x6010ddd8` to `0x6003bdfc` (cfw_tgt_note): `bl #0x6003bdfc`
+- Hook `0x601102b2`: `bl` retargeted from `0x6010ddd8` to `0x6003bdfc` (cfw_tgt_note): `bl #0x6003bdfc`
+- Hook `0x60110348`: `bl` retargeted from `0x6010ddd8` to `0x6003bdfc` (cfw_tgt_note): `bl #0x6003bdfc`
+- Hook `0x60110370`: `bl` retargeted from `0x6010ddd8` to `0x6003bdfc` (cfw_tgt_note): `bl #0x6003bdfc`
+- Hook `0x600ce4c2`: `bl` retargeted from `0x600edf50` to `0x6007e044` (cfw_rnd_step): `bl #0x6007e044`
+- Hook `0x600ce45a`: `bl` retargeted from `0x600ee384` to `0x6007e12c` (cfw_rnd_text): `bl #0x6007e12c`
+- Hook `0x600d0dc0`: `bl` retargeted from `0x600ee384` to `0x6007e12c` (cfw_rnd_text): `bl #0x6007e12c`
+- Hook `0x600d0da8`: `bl` retargeted from `0x600ee10c` to `0x6007e688` (cfw_rnd_apply): `bl #0x6007e688`
+- Hook `0x600e76e4` = `0x6018cd99` (cfw_menu_build_cc) loaded by `0x600e75f2: ldr.w sb, [pc, #0xf0]`
+- Hook `0x600a957c`: function entry now `b.w 0x6018e01c` (cfw_eve_byte), stock bytes `10b4044c`
+- Hook `0x600afd8e`: `44f62063` -> `40f2d073` (`movw r3, #0x7d0`): pad-LED refresh: look for changed pads every 2 ms, not every 20 ms (state machine idle wait, movw r3, #20000 -> #2000 us): a pressed pad lights ~1 ms later on average instead of ~10 ms
+- Hook `0x601509ec`: function entry now `b.w 0x6003c664` (cfw_delete), stock bytes `024b0146`
+- Hook `0x600df0dc`: function entry now `b.w 0x6018df98` (cfw_sel_count), stock bytes `70b50025`
+- Hook `0x600ac938`: function entry now `b.w 0x6018dfe4` (cfw_scan_nz), stock bytes `c11a8a10`
+- Hook `0x600e0a52`: `c8f7bbf90544` -> `aff300800543` (`nop.w; orrs r5, r0`): 'any step selected?' loop (Play+): bl bitcount; add r5,r0 -> nop.w; orrs r5,r0 (only tested for non-zero)
+- Hook `0x6003000c` = `0x6018e199` (cfw_fault): exception vector, stock `0x600b54f9`
+- Hook `0x60030010` = `0x6018e199` (cfw_fault): exception vector, stock `0x6003030d`
+- Hook `0x60030014` = `0x6018e199` (cfw_fault): exception vector, stock `0x60030311`
+- Hook `0x60030018` = `0x6018e199` (cfw_fault): exception vector, stock `0x60030315`
+- Hook `0x60086094` = `0x6018dd59` (cfw_browser_screen_hide): slot +0x8 of vtable `0x6008608c`, which is stored by `0x600e3034: ldr r3, [pc, #0x2ec]`
+- Hook `0x60086098` = `0x6018d8e5` (cfw_browser_screen_update): slot +0xc of vtable `0x6008608c`, which is stored by `0x600e3034: ldr r3, [pc, #0x2ec]`
+- Hook `0x60103906`: `bl` retargeted from `0x6010331c` to `0x6018d9bc` (cfw_browser_mem): `bl #0x6018d9bc`
+- Hook `0x60103eee`: `bl` retargeted from `0x6010331c` to `0x6018d9bc` (cfw_browser_mem): `bl #0x6018d9bc`
+- Hook `0x6007bab4` = `0x6018da37` (cfw_kb_screen_hide): slot +0x8 of vtable `0x6007baac`, which is stored by `0x600e31a2: ldr r3, [pc, #0x1ac]`
+- Hook `0x6007bab8` = `0x6018da19` (cfw_kb_screen_update): slot +0xc of vtable `0x6007baac`, which is stored by `0x600e31a2: ldr r3, [pc, #0x1ac]`
+- Hook `0x600b10c6`: `bl` retargeted from `0x600ab510` to `0x6018d41c` (cfw_boot_display): `bl #0x6018d41c`
+- Hook `0x6007b858` = `0x6018db29` (cfw_usb_screen_hide): slot +0x8 of vtable `0x6007b850`, which is stored by `0x600e310a: ldr r3, [pc, #0x234]`
+- Hook `0x6007b85c` = `0x6018db0b` (cfw_usb_screen_update): slot +0xc of vtable `0x6007b850`, which is stored by `0x600e310a: ldr r3, [pc, #0x234]`
+- Hook `0x60089b20` = `0x6011125d` (cfw_svf_update): slot +0x0 of vtable `0x60089b20`, which is stored by `0x6010e734: ldr r3, [pc, #0xd0]`
+- Hook `0x60077078` = `0x6018caff` (cfw_file_copy): slot +0x2c of vtable `0x6007704c`, which is stored by `0x600ad4f8: ldr r3, [pc, #0x124]`
+- Emulated end-to-end tests, image rt1062 (Unicorn, real stock + CFW code): 7/7 passed
+- Result: **PASS**

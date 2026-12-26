@@ -1,0 +1,5 @@
+engine/scales.c:25:gen_clamp_midi	0	static
+engine/scales.c:34:gen_scale_degree_count	0	static
+engine/scales.c:62:gen_scale_contains	16	static
+engine/scales.c:76:gen_scale_degree_to_midi	24	static
+engine/scales.c:97:gen_scale_quantize	40	static

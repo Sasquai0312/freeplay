@@ -1,0 +1,10 @@
+engine/turing.c:106:gen_turing_init	0	static
+engine/turing.c:84:fill	24	static
+engine/turing.c:113:gen_turing_seed	56	static
+engine/turing.c:11:copy_pod	0	static
+engine/turing.c:123:gen_turing_reset	48	static
+engine/turing.c:132:gen_turing_copy	8	static
+engine/turing.c:167:gen_turing_generate	184	static
+engine/turing.c:42:check_cfg	24	static
+engine/turing.c:20:span_count	32	static
+engine/turing.c:71:draw_cell	32	static

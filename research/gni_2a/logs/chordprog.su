@@ -1,0 +1,5 @@
+engine/chordprog.c:6:gen_native_id_ok	0	static
+engine/chordprog.c:108:gen_native_progression	80	static
+engine/chordprog.c:11:degree_midi	16	static
+engine/chordprog.c:41:triad_id	24	static
+engine/chordprog.c:26:interval_from	24	static

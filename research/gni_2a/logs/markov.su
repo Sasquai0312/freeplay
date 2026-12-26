@@ -1,0 +1,10 @@
+engine/markov.c:52:gen_markov_style_weight	16	static
+engine/markov.c:107:gen_markov_preset	40	static
+engine/markov.c:95:zero_model	16	static
+engine/markov.c:126:gen_markov_add	16	static
+engine/markov.c:139:gen_markov_learn	48	static
+engine/markov.c:22:degree_of	32	static
+engine/markov.c:288:gen_markov_generate	64	static
+engine/markov.c:260:place	48	static
+engine/markov.c:239:pitch_of	40	static
+engine/markov.c:0:OUTLINED_FUNCTION_0	0	static
