@@ -1,0 +1,3 @@
+PASS plain: the same 111103 frames as stock's render
+PASS locks: the same 111993 frames as stock's render
+2/2 passed

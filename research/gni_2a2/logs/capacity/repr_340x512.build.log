@@ -1,0 +1,6 @@
+[                    ] 0/3 starting  ~0 min left
+[                    ] 0/3 compile + link rt1062  ~0 min left
+wrote /tmp/gni2a2-capacity/repr_340x512/PlayPlus_FreePlay.ppf (186084 bytes changed in 16467 records, 8970 records inserted)
+wrote /tmp/gni2a2-capacity/repr_340x512/PlayPlus_FreePlay.md
+[######              ] 1/3 write image + report
+[####################] 3/3 built (not verified)

@@ -1,0 +1,49 @@
+booting PlayPlus_FreePlay.ppf to 23000 ms (one-off, a few minutes) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 86/84
+saved /tmp/gni2a2-cand-suites/playplus-1.3.0/screen/PlayPlus_FreePlay.ppf.boot.snap
+PASS default: full backlight
+PASS Settings ends with option rows Screen Brightness 100%, Screen Dim Off, Knob Touch Normal, Controls FreePlay
+PASS live: 50% highlighted -> backlight 64
+PASS live: 10% -> 12
+PASS chose 50%: backlight 64
+PASS back in Settings showing "Screen Brightness  50%"
+PASS settings file written
+PASS "Screen Dim  30 s"
+PASS 20 s idle: still 50%
+PASS 32 s idle: dimmed to the glow level
+PASS pad wakes it to 50%
+PASS dims again
+PASS knob wakes it
+PASS encoder wakes it
+PASS Knob Touch Normal: touching knob 4 selects it
+PASS turning knob 2 selects it
+PASS "Knob Touch  Turn Only"
+PASS Turn Only: touching knob 5 keeps knob 2 selected
+PASS Turn Only: turning knob 6 selects it
+PASS Turn Only: no stuck touch flags
+PASS cfwSettings: ktouch byte = 1
+PASS "Controls  Stock"
+PASS cfwSettings: controls byte = 1, Knob Touch kept
+PASS Settings: no USB Audio row (every board as the Play+)
+PASS "Screensaver  Pipes"
+PASS "Screensaver After  5 min"
+PASS cfwSettings: CFG4, Screensaver 3, After 2, the rest kept
+power cycle: booting again on the same card ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 58/0
+saved /tmp/gni2a2-cand-suites/playplus-1.3.0/screen/screen_reboot.snap
+PASS after power cycle: brightness 50% restored
+PASS after power cycle: Knob Touch Turn Only restored
+PASS after power cycle: Controls Stock restored
+PASS after power cycle: Screensaver Pipes after 5 min restored
+0.1 beta settings file: booting on a card with the 8-byte CFG1 file ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 87/84
+saved /tmp/gni2a2-cand-suites/playplus-1.3.0/screen/screen_cfg1.snap
+PASS 0.1 beta file: brightness 50% (bri 2 of 0..3) migrated
+PASS 0.1 beta file: Knob Touch Turn Only migrated
+PASS 0.1 beta file: Screen Brightness 50%, Screen Dim 30 s, Controls FreePlay
+PASS 0.1 beta file: Screensaver Life after 2 min (the defaults)
+CFG3 settings file: booting on a card with the 16-byte file ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 87/84
+saved /tmp/gni2a2-cand-suites/playplus-1.3.0/screen/screen_cfg3.snap
+PASS CFG3 file: brightness 50% and Knob Touch kept, Screensaver Life after 2 min
+36/36 passed; screenshots in /tmp/gni2a2-cand-suites/playplus-1.3.0/screen/shots

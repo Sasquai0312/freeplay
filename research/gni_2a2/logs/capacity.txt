@@ -1,0 +1,15 @@
+CASE repr_48k rc=0 requested=49152 sections=52 placed=49140 free=[2, 3, 16565, 92232, 16612] 
+CASE one_48k rc=0 requested=49152 sections=1 placed=49152 free=[13232, 5403, 14865, 75350, 16612] 
+CASE one_pool3 rc=0 requested=92232 sections=1 placed=92232 free=[13232, 5403, 47135, 0, 16612] 
+CASE one_pool3_plus rc=1 requested=92236 sections=1 placed=0 free=None pool: {sec.name} ({size} bytes) fits none of its regions '
+CASE repr_96k rc=0 requested=98304 sections=96 placed=98304 free=[0, 1, 5, 59692, 16612] 
+CAPACITY_48K PASS
+OVERSIZE_REJECTED PASS
+
+
+CASE repr_48k_plus rc=0 requested=50196 sections=52 placed=50184 free=[2, 3, 15521, 92232, 16612]
+CASE repr_160k rc=0 requested=163840 sections=320 placed=163840 free=[2, 1, 1, 33, 10736]
+CASE repr_172k rc=1 requested=176128 sections=344 placed=0
+CASE repr_340x512 rc=0 requested=174080 sections=340 placed=174080 free=[2, 1, 1, 33, 496]
+CASE repr_341x512 rc=1 requested=174592 sections=341 placed=0
+CASE repr_342x512 rc=1 requested=175104 sections=342 placed=0

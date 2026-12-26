@@ -1,0 +1,5 @@
+booting PlayPlus_FreePlay.ppf to 23000 ms (one-off, a few minutes) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 79/84
+saved /tmp/gni2a2-fallback-noext/boot.snap
+EUCLID_CALLS 0
+FALLBACK_UNGUARDED PASS

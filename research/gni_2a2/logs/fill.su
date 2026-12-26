@@ -1,0 +1,8 @@
+cfw/src/fill.c:38:cfw_fillx_text	32	static
+cfw/src/fill.c:232:cfw_fillx_run	96	static
+cfw/src/fill.c:107:fill_step	56	static
+cfw/src/fill.c:171:euclid_track	56	static
+cfw/src/fill.c:85:chord	40	static
+cfw/src/fill.c:71:deg7	32	static
+cfw/src/fill.c:61:deg	32	static
+cfw/src/fill.c:58:in_sc	0	static
