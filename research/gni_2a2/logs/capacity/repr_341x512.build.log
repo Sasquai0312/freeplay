@@ -1,0 +1,14 @@
+[                    ] 0/3 starting  ~0 min left
+[                    ] 0/3 compile + link rt1062  ~0 min left
+Traceback (most recent call last):
+  File "/agent/repos/freeplay/cfw/tools/build.py", line 716, in <module>
+    build(a.target, a.out, not a.no_verify)
+  File "/agent/repos/freeplay/cfw/tools/build.py", line 423, in build
+    code = lk.link()
+           ^^^^^^^^^
+  File "/agent/repos/freeplay/cfw/tools/link.py", line 436, in link
+    image = self._layout()
+            ^^^^^^^^^^^^^^
+  File "/agent/repos/freeplay/cfw/tools/link.py", line 307, in _layout
+    raise LinkError(f'pool: {sec.name} ({size} bytes) fits none of its regions '
+link.LinkError: pool: .text.cfw_bmp_upload (340 bytes) fits none of its regions (300, 281, 29, 72, 324 bytes free)

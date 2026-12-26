@@ -1,0 +1,44 @@
+PASS font table unchanged 
+PASS font 0 metric header preserved 0x6003fa98 widths [4, 4, 6, 10, 9, 14, 12, 4]
+PASS font 1 metric header preserved 0x60043c7c widths [6, 7, 9, 16, 13, 21, 18, 5]
+PASS font 2 metric header preserved 0x6004c3c8 widths [7, 9, 12, 21, 18, 28, 24, 7]
+PASS font 3 metric header preserved 0x6005bedc widths [9, 11, 15, 25, 22, 34, 29, 9]
+PASS font 4 metric header preserved 0x60072824 widths [4, 5, 7, 11, 10, 15, 13, 4]
+PASS stock font table hash 
+PASS font compressed offsets cover the blob (0, 3204, 8286, 15792, 25673, 28974)
+PASS font 0 compressed body reconstructs 16612 bytes
+PASS font 0 character widths unchanged 
+PASS font 1 compressed body reconstructs 34377 bytes
+PASS font 1 character widths unchanged 
+PASS font 2 compressed body reconstructs 64017 bytes
+PASS font 2 character widths unchanged 
+PASS font 3 compressed body reconstructs 92232 bytes
+PASS font 3 character widths unchanged 
+PASS font 4 compressed body reconstructs 16612 bytes
+PASS font 4 character widths unchanged 
+PASS stock logo hash 
+PASS boot logo reconstructs from the pool copy rle 1067
+PASS pool section .rodata.cfw_font_z inside a font body 0x60043d7c+28974
+PASS pool section .rodata.cfw_inter_z inside a font body 0x6004c4c8+16882
+PASS pool section .rodata.cfw_logo_rle inside a font body 0x6003fb98+1067
+PASS pool section .text.cfw_inflate inside a font body 0x6003ffc4+908
+PASS pool section .rodata.cfw_inter inside a font body 0x60040350+416
+PASS pool section .text.cfw_bmp_upload inside a font body 0x600404f0+340
+PASS pool section .text.decode inside a font body 0x60040644+162
+PASS pool section .text.build inside a font body 0x600406e6+136
+PASS pool section .text.bits inside a font body 0x6004076e+76
+PASS pool section .text.out inside a font body 0x600407ba+70
+PASS pool section .rodata.cfw_font_zoff inside a font body 0x60040800+24
+PASS pool section .text.put inside a font body 0x60040818+22
+PASS pool section .rodata.cfw_font_src inside a font body 0x60040830+20
+PASS pool section .rodata.cfw_font_len inside a font body 0x60040844+20
+PASS pool section .rodata.dynamic.order inside a font body 0x60040858+19
+PASS pool section .text.OUTLINED_FUNCTION_0 inside a font body 0x6004086c+10
+PASS pool section .rodata.cfw_inter_zlen inside a font body 0x60040878+4
+PASS pool section .rodata.cfw_inter_size inside a font body 0x6004087c+4
+PASS pool 0 unused tail is 0xff free 13308 end 0x60040880
+PASS pool 1 unused tail is 0xff free 5403 end 0x6004aeaa
+PASS pool 2 unused tail is 0xff free 47135 end 0x600506ba
+PASS pool 3 unused tail is 0xff free 92232 end 0x6005bfdc
+PASS pool 4 unused tail is 0xff free 16612 end 0x60072924
+23 checks, 0 failed

@@ -1,0 +1,4 @@
+PASS stock's own record: configured, MIDI events seen
+PASS enumeration: the same descriptors, strings and enumerations as stock's
+PASS Play / Stop: the same USB MIDI events in the same order, clocks +-2
+3/3 passed

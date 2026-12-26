@@ -1,0 +1,50 @@
+booting with WAVs on the card (one-off) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 83/78
+saved /tmp/gni2a2-cand-suites/playplus-1.3.0/slicer/slicer/PlayPlus_FreePlay.ppf.wavfonts.boot.snap
+PASS a Slice track without a sample says so
+PASS SLICES: the encoder click is stock's (the Menu opens)
+PASS Start / End page: tiles START / END
+PASS Shift: tiles ENGINE / END
+PASS ENGINE latched after Shift is let go; Back lets go
+PASS Shift + top, encoder: Slice; the trigs untouched
+PASS the Slicer: tiles SLICES / CUT
+PASS boxes SLICES / CUT / ENGINE / PLACE, 16 slices, none placed
+PASS the cut list: 16 equal slices
+PASS 64 slices: every box still drawn (the display-list budget)
+PASS pads: one per slice, the selected (1) white
+PASS pads: the rows below dark
+PASS encoder -2: 8 equal slices (16 -> 12 -> 8), pads 1-8 lit, 9-16 dark, the trigs untouched
+PASS pad 4: the voice plays slice 4
+PASS the playhead shows in slice 4 and moves
+PASS pad 4 selected: white
+PASS bottom key: CUT (tiles stay SLICES / CUT)
+PASS encoder +4: slice 4's start moves (4 x 257), snapped to a zero crossing, slice 3's end with it
+PASS the trigs untouched (not placed yet)
+PASS knob 7 -2: back down, snapped
+PASS Shift + encoder zooms in and out, the cuts stay
+PASS click: slice 4 split in two (9 slices, the new cut between, snapped)
+PASS Shift + click: slice 4's start cut removed (slices 3 and 4 one: 8 slices)
+PASS SLICES, Shift + click: 16 equal again
+PASS and 8
+PASS one slice, SLICES turned down: still one (review 2026-12-11: it went up to 2)
+PASS Shift + bottom: PLACE open (tile PLACE), onto my trigs: the ghost on pads 1 / 5 / 9 / 13, the trigs untouched
+PASS encoder +2: One per step: steps 1-8 lit, the trigs on 9 / 13 dim (they would go)
+PASS Back: cancelled, nothing changed, the Slicer still up
+PASS click: the four trigs get slices 1-4
+PASS boxes: 4/8 placed
+PASS one undo: all four trigs back as they were
+PASS slice 3's start moved: trig 5 (slice 2) ends there, trig 9 (slice 3) starts there, trigs 1 / 13 untouched
+PASS home, playing: the chip names the playing slice (k/n), several in a loop
+PASS Slice track, the Sample page: Sample / Folder (no Slicer), knob 2 is stock's (the cuts stay)
+PASS trigs 1, 2 held, Start / End page (TRIG), encoder +1: trig 1 plays the next slice
+PASS ENGINE One Shot: every trig the whole sample, tiles START / END, the cut list kept
+PASS ENGINE Slice again: the same cuts, the trigs untouched
+PASS the workspace copy holds the cut lists
+PASS older Slice track: 8 equal slices, its 8 trigs counted as placed
+PASS and a cut move updates them
+PASS 64 steps, 64 slices placed: every box drawn, every tile (the display-list budget cut both before)
+PASS and as One Shot: the Start / End page's 64 slice starts, every box drawn
+PASS Slicer, playing: the slice playing lit and its pad white, through the gaps (pad 1: the selected one)
+PASS home, playing with gaps: the chip names the slice all along ('16 slices' never), the picture kept
+PASS Stop between two trigs: '16 slices' again, no slice chip
+46/46 passed

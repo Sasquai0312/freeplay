@@ -1,0 +1,16 @@
+pool 0x2001b12c
+data 0x804d900c
+cap_samples 13578042
+cap_bytes 27156084
+used_ptr 0x804d900c
+pool_end 0x81ebee80
+arena_used 10680
+arena_magic 0x41524e41
+arena_start 0x804d900c
+stream_bytes 0x130000
+arena_size 65536
+arena_free 54856
+align8 True
+patch_heap_header_at_pool_end absent
+measurement: cfw_app_pool after restoring the candidate boot snapshot
+ARENA_HEADER PASS

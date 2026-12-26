@@ -1,0 +1,24 @@
+booting PlayPlus_FreePlay.ppf to 23000 ms (one-off, a few minutes) ...
+/agent/repos/freeplay/cfw/tests/vdev_fwpage.py:91: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  pics.append(list(shot(f'fwpage_{k}.png').crop((53, 58, 266, 182)).getdata()))
+/agent/repos/freeplay/cfw/tests/vdev_fwpage.py:97: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  lit = sum(1 for v in end.crop((53, 58, 266, 182)).getdata() if v > 60)
+/agent/repos/freeplay/cfw/tests/vdev_fwpage.py:102: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  bar = max(end.crop((0, 0, 320, 28)).getdata())
+/agent/repos/freeplay/cfw/tests/vdev_fwpage.py:107: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  list(shot('fwpage_hold.png').getdata()) == list(end.getdata()))
+stopped: None at 2300M insns, 23000 ms; sd r/w 86/84
+saved /tmp/gni2a2-fwpage-suite/playplus-1.3.0/fwpage/PlayPlus_FreePlay.ppf.fw.boot.snap
+PASS the Firmware list: stock rows, Version second, as a submenu row
+PASS a click opens the page
+PASS the animation runs (its picture changes)
+PASS then the whole logo stays, centred
+PASS nothing else on the page (no version number, no title)
+PASS it holds (still the page, the same picture)
+PASS an encoder turn does not leave
+PASS a pad leaves: back on the Firmware list
+PASS opened again
+PASS the encoder click leaves too
+PASS the screensaver over screens one after another, then over Update Firmware's file list: every other widget silent
+(stock widget classes met: 5)
+11/11 passed

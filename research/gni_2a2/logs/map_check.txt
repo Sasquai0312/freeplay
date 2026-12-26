@@ -1,0 +1,35 @@
+== baseline ==
+cave: sections 130 bytes 13223 pad 174 end 0x6018fe95 free 2987 span 16384
+ext: sections 715 bytes 139711 pad 3585 end 0x601b3ac0 free 64 span 143360
+pool0: sections 16 bytes 3298 pad 6 end 0x60040880 free 13308 span 16612
+pool1: sections 1 bytes 28974 pad 0 end 0x6004aeaa free 5403 span 34377
+pool2: sections 1 bytes 16882 pad 0 end 0x600506ba free 47135 span 64017
+pool3: sections 0 bytes 0 pad 0 end 0x6005bfdc free 92232 span 92232
+pool4: sections 0 bytes 0 pad 0 end 0x60072924 free 16612 span 16612
+cfw_euclid_hit 0x601a8d7b ext
+euclid objects ['rt1062_ext_euclid.o', 'rt1062_ext_fill.o']
+euclid relocs 1
+  0x601a8ba0 THM_CALL cfw_euclid_hit 0x601a8d7b from ext
+reloc types {'THM_CALL': 3525, 'ABS32': 1415, 'THM_JUMP24': 292, 'THM_MOVW_ABS_NC': 1, 'THM_MOVT_ABS': 1}
+extension to pool calls 1
+  0x6019fc74 cfw_inflate -> 0x6003ffc4 disp -1440948 within_bl True
+extension abs refs into pool {'ABS32': 9}
+sections outside known code windows 0
+== candidate ==
+cave: sections 130 bytes 13223 pad 174 end 0x6018fe95 free 2987 span 16384
+ext: sections 714 bytes 139635 pad 3581 end 0x601b3a70 free 144 span 143360
+pool0: sections 17 bytes 3374 pad 6 end 0x600408cc free 13232 span 16612
+pool1: sections 1 bytes 28974 pad 0 end 0x6004aeaa free 5403 span 34377
+pool2: sections 1 bytes 16882 pad 0 end 0x600506ba free 47135 span 64017
+pool3: sections 0 bytes 0 pad 0 end 0x6005bfdc free 92232 span 92232
+pool4: sections 0 bytes 0 pad 0 end 0x60072924 free 16612 span 16612
+cfw_euclid_hit 0x600407bb pool0
+euclid objects ['rt1062_ext_fill.o', 'rt1062_p_euclid.o']
+euclid relocs 1
+  0x601a8ba0 THM_CALL cfw_euclid_hit 0x600407bb from ext
+reloc types {'THM_CALL': 3525, 'ABS32': 1415, 'THM_JUMP24': 292, 'THM_MOVW_ABS_NC': 1, 'THM_MOVT_ABS': 1}
+extension to pool calls 2
+  0x6019fc74 cfw_inflate -> 0x6003ffc4 disp -1440948 within_bl True
+  0x601a8ba0 cfw_euclid_hit -> 0x600407ba disp -1475562 within_bl True
+extension abs refs into pool {'ABS32': 9}
+sections outside known code windows 0
