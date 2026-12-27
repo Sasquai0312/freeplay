@@ -1,0 +1,16 @@
+booting PlayPlus_FreePlay.ppf to 23000 ms (one-off, a few minutes) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 86/84
+saved /tmp/gni2a3-chord/PlayPlus_FreePlay.ppf.f505a21fe5.boot.snap
+track9 length 16
+PASS track 9 length in 1..64 
+PASS type Euclidean pulses 0 
+PASS type Euclidean pulses 5 
+PASS track 9 pattern 
+PASS synth stay locks written 
+PASS synth off locks written 
+PASS type Euclidean pulses 5 
+PASS synth stay keeps note and chord 
+PASS synth turned off keeps note and chord 
+PASS type Euclidean pulses 16 
+PASS synth re-enabled step takes defaults 
+11/11 passed

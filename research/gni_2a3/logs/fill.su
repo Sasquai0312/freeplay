@@ -1,0 +1,8 @@
+/agent/repos/freeplay/cfw/src/fill.c:42:cfw_fillx_text	32	static
+/agent/repos/freeplay/cfw/src/fill.c:247:cfw_fillx_run	96	static
+/agent/repos/freeplay/cfw/src/fill.c:111:fill_step	56	static
+/agent/repos/freeplay/cfw/src/fill.c:175:euclid_track	184	static
+/agent/repos/freeplay/cfw/src/fill.c:89:chord	40	static
+/agent/repos/freeplay/cfw/src/fill.c:75:deg7	32	static
+/agent/repos/freeplay/cfw/src/fill.c:65:deg	32	static
+/agent/repos/freeplay/cfw/src/fill.c:62:in_sc	0	static

@@ -1,0 +1,15 @@
+file text rodata data bss
+arpeggiator 832 0 0 0
+chordprog 1040 42 0 0
+chords 1322 19 0 0
+event 532 0 0 0
+evolve 1398 0 0 0
+markov 1770 5 0 0
+melody 782 0 0 0
+mutate 2028 0 0 0
+random 122 0 0 0
+rhythm 630 0 0 0
+scales 392 167 0 0
+transform 738 0 0 0
+transform_gate 144 0 0 0
+turing 1304 0 0 0

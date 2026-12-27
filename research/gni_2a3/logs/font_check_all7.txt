@@ -1,0 +1,132 @@
+PASS font table unchanged 
+PASS font 0 metric header preserved 0x6003fa98 widths [4, 4, 6, 10, 9, 14, 12, 4]
+PASS font 1 metric header preserved 0x60043c7c widths [6, 7, 9, 16, 13, 21, 18, 5]
+PASS font 2 metric header preserved 0x6004c3c8 widths [7, 9, 12, 21, 18, 28, 24, 7]
+PASS font 3 metric header preserved 0x6005bedc widths [9, 11, 15, 25, 22, 34, 29, 9]
+PASS font 4 metric header preserved 0x60072824 widths [4, 5, 7, 11, 10, 15, 13, 4]
+PASS stock font table hash 
+PASS font compressed offsets cover the blob (0, 3204, 8286, 15792, 25673, 28974)
+PASS font 0 compressed body reconstructs 16612 bytes
+PASS font 0 character widths unchanged 
+PASS font 1 compressed body reconstructs 34377 bytes
+PASS font 1 character widths unchanged 
+PASS font 2 compressed body reconstructs 64017 bytes
+PASS font 2 character widths unchanged 
+PASS font 3 compressed body reconstructs 92232 bytes
+PASS font 3 character widths unchanged 
+PASS font 4 compressed body reconstructs 16612 bytes
+PASS font 4 character widths unchanged 
+PASS stock logo hash 
+PASS boot logo reconstructs from the pool copy rle 1067
+PASS pool section .rodata.cfw_font_z inside a font body 0x60043d7c+28974
+PASS pool section .rodata.cfw_inter_z inside a font body 0x6004c4c8+16882
+PASS pool section .text.gen_mutate inside a font body 0x6003fb98+1806
+PASS pool section .rodata.cfw_logo_rle inside a font body 0x600402a6+1067
+PASS pool section .text.cfw_inflate inside a font body 0x600406d4+908
+PASS pool section .text.gen_arp inside a font body 0x60040a60+816
+PASS pool section .text.gen_native_progression inside a font body 0x60040d90+764
+PASS pool section .text.gen_turing_generate inside a font body 0x6004108c+636
+PASS pool section .text.gen_markov_generate inside a font body 0x60041308+564
+PASS pool section .rodata.cfw_inter inside a font body 0x6004153c+416
+PASS pool section .text.cfw_bmp_upload inside a font body 0x600416dc+340
+PASS pool section .text.gen_markov_learn inside a font body 0x60041830+334
+PASS pool section .text.emit_from_pitches inside a font body 0x6004197e+250
+PASS pool section .text.gen_evo_markov_preview inside a font body 0x60041a78+236
+PASS pool section .text.gen_buf_sort inside a font body 0x60041b64+234
+PASS pool section .text.gen_buf_validate inside a font body 0x60041c4e+202
+PASS pool section .text.check_cfg inside a font body 0x60041d18+196
+PASS pool section .text.gen_rhythm_euclidean inside a font body 0x60041ddc+186
+PASS pool section .text.gen_evo_audit inside a font body 0x60041e96+182
+PASS pool section .text.gen_evo_mutate_preview inside a font body 0x60041f4c+180
+PASS pool section .text.gen_xform_rotate inside a font body 0x60042000+166
+PASS pool section .text.pitch_of inside a font body 0x600420a8+164
+PASS pool section .text.decode inside a font body 0x6004214c+162
+PASS pool section .text.place inside a font body 0x600421ee+162
+PASS pool section .text.gen_evo_turing_preview inside a font body 0x60042290+152
+PASS pool section .text.gen_markov_style_weight inside a font body 0x60042328+148
+PASS pool section .text.gen_markov_preset inside a font body 0x600423bc+146
+PASS pool section .text.build inside a font body 0x6004244e+136
+PASS pool section .text.choose_walk inside a font body 0x600424d6+136
+PASS pool section .text.fill inside a font body 0x6004255e+126
+PASS pool section .text.draw_cell inside a font body 0x600425dc+124
+PASS pool section .text.gen_scale_quantize inside a font body 0x60042658+122
+PASS pool section .text.gen_scale_degree_to_midi inside a font body 0x600426d4+116
+PASS pool section .text.degree_of inside a font body 0x60042748+114
+PASS pool section .text.interval_from inside a font body 0x600427ba+106
+PASS pool section .text.triad_id inside a font body 0x60042824+104
+PASS pool section .text.gen_scale_contains inside a font body 0x6004288c+104
+PASS pool section .text.publish inside a font body 0x600428f4+102
+PASS pool section .text.gen_xform_reverse inside a font body 0x6004295a+100
+PASS pool section .text.gen_xform_velocity inside a font body 0x600429be+90
+PASS pool section .text.check_melody_cfg inside a font body 0x60042a18+86
+PASS pool section .text.gen_rhythm_probability inside a font body 0x60042a6e+86
+PASS pool section .text.gen_buf_push inside a font body 0x60042ac4+84
+PASS pool section .text.bits inside a font body 0x60042b18+76
+PASS pool section .text.cfw_euclid_hit inside a font body 0x60042b64+76
+PASS pool section .text.out inside a font body 0x60042bb0+70
+PASS pool section .text.turing_sig inside a font body 0x60042bf8+60
+PASS pool section .text.gen_melody_walk inside a font body 0x60042c34+60
+PASS pool section .text.gen_rng_bound inside a font body 0x60042c70+56
+PASS pool section .rodata.SCALES inside a font body 0x60042ca8+56
+PASS pool section .text.degree_midi inside a font body 0x60042ce0+54
+PASS pool section .text.span_count inside a font body 0x60042d16+50
+PASS pool section .text.gen_evo_markov_learn inside a font body 0x60042d48+48
+PASS pool section .text.zero_model inside a font body 0x60042d78+46
+PASS pool section .text.gen_native_duration_ok inside a font body 0x60042da6+42
+PASS pool section .rodata.PROGS inside a font body 0x60042dd0+35
+PASS pool section .text.gen_evo_hash inside a font body 0x60042df4+32
+PASS pool section .text.gen_scale_degree_count inside a font body 0x60042e14+32
+PASS pool section .text.gen_mutate_step_protected inside a font body 0x60042e34+30
+PASS pool section .text.attr_blocked inside a font body 0x60042e52+30
+PASS pool section .text.gen_rng_range inside a font body 0x60042e70+28
+PASS pool section .text.gen_rng_u32 inside a font body 0x60042e8c+26
+PASS pool section .text.nonzero_delta inside a font body 0x60042ea6+24
+PASS pool section .rodata.cfw_font_zoff inside a font body 0x60042ec0+24
+PASS pool section .text.put inside a font body 0x60042ed8+22
+PASS pool section .text.gen_evo_discard inside a font body 0x60042eee+22
+PASS pool section .text.OUTLINED_FUNCTION_1 inside a font body 0x60042f04+22
+PASS pool section .text.gen_evo_init inside a font body 0x60042f1a+20
+PASS pool section .text.gen_melody_uniform inside a font body 0x60042f30+20
+PASS pool section .text.__aeabi_memcpy inside a font body 0x60042f44+20
+PASS pool section .rodata.cfw_font_src inside a font body 0x60042f58+20
+PASS pool section .rodata.cfw_font_len inside a font body 0x60042f6c+20
+PASS pool section .rodata.dynamic.order inside a font body 0x60042f80+19
+PASS pool section .text.OUTLINED_FUNCTION_0 inside a font body 0x60042f94+18
+PASS pool section .text.rhythm_blocked inside a font body 0x60042fa6+16
+PASS pool section .text.OUTLINED_FUNCTION_2 inside a font body 0x60042fb6+14
+PASS pool section .text.OUTLINED_FUNCTION_2 inside a font body 0x60042fc4+14
+PASS pool section .text.copy_pod inside a font body 0x60042fd2+14
+PASS pool section .rodata.SC_CHROMATIC inside a font body 0x60042fe0+13
+PASS pool section .text.OUTLINED_FUNCTION_0 inside a font body 0x60042fee+12
+PASS pool section .text.gen_rng_seed inside a font body 0x60042ffa+12
+PASS pool section .text.gen_turing_init inside a font body 0x60043006+12
+PASS pool section .text.OUTLINED_FUNCTION_0 inside a font body 0x60043012+10
+PASS pool section .text.OUTLINED_FUNCTION_0 inside a font body 0x6004301c+10
+PASS pool section .text.OUTLINED_FUNCTION_0 inside a font body 0x60043026+10
+PASS pool section .text.OUTLINED_FUNCTION_3 inside a font body 0x60043030+8
+PASS pool section .rodata.SC_MAJOR inside a font body 0x60043038+8
+PASS pool section .rodata.SC_NAT_MIN inside a font body 0x60043040+8
+PASS pool section .rodata.SC_HAR_MIN inside a font body 0x60043048+8
+PASS pool section .rodata.SC_MEL_MIN inside a font body 0x60043050+8
+PASS pool section .rodata.SC_DORIAN inside a font body 0x60043058+8
+PASS pool section .rodata.SC_PHRYG inside a font body 0x60043060+8
+PASS pool section .rodata.SC_LYDIAN inside a font body 0x60043068+8
+PASS pool section .rodata.SC_MIXO inside a font body 0x60043070+8
+PASS pool section .rodata.SC_LOCR inside a font body 0x60043078+8
+PASS pool section .rodata.SEEDED_IDS inside a font body 0x60043080+7
+PASS pool section .rodata.SC_BLUES inside a font body 0x60043087+7
+PASS pool section .rodata.SC_WHOLE inside a font body 0x6004308e+7
+PASS pool section .text.gen_buf_init inside a font body 0x60043096+6
+PASS pool section .text.choose_uniform inside a font body 0x6004309c+6
+PASS pool section .text.OUTLINED_FUNCTION_1 inside a font body 0x600430a2+6
+PASS pool section .rodata.SC_MAJ_PENT inside a font body 0x600430a8+6
+PASS pool section .rodata.SC_MIN_PENT inside a font body 0x600430ae+6
+PASS pool section .rodata..Lswitch.table.gen_markov_style_weight inside a font body 0x600430b4+5
+PASS pool section .rodata.cfw_inter_zlen inside a font body 0x600430bc+4
+PASS pool section .rodata.cfw_inter_size inside a font body 0x600430c0+4
+PASS pool 0 unused tail is 0xff free 3000 end 0x600430c4
+PASS pool 1 unused tail is 0xff free 5403 end 0x6004aeaa
+PASS pool 2 unused tail is 0xff free 47135 end 0x600506ba
+PASS pool 3 unused tail is 0xff free 92232 end 0x6005bfdc
+PASS pool 4 unused tail is 0xff free 16612 end 0x60072924
+23 checks, 0 failed

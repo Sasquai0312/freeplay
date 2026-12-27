@@ -1,0 +1,23 @@
+booting with WAVs and fonts (one-off) ...
+stopped: None at 2300M insns, 23000 ms; sd r/w 83/78
+saved /tmp/gni2a3-browser/browser/f505a21fe5b5.browser.snap
+PASS list scrolling (cfw_first_row): the cursor row shown, no row past the end (5, 7 and 8 rows)
+PASS Load Files: our list is up
+PASS rows: "..", the three WAVs, the path
+PASS the cursor moves (encoder +2): still our list
+PASS the subfolder is listed
+PASS top key on a folder opens it
+PASS bottom key: up a folder, the cursor on the folder left
+PASS Back inside a folder goes up, the browser stays
+PASS favourite: Shift + top key stars it, listed again it is right after ".." (the cursor on Drums)
+PASS first list: a Favourites row on top (turned up onto it)
+PASS click: the Favourites list with the starred row
+PASS its path in the top bar
+PASS the Favourites list: its row starred (the list at its top too)
+PASS a click on a favourite: its folder, the cursor on it
+PASS Select Sample Folder: in the new look, the file rows gone
+PASS Add New Folder: our keyboard is up with the name
+PASS Back at the top folder leaves the browser (its first row the hidden "/.Trashes")
+PASS Open Project: the list in the new look (dialog view, our rows)
+PASS Open Project: the cursor moves, the list stays ours
+19/19 passed; screenshots in /tmp/gni2a3-browser/browser/shots
