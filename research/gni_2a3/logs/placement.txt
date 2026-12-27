@@ -1,0 +1,48 @@
+CASE melody engine_sections 29 engine_bytes 1131
+  pool0 used 4505 pad 7 free 12100
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612
+CASE euclid engine_sections 26 engine_bytes 1025
+  pool0 used 4399 pad 9 free 12204
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612
+CASE arp engine_sections 5 engine_bytes 994
+  pool0 used 4368 pad 8 free 12236
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612
+CASE turing engine_sections 36 engine_bytes 2373
+  pool0 used 5747 pad 9 free 10856
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612
+CASE markov engine_sections 43 engine_bytes 3094
+  pool0 used 6468 pad 16 free 10128
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612
+CASE mutate engine_sections 47 engine_bytes 3911
+  pool0 used 7285 pad 19 free 9308
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612
+CASE chords engine_sections 28 engine_bytes 1765
+  pool0 used 5139 pad 9 free 11464
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612
+CASE all7 engine_sections 87 engine_bytes 10218
+  pool0 used 13592 pad 20 free 3000
+  pool1 used 28974 pad 0 free 5403
+  pool2 used 16882 pad 0 free 47135
+  pool3 used 0 pad 0 free 92232
+  pool4 used 0 pad 0 free 16612

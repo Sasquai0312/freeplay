@@ -8,13 +8,17 @@
  *                         a scale with no triad there (Chromatic, pentatonics): the root's Major decides
  *   Bassline      PATTERN 8 patterns of root, fifth and octave (and a walk) an octave lower
  *   Melodic Walk  DENSITY a random line moving 1-2 scale steps at a time, 10 .. 100 % of the steps
- *   Euclidean     PULSES  hits spread across the target steps (euclid.c); rotation stays 0 in GNI-1.
+ *   Euclidean     PULSES  hits spread across the target steps; rotation stays 0.
+ *                         Play+ calls the validated Genesis rhythm function. Other boards keep euclid.c.
  *                         Newly enabled steps take stock Fill defaults. Steps that stay on keep their
  *                         parameters. Steps turned off keep their stored parameters. No pitch or chord write.
  * The steps: the selection's (held / copied steps); none selected: every step of the selected tracks; none of those
  * (stock clears the selection when trigs are tapped in): the knob pages' track. */
 #include "slice.h"
 #include "ui.h"
+#ifdef CFW_GENESIS_EUCLID
+#include "genesis.h"
+#endif
 
 extern int fw_sc_in(const u32 *sc, u32 note); /* stock: ((note - root) & 0xff) % 12 in the scale */
 extern u32 fw_fill_default(void *sel); /* stock: what a new trig gets (Random fill's vt+0x38 argument) */
@@ -186,13 +190,24 @@ static void euclid_track(void *pv, void *sel, u32 t, u32 *selmask, u32 pulses)
         return;
     if (pulses > n)
         pulses = n;
+#ifdef CFW_GENESIS_EUCLID
+    /* Call-lifetime scratch. A rejected request writes no step. Rotation stays 0.
+     * ticks_per_step is unused by the hit mask; 480 matches the Genesis lab step. */
+    gen_rhythm rh;
+    if (gen_rhythm_euclidean(&rh, (uint16_t)n, (uint16_t)pulses, 0, 480) != GEN_OK)
+        return;
+#endif
     for (k = 0; k < len; k++) {
         void *st;
         if (selmask && !(selmask[k >> 5] >> (k & 31) & 1))
             continue;
         st = VFN(trk, TRACK_VT_STEP, void *, int)(trk, (int)k);
         if (cfw_ptr_ok(st))
+#ifdef CFW_GENESIS_EUCLID
+            euclid_set(st, sel, rh.steps[pos]);
+#else
             euclid_set(st, sel, cfw_euclid_hit(n, pulses, pos));
+#endif
         pos++;
     }
 }
